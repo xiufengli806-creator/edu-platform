@@ -48,11 +48,16 @@ MATH_KNOWLEDGE_POINTS: dict[int, list[dict]] = {
         {"id": "g1_sub_20_borrow", "name": "20以内带退位减法", "desc": "个位不够减，需向十位退位"},
         {"id": "g1_add_sub_10", "name": "10以内加减法", "desc": "一轮同时练习加法和减法，和与被减数不超过10"},
         {"id": "g1_add_sub_20", "name": "20以内加减法", "desc": "一轮同时练习加法和减法，和与被减数不超过20"},
+        {
+            "id": "g1_add_sub_20_no_carry_borrow",
+            "name": "20以内不进位、不退位加减法",
+            "desc": "一轮混练不进位加法和不退位减法，和与被减数不超过20",
+        },
         {"id": "g1_add_10", "name": "10以内加法", "desc": "两个数相加，和不超过10"},
         {"id": "g1_sub_10", "name": "10以内减法", "desc": "被减数不超过10"},
         {"id": "g1_add_20", "name": "20以内加法", "desc": "两个数相加，和不超过20"},
         {"id": "g1_sub_20", "name": "20以内减法", "desc": "被减数不超过20"},
-        {"id": "g1_add_20_no_carry", "name": "20以内不带进位加法", "desc": "两个数相加，和不超过10"},
+        {"id": "g1_add_20_no_carry", "name": "20以内不带进位加法", "desc": "个位相加不满十，和不超过20"},
         {"id": "g1_sub_20_no_borrow", "name": "20以内不带退位减法", "desc": "个位够减，不需要退位"},
     ],
     2: [
@@ -98,6 +103,7 @@ def generate_calc_questions(grade: int, count: int, knowledge_point_id: str | No
     mixed_points = {
         "g1_add_sub_10": ("g1_add_10", "g1_sub_10"),
         "g1_add_sub_20": ("g1_add_20", "g1_sub_20"),
+        "g1_add_sub_20_no_carry_borrow": ("g1_add_20_no_carry", "g1_sub_20_no_borrow"),
         "g2_add_sub_100": ("g2_add_100", "g2_sub_100"),
     }
     if knowledge_point_id in mixed_points:
@@ -368,9 +374,9 @@ def _gen_kp_add_20_carry() -> Dict[str, Any]:
     return {"expression": f"{a} + {b} =", "answer": a + b}
 
 def _gen_kp_add_20_no_carry() -> Dict[str, Any]:
-    """20以内不带进位加法：和 <= 10"""
-    a = random.randint(1, 9)
-    b = random.randint(1, 10 - a)
+    """20以内不带进位加法：个位相加不满十。"""
+    a = random.randint(1, 18)
+    b = random.choice([n for n in range(1, 21 - a) if a % 10 + n % 10 < 10])
     return {"expression": f"{a} + {b} =", "answer": a + b}
 
 def _gen_kp_sub_20_borrow() -> Dict[str, Any]:
