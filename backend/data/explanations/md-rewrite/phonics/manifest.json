@@ -1,0 +1,50 @@
+[
+  {
+    "id": "cb0465b1-473a-42ed-a715-fac57d0c6c17",
+    "title": "认识字母 b 的音",
+    "summary": "b 读作 /b/，双唇先闭住再突然张开。book、bag、boy、bird 这些词都从 b 开始。",
+    "file": "u02-b.md"
+  },
+  {
+    "id": "d2fe21b0-413e-40cf-8feb-f2943bfb3597",
+    "title": "认识字母 c 的音",
+    "summary": "c 在 a、o、u 前面读 /k/。cat、carrot、crayon 开头的音都是 /k/。",
+    "file": "u03-c.md"
+  },
+  {
+    "id": "93ff22a3-ea30-455d-b3e7-e7464036de87",
+    "title": "用 c 的音拼读更多词",
+    "summary": "cat、crayon、carrot、clock、computer 都以 c 开头，c 在这里都读 /k/。",
+    "file": "u04-c.md"
+  },
+  {
+    "id": "6ed0ce57-6496-4fdd-8819-19488364f27d",
+    "title": "分清 b、c、l 三个音",
+    "summary": "banana、bed 以 b 开头，clock、computer 以 c 开头，lamp、legs 以 l 开头。先听首音，再看首字母。",
+    "file": "u05-bcl.md"
+  },
+  {
+    "id": "8bcf308c-f5a4-4829-83b3-6540eb00d592",
+    "title": "认识字母 t 的音",
+    "summary": "t 读作 /t/，舌尖顶上齿龈再放开。table、teddy、toy、train 都从 t 开始。",
+    "file": "u06-t.md"
+  },
+  {
+    "id": "7b801634-1303-4215-b497-dbaaaa573fcd",
+    "title": "分清 p 和 f 两个音",
+    "summary": "p 读 /p/，双唇爆开；f 读 /f/，上齿轻咬下唇。pencil、piano 对 fly、five、football。",
+    "file": "u07-pf.md"
+  },
+  {
+    "id": "b791f268-63ea-4f8f-8574-2368c9fb7e3a",
+    "title": "分清 t、s、b 三个音",
+    "summary": "train、tree 以 t 开头，swim、sleep 以 s 开头，boat、bird 以 b 开头。别把单元词表里的词按行硬归类。",
+    "file": "u08-tsb.md"
+  },
+  {
+    "id": "3a7b1e65-1623-4ef7-a3de-2fe492a6449a",
+    "title": "拼读农场动物和衣物",
+    "summary": "dog、duck、goat、horse、sheep 是农场动物，cap、shirt、shoes、socks、T-shirt 是衣物，边拼读边记住意思。",
+    "file": "u09-farm-clothes.md"
+  }
+]

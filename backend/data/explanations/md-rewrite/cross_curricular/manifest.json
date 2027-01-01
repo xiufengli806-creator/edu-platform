@@ -1,0 +1,50 @@
+[
+  {
+    "id": "1a592405-9495-4726-bace-c8ad9ea98ffc",
+    "title": "颜色怎么混",
+    "summary": "把两种颜色混在一起会变出新颜色：红+蓝=紫、黄+蓝=绿、红+黄=橙，用 A and B make C 说出来。",
+    "file": "u02-colors.md"
+  },
+  {
+    "id": "d86a699c-d5ff-489a-ac75-2ea0a9589dfe",
+    "title": "食物从哪里来",
+    "summary": "食物都来自植物或动物：苹果、胡萝卜来自植物，鸡蛋来自鸡、牛奶来自奶牛，用 come from 表达。",
+    "file": "u03-food-source.md"
+  },
+  {
+    "id": "9b9cac86-d083-4abc-989a-e7482b8aa62f",
+    "title": "身边的形状",
+    "summary": "形状藏在家里的东西上：镜子是圆、书柜是正方、台灯是三角、电脑是长方，用 … is a 〔形状〕 描述。",
+    "file": "u04-shapes.md"
+  },
+  {
+    "id": "b5c49542-1836-4979-a536-6b12465fb2de",
+    "title": "说一说长相",
+    "summary": "用成对的词说长相：long/short hair、blue/brown eyes、a big/small mouth，介绍某人有什么要用 has。",
+    "file": "u05-looks.md"
+  },
+  {
+    "id": "d8a89b19-c4b0-46c7-bfcb-1c741df07768",
+    "title": "它是用什么做的",
+    "summary": "东西都是用某种材料做的：娃娃是布、自行车是金属、飞机是纸、球是塑料，固定说 be made of。",
+    "file": "u06-materials.md"
+  },
+  {
+    "id": "57d16440-f6fe-4b4a-9617-efce8ea6a13e",
+    "title": "说出你的心情",
+    "summary": "八个说心情的词：happy、sad、tired、excited、angry、worried、surprised、scared，用 I'm + 心情词表达。",
+    "file": "u07-feelings.md"
+  },
+  {
+    "id": "2e96a9cb-40d5-45c1-bf99-3ff07feb393c",
+    "title": "今天天气怎么样",
+    "summary": "问天气用 What's the weather like?，回答都用 It's + 天气词：sunny、cloudy、rainy、windy、snowy。",
+    "file": "u08-weather.md"
+  },
+  {
+    "id": "ba3f9341-e9aa-4332-bcd9-b8291c21dab2",
+    "title": "动物需要什么",
+    "summary": "所有动物都需要三样：food、water、shelter；说需要用 need，单个动物用 needs。",
+    "file": "u09-animal-needs.md"
+  }
+]

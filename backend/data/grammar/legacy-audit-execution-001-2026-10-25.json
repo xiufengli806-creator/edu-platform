@@ -1,0 +1,36 @@
+{
+  "scope": "legacy audit items0—64",
+  "reviewed": 65,
+  "revised": 32,
+  "unchanged_content": 33,
+  "remaining": 331,
+  "revision_result": {
+    "validated": 32,
+    "applied": 32,
+    "backup": "/Users/01代码/code/edu/spec-edu5_1/backend/ai_learning.db.bak_legacy_revise_20261025_105316_860521.gz",
+    "mode": "revise"
+  },
+  "review_result": {
+    "validated": 65,
+    "applied": 65,
+    "backup": "/Users/01代码/code/edu/spec-edu5_1/backend/ai_learning.db.bak_legacy_review_20261025_105319_301018.gz",
+    "mode": "review"
+  },
+  "review_manifest": "legacy-review-001-2026-10-25.json",
+  "revision_manifest": "legacy-revisions-001-2026-10-25.json",
+  "other_rows_unchanged": true,
+  "current_active": 1160,
+  "baseline_active": 667,
+  "coverage": 116,
+  "review_reapply_added": 0,
+  "revision_reapply_added": 0,
+  "status": "partial_legacy_audit_complete_goal_active",
+  "verification": {
+    "related_tests_passed": 145,
+    "frozen_scope_and_version_assertions": true,
+    "revision_withdraws_review": true,
+    "fresh_review_required_after_change": true,
+    "duplicate_new_stem_rejected": true,
+    "preexisting_generic_instruction_with_distinct_options_preserved": true
+  }
+}

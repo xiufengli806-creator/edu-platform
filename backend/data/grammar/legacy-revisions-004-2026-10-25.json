@@ -1,0 +1,624 @@
+{
+  "plan_id": "grammar-double-20261024",
+  "authorization": "用户授权长程自主修复，不需用户评审；真实助手非盲审复核，保留旧题ID和版本。",
+  "items": [
+    {
+      "id": "4d2fb692-5b85-446b-90cc-6827068493db",
+      "expected_fingerprint": "2c875b9f3580fbac3bae9324dc7f7edf0e77f98456b40739fbcb18a229eeb885",
+      "post_fingerprint": "76cc413b6099df33578a378d2f392ecb65f0e1662a091afa93c80dfeac6a3875",
+      "patch": {
+        "explanation": "yet常在普通否定或疑问完成句句末，表示还没或是否已发生，选yet。already/ever/never有各自常见含义，但不被永久限定在某一种肯否定句；题目中的通常是关键。"
+      },
+      "reason": "逐题内容影响复核发现合法变体竞争、错误绝对规则或语境不足，保留ID修订。通常否定/疑问句末的yet为目标，C；解析已说明其他词不永久限于某种句型。"
+    },
+    {
+      "id": "7db79955-cb16-44e2-a3f3-b892c6583f9c",
+      "expected_fingerprint": "c77ddc3ff919be0476b947804b9c62d096e285c5d02d63b505006f2ebd659d7c",
+      "post_fingerprint": "3eeac62c761884154187147ea5f364d3370ccf54d8d5821f4701c1dcf8cd4028",
+      "patch": {
+        "text": "选择本课通常放句末、表达“到现在还没有”的副词：I have not finished ____.",
+        "explanation": "给定截至现在尚未完成的普通读法，yet符合。already表示已经，ever问曾经，never有从未义，不构成本题指定not...yet的普通含义；不一概禁止其他特殊用法。"
+      },
+      "reason": "逐题内容影响复核发现合法变体竞争、错误绝对规则或语境不足，保留ID修订。明确截至现在尚未完成的句末副词，yet正确；其余含义不合指定普通not yet。"
+    },
+    {
+      "id": "b7a88a20-dcc3-4357-9731-b28dee3d9dd7",
+      "expected_fingerprint": "cec2d33b764f79161a1c3001f272a852626844def03ae3a73e2908c30b864172",
+      "post_fingerprint": "f81c70b8d59fc7f5668ea928c03b3d333e515ea7f7e2fd37c261cef4202aa9bd",
+      "patch": {
+        "explanation": "正确。本句already位于have后、eaten前，是常见肯定句顺序。already也可用于惊讶疑问等，不把这个例子变成只准肯定句或只准一个位置的禁令。"
+      },
+      "reason": "逐题内容影响复核发现合法变体竞争、错误绝对规则或语境不足，保留ID修订。already在本例have后eaten前合法，判断正确，不把例句当永久位置禁令。"
+    },
+    {
+      "id": "c5fb50c6-3f6a-4826-af9f-85d6897e55a2",
+      "expected_fingerprint": "d76622204835824edb6696b4580aca0efcbba83979a7e52efc1650b5da7a8350",
+      "post_fingerprint": "bcd63c27738a22ccb234796ead5b7d0574be984ce85718d801dc56ceb1955df6",
+      "patch": {
+        "text": "选择表示“曾经、任何一次”的经历副词，中性询问而非惊讶、预设从未或比预期早：Have you ____ been to Beijing?",
+        "explanation": "本题明确要曾经、任何一次的经历意义，ever符合。never预设从未，already涉及已经，yet也不表达所指定的曾经意义；它们在其他问句有合法用法，不能统称疑问句禁用。"
+      },
+      "reason": "逐题内容影响复核发现合法变体竞争、错误绝对规则或语境不足，保留ID修订。给定曾经任何一次的中性经历意义，ever符合；never/already/yet各有其他意义而非全盘非法。"
+    },
+    {
+      "id": "fb845bef-6b3d-4598-af21-7e9edca7837b",
+      "expected_fingerprint": "3897a32cf49b2a1651ca5266debe1ff5e40ada4cde4b15ec4c97de4ab420c3da",
+      "post_fingerprint": "93c57503544bd30dce0e4e79a5a1c3201d8bb8570c818811b487d1e656b9e8e5",
+      "patch": {
+        "text": "只想中性表达“我至今从未见过他”，不另行否定never本身。判断I have not never seen him.是否保留这个普通意思。",
+        "explanation": "不保留本题普通从未意思。通常说I have never seen him.，不叠not never。特殊语境可否定never本身或出现其他否定逻辑，不能把所有双重否定一律当不存在。"
+      },
+      "reason": "逐题内容影响复核发现合法变体竞争、错误绝对规则或语境不足，保留ID修订。限定从未而非否定never本身，not never不保留目标，判断错误；已限制双否定说法。"
+    },
+    {
+      "id": "3dc854a2-cbb7-4173-a821-2ffb78e8d5e9",
+      "expected_fingerprint": "edb395da238cc98cc4db870dc564f8a4be95936a5c684a621d8339e06a5ee12e",
+      "post_fingerprint": "11bfbfc5af53dedefb40b875ea457e219802d935a53809a97c211b3ffbf21379",
+      "patch": {
+        "text": "在本课表示持续时长或起点的时间用法中，for与since的常见搭配区别是哪项？",
+        "explanation": "时间用法中for给时长，since给起点，B符合。题目不讨论for的目的、since的原因等其他词义，不把时间助记扩为词条所有用法。"
+      },
+      "reason": "逐题内容影响复核发现合法变体竞争、错误绝对规则或语境不足，保留ID修订。限定持续时间义，for给时长since给起点，B正确；不讨论其他原因目的义。"
+    },
+    {
+      "id": "6f71c31a-4849-43c9-9c1c-dfb3de6c6d39",
+      "expected_fingerprint": "2b4038f63362f0f7597451cdd9a494c75ba47cc8ab72a2b87f403d7b6f01a0ef",
+      "post_fingerprint": "d6644a9ff4d3c38f889022bc0bc55232fe692aee64c9a628cea36d68e4d64a34",
+      "patch": {
+        "options": {
+          "A": "for",
+          "B": "ago",
+          "C": "at",
+          "D": "since"
+        },
+        "explanation": "本题从2014年这个起点到现在居住，用since。for后本题应给时长，ago通常跟在时段后，at不直接按此接年份。原from在部分表达中可有用法，已移除竞争项。"
+      },
+      "reason": "逐题内容影响复核发现合法变体竞争、错误绝对规则或语境不足，保留ID修订。年份为当前持续起点，since正确；已去有竞争风险的from，其他选项不合此目标。"
+    },
+    {
+      "id": "aa194711-61fd-4f43-9044-f2e73d50d615",
+      "expected_fingerprint": "c6a76e3da8d8d5fc632d1b89e524f9e69530cdb5f69d6e5b89bc270768d17698",
+      "post_fingerprint": "663ee546c63f9020c95c19955552fe06b9a1310d3277e9e30925a8ac18ac37bc",
+      "patch": {
+        "text": "判断：We have been friends since childhood.可以把童年作为相识的起始阶段，表达一直以来是朋友。",
+        "explanation": "正确。since childhood把童年阶段作为起点参照，不要求childhood像时钟的一秒那样是精确瞬间。句中完成结构可表达持续友谊。"
+      },
+      "reason": "逐题内容影响复核发现合法变体竞争、错误绝对规则或语境不足，保留ID修订。since childhood以童年阶段为起点，判断正确，已避免把阶段当精确瞬间的表述。"
+    },
+    {
+      "id": "1a55d79f-ed21-4ad8-8605-5c6231ef6d9d",
+      "expected_fingerprint": "2bf4c68c7a768d949d63630da236942f3b2683edb69e8121afdaafec5d788694",
+      "post_fingerprint": "a9c2a02286d6507066d4e74c8b968ab5a151f3ad71d95b5adf1073d1405c776a",
+      "patch": {
+        "explanation": "错误。本题要把一次死亡后的状态表达为持续十年，通常用has been dead for ten years或died ten years ago。不能由这个肯定状态例子推断die与for在任何否定、统计等语境都绝不共现。"
+      },
+      "reason": "逐题内容影响复核发现合法变体竞争、错误绝对规则或语境不足，保留ID修订。一次死亡后的持续状态用been dead，本题has died for错；不扩大为一切否定统计场合禁for。"
+    },
+    {
+      "id": "2670f94f-6e85-418b-b560-ceb159368412",
+      "expected_fingerprint": "2b330d1c92a54e3bc495d8875c7027f2192419a3abd574d7e96d5ea01d453300",
+      "post_fingerprint": "c13d762e7da24d1480923e83177878b1d27593b5f0dc4a94c17804fa6d6d6051",
+      "patch": {
+        "text": "他三年前入伍且至今仍服役，强调已持续至今的成员状态，不谈预定服役合同长度：He ____ the army for three years.",
+        "explanation": "给定持续成员状态，has been in符合。has joined只把加入事件硬接时长而不符合本题状态目标；joined to/is join结构也不合。join在其他时长用途、否定或反复语境不在本题限制内。"
+      },
+      "reason": "逐题内容影响复核发现合法变体竞争、错误绝对规则或语境不足，保留ID修订。明确已服役三年且至今，has been in符合；加入事件或合同长度不属目标。"
+    },
+    {
+      "id": "3d9b581b-f136-4096-8763-273e1ab97826",
+      "expected_fingerprint": "dbef362c079100dc4ec1a9aab11d5bbf3d9ace9c4cbcec5ef610380f2171b7b3",
+      "post_fingerprint": "c5831bcd4226bbc41774a260ebe6b8d449b335658384aa37ba6f5a7d16d9fd07",
+      "patch": {
+        "explanation": "正确。给定句本身用has been in表达三年成员状态，for可给时长；若只有过去加入这一事实，则不一定保证至今未退出，改写需明确持续条件。"
+      },
+      "reason": "逐题内容影响复核发现合法变体竞争、错误绝对规则或语境不足，保留ID修订。has been in句本身表达持续成员状态，可配for，判断正确；过去入会事实单独未必保证至今。"
+    },
+    {
+      "id": "8e2ea91a-bb0f-4ca5-93ce-010a56666be3",
+      "expected_fingerprint": "422cf8f29a3e8c0a92f3bcc6671a5a2f02b65a7625fc4d03b539167750694bb3",
+      "post_fingerprint": "e9a6ad329dcd6292a5d4b62f596cfab1bb1c7c2b4d244045f44c4e962fb816d1",
+      "patch": {
+        "text": "这辆车两年前买下且一直持有至今。要表达持续拥有状态而不是付款过程，哪句符合？",
+        "explanation": "A的have had表达持续持有两年，符合明确事实。have bought不按本题表示同一持续持有状态，have buy缺过去分词，buy也不构成指定完成持续结构；不把buy与for的全部共现一概禁掉。"
+      },
+      "reason": "逐题内容影响复核发现合法变体竞争、错误绝对规则或语境不足，保留ID修订。已明确持续持有，have had符合；买下事件不是同一持续状态，其他结构词形不合。"
+    },
+    {
+      "id": "da7bf79a-36b2-47c4-bd49-c51478f35998",
+      "expected_fingerprint": "c7d01eb4b05e25e3a6d368438b611235bca6e8dea38f138438f9ba54bd66ff50",
+      "post_fingerprint": "6b1ec2dfef57ce445afcb7fe8ba5874914c02190bbc5e36a2b9abaacd78c044e",
+      "patch": {
+        "text": "肯定陈述同一拥有或在场状态从过去一直持续至今时，宜用哪类可持续的动词表达？本题不谈否定或多次事件。",
+        "explanation": "B的have/be/live等可表达本题持续状态。一次买下、加入、死亡本身不等于状态一直延续；C的任何动词过于笼统，D情态动词不是所问状态形式。for/since并不在所有句子里只许延续动词。"
+      },
+      "reason": "逐题内容影响复核发现合法变体竞争、错误绝对规则或语境不足，保留ID修订。限定肯定同一持续状态用可持续表达，B正确；未再把for/since所有句一律只许同类词。"
+    },
+    {
+      "id": "47921ecf-cbde-4787-8ab8-aa02abf5cfbb",
+      "expected_fingerprint": "ecaded6606ae28d49dac81687ceb93f7ca57dc00464bcba3b41920996695d3de",
+      "post_fingerprint": "287f06cf7d99fc8abfe439fc01027457d233c888b62577bc77753c9dbe776652",
+      "patch": {
+        "text": "不叙述某一次事件，而是概括通常规律时，下列哪类内容常适合用一般现在时？",
+        "explanation": "C的科学事实或自然规律常用一般现在概括。若报告某次过去的自然事件或按过去视点转述，可用相应过去形式，不能声称客观事实在所有场合永远只准一般现在。"
+      },
+      "reason": "逐题内容影响复核发现合法变体竞争、错误绝对规则或语境不足，保留ID修订。改为通常概括自然规律而非永远用，C符合；其他事件过程或计划非该用途。"
+    },
+    {
+      "id": "4d3633ba-f106-44f7-a50e-2aec5ca8b7f8",
+      "expected_fingerprint": "4cfd815a9278f3b833800984d4fdd2d0d9d802d21232be69c62c7a098d2c17e2",
+      "post_fingerprint": "74395e4c5da13ec2cbfa1327770e01412082959d9ae02f0de2852945664155bb",
+      "patch": {
+        "text": "正在回忆昨天那次日出。判断The sun rose in the east.可以成立，不能只因太阳东升是自然现象就禁止过去式。",
+        "answer": "正确",
+        "explanation": "正确。rose可叙述某次过去日出；rises可概括通常东升规律。过去一次事件与一般规律不同，不把自然现象当成排除过去形式的开关。"
+      },
+      "reason": "逐题内容影响复核发现合法变体竞争、错误绝对规则或语境不足，保留ID修订。过去一次日出用rose可成立，已改正确判断，不把规律概括与单次事件混为一谈。"
+    },
+    {
+      "id": "87a60e2c-8a9d-47da-8d7f-8a77a52786f2",
+      "expected_fingerprint": "1686e03ba5b4d986b9889e39af64d38c70bdedf6446c20d465b3e97f7561569b",
+      "post_fingerprint": "25b554b20ec277b77e8e04bf891e1d0896a9bd7ac9e4ae41fe6ddc1042f41f23",
+      "patch": {
+        "explanation": "A给出描述习惯常用的频率副词和时间短语，符合问题。B/C/D为其他典型时间提示，但并不永久排他：today可配当前状态，tomorrow可配时刻表现在式等。"
+      },
+      "reason": "逐题内容影响复核发现合法变体竞争、错误绝对规则或语境不足，保留ID修订。问当前习惯常用词类，频率副词与短语A符合；其他时间提示不永久独占某种时态。"
+    },
+    {
+      "id": "ae9ae4bf-a5ba-4a03-9cce-18388ad24d45",
+      "expected_fingerprint": "cd64c5841b37039282c70a1e5aa51fa3d9552525644db9947fb830aecf868648",
+      "post_fingerprint": "78e36f8ff9d96f7d5e72f4349032ef51c3abb3c8e2c425ef67267a621397edcc",
+      "patch": {
+        "text": "在标准大气压下讨论纯水的一般沸点：判断Pure water boils at about 100°C under standard atmospheric pressure.用一般现在式概括规律是否正确。",
+        "explanation": "正确。题干明确标准大气压、纯水及约100摄氏度，boils以一般现在式概括条件下的规律；并非宣称所有海拔、压力下水都在同一温度沸腾。"
+      },
+      "reason": "逐题内容影响复核发现合法变体竞争、错误绝对规则或语境不足，保留ID修订。补明标准大气压、纯水与约100摄氏度后，一般现在概括条件规律成立，判断正确。"
+    },
+    {
+      "id": "2f123734-df41-4b70-a07d-fa8dcc7a206d",
+      "expected_fingerprint": "07f852bef25fdcf95885da4b54d52d131b35bee8c063a5f599fd4ab1d26cfaf2",
+      "post_fingerprint": "a30d46b45f3b2d322130bea69f5af8c3061ec64a9f9ae27c023cd66972feefe9",
+      "patch": {
+        "text": "Tom平时放学后常踢足球。要用主语He、一般现在时保留这个习惯，哪句语法与信息都正确？",
+        "options": {
+          "A": "He play football after school.",
+          "B": "He is play football after school.",
+          "C": "He playing football after school.",
+          "D": "He plays football after school."
+        },
+        "explanation": "D的He plays用普通现在三单表达给定习惯。A缺三单s，B的is不能直接接play构成该结构，C孤立分词缺有限谓语；本题实际考语法，不再只是短文中找足球信息。"
+      },
+      "reason": "逐题内容影响复核发现合法变体竞争、错误绝对规则或语境不足，保留ID修订。改为真正的语法习惯选择，He plays正确；其他三句分别缺三单、be加原形、孤立分词。"
+    },
+    {
+      "id": "86086749-843d-4495-acf1-3da5eb6ecbd8",
+      "expected_fingerprint": "4d731d56af491ad85e4af45aed1bce5fc7a97880f94a2c5dd350920ce46d4942",
+      "post_fingerprint": "e9563880487690f56a504761d61aab4f62701de20a9a9cb8b656fb89093c40f6",
+      "patch": {
+        "text": "描述现在的例行习惯，按一般现在时填写：I ____ up at six every day.",
+        "explanation": "题干明确当前例行习惯，I后用get原形。gets不配I，getting不能单独作有限谓语，got改过去；every day本身也可出现在过去习惯中，不是唯一时态开关。"
+      },
+      "reason": "逐题内容影响复核发现合法变体竞争、错误绝对规则或语境不足，保留ID修订。明确现在例行习惯，I配get；gets不配I、getting非有限、got改过去。"
+    },
+    {
+      "id": "a5cd15d7-97db-49cd-b238-940b496c81f6",
+      "expected_fingerprint": "d36b41da5a876a240093d1a84fb1f7a3d8ee1985dea7009f1c3598d9c405e900",
+      "post_fingerprint": "fa28bb8c90597abb68e6253ae503d04035171e18d67de99f519fe2bcaa7b91af",
+      "patch": {
+        "text": "在标准大气压下概括纯水的一般规律，不描述某次实验或过程：Pure water ____ at about 100°C. (boil)",
+        "explanation": "概括给定条件下规律，用一般现在三单boils。boil不配本题单数主语，is boiling描写过程、boiled叙述过去事件，不符合指定用途；并非其他两种形式在所有语境都非法。"
+      },
+      "reason": "逐题内容影响复核发现合法变体竞争、错误绝对规则或语境不足，保留ID修订。明确概括规律非实验过程或过去事件，boils正确；已补条件，其他形式非指定用途。"
+    },
+    {
+      "id": "cfe58e24-e90d-4156-b45f-59d68776a1bc",
+      "expected_fingerprint": "841d69136918fa7c025ed2b5fe50e2f881ad269f859689beed439b1c9be3110e",
+      "post_fingerprint": "b1e69a89d0317a90f6e4aa16bcff768b58ceae76f4b50f048d0488122018c05c",
+      "patch": {
+        "explanation": "本题have表示拥有，单数Tom的普通现在形式为has，C正确；haves不构成本题have动词的目标形式，have未变三单，is改变为身份而非拥有。英语中haves可另作名词，不与本题混淆。"
+      },
+      "reason": "逐题内容影响复核发现合法变体竞争、错误绝对规则或语境不足，保留ID修订。给定have拥有意义，Tom配has；不再把英语其他名词haves也说成不存在。"
+    },
+    {
+      "id": "da8228b5-6467-44d5-932c-650108b22c5f",
+      "expected_fingerprint": "8bcf133486cb2232d55b906786867fc71a2a997530b7f767ddc58592f0690cf0",
+      "post_fingerprint": "b199b9f737ae32f4335594680d7ae1286abb4f44bed5519db88679159c2b5cd6",
+      "patch": {
+        "explanation": "本句He为三单，go的常见形式是goes，选B；go原形、gos误拼、going孤立分词不合目标。不要把所有以o结尾的词在任何用法都机械加es。"
+      },
+      "reason": "逐题内容影响复核发现合法变体竞争、错误绝对规则或语境不足，保留ID修订。He普通现在go变goes，B；原形、误拼gos、分词不合，解析不泛化所有o词。"
+    },
+    {
+      "id": "e4640259-33f1-4d88-abfe-6d326de78ec3",
+      "expected_fingerprint": "9dfc1179390b446d9e0328d9a5f44c43fa121c04a34ccd0f520a6c7cb5995a77",
+      "post_fingerprint": "b3ccb23464c45839cd160e1d4b59360628e5be4bc4be034823c8a62b914d04fe",
+      "patch": {
+        "explanation": "当前日常习惯中单数My father用watches。watch缺三单；watching本身是分词，未构成完整有限谓语；to watch也是非有限形式。不能把单独ing分词直接叫成已经完整的进行时。"
+      },
+      "reason": "逐题内容影响复核发现合法变体竞争、错误绝对规则或语境不足，保留ID修订。单数父亲当前习惯用watches；watching为分词本身不是完整时态，其他非目标。"
+    },
+    {
+      "id": "2a3bbe26-c58e-4d5e-afa2-fab6ffcf153b",
+      "expected_fingerprint": "da1c5cf29e0aea983100fb4310b1d295e4ffa6659767edcfbdb55025126d31b9",
+      "post_fingerprint": "2e7f16fefa54aef847025edec36c75437d7b9487a35600b675782cf63109ad66",
+      "patch": {
+        "text": "按本课普通标准书面英语判断He do not like apples.是否符合第三人称单数否定结构。",
+        "explanation": "不符合本题普通标准结构，应为He does not like apples.。do not还可配复数名词主语等，不仅限I/you/we/they四个代词；其他方言习惯不属本题目标。"
+      },
+      "reason": "逐题内容影响复核发现合法变体竞争、错误绝对规则或语境不足，保留ID修订。指定标准书面三单否定，He do not不合，判断错；do not不只限四个代词，解析已修。"
+    },
+    {
+      "id": "53c7f6ee-fa61-4b7a-87ce-01aab21fb3e6",
+      "expected_fingerprint": "59ccc793dc4325895fe5e252c0048c3d138a39f539bd978be5351c3ad38bc940",
+      "post_fingerprint": "64a3d2536bdc349c082a3d24d93afb44444488c1b739b22ce4eb8055aa18fe3b",
+      "patch": {
+        "text": "按Does问句对应助动词的常规肯定短答：Does she like music? — Yes, ____.",
+        "explanation": "题目指定对应Does的短答，选she does。she likes未保留目标助动词，he does改了人称，she does not反转肯定；其他对话省略不等于本题指定形式。"
+      },
+      "reason": "逐题内容影响复核发现合法变体竞争、错误绝对规则或语境不足，保留ID修订。指定Does对应短答且she人称，she does符合；其余不保留目标或肯否不同。"
+    },
+    {
+      "id": "c7db0f0b-d8dd-4cc0-8afb-e2a553b84706",
+      "expected_fingerprint": "80c2d2c6048a489a7d7da3a5b3898cee048e7e026fef8805a9682f3384a04494",
+      "post_fingerprint": "f16c11fed1e5e42d7a76ca8f87524d4277380ee0ee5bd8eeb12e9a4e9474e865",
+      "patch": {
+        "text": "要问“你通常喜不喜欢吃鱼”，不是问你像不像鱼：____ you like fish?",
+        "explanation": "询问喜欢用Do you like fish，B正确。Are you like fish可在某些比喻比较里另有意思，但不是本题喜欢的目标；Does/Is不配普通you主语。"
+      },
+      "reason": "逐题内容影响复核发现合法变体竞争、错误绝对规则或语境不足，保留ID修订。明确问喜欢吃鱼而非像鱼，Do正确；Are可有另义但非目标，Does/Is不配you。"
+    },
+    {
+      "id": "165f297a-f8e9-4022-81fb-a8c8ca98b722",
+      "expected_fingerprint": "b1d0ee8021eb5a3082c2cb61e6809c9905a1f99efb687265d022b417c13f1631",
+      "post_fingerprint": "0c03b6b9011001741829854159a7ee09ce2d01cc54c7439bf9586d8338718009",
+      "patch": {
+        "text": "按是否属于频率副词分组，找出不同类的一项。",
+        "explanation": "always/often/never为本题频率副词，because为原因连词，D不同类。题干明确分类维度，不按拼写或任意语义另猜。"
+      },
+      "reason": "逐题内容影响复核发现合法变体竞争、错误绝对规则或语境不足，保留ID修订。已明确频率副词维度，because为连词，D不同类；前三项都为频率。"
+    },
+    {
+      "id": "2cb2897e-d358-4463-aa3c-e1aa3af9d430",
+      "expected_fingerprint": "4af493fccf6994f219389f91905663acca596754bb075018e6806a6eed45e797",
+      "post_fingerprint": "1f9d96a1c6e9798e95b6db712c49053317eba2053790d006e25594b8d5714f0a",
+      "patch": {
+        "text": "按本课标准书面拼写表达“每天上学”，判断I go to school everyday.是否符合该时间状语写法。",
+        "explanation": "不符合本题标准写法。表示每一天的时间状语分写every day；everyday在everyday life等作日常的形容词。此处不按非正式误写或其他特殊名词化用法判断。"
+      },
+      "reason": "逐题内容影响复核发现合法变体竞争、错误绝对规则或语境不足，保留ID修订。标准时间状语每天写every day，原合写不合目标，判断错误。"
+    },
+    {
+      "id": "b7ed99fe-b6f0-4a64-9c9a-6f9a13847a6e",
+      "expected_fingerprint": "ccdb08ecec8ddbe1047969623cafbc1735a4c1f17e32bf19fe3554b4dfaf4524",
+      "post_fingerprint": "377f5312dde0e0a79bb31416db4399ff5123ebe0f699ca59909724b73a903d33",
+      "patch": {
+        "text": "按本课常见的be后放always位置完成，不采用强调前置：He ____ late.",
+        "explanation": "指定be后always的位置，is always符合。always is在强调等语境也可成立，但不满足指定位置；C代入后重复late，D缺be，不把其他位置一概当语法错误。"
+      },
+      "reason": "逐题内容影响复核发现合法变体竞争、错误绝对规则或语境不足，保留ID修订。指定be后always，is always正确；always is可强调但非目标，C重复late、D缺be。"
+    },
+    {
+      "id": "0b855e2b-9a42-4d2e-b09b-89cc17e7d81a",
+      "expected_fingerprint": "f8efef62f72143ccb9c75115a233b1f7913478d1b214a07289419862c58412fc",
+      "post_fingerprint": "71895975b52890fc2e9e37448feb4abcda8b619a9a3412e0031cf8bbf3ebbf83",
+      "patch": {
+        "text": "明确只有这两支笔，指两者中剩余的那一支：I have two pens. One is red, ____ is blue.",
+        "explanation": "固定两支中的剩余者用the other。another表示再一个或不特定的另一个，不由总数是否至少三作永久规定；other在本题缺the不能明确指该剩余者，others为复数。"
+      },
+      "reason": "逐题内容影响复核发现合法变体竞争、错误绝对规则或语境不足，保留ID修订。明确两支剩余者，the other正确；another不是永久必须三者以上，已修错误阈值。"
+    },
+    {
+      "id": "1774d7c8-8cc9-43da-83bf-1a2201f57057",
+      "expected_fingerprint": "4d524c881766d7a2d6ab10be52ff0e5b7c48025e81dd7980bfb0f77712b4a253",
+      "post_fingerprint": "e738a59786ddd3bad5b4f11c4fa378086fd9f6be468d18d4250df03fe244969b",
+      "patch": {
+        "explanation": "本句time指可用的时间长度，不可数，a little符合有一点可帮忙。a few/few/many通常接可数复数，不合此义；time在表示次数等其他语境可数，不能全盘固定。"
+      },
+      "reason": "逐题内容影响复核发现合法变体竞争、错误绝对规则或语境不足，保留ID修订。本句可用时间长度不可数，a little正确；其他配可数，不以此说time每个义项都不可数。"
+    },
+    {
+      "id": "1c7d3eb5-d18c-46e3-b05e-e5103a404d72",
+      "expected_fingerprint": "fb3d2cd96dc04a972a40364dbbb6a2495b755a1c007249896cd112e0cebaad5f",
+      "post_fingerprint": "062b9209d199907a5cb950927518f36507658a233229718cf18f1383c2d9ee25",
+      "patch": {
+        "text": "中性报告手上有一些书，不表示任意选择或附加条件：I have ____ books.",
+        "explanation": "本题some表示有一些，符合给定中性陈述；any可有任意等肯定用法，但不表示本题指定普通数量。a/an不接本题复数books，不再把some/any按肯否定一概互斥。"
+      },
+      "reason": "逐题内容影响复核发现合法变体竞争、错误绝对规则或语境不足，保留ID修订。指定中性有一些，some正确；any在其他肯定用法可成立，a/an不配books复数。"
+    },
+    {
+      "id": "ac6586d4-945c-4026-ab24-e77c1d0041c0",
+      "expected_fingerprint": "85d128f47011a88c0a39289df438cdb39a29a6bb1521e9952aecd550a53f4822",
+      "post_fingerprint": "03cd49943923a9f65b201fc209a94a3beace77b8eee9abe45d256e12f1c8b089",
+      "patch": {
+        "options": {
+          "A": "an",
+          "B": "some",
+          "C": "a few",
+          "D": "many"
+        },
+        "explanation": "tea在本题饮品数量义为不可数，some tea可用于礼貌提供。an/a few/many不直接配该不可数义；原any在疑问邀请中也可用，已移除竞争项，不再说所有此类问句只准some。"
+      },
+      "reason": "逐题内容影响复核发现合法变体竞争、错误绝对规则或语境不足，保留ID修订。移除合法any竞争项，some tea可用于饮品提供，an/a few/many不配本题不可数义。"
+    },
+    {
+      "id": "c16666e3-9f15-4ebc-a036-97364403b0bf",
+      "expected_fingerprint": "cfd85cb3e446292de1c6d1f329e85ad168cf96ec9584bc28d0efd428ec9c41e3",
+      "post_fingerprint": "54f862cddeb2324db605b53ed083df0033df8a7f87e9d31e0b1283785887ed31",
+      "patch": {
+        "text": "只想表达“我一点钱也没有”，不强调否定某个数量级。判断I do not have some money.是否是本课中性表达这一意思的目标句。",
+        "explanation": "不是本题中性零数量目标，常说I do not have any money.或I have no money.。some在特指或数量对比的否定中可有其他意思，不能一概宣布否定句不得出现some。"
+      },
+      "reason": "逐题内容影响复核发现合法变体竞争、错误绝对规则或语境不足，保留ID修订。限定一点钱也没有的中性目标，some否定不满足该意思，判断错；未禁止所有否定some。"
+    },
+    {
+      "id": "fe658430-370d-4d9e-b94a-5881c8a61e55",
+      "expected_fingerprint": "98a9ccb74d50eef28bd3c7ce6ed70b556df1254fc63d5177b12f0f7b1dcefa2d",
+      "post_fingerprint": "a5fb964b60690dc182a9e04602e45d8aa76ebf6ce6f3c45e65b4df3df7f19497",
+      "patch": {
+        "text": "要积极说明确实还有少量苹果可供分享，不强调几乎没有：There are ____ apples on the table, but not many.",
+        "explanation": "a few符合本题积极有一些的语气。few偏向很少或几乎没有，不保留指定语气；它与not many未必逻辑矛盾。little/a little用于不可数数量，不合本题apples。"
+      },
+      "reason": "逐题内容影响复核发现合法变体竞争、错误绝对规则或语境不足，保留ID修订。明确积极有少量而非几乎没有，a few符合；few非目标语气但不与not many逻辑矛盾。"
+    },
+    {
+      "id": "ff5e1c57-a533-4d3d-976b-8bccb2917e46",
+      "expected_fingerprint": "450f8cda69648ad76374f6cbc1102244dcf7faad2cdbd205837d258b159ff885",
+      "post_fingerprint": "19091bad43a89ff614883f8c80c3c94c868ab6863eb9b51f5bec3686e0d2d46d",
+      "patch": {
+        "text": "中性询问有无兄弟姐妹，不预设对方没有：Do you have ____ brothers or sisters?",
+        "options": {
+          "A": "a little",
+          "B": "no",
+          "C": "any",
+          "D": "much"
+        },
+        "explanation": "any符合中性有无询问。no带否定预设，a little/much不配本题可数复数；原some在有预设等问句可用，已替换，不再声称some只允许请求邀请问句。"
+      },
+      "reason": "逐题内容影响复核发现合法变体竞争、错误绝对规则或语境不足，保留ID修订。中性有无用any，no带否定预设，另两项不配可数复数；已去可合法的some竞争项。"
+    },
+    {
+      "id": "23400b06-c246-4631-8fd0-b35783d3cb20",
+      "expected_fingerprint": "c34d2cb12910681d634c0657bb2591f7ce39742c102cc3d50b32949a429c1ec2",
+      "post_fingerprint": "ed39b8aa457bec9c03c1a0cfbccf5a1a9b53e976a36b943c978a0844259e67ff",
+      "patch": {
+        "text": "按本课“谓语动词”口径，She reads books.中的谓语动词是哪项？",
+        "explanation": "reads为本句有限谓语动词，A正确；She主语、books宾语、the不在句中。这里明确问动词，不把其他语法体系的完整predicate范围混作单选。"
+      },
+      "reason": "逐题内容影响复核发现合法变体竞争、错误绝对规则或语境不足，保留ID修订。明确谓语动词口径，reads正确；She主语books宾语the未出现，非完整predicate歧义。"
+    },
+    {
+      "id": "b986dcaf-ad6c-4712-bea1-896342360e7f",
+      "expected_fingerprint": "99b03bf8e61d2db09c7f0d16f57458eecfe8551fff80eea91d19996455fbddd6",
+      "post_fingerprint": "ffedb31bad59dcd40e3378e6aef98862708befee1171e82fc081f2c740f20c7a",
+      "patch": {
+        "explanation": "C的is likes把两个不相容的有限形式直接叠放，目标应为He likes music.。错误不在于所有句子只能一个动作词：He is reading.、并列谓语及多分句都有其他结构，不能一概禁be与实义词形共现。"
+      },
+      "reason": "逐题内容影响复核发现合法变体竞争、错误绝对规则或语境不足，保留ID修订。is likes有限形式错误叠加，C；其他合法，解析不再说每句只有一个动词且be永不共现。"
+    },
+    {
+      "id": "c52ea9d4-b460-4d82-8c5d-a4478760d3ee",
+      "expected_fingerprint": "3f41f9de29fe890ec03c21578995a83a8e7fec464c8fe5a161fd4c26e25f74f0",
+      "post_fingerprint": "00e81a21f5a0d118a053665e3b048f81cf648800854d46395f33a83ee1c2c971",
+      "patch": {
+        "text": "按本课“完整谓语动词组”口径，She can swim.中的整个动词组是哪项？",
+        "explanation": "本句can与swim共同构成完整组，选can swim；She主语，单圈can或swim都未完整包含本题组。其他语境中can可有省略后续动词的短答，不由本题否定那类用法。"
+      },
+      "reason": "逐题内容影响复核发现合法变体竞争、错误绝对规则或语境不足，保留ID修订。本句完整组can swim为D；其他单圈不完整，别处can省略短答不被否定。"
+    },
+    {
+      "id": "4fd05c88-b9a7-47aa-a970-faed15875d3a",
+      "expected_fingerprint": "ccf6818e305ab39b0fc412787b0b968e8410cccbfb47da93378730b2dbff6d58",
+      "post_fingerprint": "8073d5c47eb8652812b9e19cdf558e849b60be3a3952c7b6ea2597839209ab6c",
+      "patch": {
+        "text": "按所给完整句判断，哪一句的动词直接带宾语，呈现明确及物用法？",
+        "options": {
+          "A": "She runs in the park.",
+          "B": "The baby sleeps.",
+          "C": "We arrived at noon.",
+          "D": "He eats an apple."
+        },
+        "explanation": "D的an apple直接作eats宾语。A的park在in短语中、B无直接宾语、C的noon在at短语中。run/eat等词在其他句中可有不同及物性，不把词条永久固定为必须带或永不带宾语。"
+      },
+      "reason": "逐题内容影响复核发现合法变体竞争、错误绝对规则或语境不足，保留ID修订。改按完整句实际用法，eats直接带apple，D；其他地点短语不把其中名词算动词宾语。"
+    },
+    {
+      "id": "76a1f8b2-15e4-4c57-9dc0-d0bf448b4e55",
+      "expected_fingerprint": "1b723d3cea09581bb197f438eecb00906efed7a18443563b7bef66c7e061d7a7",
+      "post_fingerprint": "664fe177e2a121f45364c8bfd8b44e87de656c221cd57030d292d68dc6a7d32d",
+      "patch": {
+        "explanation": "本题enjoy后用动名词reading作宾语，C正确；read/reads不是该名词性活动形式，to reading不能按当前enjoy结构插入。to加ing在其他介词结构可用，不由本题一概判错。"
+      },
+      "reason": "逐题内容影响复核发现合法变体竞争、错误绝对规则或语境不足，保留ID修订。enjoy后阅读活动用reading；其他选项不合当前enjoy结构，不禁其他to加ing结构。"
+    },
+    {
+      "id": "91c68add-948a-43ff-a3e3-3d904f86a506",
+      "expected_fingerprint": "fa2a1f2aa4ba742affbdb40956f158c36766fc156d55f6feb46db9a5f1fad0c0",
+      "post_fingerprint": "a4c295eac5dd015f78801183490e792b9859d439231ff10ae4dbf9319866b1a2",
+      "patch": {
+        "explanation": "本句likes所涉及或喜欢的对象是apples，回答喜欢什么，作宾语，B正确。宾语不一定是受到物理动作伤害的对象；Tom主语，apples不作表语或定语。"
+      },
+      "reason": "逐题内容影响复核发现合法变体竞争、错误绝对规则或语境不足，保留ID修订。apples为likes的对象，B；宾语不一定是物理动作承受者，解析已修。"
+    },
+    {
+      "id": "a38e1e03-7383-46a7-a32b-2033e4413e79",
+      "expected_fingerprint": "37b7a1733e41e8ae1bfc1a197d6e149e1c18318eddf7a0d7372b11942eb0c000",
+      "post_fingerprint": "1c8ccd42a92232425fd7a3551be0188ce1434699724d079704bcdea6e5d0e352",
+      "patch": {
+        "explanation": "本题明确喜欢他本人，用人称宾格him。he为主格，his表示他的东西等而非他本人，he’s为he is/has缩写不能按此独立作目标对象；his在别的句子可作宾语，不一概禁止物主词。"
+      },
+      "reason": "逐题内容影响复核发现合法变体竞争、错误绝对规则或语境不足，保留ID修订。明确他本人用him；his可在别处作对象但不等同他本人，he主格与he’s缩写不合。"
+    },
+    {
+      "id": "cae45cf4-096f-48f0-b7f1-3b3fb1c79889",
+      "expected_fingerprint": "0663887e92aaa2d8a81b4f42a4915abb654516ca79671ea8b15e7cc2e2595847",
+      "post_fingerprint": "965c77d4e8d3d9def58414ecc14816f8d475e32d9146a7dcecab9de476528aae",
+      "patch": {
+        "explanation": "表语通过系动词说明主语，选B。不能只按线性后面位置给所有词定性；及物动词后还可能有宾补或状语等，不能说后面任何内容都必是宾语。"
+      },
+      "reason": "逐题内容影响复核发现合法变体竞争、错误绝对规则或语境不足，保留ID修订。本课表语通过系动词说明主语，B；不是把及物动词后每个成分都算宾语。"
+    },
+    {
+      "id": "cc3f7c45-1810-4100-927d-2f9a16f56d74",
+      "expected_fingerprint": "9f1c0f09717437bbe770f98155348c67cc639697d586df870932d47b02aa1acf",
+      "post_fingerprint": "f1ed3688b232ae9e644751db7aee2cdd230fc75780d8b7f46540d44b222ec1ea",
+      "patch": {
+        "explanation": "本题描述天气冷这一性质，形容词cold符合。coldly为副词，coldness为抽象名词，colds为感冒的复数，均不保留本题普通状态表达；名词在别的句子当然可以作表语。"
+      },
+      "reason": "逐题内容影响复核发现合法变体竞争、错误绝对规则或语境不足，保留ID修订。冷状态用cold，A；副词或不同名词义不合该题，不再否定名词作任何表语。"
+    },
+    {
+      "id": "fc777022-8cdc-4479-9a2b-b0c87c9cb0b1",
+      "expected_fingerprint": "801a99f0e7c593775113490c6bd77d31734b7debfdb1cbb9abf3da75c31e73b6",
+      "post_fingerprint": "e981c79ca554ce6905d7a89e3e645767895409eb647bdaa3136e3dab986c1fde",
+      "patch": {
+        "explanation": "a teacher名词组说明他的教师身份，C符合。to school在本句不能直接接is表达该身份，quickly/happily也不表示他是谁；其他合适介词短语可在本课作表语，并非一概禁止。"
+      },
+      "reason": "逐题内容影响复核发现合法变体竞争、错误绝对规则或语境不足，保留ID修订。教师身份用a teacher，C；其他不表达身份，合适介词短语在其他句可作课内表语。"
+    },
+    {
+      "id": "698179e0-e036-49ba-b076-db6779134c20",
+      "expected_fingerprint": "b5377763e89c2b21e2c8143ed0905afd97dde5ac41cc4a5363f54356d238fe4b",
+      "post_fingerprint": "87ca2bc7bbb05bb8150b2244747c0883ddf5b6cb18aa3c58c1c93a4d200ee152",
+      "patch": {
+        "text": "按本课通常“限定词+描绘+颜色+名词”顺序，不作对比强调，表达“一条漂亮的红裙子”。",
+        "explanation": "A的a beautiful red dress符合指定通常顺序。B在强调等语境可另有用途，但不合本题指定；C/D不合普通名词组。颜色与描绘是常见次序，不是任何语境绝不能调整。"
+      },
+      "reason": "逐题内容影响复核发现合法变体竞争、错误绝对规则或语境不足，保留ID修订。限定普通描绘前颜色后的顺序，a beautiful red dress符合；已修一张裙子及绝对禁调顺序。"
+    },
+    {
+      "id": "db275d57-b395-4aab-8b3f-d1ca5addcb3b",
+      "expected_fingerprint": "6e0931b06b677f3932c8abbf2437cf3de3686349a5785f9f7e8e2f5b7bde8d3a",
+      "post_fingerprint": "14e52c3fe8314c49b5ecadc7a6524053cf6f4a1111d442b1d2bc89c53d308d84",
+      "patch": {
+        "text": "判断：所有单个形容词作定语都永远只能前置，连something interesting也必须改成interesting something。",
+        "explanation": "错误。普通名词前常有形容词，但不定代词后的形容词通常后置，如something interesting。不能把常见前置说成所有单词定语无例外的规则。"
+      },
+      "reason": "逐题内容影响复核发现合法变体竞争、错误绝对规则或语境不足，保留ID修订。新判断一切形容词永远前置是错，something interesting提供明确后置例子。"
+    },
+    {
+      "id": "db8600c4-366f-4f91-ba2c-be26c85936d8",
+      "expected_fingerprint": "fd8720e48c8229328e2d8b3264cac538583e45c68ad311971de7be03c8197b9f",
+      "post_fingerprint": "2a9bdfd0e4e1ae849b1fc0d7c8c8294aaf4615a2f3efd0ed612b99d004194212",
+      "patch": {
+        "text": "以下哪组表达中的tall修饰名词boy作定语，而不是通过系动词作表语？",
+        "explanation": "C的the tall boy是名词短语，tall作定语；A/B/D各通过is/looks说明状态为表语。题目现问表达，不再把C这个短语误称完整句子。"
+      },
+      "reason": "逐题内容影响复核发现合法变体竞争、错误绝对规则或语境不足，保留ID修订。C是含前置tall的名词短语，其他系表；改问表达不把短语当完整句。"
+    },
+    {
+      "id": "f814e245-4854-49e6-bf5b-9a10a9beba57",
+      "expected_fingerprint": "04c1b65017d26b4e7d66d976b56ce48d0a8baf6da0ab3463389d999823b3aba4",
+      "post_fingerprint": "98fc14efb18305738cdc7c4e4203b0d089f03c6b7ae333a0a9c3fe956fdac117",
+      "patch": {
+        "text": "按普通“冠词+前置形容词+名词”顺序，选出表达“一辆红汽车”的名词组。",
+        "explanation": "D的a red car符合指定前置修饰结构。A/B/C不符合该顺序；这不代表所有单个形容词在任何其他结构都绝不可能后置。"
+      },
+      "reason": "逐题内容影响复核发现合法变体竞争、错误绝对规则或语境不足，保留ID修订。指定冠词前置形容词名词顺序，a red car唯一，未禁其他所有后置结构。"
+    },
+    {
+      "id": "5f0879d7-c1c9-488d-b8f9-04fd7c1854b7",
+      "expected_fingerprint": "7e413096b6778de0f63e924c710285cc0c90680823ca08bd9a5a330adf21fef7",
+      "post_fingerprint": "65354b10a0abb262c84eb7145898fe6bffd238d2047608df1fc99d477c3eae7f",
+      "patch": {
+        "explanation": "本题very不能这样单独置句末表达非常喜欢，通常用I like it very much.。判断针对这个程度副词结构，不把very在the very person等其他义项与用法一概排除。"
+      },
+      "reason": "逐题内容影响复核发现合法变体竞争、错误绝对规则或语境不足，保留ID修订。普通非常喜欢不能句末孤立very，判断错；作用限制在本句副词用法。"
+    },
+    {
+      "id": "67ee9616-2257-4564-9a74-948a8a879183",
+      "expected_fingerprint": "672e1e236f3632e3cb497a33326dfa91796e5e61b4824486426c327ee0f9ffed",
+      "post_fingerprint": "2c7714410ae4d1edaecf77a9653b721dc52b7a96f895744c196f7db969c9e46b",
+      "patch": {
+        "text": "状语常可说明动作或性质的时间、方式、程度等；以下哪项列出它在本课的常见修饰对象？",
+        "explanation": "B的动词、形容词或其他副词是本课常见对象；状语也可修饰整句，不将列表当穷尽定义。A更接近定语常见修饰，C/D不是本题列举的目标。"
+      },
+      "reason": "逐题内容影响复核发现合法变体竞争、错误绝对规则或语境不足，保留ID修订。B列常见动作性质修饰对象，另可整句，已不穷尽定义；其他不合本课列举任务。"
+    },
+    {
+      "id": "10fc94ba-1b9a-4473-bed8-cbbce910bbca",
+      "expected_fingerprint": "2ef85f5c9a54e4802c11dd7500948944957f5ddad86ae4e9cc324d831bd8755d",
+      "post_fingerprint": "3e30c0865f33ed78da2bbec436b75d15e6280668efb689803793d6b926b67a33",
+      "patch": {
+        "explanation": "本句Tom补充说明him的名字，两者同指，故C宾语补足语。宾补还可说明状态或动作，不代表所有宾语与宾补在现实中都必须是同一个实体。"
+      },
+      "reason": "逐题内容影响复核发现合法变体竞争、错误绝对规则或语境不足，保留ID修订。Tom给him命名，本句同指所以宾补C；未把所有宾补都概括为实体相同。"
+    },
+    {
+      "id": "1cb615ce-ceb8-4de2-a797-ade19bae8ab0",
+      "expected_fingerprint": "76a69eb64adce150879eaf5d76f7043ba090d390ce62304e8807141fd7231f38",
+      "post_fingerprint": "fc0fc8b7b96128e91714d647175530e410d538cb27d6995d982a5c4bc3e8ebaa",
+      "patch": {
+        "explanation": "本题主动make somebody do用原形cry，He made me cry.符合。make的相应被动可用was made to cry，其他词的结构还需分别判断，不能把所有使役帮助感官用法都绝对禁to。"
+      },
+      "reason": "逐题内容影响复核发现合法变体竞争、错误绝对规则或语境不足，保留ID修订。主动make后本题用cry不带to，判断错；被动was made to cry等另有结构。"
+    },
+    {
+      "id": "73f3e7d0-9e2b-4b61-a3b4-2fd85886affd",
+      "expected_fingerprint": "e5ef67a3ea5417e2304f5703314d0b5bf96a9d7e373daa0384f0fbc21ca18b84",
+      "post_fingerprint": "4892838f00d12d623a28942a73b524dafb7f31dc49bbb343ebe68ce9dfb16f0f",
+      "patch": {
+        "explanation": "本题tell somebody to do中用to be quiet，B符合；be/being/are不合该间接指令结构。其他动词的不同义项不由这个具体句式统一决定。"
+      },
+      "reason": "逐题内容影响复核发现合法变体竞争、错误绝对规则或语境不足，保留ID修订。told us to be quiet为间接指令，B；be/being/are不合该具体句型。"
+    },
+    {
+      "id": "741471f2-380a-4276-87ab-ab607bfad6a8",
+      "expected_fingerprint": "cb6691f034ff3e1abeab1ec15510b8345be32a489f6daf1a9c0f328477f61335",
+      "post_fingerprint": "a17849d3702f76b9174b735d408695ec4e1df961562db1781a3ea638adffac37",
+      "patch": {
+        "explanation": "本题保持房间干净，clean形容词作宾补，B符合。cleanly为副词，cleanliness名词、cleaning分词不表达所指定的干净状态；名词或分词在其他合适句子也可作宾补，不全盘否定。"
+      },
+      "reason": "逐题内容影响复核发现合法变体竞争、错误绝对规则或语境不足，保留ID修订。目标保持干净用clean宾补，B；其他不表该状态，不再宣布名词分词永不能作宾补。"
+    },
+    {
+      "id": "019da461-9e53-4eff-b105-78e7896b8570",
+      "expected_fingerprint": "7330cb36a3109e81a69de4f16a210b177193a5a6257e306032dd52e12abb4596",
+      "post_fingerprint": "e1125e7171ebdd74e9ec8560f9dd89366cec081c0fdaf2d08d5eadbd616f913e",
+      "patch": {
+        "text": "按疑问词在首、does提前到主语前的常规直接特殊疑问结构连词成句，询问父亲职业：\nfather / does / what / your / do",
+        "explanation": "C为What does your father do?，用齐词并符合指定直接问句。A为另一种顺序，非指定助动前置，B疑问词位置不合，D也不合目标；并非所有特殊疑问都要另加do，如主语who问句另论。"
+      },
+      "reason": "逐题内容影响复核发现合法变体竞争、错误绝对规则或语境不足，保留ID修订。指定直接what首位does前置后C用齐所有词；其他不合目标，主考点及原ID保持。"
+    },
+    {
+      "id": "13d382b4-e879-4478-9796-d09f471dbde0",
+      "expected_fingerprint": "f7867f0fbaa8253f61b1d2f8f6e23396edcfdeeaf36a83c819999ddb8c72e553",
+      "post_fingerprint": "f68817e4dedb4c06a31e576cdc6c2293a3a3f492e344a667eba1e7ff6783539a",
+      "patch": {
+        "text": "按常规求确认的反极性附加问句“前肯后否”，代词回指He：He is a student, ____?",
+        "explanation": "指定前肯后否，保留be且回指he，选isn’t he。is he可有同极性惊讶等用法，但不是指定反极性；doesn’t he助动不匹配，isn’t it不回指本题人物。"
+      },
+      "reason": "逐题内容影响复核发现合法变体竞争、错误绝对规则或语境不足，保留ID修订。指定反极性求确认，isn’t he正确；is he可另有用法但非目标，其他助动或人称不合。"
+    },
+    {
+      "id": "62bbebdc-ebe5-4457-98cc-12ebf2b0bf57",
+      "expected_fingerprint": "6be603cd1153bbd1eab8bb38266948400627c24a279827d6479d661134b0b4ba",
+      "post_fingerprint": "e23af6154cfd95ab6904162a3146335cc4a9686003b2656f353264d2a37b70e1",
+      "patch": {
+        "text": "明确问茶和咖啡中你的偏好，并要求用I like...直接选一种回答，不按是非问法读：Do you like tea or coffee?",
+        "explanation": "按指定直接说明偏好，C的I like tea符合。A/B仅答是非未说明选择，D的It is tea不表达自己喜欢。其他语境可答Both/Neither等，选择问句并非永远强迫只能选一个。"
+      },
+      "reason": "逐题内容影响复核发现合法变体竞争、错误绝对规则或语境不足，保留ID修订。指定I like说明自己选一种，C符合；不是是非或指认饮料，也未禁Both/Neither所有用法。"
+    },
+    {
+      "id": "96838ade-edf0-4679-9b4b-a0e1d80f43f0",
+      "expected_fingerprint": "925d4fae456fddfb6b0d3d5ad721ed9a6660a714fa8befaf9e952ad9706a2072",
+      "post_fingerprint": "31d93f034c35f4c27afe0652fa83bab0c9751eb43cdb0b8a49854625cd4fd6b9",
+      "patch": {
+        "text": "按Do提前到主语前的常规一般疑问结构改写You like music.。",
+        "explanation": "B的Do you like music满足指定助动前置。A可作回声确认但非目标，C/D结构或主语配合不合；不把所有口语疑问形式都说成非法。"
+      },
+      "reason": "逐题内容影响复核发现合法变体竞争、错误绝对规则或语境不足，保留ID修订。指定Do前置的普通问句，B；A可回声但非目标，C/D词序或配合不合。"
+    },
+    {
+      "id": "99a71d89-c4a1-467f-8035-cb23e0e18178",
+      "expected_fingerprint": "8eac55e564883cb0d416df7f3460ded2def3afe10e9ef9d64e45fc3afb4bae76",
+      "post_fingerprint": "56628a6095a26c0e6730e58e1dfd72a4cdec365ef14f41993b2ab3805ed154da",
+      "patch": {
+        "text": "只问生日在什么时候，不给候选日期供选择、不问人或所属：____ is your birthday?",
+        "explanation": "给定询问时间且无候选集合，用When。Who问人，Whose问所属，Which从候选中选，不符合本题明确任务；在别的选择语境Which另有合法用途。"
+      },
+      "reason": "逐题内容影响复核发现合法变体竞争、错误绝对规则或语境不足，保留ID修订。明确询问生日时间而非候选，When正确；其他问人所属或选择不同。"
+    }
+  ]
+}

@@ -1,0 +1,538 @@
+{
+  "plan_id": "grammar-double-20261024",
+  "authorization": "用户授权长程自主修复，不需用户评审；助手真实非盲审，保留旧题ID和旧版。",
+  "items": [
+    {
+      "id": "8ff3a01a-6161-428c-aa7e-bea0fef88aa2",
+      "expected_fingerprint": "2ace82008b0e4ac4d871e0fcb0ffceeb072701ceb30a479dcd4e2d112076b1c6",
+      "post_fingerprint": "2969d25e6d3028f50768b6db7b4ab99c70b9282a7afa53cf0bebabae0d18a8bf",
+      "patch": {
+        "explanation": "本题指定How加形容词再接主谓，A的How clever the boy is符合。B/C/D不合当前目标词序；另有How clever a boy he is等正式结构，不能说How后任何位置都禁a/an。"
+      },
+      "reason": "逐题内容影响复核发现唯一性风险、术语误判或解析泛化，保留ID修订。指定How形容词主谓改写，A正确；解析已不把How后任何位置的冠词一概禁止。"
+    },
+    {
+      "id": "f1a088bd-36fc-402b-9612-ded0ee20b6da",
+      "expected_fingerprint": "8f01b7a5d32622f26e914abd376f756f520874970539daba46b8677c74be52c4",
+      "post_fingerprint": "3effd488016ab92171ce730bba662653b0bbaeacbd7f59f2b16ab31bfbdf6504",
+      "patch": {
+        "explanation": "本题How beautiful加the girl is，B符合；其他项代入后不合该普通结构。How beautiful a girl she is等另有结构，不能从本题推出How后的冠词在任何情况下都非法。"
+      },
+      "reason": "逐题内容影响复核发现唯一性风险、术语误判或解析泛化，保留ID修订。How beautiful the girl is结构清楚，B；修复冠词在任何How结构都不允许的泛化。"
+    },
+    {
+      "id": "0166ee8f-fe2c-4554-8114-84f9ce7f31fa",
+      "expected_fingerprint": "99e9cd37a72f0a90a47520d671e9f2f599c9f99afd8e980c707ed54569024d36",
+      "post_fingerprint": "af71a43e89ad8964840efbce1fae7db90a084c516ba5d41cb57573651a5684e6",
+      "patch": {
+        "explanation": "本课存在对象many students为单一复数名词组，be配are，B正确；is不配本题复数，have/has不能单独替代这段简单存在结构。不同语法体系的主语术语不作为本题歧义。"
+      },
+      "reason": "逐题内容影响复核发现唯一性风险、术语误判或解析泛化，保留ID修订。本句存在对象单一复数students，用are；have/has不直接替代该存在结构，B。"
+    },
+    {
+      "id": "01af4181-f5f6-4add-830f-c2a9c1cd9e95",
+      "expected_fingerprint": "47d56dd9dcf34a2069a78e42e844be15820ed32a3d4a73e5378503d236deed61",
+      "post_fingerprint": "14cd5a38b16202ff92f12e4e5564002bf01c715a23b035dad2833cfc30687e74",
+      "patch": {
+        "options": {
+          "A": "a few",
+          "B": "any",
+          "C": "many",
+          "D": "a"
+        },
+        "explanation": "本题water为不可数饮品数量，any water构成中性有无询问，B符合；a few/many/a不直接修饰该义。原some在确认或期待肯定的问句可用，已移除竞争项。"
+      },
+      "reason": "逐题内容影响复核发现唯一性风险、术语误判或解析泛化，保留ID修订。原some/any双解已去some，any可配不可数water；a few/many/a不合本题义。"
+    },
+    {
+      "id": "4fd6e10c-851c-48bd-9e8c-3b77513f37c6",
+      "expected_fingerprint": "c489cd14cdf1cfb8d9c34302ca96ff8ee2fbc51918ea2ec0aa87022544494179",
+      "post_fingerprint": "9bb1db83210a1ae7664a633c2e3372ca3acd1f34cb0b633f2a565faa739dc126",
+      "patch": {
+        "text": "桌上另有两本书，但本句只介绍一支笔这个单数存在对象：There ____ a pen on the desk.",
+        "explanation": "本句唯一名词组a pen为单数，简单现在存在用is，选A。are不配，have/has不能直接形成该简单存在。原并列存在涉及不同一致习惯，已避免无语境互设唯一正误。"
+      },
+      "reason": "逐题内容影响复核发现唯一性风险、术语误判或解析泛化，保留ID修订。原并列一致争议已换为单一pen，is正确；其余数或结构不合。"
+    },
+    {
+      "id": "9ff23616-94ad-46dd-8451-e50bba0fd7e8",
+      "expected_fingerprint": "3c0fb3403ca26e3ab584cc94c3b8f633702ccf3433e52f54f455a196bf87f0ee",
+      "post_fingerprint": "6a25f170d678043f003cb05b5d76b74544be5fb4e9aa1432cf5587d9574e1d59",
+      "patch": {
+        "text": "选用There be存在结构说明桌上有一本书，不改为身份说明句。",
+        "explanation": "D的There is a book on the desk符合存在结构要求。A缺正确be，B把桌子说成书，C可在指认物品语境有用途但不是指定There be；不把所有非目标句一概说成语法错误。"
+      },
+      "reason": "逐题内容影响复核发现唯一性风险、术语误判或解析泛化，保留ID修订。明确用There be而非身份句，D正确；不再把B/C所有语境一概判为语法错误。"
+    },
+    {
+      "id": "a6d42c90-763e-4678-9567-2ed3a22639b6",
+      "expected_fingerprint": "5fa4f644edaa5c7ca745dc8fb1b951dcf4e25e33802336a08e9b37115d18426a",
+      "post_fingerprint": "832ca6a42f15efa5f7154ca3cdb46319004b34fda6d7b430615960438c96f69d",
+      "patch": {
+        "explanation": "本题简单存在应为There is a book on the desk.，不能以There have a book替代。There has been等完成存在结构则合法，不据此禁have/has在所有there结构中出现。"
+      },
+      "reason": "逐题内容影响复核发现唯一性风险、术语误判或解析泛化，保留ID修订。简单There have a book错误应There is；其他完成存在has been合法不被禁。"
+    },
+    {
+      "id": "eb87f656-00ab-4306-807f-985ff51aeaa9",
+      "expected_fingerprint": "c452ed3138ba2634db384364156418eebac6da1bd4d4113f9c4b6265fed07725",
+      "post_fingerprint": "ae2bc2854772ae843b3ca098721ad96003decbcff4cfa2a56f1edd30a26ed142",
+      "patch": {
+        "text": "把There are some books on the desk.改为中性地说桌上一本文书也没有，不是否定某些特定书：选择符合零数量目标的句子。",
+        "explanation": "C的There aren’t any books表达指定零数量，复数配aren’t。A可在否定特定some等另有读法但不满足中性零数量，B数配合错误，D的no any非本题普通结构。否定句不是一概禁some。"
+      },
+      "reason": "逐题内容影响复核发现唯一性风险、术语误判或解析泛化，保留ID修订。限定中性零数量，aren’t any正确；some特定否定非目标，另两项数或结构错。"
+    },
+    {
+      "id": "48f5629b-21aa-5613-9a53-1dd0dd4eed9d",
+      "expected_fingerprint": "9d7fa1416094d1993266b807b320a6dd1a18de3afdafd3c9562fd629d1bd5d43",
+      "post_fingerprint": "11995db14d6c257a4652f4f3a950cca9b87baea506922141e31fc5de09918e8e",
+      "patch": {
+        "text": "截至此刻本月已完整读完三本，不说还在阅读的过程：I ____ three books so far this month. (read)",
+        "explanation": "给定累计读完，have read符合。am reading呈现过程，will read将来，reads不配I；不是只凭so far无条件否定所有其他语境。"
+      },
+      "reason": "逐题内容影响复核发现唯一性风险、术语误判或解析泛化，保留ID修订。已明确完整读完三本，have read符合；原进行或未来读法不保留给定成果，reads不配I。"
+    },
+    {
+      "id": "c9fbaae6-5372-5688-aac2-f168e2411ec0",
+      "expected_fingerprint": "9a5fbde5ab6a0575dc2653271654cd3b134ade63270dcc635f07e1d14e50226a",
+      "post_fingerprint": "a4d460dd999b439f90ce3bcea4bef13ab5a4776068432984017a6153c28af29d",
+      "patch": {
+        "text": "明确报告眼前此刻的游泳过程，不说习惯或戏剧性叙事：Look! The boys ____ in the pool. (swim)",
+        "explanation": "指定当前过程且boys复数，are swimming符合。swim习惯、swam过去、will swim未来不满足目标。Look本身不是强制所有后句进行式的按钮。"
+      },
+      "reason": "逐题内容影响复核发现唯一性风险、术语误判或解析泛化，保留ID修订。补明确当前游泳过程，are swimming正确；Look不再独自决定所有形式。"
+    },
+    {
+      "id": "da538665-66f6-4a68-8b9f-56968cddcb64",
+      "expected_fingerprint": "41e6344ee893d9a75015265d60114789266adf8ab64b7aa55abe99a71c414517",
+      "post_fingerprint": "203bd5bc884c3387cdc340029dd6e0d37b150d8884fa1077e5c422408e1174b9",
+      "patch": {
+        "text": "按两句完整结构和用途判断：Yesterday I visited the zoo.叙述过去事件；I have known her since 2020.表达至今状态。两句依次是什么时态？",
+        "explanation": "visited为一般过去，have known为现在完成，A正确。判断依据完整结构与已给用途，不是见yesterday或for/since就把所有句子机械归唯一时态。"
+      },
+      "reason": "逐题内容影响复核发现唯一性风险、术语误判或解析泛化，保留ID修订。改识别两句完整结构，visited一般过去、have known现在完成，A；不再教关键词唯一开关。"
+    },
+    {
+      "id": "ef5eee1c-7989-458a-a8f9-0b46f6ddae32",
+      "expected_fingerprint": "c6662df9cfcf777d6953b1fec4bf85f03d7b6ddbff685f9f8a71af601ca7beff",
+      "post_fingerprint": "482083d68ec89fdf1a0586a4b0de52d0f3747bcb1893e5fe2fe6fb082e9a02d6",
+      "patch": {
+        "text": "怎样正确区分I read every day.与I was reading at noon yesterday.这两句的时间与状态？",
+        "options": {
+          "A": "只因都有read字母，就判断两句时态相同。",
+          "B": "只看every day并忽略第二句was。",
+          "C": "两句都只能是未来计划。",
+          "D": "结合完整动词组与时间：前句现在习惯，后句过去过程。"
+        },
+        "explanation": "D同时看有限形式与语境。A忽略动词组，B漏掉过去be，C与明确习惯及昨日日程不合；本题考实际语法分析，不把学习方法偏好当必然事实。"
+      },
+      "reason": "逐题内容影响复核发现唯一性风险、术语误判或解析泛化，保留ID修订。改为真正比较两个动词组，D完整看时间与体，其他忽略结构或错判未来。"
+    },
+    {
+      "id": "f7863d47-0188-5138-bc3d-00d8d000bf20",
+      "expected_fingerprint": "727370f1566374a1c2a15589a79c8341c243efb105aa1b21d0e7eb97c8546e6f",
+      "post_fingerprint": "9ce15104d12a0a475400727e94838877807a7a28137d46c8deee3f54162095a4",
+      "patch": {
+        "text": "描述当前通常习惯，按一般现在时，不回顾过去或临时阶段：Every morning, Dad ____ tea. (drink)",
+        "explanation": "指定当前通常习惯，单数Dad配drinks。is drinking可作某些临时反复活动但非指定形式，drank/will drink改变时间；every morning也能出现在其他时间框架，不一概排他。"
+      },
+      "reason": "逐题内容影响复核发现唯一性风险、术语误判或解析泛化，保留ID修订。明确当前通常习惯及一般现在，Dad配drinks；过去/未来或临时过程不合指定。"
+    },
+    {
+      "id": "026b0912-55c4-4b97-bde3-0e9a0563ad1e",
+      "expected_fingerprint": "19c65c34d955065124650f84821b6854f472997765b2312c712b8292be6c703a",
+      "post_fingerprint": "e3bc423ac162259b7504fb8eaadcf31df71a8797db1ccde2c76a34f66c1191ad",
+      "patch": {
+        "explanation": "普通地把同一次观影定位yesterday时，本句have seen that movie yesterday不合目标，常用I saw that movie yesterday.。过去日期若属于另一个嵌入事件须另行分析，不是任何位置出现过去词就全盘排除完成主句。"
+      },
+      "reason": "逐题内容影响复核发现唯一性风险、术语误判或解析泛化，保留ID修订。普通同次观影直接配yesterday不保留完成结构，判断错；解析限制时间作用范围。"
+    },
+    {
+      "id": "493ed2d1-ff86-4bac-b803-4f2aa23edea6",
+      "expected_fingerprint": "c53e13672e2c35a8193976f55832f1f286fb9ed5733d5571f3ce78fce7be6212",
+      "post_fingerprint": "4d6f8269551115a0820e412afca6b86183f187149a13debc433c77c667af01e7",
+      "patch": {
+        "text": "已知钥匙此前丢失且此刻尚未找到。不补丢失日期，选择从当前回看结果的现在完成结构。",
+        "explanation": "C的I have lost my key符合指定完成结构与不补日期的要求。A在其他语境也可叙述有当前影响的过去事件，但加了yesterday且非目标形式；B/D不表该给定结果。"
+      },
+      "reason": "逐题内容影响复核发现唯一性风险、术语误判或解析泛化，保留ID修订。指定不补日期且现在完成，have lost正确；过去式也可有当前影响，但不是任务所需结构。"
+    },
+    {
+      "id": "9504e161-b581-42c0-b269-4891b01665aa",
+      "expected_fingerprint": "1c27570c07f07e7b4f63ef4f6ecd379186345f17069ecbf3296e651e0dd5aefc",
+      "post_fingerprint": "8a3ed355a276ad718b974e5190059c70a65522dfc3d803ac87455de15e40ac5f",
+      "patch": {
+        "text": "已明确她现已不住北京。按一般过去时回顾那段三年居住，不选经历总述或未来计划，哪句符合？",
+        "explanation": "B的She lived in Beijing for three years符合指定普通过去回顾。has lived在其他经历或刚结束的语境也可用，但非本题指定形式；其余现在过程或未来计划不同。是否仍居住由题干而非过去式独自保证。"
+      },
+      "reason": "逐题内容影响复核发现唯一性风险、术语误判或解析泛化，保留ID修订。指定一般过去回顾已结束居住，lived正确；不把完成经历或过去形式独自当当前住址证据。"
+    },
+    {
+      "id": "dc3cee8a-f933-4514-9fb9-c762d9ceed16",
+      "expected_fingerprint": "fdbf3870ee6747d51731ed3e6f42a3735c3483e715afffe8d09896e0e6ef16e0",
+      "post_fingerprint": "2347210d033b54370a4b5e4fc918509a74d4ed62832b0df798fc85d9f505e032",
+      "patch": {
+        "explanation": "本题把同一次阅读放在已结束的last month，普通事件改为I read that book last month.，read读/red/。B仍保留不合该直接定位的完成结构，C/D形式或时间不合；不以任意从句中的过去日期统一决定全句。"
+      },
+      "reason": "逐题内容影响复核发现唯一性风险、术语误判或解析泛化，保留ID修订。目标带last month普通事件，read过去形式正确；其他结构或时间不合。"
+    },
+    {
+      "id": "1688ccd6-57d2-441c-93de-6dd19a36781c",
+      "expected_fingerprint": "ae6cef72bc736b13afc2b196e64c02982fa2a4dc01e23777812fd4aa7d5e0528",
+      "post_fingerprint": "4c87a6b92fd82c5e81ca2aef92e38de3fe2d4a947bfa5850f9bcd36b915a73eb",
+      "patch": {
+        "text": "明确要求用现在进行结构报告眼前爬树过程，而非一般习惯或戏剧性叙事。判断Look! He climbs the tree.是否符合该指定结构。",
+        "explanation": "不符合目标，按指定过程结构应He is climbing the tree.。climbs在其他习惯或叙事语境可用，不因Look一出现就把所有非进行形式判成语法错误。"
+      },
+      "reason": "逐题内容影响复核发现唯一性风险、术语误判或解析泛化，保留ID修订。限定当前进行结构报告爬树，climbs不满足，判断错；别的语境不因Look一律禁止。"
+    },
+    {
+      "id": "a67452c9-b3ee-4aa1-b4a5-a93a0f451e78",
+      "expected_fingerprint": "de0bde253fe00cc6de5081c7b458b956eff4ea9f5cb45625fdefbb381f4ca87e",
+      "post_fingerprint": "9d5257f811f206d6f20807697033ec3635aae5a24780c2a21b0d294dcfc0997d",
+      "patch": {
+        "text": "只选现在进行结构，突出说话此刻驾驶过快的过程，不作通常习惯或过去评价。",
+        "explanation": "B的You are driving too fast为指定现在过程。A可评价通常驾驶方式但不是指定结构，C过去、D将来，也不合目标。不能把此刻的所有评价都强制排除一般现在式。"
+      },
+      "reason": "逐题内容影响复核发现唯一性风险、术语误判或解析泛化，保留ID修订。指定当前进行驾驶过程，are driving正确；其他可能用途不满足该结构要求。"
+    },
+    {
+      "id": "a8e039bc-49d9-4e83-b35a-21d25e712d20",
+      "expected_fingerprint": "7bfc0d3be7c21976bfaeb71aeb67521ab4d9f4130fd0f32300a2582bd93493ca",
+      "post_fingerprint": "8fd2136ac306bfa5d95e456831dc16f506ef1c0748877533c54eb5db7bd2e1ce",
+      "patch": {
+        "text": "描述当前通常的网球习惯，按一般现在时，不用临时反复的进行式：He ____ tennis every evening, but he is not doing it now.",
+        "explanation": "指定当前通常习惯用plays。is playing也可描述临时反复阶段，并不必然与此刻没做矛盾，但非本题目标；played/will play改变时间框架。"
+      },
+      "reason": "逐题内容影响复核发现唯一性风险、术语误判或解析泛化，保留ID修订。指定长期当前习惯一般现在，plays正确；is playing可临时重复但不合本题，不与not now必矛盾。"
+    },
+    {
+      "id": "dabecfef-f21d-4057-9d79-c33e8b742cc6",
+      "expected_fingerprint": "e10fed16020d1c2c1e2fba3ad79324f44d198e7fef2af3c768837018b6984886",
+      "post_fingerprint": "d0ceaf6ad495f39ecb83ba1695cf2cb53676c65bd09b7eedccd470a17066d661",
+      "patch": {
+        "explanation": "D的The train leaves at eight tomorrow可按时刻表用一般现在表将来。A的is leave、B的单数train配were、C的has leaving都不合当前结构；不声称列车在任何语境都不许未来安排进行式。"
+      },
+      "reason": "逐题内容影响复核发现唯一性风险、术语误判或解析泛化，保留ID修订。四项中leaves为合适时刻表句，D；其他be/分词搭配错，不禁合法安排进行式。"
+    },
+    {
+      "id": "035ba2e2-2bae-4dd9-aef8-7fb87fcd56cc",
+      "expected_fingerprint": "ed298e7cdc86c7fb95d8d841ab52895ab42f7f46a486e75c0cd574ad8cd78aad",
+      "post_fingerprint": "7e4d6c3950ea520a8414d373db3b197bd58734d241c571123bdeabddc3320490",
+      "patch": {
+        "explanation": "C的have eaten为现在完成，eat的分词为eaten，非过去式ate。规则动词的过去式与过去分词通常同形，但不等于原形也一律相同；其他项的have eat/have ate/am eaten不合本题目标。"
+      },
+      "reason": "逐题内容影响复核发现唯一性风险、术语误判或解析泛化，保留ID修订。have eaten正确；已修规则动词三态全同的错解，通常只是过去式与分词同形。"
+    },
+    {
+      "id": "1a1ba1e8-c10a-463b-8588-bd2bb1756fec",
+      "expected_fingerprint": "d89e5196ed56addcc7cfa623c2a943f5b179627346af5cd2743ccb2a878b72e6",
+      "post_fingerprint": "67d1b37222ef15555910bc6b70a04949a21e83e4df007c7bc1a6297d7c89ec00",
+      "patch": {
+        "text": "只按这两个完整句识别结构：I met him yesterday. / I am reading now. 哪项依次正确？",
+        "options": {
+          "A": "现在进行；一般现在",
+          "B": "现在完成；一般将来",
+          "C": "一般过去；现在进行",
+          "D": "一般现在；现在完成"
+        },
+        "explanation": "met为有限一般过去，am reading为现在进行，C正确。不是把now或yesterday在所有其他句子都对应唯一形式；须看完整动词组。"
+      },
+      "reason": "逐题内容影响复核发现唯一性风险、术语误判或解析泛化，保留ID修订。改看完整met与am reading，C一般过去/现在进行；不靠关键词永久映射。"
+    },
+    {
+      "id": "482a92d4-31aa-4085-a52b-9c01a04fea1c",
+      "expected_fingerprint": "c7da139da88f83525c811c286e8349419b7cbe7670f21dc9b7e2d4f0d45e5593",
+      "post_fingerprint": "8f231ff69de9fa3d79dd9cda1de7cb61ae63d795965f0a7df631d996813f22bd",
+      "patch": {
+        "text": "按当前普通回顾去年已发生的旅行来判断：I will go to Beijing last year.是否符合该任务？",
+        "explanation": "不符合。本题要普通回顾去年事件，应I went to Beijing last year.；will go与该给定视点不匹配。过去时间也可按意义用过去过程等，不是看last year就永远只准一种形式。"
+      },
+      "reason": "逐题内容影响复核发现唯一性风险、术语误判或解析泛化，保留ID修订。明确普通回顾去年旅行，will go不符合，判断错；不是所有去年句只能一种过去体。"
+    },
+    {
+      "id": "5280a6ab-5ecd-4c91-8aca-42d038ad0ea6",
+      "expected_fingerprint": "be4b8aed26978789bb4603cfabda3d9a37cd3c1d387531d7d7971e78206e5f95",
+      "post_fingerprint": "62d2b5804f3e83e76588f58a4c33b031ccf64914c178e10c678339ee54772ea1",
+      "patch": {
+        "explanation": "题干明确突出昨晚七点正在吃的过程，B的was eating符合。不是钟点本身自动排除一般过去：A可从事件视点叙述，但未采用题目指定过程，C/D也非目标。"
+      },
+      "reason": "逐题内容影响复核发现唯一性风险、术语误判或解析泛化，保留ID修订。题干明确过去正在过程，was eating最贴合；其余非目标，钟点本身不唯一规定体。"
+    },
+    {
+      "id": "96666283-33db-4e8c-8481-9f3ec1889737",
+      "expected_fingerprint": "9ac99374b4c97dbe608982bb11627dab934199ece6931fcd5011ba7a6d72b098",
+      "post_fingerprint": "91795f32761123f11a469a2eef8f27a181cf0903c78a3deefd314c29d45d5f3a",
+      "patch": {
+        "text": "按will加原形的将来结构构成一般疑问，不用现在时刻安排等其他表达：____ you eat lunch at twelve tomorrow?",
+        "explanation": "指定will结构把Will提前，选A。Do在其他未来日程询问可用，但不是该形式；Did过去，Are不能直接配原形eat。不能仅因tomorrow就宣称所有其他疑问形式非法。"
+      },
+      "reason": "逐题内容影响复核发现唯一性风险、术语误判或解析泛化，保留ID修订。指定will结构疑问，用Will；Do未来日程可另有用途，Are不能按本句配原形eat。"
+    },
+    {
+      "id": "02813d55-8097-47ac-a7e3-ad86f9844e03",
+      "expected_fingerprint": "2332f487353ed611dc82b62d733fd2a924df28fdf64cc226e89ba0a4b650dc9a",
+      "post_fingerprint": "415b836300edde564eb1104db31117885f14f8a8a2a349380789a2eeb7bdf5b9",
+      "patch": {
+        "options": {
+          "A": "在动词前加中文式时间词就足够",
+          "B": "形容词的变化",
+          "C": "名词末尾加-s",
+          "D": "动词形式及助动词与动词构成的完整结构"
+        },
+        "explanation": "D正确，既要看动词形式也看am/is/have/will等完整组合。I play中play呈原形也能作一般现在有限谓语，不能说没词尾变化就没有时态；A/B/C不表达该英语结构原则。"
+      },
+      "reason": "逐题内容影响复核发现唯一性风险、术语误判或解析泛化，保留ID修订。D修为动词及完整助动结构；原形也能作有限现在，不再声称无词尾即无时态。"
+    },
+    {
+      "id": "672d02b5-5363-4d79-8a55-30ac6e111495",
+      "expected_fingerprint": "2b01f44cf17ef2c8239264ac950df8cf9a686c1039a4da168772bf1b6cfabac2",
+      "post_fingerprint": "a06a7a03a8d631518bedad34936beecb3a261c47d84f587f1bd1db89c4d127d6",
+      "patch": {
+        "text": "判断：中文可借助时间状语、语境和了、过、正在、将等表达时间或体；并不按英语那样统一以人称、时态的屈折形式变化来表达。",
+        "explanation": "正确。这里是本课的常见表达手段比较，不把了固定等同过去，也不宣称中文动词所有语法现象都绝无形式变化；英语还需看完整助动词结构。"
+      },
+      "reason": "逐题内容影响复核发现唯一性风险、术语误判或解析泛化，保留ID修订。修为中文可用语境与时间体标记、非英语式统一屈折比较，判断正确，不说了永远过去。"
+    },
+    {
+      "id": "835fc1af-d7e7-5b71-8c72-2768f1d9b283",
+      "expected_fingerprint": "13960c4f604c3776de6c260f3d89a828e759cb072ea43e2d724eb4d85ac2c6b8",
+      "post_fingerprint": "6c7fb78f5cb6e5e1fa78f8b993511a53a248608ae2a0b4d2f648974879cefa95",
+      "patch": {
+        "text": "选择按普通事件叙述过去发生的事、并给出已结束的具体时间的一句。",
+        "explanation": "B用played与yesterday叙述过去事件。A当前习惯，C现在过程，D未来，不满足任务。一般过去作为结构不自动证明所有动作的全部现实目标都已经完成。"
+      },
+      "reason": "逐题内容影响复核发现唯一性风险、术语误判或解析泛化，保留ID修订。改为过去事件及具体过去时间的识别，played yesterday正确；其他习惯过程或未来不合。"
+    },
+    {
+      "id": "0e92df20-1f07-4506-958d-1941f5025db6",
+      "expected_fingerprint": "70ac6974b313a89dc2735ebd07828d06b4e0a72067b75bc134e821fa987a8b6f",
+      "post_fingerprint": "bc8253d2cfe15dc48a411057cd3880d9b33faf3b348707f08a6a581919777b62",
+      "patch": {
+        "explanation": "本题普通过去早餐事件用ate，A正确。eat原形不构成该指定过去叙述，eaten分词不能单独作有限谓语，am going to也不表达该事件。不能由此把过去时间词当所有语境的唯一形式开关。"
+      },
+      "reason": "逐题内容影响复核发现唯一性风险、术语误判或解析泛化，保留ID修订。本题普通早餐过去用ate；分词eaten不能独立有限谓语，其余不合该目标。"
+    },
+    {
+      "id": "6c3406ce-fb24-44b2-b86d-6131470165e2",
+      "expected_fingerprint": "c1424a0951a04c86b9571df598d34de5d0b40ee5584dbce1975520b56323b76f",
+      "post_fingerprint": "869b550e9f59757de227bb00f1160b73b43ac103296b4cbf5f8340cf33ab82b9",
+      "patch": {
+        "text": "判断：Look后任何合法句子都必须用进行式，所以Look, she knows the answer.也一定是错句。",
+        "explanation": "错误。Look可引起注意，后句可描述当前认知状态，she knows the answer可以成立。词形要结合意义，不能把提示词当自动进行式按钮。"
+      },
+      "reason": "逐题内容影响复核发现唯一性风险、术语误判或解析泛化，保留ID修订。新判断任何Look后都必须进行是错，knows当前状态可成立。"
+    },
+    {
+      "id": "d0b1aadf-c40e-44dd-b6f1-20ac06578eef",
+      "expected_fingerprint": "33073cabadea5c8a5dfb0b150d341a7eda0fdc273422a18671fa38221abc7222",
+      "post_fingerprint": "7e76c8d396a31eb12b4a5dd982c166fcfb7bb3b38fbf52740f53b7913ece7081",
+      "patch": {
+        "options": {
+          "A": "进行（动作正在进行）",
+          "B": "完成（从参照点回看经历、结果或持续）",
+          "C": "一般（不强调是否进行或完成）",
+          "D": "将来（动作还没发生）"
+        },
+        "explanation": "正在做饭突出过程状态，A符合。完成不是所有情形都已做完的同义词；本题用本课简化的时间与状态维度帮助识别，而非说英语只存在这几类结构。"
+      },
+      "reason": "逐题内容影响复核发现唯一性风险、术语误判或解析泛化，保留ID修订。正在做饭是过程A；完成定义已改为经历结果或持续，不再只等于做完。"
+    },
+    {
+      "id": "31195392-e3e2-4533-a4d7-057e03ba0e29",
+      "expected_fingerprint": "d01ae1ed14c23e29708f4e413be7729c2a518029bd6b184db39b707c488604cd",
+      "post_fingerprint": "c2e51394c73425d9872cc1a2ca0c041bb9327cabfc18aceb548060dfe5616803",
+      "patch": {
+        "text": "只选现在进行结构报告当前写作业的过程，不谈通常习惯：He ____ his homework now.",
+        "explanation": "指定现在进行，He配is doing，C正确。does可在其他语境说习惯或当前一般陈述，但非目标；did过去，do不配该普通三单。now本身不强迫所有动词进行。"
+      },
+      "reason": "逐题内容影响复核发现唯一性风险、术语误判或解析泛化，保留ID修订。明确只选现在进行报告过程，is doing符合；不以now一概禁止其他语境。"
+    },
+    {
+      "id": "453236c8-483d-4b72-b5a1-de6a4a3c35ae",
+      "expected_fingerprint": "253639710a352ce45965b5517b91ddcf250ff450d0a31d2a7c6a86f251eccfdc",
+      "post_fingerprint": "bb4cbbcedceb33a1d4fca66b9421f3ebde6ea504b60128521ec9cd7d4064976c",
+      "patch": {
+        "explanation": "这些词帮助定位过去，普通事件常用一般过去B。也可配过去进行等结构，并非有yesterday/last/ago就自动只准一种形式；tomorrow等也可与时刻表或安排表达搭配。"
+      },
+      "reason": "逐题内容影响复核发现唯一性风险、术语误判或解析泛化，保留ID修订。过去词常帮助理解普通过去事件B，解析已补也可过去过程，不作排他公式。"
+    },
+    {
+      "id": "ace3b2a8-bdc4-4940-a7b3-cb8be21fb4c1",
+      "expected_fingerprint": "3f597fcb3a5d15f772d8baf4ec4652c57e1a082603aeea0dcc714ebabbdd3b30",
+      "post_fingerprint": "ead7c0215cbba2c6ce68b42d4437d57037e4d116abca2c60eb329061f1e32270",
+      "patch": {
+        "text": "按现在完成结构表达“我已经打扫完房间”，不选择一般过去等其他结构：I ____ my room already.",
+        "explanation": "A的have cleaned符合指定现在完成。cleaned在包括美式等语境也可与already配用，但不是目标结构；will clean未来、am cleaning过程不保留已完成。不能说一般过去与already永远不能同用。"
+      },
+      "reason": "逐题内容影响复核发现唯一性风险、术语误判或解析泛化，保留ID修订。指定现在完成，have cleaned符合；cleaned配already也可合法但不是该目标结构。"
+    },
+    {
+      "id": "f2e4496c-24ae-4500-9b94-1b6f5136afce",
+      "expected_fingerprint": "b2b615506fa0348d605a6edc3ac074c2b68e68cc36aae1a465fdf4f95ea6732d",
+      "post_fingerprint": "68902b068bd7c6eece6c86f5f97f7077a289e9d8a56f67f604bb9768f84b9fe1",
+      "patch": {
+        "explanation": "正确。本句goes为普通现在三单，every day给重复频率。频率表达也可出现在过去习惯等其他框架中，判断本句时看完整结构，不把every day固定成唯一时态开关。"
+      },
+      "reason": "逐题内容影响复核发现唯一性风险、术语误判或解析泛化，保留ID修订。goes配He构成一般现在习惯，判断正确；every day在其他框架可用于过去等。"
+    },
+    {
+      "id": "7b666492-bed4-4806-9214-c0c5596b2b7f",
+      "expected_fingerprint": "e97a74250c4881d9812d4aeea4d4109f86268252c7287915486930e6f3ffd224",
+      "post_fingerprint": "3eb23b6ace45174e39eb551e74b74a4fe2b1d12ca7aaaf1d437d98e0ca3fb7cd",
+      "patch": {
+        "text": "只按每项给定的括号意义判断，不考同形词其他用法：哪组全部表示动作或状态？",
+        "options": {
+          "A": "apple（苹果）, book（书）, school（学校）",
+          "B": "big（大的）, red（红的）, happy（开心的）",
+          "C": "run（跑）, eat（吃）, read（阅读）",
+          "D": "in（在里面）, on（在上面）, at（在某处）"
+        },
+        "explanation": "C在给定义项下均为动词。A给定名词义，B形容词义，D介词义；book/school等在其他句中也可作动词，不能固定词条。普通完整陈述通常需要有限谓语，但短答、标题和省略话语另论。"
+      },
+      "reason": "逐题内容影响复核发现唯一性风险、术语误判或解析泛化，保留ID修订。按给定括号义C全为动作动词；A有其他词义但不属本题，已限制所有句必须动词的说法。"
+    },
+    {
+      "id": "94fdbc0b-a9b9-562b-8663-455602a9f146",
+      "expected_fingerprint": "a80ab134f811a2a421879834acd5ef48558ccde7e62f498b5bd541fe44773e4e",
+      "post_fingerprint": "c8fd4569c78019119380bbcae94e625097790bb241d9fde0413eacbcc81e1842",
+      "patch": {
+        "text": "比较The soup tastes delicious.与The soup is delicious.，其中tastes和is在给定两句里有什么共同作用？",
+        "options": {
+          "A": "都表示汤把另一件东西吃掉。",
+          "B": "都连接主语soup与说明其性质的delicious。",
+          "C": "都必须删除，否则句子没有主语。",
+          "D": "都把delicious变成执行动作的主语。"
+        },
+        "explanation": "B说明两句的系动词作用：tastes/is连接soup与性质。A/D颠倒关系，C无依据；与另一道汤尝起来填空区分为作用比较，不重复同干同选项。"
+      },
+      "reason": "逐题内容影响复核发现唯一性风险、术语误判或解析泛化，保留ID修订。改为比较tastes与is均连接状态，B；减少与另一同干同选项汤填空的重复。"
+    },
+    {
+      "id": "4c5599e3-e5a9-47c7-a94f-f18aea98f796",
+      "expected_fingerprint": "2254cfd4c426ac8b9d9bcfda311b7a48f02e55ebc36703b5a1808dbeb70bd1a5",
+      "post_fingerprint": "ccf935327021c17703bcaa27c587ba0e3129ccb9d59ed04946a8a596bb89bdb1",
+      "patch": {
+        "text": "按所给完整句中的实际用法，哪一句的动词表示动作，其余三句是系动词连接状态？",
+        "options": {
+          "A": "The child looks happy.",
+          "B": "The soup smells good.",
+          "C": "The juice tastes sweet.",
+          "D": "The child runs in the park."
+        },
+        "explanation": "D的runs在本句表跑的动作；A/B/C分别通过looks/smells/tastes说明主语状态。run在run dry等别的用法可有系动特征，不把一个词条所有义项永久排除。"
+      },
+      "reason": "逐题内容影响复核发现唯一性风险、术语误判或解析泛化，保留ID修订。改按实际句中用法，D runs为动作，其他三项链接状态；不禁run所有系动类用途。"
+    },
+    {
+      "id": "54eff934-f1ff-426a-89d8-fa9492398c62",
+      "expected_fingerprint": "90e64cdd0b1fba1a0f1450ab84e16678c72983e89e3e78a5433735b77b623ff6",
+      "post_fingerprint": "82c866d750ec8fe3f0b392a7454bc53b998108b8f15630c0dd410e54ed0b93ab",
+      "patch": {
+        "text": "用现代常用的触感系动表达说明丝绸摸起来柔软：The silk ____ very soft.",
+        "explanation": "D的feels连接silk与soft，表达柔软触感。touches、feels by、is touched不保留本题普通系动触感结构；soft是柔软，不误译为smooth光滑。"
+      },
+      "reason": "逐题内容影响复核发现唯一性风险、术语误判或解析泛化，保留ID修订。feels soft表达柔软触感，D；已修soft误译光滑，其他不保留目标系动用法。"
+    },
+    {
+      "id": "71ea1172-9d1b-4250-a167-ace93ac7bea6",
+      "expected_fingerprint": "2872ee6680b11e1ccf5e2433bd1499c723a67446e699601374dc2af359ddf755",
+      "post_fingerprint": "20685cb60e4589202a298cecf70c0cb547d5c5dc919f4363abec8f231e018842",
+      "patch": {
+        "explanation": "本句sounds连接music与beautiful，表达听起来美。listens/hears/says不按给定句子表达该系表意义；其他动词在别处的补语、引语等结构不能被本题一概禁止。"
+      },
+      "reason": "逐题内容影响复核发现唯一性风险、术语误判或解析泛化，保留ID修订。sounds beautiful符合听起来，C；其他不表当前系表关系，不作词条全盘搭配禁令。"
+    },
+    {
+      "id": "7c9a926a-9d2b-4944-a323-1b6407c6bc74",
+      "expected_fingerprint": "2c72f755bb2e3f7bf99c693275142d882c7940e84c23ce724061a692cb271ec3",
+      "post_fingerprint": "3045999617efe18da41b06c564ec64ac0649016b61cbec26dc27fb695ab58c43",
+      "patch": {
+        "text": "判断：well在任何句子里都只能作副词，所以She looks well.即使表达健康也一定错。",
+        "explanation": "错误。well也可作表示健康的形容词，She looks well在该意义下可成立；不能只凭常见副词用法就一概禁止它作表语。"
+      },
+      "reason": "逐题内容影响复核发现唯一性风险、术语误判或解析泛化，保留ID修订。well有健康形容词义，任何句中只能副词的断言错，例句looks well可成立。"
+    },
+    {
+      "id": "aae96164-83df-4271-a40e-d90c4521436b",
+      "expected_fingerprint": "8e0ee4cf60931d652bd123861f87490806320022527316e83af5ddc524bdc2d8",
+      "post_fingerprint": "10d85676538c7d492396ed9282171286aaf15cb5e8ddc66da8a63dd4c4675c72",
+      "patch": {
+        "explanation": "本题表示保持安静，用keep quiet，A正确。make/do/let不按这里的目标结构表达保持；不能由此推断它们在所有结构中都不能与形容词等补充成分共现。"
+      },
+      "reason": "逐题内容影响复核发现唯一性风险、术语误判或解析泛化，保留ID修订。keep quiet符合保持状态，A；其他不保留本题结构，未把所有实义动词与形容词都禁。"
+    },
+    {
+      "id": "c7405045-b435-415e-b948-fa8447902160",
+      "expected_fingerprint": "1f204f0b81d46b26ad7fadf88818de535cc10116637b7752d0d3527b851574de",
+      "post_fingerprint": "9e31bba40d1c7e1d19a3d4af09aed226eeb9e514a28ec0a3037261e708deeef2",
+      "patch": {
+        "explanation": "本题中文明确尝起来美味，用tastes delicious，B正确。eats/cooks/drinks不表达给定的尝起来系动关系；不把词条在其他结果或动作结构中的形容词搭配一概否定。"
+      },
+      "reason": "逐题内容影响复核发现唯一性风险、术语误判或解析泛化，保留ID修订。给定尝起来用tastes，B；其他词不表达该本句系动意义。"
+    },
+    {
+      "id": "5616b3c3-17ed-4bba-a5bb-d9b4cd76b3af",
+      "expected_fingerprint": "95801a503a27bed8e5b829030a29c0612a9e2089f9093bf6f7bd382996d4606b",
+      "post_fingerprint": "b0855f04d8a5829041a41acb64141b557226dd9ae2cea0e93d8630ebfa8c51ea",
+      "patch": {
+        "explanation": "本题Does后的主句实义动词需like原形，不用likes，因此错误。并不是整句只许一个s：Does he know that she likes fish?等多分句可有自己的配合。"
+      },
+      "reason": "逐题内容影响复核发现唯一性风险、术语误判或解析泛化，保留ID修订。Does后like回原形，原likes错；已删整句不能两处s的错误规则。"
+    },
+    {
+      "id": "63921dea-9a5f-4eb7-8108-d1fcee0932c8",
+      "expected_fingerprint": "4282ad2f220b6e1bfa76fdf87a53c3c7527d7cd1511b88efd569f35764b3a8dd",
+      "post_fingerprint": "bc64beb56029b34ce7e94e21bb6893295cda5fe74ef61209ed3769193ea830c2",
+      "patch": {
+        "text": "只按给定句子中助动词或实义动词的实际作用，找出实义动词那一项。",
+        "options": {
+          "A": "did：Did you go?",
+          "B": "has：She has finished.",
+          "C": "like：They like music.",
+          "D": "is：She is reading."
+        },
+        "explanation": "C的like在给定句中表示喜欢，为实义动词；A/B/D分别帮助构成疑问、完成或进行。did/has/is在别的句子也可有其他作用，不靠脱离句子的固定词类表判断。"
+      },
+      "reason": "逐题内容影响复核发现唯一性风险、术语误判或解析泛化，保留ID修订。给出实际句子后C like为实义，did/has/is在相应句为助动，不永久按单个词分类。"
+    },
+    {
+      "id": "6adaecb3-98d6-461a-839b-605f93352afc",
+      "expected_fingerprint": "216d0129b96e2bee6f72371c2088f7d62273406bfb30d3a042f23c6e653786a0",
+      "post_fingerprint": "2a0ebbe57b93438f8ea2ecfcb40a1f43ac95d98d5f164913a468cf123fca7e67",
+      "patch": {
+        "explanation": "本题当前主动进行用are playing，D正确。do/does/did在助动用法后接原形，不能直接按本句配playing；实义do可有名词活动宾语等其他结构，不与本题混同。"
+      },
+      "reason": "逐题内容影响复核发现唯一性风险、术语误判或解析泛化，保留ID修订。are playing构成当前进行，D；其他助动后不直接用playing，本题不禁实义do所有名词活动。"
+    },
+    {
+      "id": "9fa06d74-9b6c-4e2e-8922-71b99467d5e1",
+      "expected_fingerprint": "3e99848f2e0d766410d9fb7eacf8df07020b945f7d6d1ffd3f9d84a20efe95ba",
+      "post_fingerprint": "1d33784596f32e49e4d3df348c7a0153482ffc955463e02a064622e8cd008610",
+      "patch": {
+        "explanation": "本题I have finished形成现在完成，B正确。am finished直接接my homework不表达目标，do后也不配finished。had been本身不能直接叫过去完成进行；还须看后接ing还是分词，此处had been finished也不符合给定主动完成作业关系。"
+      },
+      "reason": "逐题内容影响复核发现唯一性风险、术语误判或解析泛化，保留ID修订。have finished符合主动完成，B；已修had been本身即完成进行的误判，需看后续形式。"
+    },
+    {
+      "id": "b2724503-a85a-44c2-8e7c-b3f13e6b079e",
+      "expected_fingerprint": "1b45cef2dfe58a1461e21fa8a808788d849c51e7fa0106de180b172fd1959253",
+      "post_fingerprint": "fb690c331db44f7bc6acf7078ecaec8ec4884ec24f1b145aed4f62d87331df58",
+      "patch": {
+        "text": "明确询问你喜不喜欢音乐，不作像不像某物的比较：____ you like music?",
+        "explanation": "喜欢这一实义用法的普通you问句用Do，A正确；Does/Is不配you，Are在like作像的介词义时可另有合法比较，但不表达本题喜欢的意思。"
+      },
+      "reason": "逐题内容影响复核发现唯一性风险、术语误判或解析泛化，保留ID修订。指定喜欢而非像的比较，Do you like正确；Are you like可另义但非目标，其他不配you。"
+    },
+    {
+      "id": "c665c8be-6150-4969-a28c-79b195d2c6db",
+      "expected_fingerprint": "5b996a3495711791cff94407dc091b4432fbc241238644d69485ed8ef34dce04",
+      "post_fingerprint": "08639b9c006c5a10b349fb12f1560794032685765c461863298851bedc74aa98",
+      "patch": {
+        "explanation": "A的does look以助动词强调确实，He配does，look回原形。B普通三单不配do，C的is look不能直接构成目标，D词序不合；be与ing等其他合法组合不由本题排除。"
+      },
+      "reason": "逐题内容影响复核发现唯一性风险、术语误判或解析泛化，保留ID修订。does look强调且He配does，A；其他配合结构错，解析不泛禁be与所有实义词形共现。"
+    }
+  ]
+}

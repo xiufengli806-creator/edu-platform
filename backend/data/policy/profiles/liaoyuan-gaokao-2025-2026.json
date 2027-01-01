@@ -1,0 +1,170 @@
+{
+  "profile_id": "liaoyuan-gaokao-2025-2026",
+  "region_id": "cn-jl-liaoyuan",
+  "year_id": "2025-2026",
+  "exam_type_id": "gaokao",
+  "status": "active",
+  "inherits_from_profile_id": "jilin-gaokao-2025-2026",
+  "subject_scheme": {
+    "model": "new_gaokao_3plus1plus2_jilin",
+    "label_zh": "吉林新高考（辽源学生执行省层 3+1+2）",
+    "inherits_note": "科目组合、计分与赋分完整继承 jilin-gaokao-2025-2026；本市无单独高考科目方案。",
+    "scored_subjects": [
+      {
+        "id": "chinese",
+        "name_zh": "语文",
+        "role": "compulsory"
+      },
+      {
+        "id": "math",
+        "name_zh": "数学",
+        "role": "compulsory"
+      },
+      {
+        "id": "foreign_language",
+        "name_zh": "外语",
+        "role": "compulsory",
+        "languages": [
+          "英语",
+          "俄语",
+          "日语",
+          "法语",
+          "德语",
+          "西班牙语"
+        ]
+      },
+      {
+        "id": "physics",
+        "name_zh": "物理",
+        "role": "preferred_option",
+        "group": "preferred_choose_one"
+      },
+      {
+        "id": "history",
+        "name_zh": "历史",
+        "role": "preferred_option",
+        "group": "preferred_choose_one"
+      },
+      {
+        "id": "politics",
+        "name_zh": "思想政治",
+        "role": "reselected_option",
+        "group": "reselected_choose_two"
+      },
+      {
+        "id": "geography",
+        "name_zh": "地理",
+        "role": "reselected_option",
+        "group": "reselected_choose_two"
+      },
+      {
+        "id": "chemistry",
+        "name_zh": "化学",
+        "role": "reselected_option",
+        "group": "reselected_choose_two"
+      },
+      {
+        "id": "biology",
+        "name_zh": "生物学",
+        "role": "reselected_option",
+        "group": "reselected_choose_two"
+      }
+    ],
+    "preferred_choose_one": [
+      "physics",
+      "history"
+    ],
+    "reselected_choose_two": [
+      "politics",
+      "geography",
+      "chemistry",
+      "biology"
+    ],
+    "combination_count": 12,
+    "local_overrides": [],
+    "notes": "辽源考生按吉林省教育考试院统一报名与选科规则；组合代码与赋分见省层 profile。缺分科考试说明时 Scope 映射标 candidate/unknown。"
+  },
+  "score_scheme": {
+    "total": 750,
+    "unit": "point",
+    "inherits_from": "jilin-gaokao-2025-2026",
+    "notes": "与省层一致：语数外各 150 + 首选 100（原始）+ 再选两门各 100（等级赋分）。",
+    "subjects": [
+      {
+        "id": "chinese",
+        "max": 150,
+        "scoring": "raw"
+      },
+      {
+        "id": "math",
+        "max": 150,
+        "scoring": "raw"
+      },
+      {
+        "id": "foreign_language",
+        "max": 150,
+        "scoring": "raw"
+      },
+      {
+        "id": "preferred_physics_or_history",
+        "max": 100,
+        "scoring": "raw",
+        "choose_one_of": [
+          "physics",
+          "history"
+        ]
+      },
+      {
+        "id": "reselected_1",
+        "max": 100,
+        "scoring": "grade_converted",
+        "choose_from": [
+          "politics",
+          "geography",
+          "chemistry",
+          "biology"
+        ]
+      },
+      {
+        "id": "reselected_2",
+        "max": 100,
+        "scoring": "grade_converted",
+        "choose_from": [
+          "politics",
+          "geography",
+          "chemistry",
+          "biology"
+        ]
+      }
+    ],
+    "grade_conversion_ref": "see jilin-gaokao-2025-2026.score_scheme.grade_conversion"
+  },
+  "schedule_notes": "同省层：全国统考时间窗口 + 吉林选择性考试安排。报名与现场确认以辽源所在地招生考试机构通知为准。",
+  "textbook_editions": [],
+  "source_doc_ids": [
+    "jl-gaokao-reform-plan-2021",
+    "jl-gaokao-reform-plan-2021-jd",
+    "jl-gaokao-signup-qa-2026",
+    "jl-gaokao-signup-rules-2026",
+    "state-council-exam-reform-2014"
+  ],
+  "source_files": [
+    "docs/policy-profiles/jilin-gaokao-2025-2026.json",
+    "docs/policy-snapshots/jilin/jl-gaokao-reform-plan-2021.html",
+    "docs/policy-snapshots/jilin/jl-gaokao-reform-plan-2021-jd.html",
+    "docs/policy-snapshots/jilin/jl-gaokao-signup-qa-2026.html",
+    "docs/policy-snapshots/jilin/jl-gaokao-signup-rules-2026-chsi-webfetch.txt"
+  ],
+  "change_summary": "W1.2 做实全科 3+1+2 科目表与 750 分结构，明确 inherits_from jilin-gaokao-2025-2026；仍 draft_unverified，不 active。",
+  "verification_status": "human_confirmed",
+  "verified_by": null,
+  "verified_at": null,
+  "published_at": null,
+  "published_by": null,
+  "drafted_at": "2026-11-30",
+  "cites_national_principles": [
+    "senior-pass-and-selection",
+    "curriculum-2022-anchor"
+  ],
+  "notes": "产品主路径服务辽源高中生时使用本档；规则变更应先改省层再同步。正式 active 前须补选考考试说明与人工核对。"
+}

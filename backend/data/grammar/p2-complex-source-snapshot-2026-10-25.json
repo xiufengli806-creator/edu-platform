@@ -1,0 +1,445 @@
+{
+  "complex_pattern_01": [
+    {
+      "type": "rule",
+      "title": "什么是复杂句型？",
+      "content": "前面的**基本句型**（SV/SVO/SVP/SVOO/SVOC）是句子的\"骨架\"，是**简单句**。当我们把两个或多个简单句**连接起来**，或者把一个句子**嵌入**另一个句子中，就构成了复杂句型。"
+    },
+    {
+      "type": "rule",
+      "title": "复杂句型的两大类",
+      "content": "| 类型 | 结构 | 连接方式 | 例句 |\n|------|------|---------|------|\n| **并列句** | 简单句 + 并列连词 + 简单句 | and / but / or / so | I like apples **and** she likes pears. |\n| **复合句** | 主句 + 从句（从属连词引导） | that / if / when / because 等 | I know **that he is right**. |"
+    },
+    {
+      "type": "rule",
+      "title": "主句 vs 从句",
+      "content": "主从复合句有主句框架和嵌入或附属的从句。分析时标出从句范围及其作用，而不是把删去从句后剩下的词一律当作信息完整的独立句。\nI know that she is ready. 中that she is ready整体作know的宾语；主句框架是I know + 宾语。\n从句常由引导词引入，但that可以省略。对话中的Because I was tired.可以回答Why，不能把课堂完整句练习的要求误作所有话语的禁令。"
+    },
+    {
+      "type": "rule",
+      "title": "小学阶段要掌握的复杂句型",
+      "content": "| 类型 | 引导词 |\n|------|--------|\n| 并列句 | and / but / or / so |\n| 宾语从句 | that / if / whether / wh- 词 |\n| 条件状语从句 | if / unless |\n| 原因状语从句 | because / since / as |\n| 时间状语从句 | when / while / before / after / until / as soon as |\n| 让步状语从句 | although / though |\n| 比较状语从句 | than / as...as |\n| 结果状语从句 | so...that |"
+    },
+    {
+      "type": "rule",
+      "title": "先数“主谓组”",
+      "content": "判断句子是否包含多个分句，可以先数有几组“主语 + 谓语”。\n\n- I like apples. —— 一组主谓，简单句。\n- I like apples, but Amy likes pears. —— 两组主谓，并列句。\n- I know that Amy likes pears. —— 两组主谓，that 引导的部分嵌入主句。"
+    },
+    {
+      "type": "rule",
+      "title": "连接词是关系标志",
+      "content": "- and / but / or / so：连接平等的分句。\n- because：说原因。\n- if：说条件。\n- when / while：说时间。\n- although：说让步。\n- that / whether / wh-词：可以引导宾语从句。"
+    },
+    {
+      "type": "rule",
+      "title": "分析复杂句的四步法",
+      "content": "1. 圈出连接词或引导词。\n2. 分别找出每个分句的主语和谓语。\n3. 判断各分句是平等关系，还是主句与从句的关系。\n4. 根据连接词判断原因、条件、时间、让步等含义。"
+    },
+    {
+      "type": "mistake",
+      "title": "常见错误预警",
+      "content": "- because 和 so 不要在同一层原因—结果结构中重复使用。\n- although/though 和 but 不要在同一层让步—转折结构中重复使用。\n- 从句不能只剩连接词和几个单词，通常需要完整的主谓结构。"
+    },
+    {
+      "type": "rule",
+      "title": "入门自测",
+      "content": "1. I was tired, so I went to bed early. 是并列句还是主从复合句？\n2. I stayed at home because it was raining. because 引导什么关系？\n3. If it is sunny, we will go to the park. if 引导什么关系？\n\n**答案：**1. 并列句；2. 原因；3. 条件。\n\n---"
+    }
+  ],
+  "complex_pattern_02": [
+    {
+      "type": "rule",
+      "title": "什么是并列句？",
+      "content": "并列句由两个或多个地位平等的独立分句组成，常由and、but、or、so连接，也可在合适书面表达中使用分号。只有名词并列或同一主语的并列动作，不因出现and就自动成为两个独立分句。"
+    },
+    {
+      "type": "rule",
+      "title": "四大并列连词",
+      "content": "### 一、and（和、并且、然后）\n\n**表示并列、顺承或因果关系。**\n\n**1. 连接两个词：**\n- I like apples **and** oranges.（我喜欢苹果和橙子。）\n- She is tall **and** thin.（她又高又瘦。）\n\n**2. 连接两个短语：**\n- He works **in a hospital** and **lives near a school**.（他在医院工作，住在学校附近。）\n\n**3. 连接两个句子：**\n- I **opened** the door **and** I **went** in.（我打开门走了进去。）\n- She **studied** hard **and** she **passed** the exam.（她努力学习，通过了考试。）\n- The sun rose **and** the birds began to sing.（太阳升起，鸟儿开始歌唱。）\n\n### 二、but（但是）\n\n**表示转折关系。**\n\n- I like apples, **but** I don't like bananas.（我喜欢苹果，但不喜欢香蕉。）\n- He is poor **but** happy.（他穷但快乐。）\n- The question is easy, **but** the answer is wrong.（问题简单，但答案是错的。）\n- She tried hard, **but** she failed.（她努力了，但失败了。）\n\n### 三、or（或者 / 否则）\n\n**表示选择或相反的假设。**\n\n**1. 表示\"或者\"（选择）：**\n- Would you like tea **or** coffee?（你想喝茶还是咖啡？）\n- You can stay **or** go.（你可以留下或者走。）\n- Is he a teacher **or** a student?（他是老师还是学生？）\n\n**2. 表示\"否则\"（否定条件）：**\n- Hurry up, **or** you'll be late.（快点，否则你要迟到。）\n- Put on your coat, **or** you'll catch a cold.（穿上外套，否则会感冒。）\n- Study hard, **or** you'll fail.（努力学习，否则你会不及格。）\n\n### 四、so（所以）\n\n**表示因果关系，so 后是结果。**\n\n- It was raining, **so** I stayed at home.（下雨了，所以我待在家里。）\n- He was tired, **so** he went to bed early.（他累了，所以早早睡了。）\n- She studied hard, **so** she passed the exam.（她努力学习，所以通过了考试。）"
+    },
+    {
+      "type": "rule",
+      "title": "并列句的标点规则",
+      "content": "两个较完整的独立分句用and/but等连接时，书写常在连词前加逗号；短而紧密的分句也可不加，不把是否有逗号当作唯一判错依据。\nThe gate opened, and the crowd moved forward.\n连接两个名词或同主语的两个动作时，通常不在and前加逗号；列举、插入或特殊强调另有情形。"
+    },
+    {
+      "type": "rule",
+      "title": "其他并列连词（小学了解）",
+      "content": "- **both...and...**（两者都）：**Both** Tom **and** Jerry like cheese.\n- **either...or...**（要么……要么……）：**Either** you **or** he is right.\n- **neither...nor...**（既不……也不……）：**Neither** Tom **nor** Jerry came.\n- **not only...but also...**（不但……而且……）：He is **not only** smart **but also** hardworking."
+    },
+    {
+      "type": "mistake",
+      "title": "常见错误",
+      "content": "❌ 错误：Because he was sick, **so** he didn't come.（because 和 so 不能同用）\n✅ 正确：He was sick, **so** he didn't come. / Because he was sick, he didn't come.\n\n❌ 错误：I like apples **and but** oranges.（and 和 but 不能连用）\n✅ 正确：I like apples, **but** I don't like oranges.\n\n---"
+    }
+  ],
+  "complex_pattern_03": [
+    {
+      "type": "rule",
+      "title": "什么是宾语从句？",
+      "content": "宾语从句（Object Clause）是**充当宾语的从句**，放在及物动词或介词后面。整个从句相当于一个名词，回答\"什么\"的问题。\n\n**结构：主句 + 引导词 + 陈述语序的从句**"
+    },
+    {
+      "type": "rule",
+      "title": "三种宾语从句",
+      "content": "### 一、that 引导（陈述事实）\n\n**当主句动词后跟一个陈述句作宾语时，用 that 引导。that 常可省略。**\n\n**常用动词：** think、believe、know、say、hope、wish、hear、remember、forget\n\n- I think **(that) he is right**.（我认为他是对的。）\n- She said **(that) she was tired**.（她说她累了。）\n- We know **(that) the earth moves around the sun**.（我们知道地球绕着太阳转。）\n- I hope **(that) you will be better soon**.（我希望你快点好起来。）\n- He believes **(that) nothing is impossible**.（他相信没有什么不可能。）\n\n### 二、if / whether 引导（是否）\n\n**当宾语是一般疑问句时，用 if 或 whether 引导。**\n\n**常用动词：** ask、know、wonder、understand\n\n- I don't know **if he will come**.（我不知道他是否会来。）\n- She asked me **whether I liked music**.（她问我是否喜欢音乐。）\n- Do you know **if it will rain tomorrow**?（你知道明天是否会下雨吗？）\n- I wonder **if she is at home**.（我不知道她在不在家。）\n\n### 三、wh- 词引导（特殊疑问）\n\n**当宾语是特殊疑问句时，用原来的疑问词引导。**\n\n- I know **where he lives**.（我知道他住在哪里。）\n- Can you tell me **what your name is**?（你能告诉我你叫什么名字吗？）\n- She asked **why I was late**.（她问我为什么迟到。）\n- Do you know **how old he is**?（你知道他多大吗？）\n- I remember **when we first met**.（我记得我们第一次见面的时候。）"
+    },
+    {
+      "type": "rule",
+      "title": "宾语从句的核心规则：用陈述语序",
+      "content": "**从句必须用陈述语序（主语 + 谓语），不能用疑问语序！**\n\n| ❌ 错误（疑问语序） | ✅ 正确（陈述语序） |\n|--------------------|-------------------|\n| I know where **does he live**. | I know where **he lives**. |\n| Can you tell me what **is your name**? | Can you tell me what **your name is**? |\n| I don't know if **will he come**. | I don't know if **he will come**. |\n| She asked why **were you late**. | She asked why **you were late**. |\n\n疑问词本身作从句主语时，仍保留正常主谓关系：I know who called.，不是I know who did call（无强调时不必添do）。"
+    },
+    {
+      "type": "rule",
+      "title": "时态呼应",
+      "content": "过去的报告动词后，常按转述视角发生时态后移：am→was，will→would，have done→had done。\n但若内容仍然成立或事件尚未发生，可以保留现在或将来形式，不能仅凭said就把所有未后移表达判错。\n客观事实常保留一般现在时：The guide said the Earth moves around the Sun.。若题目要唯一考后移，须明确当时视角或其他时间线。"
+    },
+    {
+      "type": "mistake",
+      "title": "常见错误",
+      "content": "宾语从句用陈述语序：Do you know where she lives?，不写where does she live。\n讨论未来事件时，宾语从句可用will；if作是否不同于条件从句if作如果。\nShe said she will help tomorrow.在帮助尚未发生的语境可成立，不能无条件判错；转述当时对后来动作的预计也可用would。\nI think the train leaves tomorrow.可表达时刻表，不能见tomorrow就强制will。"
+    }
+  ],
+  "complex_pattern_04": [
+    {
+      "type": "rule",
+      "title": "什么是条件状语从句？",
+      "content": "条件状语从句（Adverbial Clause of Condition）表示**\"如果……就……\"**，说明主句动作发生的条件。"
+    },
+    {
+      "type": "rule",
+      "title": "if 引导的条件句",
+      "content": "**if 意为\"如果\"，引导条件从句。**\n\n**例句：**\n- **If it rains**, I will stay at home.（如果下雨，我就待在家里。）\n- **If you study hard**, you will pass the exam.（如果你努力学习，你就会通过考试。）\n- **If he comes**, I will tell him.（如果他来，我会告诉他。）\n- I will help you **if you need help**.（如果你需要，我会帮你。）"
+    },
+    {
+      "type": "rule",
+      "title": "核心规则：主将从现",
+      "content": "在常见真实未来条件句中，if从句通常用现在时表将来，主句可用will：If the parcel arrives tomorrow, I will call you.\n主句也可用情态动词、祈使句或一般现在时：If you need help, ask me.；If you heat ice, it melts.。不能把主将从现当作所有if句必须同时出现will的公式。\nif从句的will可在表达愿意等特定意思时成立；if表示是否引导宾语从句时，也不套用条件句限制。"
+    },
+    {
+      "type": "rule",
+      "title": "unless（除非 = if...not）",
+      "content": "**unless 意为\"除非\"，相当于 if...not。**\n\n- **Unless it rains**, we will go hiking. = If it **doesn't rain**, we will go hiking.（除非下雨，否则我们去徒步。）\n- You'll fail **unless you work hard**. = You'll fail **if you don't work hard**.（不努力你就会失败。）\n- **Unless he apologizes**, I won't forgive him.（除非他道歉，否则我不会原谅他。）"
+    },
+    {
+      "type": "rule",
+      "title": "if 从句的现在完成时",
+      "content": "**当 if 从句表示将来完成的动作时，用现在完成时表示。**\n\n- I will go out **if I have finished** my homework.（如果我做完作业，我就出去。）\n- You can leave **if you have eaten**.（如果你吃完了，就可以走。）"
+    },
+    {
+      "type": "mistake",
+      "title": "常见错误",
+      "content": "unless通常表示except if，在本课简单条件改写中常相当于if...not。改写要看条件的肯否定及主句后果。\nUnless the door is locked, we can enter.可改If the door is not locked, we can enter.。\nunless后也可能出现否定谓语以表达另一个条件，不能说任何not都语法错误；机械增删not常会反转原意。"
+    }
+  ],
+  "complex_pattern_06": [
+    {
+      "type": "rule",
+      "title": "什么是时间状语从句？",
+      "content": "时间状语从句（Adverbial Clause of Time）说明主句动作发生的**时间**。"
+    },
+    {
+      "type": "rule",
+      "title": "六个常用引导词",
+      "content": "### 一、when（当……时候）\n\n**从句动作可以和主句同时发生，也可以先于主句。**\n\n- **When I got home**, Mom was cooking.（我到家时，妈妈正在做饭。）\n- **When he was young**, he liked swimming.（他小时候喜欢游泳。）\n- I will call you **when I arrive**.（我到了会给你打电话。）\n- when引导的时间从句与独立When问句要区分：When do you get up?中的when是疑问词。\n\n### 二、while（在……期间）\n\n**强调从句动作是持续性的，和主句同时发生。**\n\n- **While I was reading**, the phone rang.（我在看书时，电话响了。）\n- She listened to music **while she was working**.（她工作时听音乐。）\n- **While** Dad was cooking, Mom was cleaning.（爸爸做饭时，妈妈在打扫。）\n\n**when vs while：**\n- when 可用于短暂动作：**When** he arrived = 他到的那一刻\n- while表示时间时通常用于持续状态或活动：**While** he was staying = 他停留期间\n\n### 三、before（在……之前）\n\n**主句动作发生在before引出的事件之前。**\n\n- **Before you eat**, wash your hands.（吃饭前要洗手。）\n- I finished my homework **before dinner**.（晚饭前我完成了作业。）\n- **Before he left**, he said goodbye.（离开前他说了再见。）\n\n### 四、after（在……之后）\n\n**主句动作发生在after引出的事件之后。**\n\n- **After I finished** my homework, I watched TV.（完成作业后，我看了电视。）\n- She went to bed **after she read** a book.（她读了一本书后就去睡了。）\n- We will visit the museum **after lunch**.（午饭后我们会参观博物馆。）\n\n### 五、until / till（直到）\n\n**表示动作一直持续到某个时间点。**\n\n- I waited **until he came**.（我一直等到他来。）\n- She stayed **until the movie ended**.（她一直待到电影结束。）\n- **Not until** yesterday did I know it.（直到昨天我才知道。）\n\n**常用搭配：not...until...（直到……才……）**\n- I **didn't go to bed until** Mom came home.（直到妈妈回家我才睡觉。）\n- He **didn't realize his mistake until** the teacher pointed it out.（直到老师指出他才意识到错误。）\n\n### 六、as soon as（一……就……）\n\n**表示从句动作一发生，主句动作立刻跟随。**\n\n- I will call you **as soon as I arrive**.（我一到就给你打电话。）\n- **As soon as** the teacher came in, the students stopped talking.（老师一进教室，学生们就停止讲话。）\n- She started singing **as soon as** she heard the music.（她一听到音乐就唱了起来。）"
+    },
+    {
+      "type": "rule",
+      "title": "时态呼应：主将从现",
+      "content": "**当主句是将来的时候，时间状语从句用一般现在时表将来。**\n\n| ✅ 正确 | ❌ 错误 |\n|--------|--------|\n| I will call you when I **arrive**. | ~~will arrive~~ |\n| She will leave after she **finishes** her work. | ~~will finish~~ |\n| We'll start as soon as he **comes**. | ~~will come~~ |\n| Don't go out until it **stops** raining. | ~~will stop~~ |"
+    },
+    {
+      "type": "mistake",
+      "title": "常见错误",
+      "content": "I will tell him when she arrives.若when从句说明告知的时间，通常用现在时表将来。\nI will tell him when she will arrive.若when从句是告知的内容，表示她将何时到达，可以用will；两句意思和从句作用不同，不能无语境把后一种一概判错。\n时间while通常描述持续背景，When I arrived, she was cooking.中的arrived表示到达这一时点。"
+    }
+  ],
+  "complex_pattern_07": [
+    {
+      "type": "rule",
+      "title": "什么是让步状语从句？",
+      "content": "让步状语从句（Adverbial Clause of Concession）表示**\"虽然……但是……\"**，承认一件事，但指出另一件事并不因它而不成立。"
+    },
+    {
+      "type": "rule",
+      "title": "although / though（虽然）",
+      "content": "- **Although he is young**, he is very smart.（虽然他很年轻，但很聪明。）\n- **Though it was raining**, we went out.（虽然在下雨，我们还是出去了。）\n- She passed the exam **though she didn't study hard**.（虽然她没努力学习，但还是通过了考试。）\n- **Although** they are poor, **they** are happy.（虽然他们穷，但他们很快乐。）"
+    },
+    {
+      "type": "rule",
+      "title": "even though（即使，语气更强）",
+      "content": "- **Even though** it was cold, he wore only a shirt.（即使很冷，他只穿了件衬衫。）\n- I'll go **even though** you don't want me to.（即使你不让我去，我也要去。）\n\neven though常承认实际情况，可译尽管；even if常表示即便某个条件成立，也不改变结果。选词题须说明是已知事实还是假设，不能只靠中文即使二选一。"
+    },
+    {
+      "type": "rule",
+      "title": "whatever / whoever / however（疑问词 + ever）",
+      "content": "**表示\"无论……\"**\n\n- **Whatever** happens, I will support you.（无论发生什么，我都会支持你。）\n- **Whoever** comes, I won't open the door.（不管谁来，我都不开门。）\n- **However** hard he tries, he can't succeed.（无论他多努力，都无法成功。）"
+    },
+    {
+      "type": "rule",
+      "title": "重要规则：although 和 but 不能同时用",
+      "content": "同一层的让步与主句关系，通常用Although it was cold, we continued.或It was cold, but we continued.，不重复配成Although..., but...。\n这不等于一整段或嵌套结构中永远不能同时出现although和but；要判断各自连接的范围。"
+    },
+    {
+      "type": "rule",
+      "title": "despite / in spite of（虽然，加名词）",
+      "content": "**介词短语，后跟名词/动名词。**\n\n- **Despite the rain**, we went out.（尽管下雨，我们还是出去了。）\n- **In spite of his illness**, he continued working.（尽管生病，他继续工作。）\n- She passed **despite working** very little.（她几乎没学习却通过了。）\n\ndespite/in spite of常接名词或动名词，也可接the fact that加从句：despite the fact that it rained。不能简单宣称后面任何地方都绝不能有that从句。"
+    },
+    {
+      "type": "mistake",
+      "title": "常见错误",
+      "content": "❌ 错误：**Although** it was late, **but** he kept working.\n✅ 正确：**Although** it was late, he kept working. / It was late, **but** he kept working.\n\n❌ 错误：**Although of** the rain, we went out.（although 是从属连词，不能加 of）\n✅ 正确：**Despite** the rain, we went out. / **Although it rained**, we went out.\n\n---"
+    }
+  ],
+  "complex_pattern_08": [
+    {
+      "type": "rule",
+      "title": "什么是比较状语从句？",
+      "content": "比较状语从句（Adverbial Clause of Comparison）用来比较两个事物或人的**相同或不同**。"
+    },
+    {
+      "type": "rule",
+      "title": "as...as（和……一样）",
+      "content": "**结构：as + 形容词/副词原级 + as**\n\n表示\"和……一样\"，用于同级比较。\n\n- She is **as tall as** her mother.（她和她妈妈一样高。）\n- This book is **as interesting as** that one.（这本书和那本一样有趣。）\n- He runs **as fast as** a deer.（他跑得像鹿一样快。）\n- I am **as happy as** you.（我和你一样开心。）\n\n**否定形式：not as/so...as（不如……）**\n- He is **not as tall as** his brother.（他不如他哥哥高。）\n- This movie is **not so interesting as** that one.（这部电影不如那部有趣。）"
+    },
+    {
+      "type": "rule",
+      "title": "than（比……）",
+      "content": "**结构：比较级 + than**\n\n表示\"比……更……\"，用于不等比较。\n\n- She is **taller than** me.（她比我高。）\n- He runs **faster than** his brother.（他跑得比他哥哥快。）\n- This book is **more interesting than** that one.（这本书比那本更有趣。）\n- Today is **hotter than** yesterday.（今天比昨天热。）\n\n**than 后的人称：**\n- 正式：He is taller **than I**（am）.（than 后接主格）\n- 口语：He is taller **than me**.（than 后接宾格）"
+    },
+    {
+      "type": "rule",
+      "title": "修饰比较级的词",
+      "content": "**比较级前可以用以下词修饰：**\n\n| 修饰词 | 含义 | 例句 |\n|--------|------|------|\n| much | 得多 | He is **much taller** than me. |\n| a lot | 得多 | This book is **a lot more interesting**. |\n| far | 远 | Today is **far hotter** than yesterday. |\n| even | 甚至 | She is **even thinner** than before. |\n| a little / a bit | 一点 | He is **a little older** than me. |\n\n**⚠️ 不能用 very 修饰比较级！**\n- ❌ He is **very taller** than me.\n- ✅ He is **much taller** than me."
+    },
+    {
+      "type": "rule",
+      "title": "the + 比较级, the + 比较级（越……就越……）",
+      "content": "- **The more** you read, **the wiser** you become.（你读得越多，就越聪明。）\n- **The earlier** you leave, **the sooner** you'll arrive.（你越早出发，就越快到达。）"
+    },
+    {
+      "type": "mistake",
+      "title": "常见错误",
+      "content": "❌ 错误：He is **more taller** than me.（taller 已经是比较级，不能加 more）\n✅ 正确：He is **taller** than me.\n\n❌ 错误：He is **very taller** than me.（very 不能修饰比较级）\n✅ 正确：He is **much taller** than me.\n\n❌ 错误：She is as **taller** as me.（as...as 中用原级）\n✅ 正确：She is as **tall** as me.\n\n---"
+    }
+  ],
+  "complex_pattern_09": [
+    {
+      "type": "rule",
+      "title": "什么是结果状语从句？",
+      "content": "结果状语从句（Adverbial Clause of Result）表示**\"如此……以至于……\"**，说明前面动作或状态导致的**结果**。"
+    },
+    {
+      "type": "rule",
+      "title": "so...that 结构",
+      "content": "**so + 形容词/副词 + that + 结果从句**\n\n**例句：**\n- It was **so** hot **that** I couldn't sleep.（天气如此热，以至于我睡不着。）\n- He ran **so** fast **that** nobody could catch him.（他跑得太快了，没人追得上。）\n- She was **so** tired **that** she fell asleep immediately.（她太累了，立刻就睡着了。）\n- The box is **so** heavy **that** I can't lift it.（这个箱子太重了，我抬不起来。）\n- He spoke **so** quietly **that** we couldn't hear.（他说得太小声了，我们听不见。）"
+    },
+    {
+      "type": "rule",
+      "title": "such...that 结构（修饰名词）",
+      "content": "**such + (a/an) + 形容词 + 名词 + that + 结果从句**\n\n**例句：**\n- It was **such a hot day that** we stayed at home.（天气如此热，我们待在家里。）\n- She is **such a kind girl that** everyone likes her.（她是如此善良的女孩，人人都喜欢她。）\n- They are **such interesting books that** I read them twice.（这些书如此有趣，我读了两遍。）\n- It was **such fine weather that** we went out.（天气这么好，我们出去了。）"
+    },
+    {
+      "type": "rule",
+      "title": "so...that vs such...that 对比",
+      "content": "| 结构 | 后跟 | 例句 |\n|------|------|------|\n| so + 形容词/副词 + that | 无名词 | He is **so tall that** he can reach the shelf. |\n| such + 形容词 + 名词 + that | 有名词 | He is **such a tall boy that** he can reach the shelf. |\n\n**转换：**\n- The box is **so** heavy **that** I can't lift it. = It is **such a** heavy box **that** I can't lift it.\n- She is **so** kind **that** everyone likes her. = She is **such a** kind girl **that** everyone likes her.\n\n这是入门常见结构，不是看见任何名词就只能用such。so many/few + 复数名词、so much/little + 不可数名词也常见，如so many books that...。"
+    },
+    {
+      "type": "rule",
+      "title": "so that（以便，目的状语从句）",
+      "content": "so...that在中间有程度成分时常表达如此……以至于的结果。so that可表达目的，也可表达结果，应结合语境，不能仅凭两个词相邻就断定一定是目的。\nI moved closer so that I could read the small print.明确说移动的目的。\nThe road was blocked, so that we had to turn back.可表达实际后果。\n目的不等于目标已实现，结果句则叙述已经产生的后果。"
+    },
+    {
+      "type": "rule",
+      "title": "其他表结果的结构",
+      "content": "**enough...to do（足够……去做）**\n- He is old **enough to go** to school.（他足够大，可以上学了。）\n- The water is warm **enough to swim in**.（水足够暖，可以游泳。）\n\n**too...to do（太……而不能）**\n- He is **too young to go** to school.（他太小，还不能上学。）\n- The box is **too heavy for me to lift**.（这个箱子太重，我抬不起来。）"
+    },
+    {
+      "type": "mistake",
+      "title": "常见错误",
+      "content": "❌ 错误：He is **so** a tall boy **that** he can reach the shelf.（such + 名词）\n✅ 正确：He is **such** a tall boy **that** he can reach the shelf.\n\n❌ 错误：He is **such** tall **that** he can reach the shelf.（so + 形容词）\n✅ 正确：He is **so** tall **that** he can reach the shelf.\n\n❌ 错误：The box is too heavy **that** I can't lift it.（too...to do 结构）\n✅ 正确：The box is too heavy **for me to lift**."
+    }
+  ],
+  "sent_type_03": [
+    {
+      "type": "rule",
+      "title": "什么是疑问句？",
+      "content": "疑问句（Interrogative Sentence）用来**提出问题**，句末用问号。英语疑问句分为四类：一般疑问句、特殊疑问句、选择疑问句、反意疑问句。"
+    },
+    {
+      "type": "rule",
+      "title": "四种疑问句",
+      "content": "### 一、一般疑问句（Yes/No 问句）\n\n**通常询问是或否；实际也可答Maybe、I am not sure或完整说明，不是只能说两个词。**\n\n**构成方法：**\n1. 有 be 动词/情态动词/助动词的：**把它们提到句首**\n2. 只有实义动词的：**加 do / does / did 提前**\n\n**例句：**\n- She is happy. → **Is** she happy? — Yes, she is. / No, she isn't.\n- He can swim. → **Can** he swim? — Yes, he can. / No, he can't.\n- They have finished. → **Have** they finished? — Yes, they have. / No, they haven't.\n- You like music. → **Do** you like music? — Yes, I do. / No, I don't.\n- She likes apples. → **Does** she like apples? — Yes, she does. / No, she doesn't.\n- He went home. → **Did** he go home? — Yes, he did. / No, he didn't.\n\n### 二、特殊疑问句（wh- 问句）\n\n**用疑问词提问，回答具体内容，不用 Yes/No。**\n\n**常用疑问词：**\n\n| 疑问词 | 询问内容 | 例句 |\n|--------|---------|------|\n| **what** | 什么 | **What** is this?（这是什么？） |\n| **who** | 谁（主格） | **Who** is that boy?（那个男孩是谁？） |\n| **whom** | 谁（宾格） | **Whom** did you meet?（你遇见了谁？） |\n| **whose** | 谁的 | **Whose** bag is this?（这是谁的包？） |\n| **which** | 哪一个 | **Which** do you like?（你喜欢哪一个？） |\n| **where** | 哪里 | **Where** do you live?（你住在哪里？） |\n| **when** | 什么时候 | **When** is your birthday?（你的生日是什么时候？） |\n| **why** | 为什么 | **Why** are you late?（你为什么迟到？） |\n| **how** | 怎么样 | **How** are you?（你好吗？） |\n| **how many** | 多少（可数） | **How many** books do you have?（你有多少本书？） |\n| **how much** | 多少（不可数）/多少钱 | **How much** water do you need?（你需要多少水？） |\n| **how old** | 几岁 | **How old** are you?（你几岁？） |\n| **how often** | 多久一次 | **How often** do you exercise?（你多久锻炼一次？） |\n| **how long** | 多长（时间/长度） | **How long** is the river?（这条河有多长？） |\n| **how far** | 多远（距离） | **How far** is it from here?（离这里多远？） |\n| **how soon** | 多久以后 | **How soon** will he come?（他多久以后来？） |\n| **what color** | 什么颜色 | **What color** is it?（它是什么颜色？） |\n| **what time** | 几点 | **What time** is it?（现在几点？） |\n\n**疑问词问宾语、时间、地点等时常用疑问语序；若who/what本身是主语，则通常不另加do倒装：Who opened the gate?**\n- **What** **is** this?（这是什么？）\n- **Where** **do** you live?（你住在哪里？）\n- **How** **are** you?（你好吗？）\n- **Why** **did** he go?（他为什么去了？）\n\n### 三、选择疑问句\n\n**真正询问选项时通常回答具体选择；依情境也可答Both或Neither，不要求只能选一个。**\n\n**结构：一般疑问句 + or + 选项**\n- Do you like tea **or** coffee?（你喜欢茶还是咖啡？）\n  → I like tea. / I like coffee. / Both.（在询问具体选择的读法下，通常说明选哪项，而非仅答Yes/No）\n- Is he a teacher **or** a student?（他是老师还是学生？）\n- Would you like to go **by bus** or **by train**?（你想坐公交还是火车去？）\n\n### 四、反意疑问句\n\n**陈述句 + 简短问句。前肯后否，前否后肯。**\n\n**结构：**\n- 肯定陈述 + 否定附加疑问：He is a student, **isn't he**?（他是学生，是不是？）\n- 否定陈述 + 肯定附加疑问：He isn't a student, **is he**?（他不是学生，是不是？）\n\n**例句：**\n- You like music, **don't you**?（你喜欢音乐，是不是？）\n- She doesn't like fish, **does she**?（她不喜欢鱼，是不是？）\n- He can swim, **can't he**?（他会游泳，是不是？）\n- They went home, **didn't they**?（他们回家了，是不是？）\n- Let's go, **shall we**?（我们去，好不好？）\n- Nothing is wrong, **is it**?（没出问题，是不是？）"
+    },
+    {
+      "type": "rule",
+      "title": "疑问句语调",
+      "content": "语调取决于交际意图，不是只由问句类别决定。一般疑问常用升调；选择疑问常在前项升、末项降。特殊疑问常降调，但复述确认时也可升调。反意疑问若真想核实常升调，较确信而求认同时可降调。"
+    },
+    {
+      "type": "mistake",
+      "title": "常见错误",
+      "content": "❌ 错误：**Where** you live?（这里问居住地点，常规直接问句需用do；主语疑问句如Who lives here?不套此规则）\n✅ 正确：**Where do** you live?\n\n❌ 错误：He likes music, **doesn't he likes**?（附加疑问句助动词后不加动词）\n✅ 正确：He likes music, **doesn't he**?\n\n❌ 错误：Does she **likes** music?（does 后动词用原形）\n✅ 正确：Does she **like** music?\n\n---"
+    }
+  ],
+  "sent_type_04": [
+    {
+      "type": "rule",
+      "title": "什么是祈使句？",
+      "content": "祈使句（Imperative Sentence）用来表示**命令、请求、建议、劝告或祝愿**。通常省略主语 you，动词用原形开头。"
+    },
+    {
+      "type": "rule",
+      "title": "肯定祈使句",
+      "content": "**结构：动词原形 + 其他**\n- **Open** the door.（开门。）\n- **Close** the window.（关窗。）\n- **Sit** down.（坐下。）\n- **Stand** up.（站起来。）\n- **Listen** to me.（听我说。）\n- **Look** at the blackboard.（看黑板。）\n- **Be** quiet!（安静！）\n- **Be** careful!（小心！）\n\n**加 please 表示客气：**\n- **Please** open the door.（请开门。）\n- Open the door, **please**.（请开门。）\n\n**加 do 表示强调：**\n- **Do** be careful!（一定要小心！）\n- **Do** come in!（请进！）\n\n**Let 开头的祈使句（表示建议）：**\n- **Let's** go home.（我们回家吧。）\n- **Let me** help you.（让我帮你。）\n- **Let him** try.（让他试试。）"
+    },
+    {
+      "type": "rule",
+      "title": "否定祈使句",
+      "content": "**结构：Don't + 动词原形**\n- **Don't run!**（别跑！）\n- **Don't touch** that!（别碰那个！）\n- **Don't be** late.（别迟到。）\n- **Don't eat** before dinner.（晚饭前别吃。）\n- **Don't worry** about it.（别担心。）\n\n**Never 开头的祈使句（更强烈）：**\n- **Never** give up!（永不放弃！）\n- **Never** tell lies!（永不说谎！）\n\n**No + V-ing（禁止标志语）：**\n- **No smoking!**（禁止吸烟！）\n- **No parking!**（禁止停车！）\n- **No photos!**（禁止拍照！）\n- **No feeding!**（禁止喂食！）"
+    },
+    {
+      "type": "rule",
+      "title": "祈使句的主语",
+      "content": "祈使句通常省略主语 you。但**为了强调或特指某人**，可以加上主语：\n- **You** stay here!（你留在这儿！）\n- **Everybody** listen to me!（大家都听我说！）\n- **Students** don't run in the hallway!（学生们不要在走廊跑！）"
+    },
+    {
+      "type": "rule",
+      "title": "祈使句 + and/or + 将来句",
+      "content": "**\"做某事，就会……\"结构：**\n- Work hard, **and** you will succeed.（努力学习，你就会成功。）\n- Hurry up, **or** you'll be late.（快点，否则你要迟到了。）\n- Study hard, **and** you'll pass the exam.（努力学习，你就会通过考试。）"
+    },
+    {
+      "type": "mistake",
+      "title": "常见错误",
+      "content": "❌ 错误：**To open** the door.（祈使句用动词原形开头）\n✅ 正确：**Open** the door.\n\n❌ 错误：Don't **to be** late.（Don't 后用动词原形）\n✅ 正确：Don't **be** late.\n\n❌ 错误：Let's **to go** home.（Let's 后用动词原形）\n✅ 正确：Let's **go** home.\n\n---"
+    }
+  ],
+  "sent_type_05": [
+    {
+      "type": "rule",
+      "title": "什么是感叹句？",
+      "content": "感叹句（Exclamatory Sentence）用来表达**强烈的感情**（喜悦、惊讶、赞叹、愤怒等），句末用感叹号。\n\n感叹号也可用于祈使、警告等，不能只凭标点判定句式。本课重点为What/How感叹结构。"
+    },
+    {
+      "type": "rule",
+      "title": "感叹句的两种结构",
+      "content": "### 一、What 引导（修饰名词）\n\n**What + (a/an) + 形容词 + 名词（+ 主语 + 谓语）!**\n\n**1. What + a/an + 形容词 + 单数可数名词：**\n- **What a beautiful girl** (she is)!（她是多么漂亮的女孩啊！）\n- **What an interesting book** (it is)!（这是多么有趣的书啊！）\n- **What a nice day**!（多好的天气啊！）\n- **What a clever boy**!（多聪明的男孩啊！）\n\n**2. What + 形容词 + 不可数名词：**\n- **What delicious food**!（多美味的食物啊！）\n- **What beautiful music**!（多美的音乐啊！）\n- **What fine weather**!（多好的天气啊！）\n\n**3. What + 形容词 + 复数可数名词：**\n- **What lovely flowers**!（多可爱的花啊！）\n- **What kind people** they are!（他们是多么善良的人啊！）\n\n### 二、How 引导（修饰形容词/副词/动词）\n\n**How + 形容词/副词（+ 主语 + 谓语）!**\n\n**1. How + 形容词：**\n- **How beautiful** the girl is!（这女孩多美啊！）\n- **How tall** he is!（他多高啊！）\n- **How interesting** the book is!（这书多有趣啊！）\n\n**2. How + 副词：**\n- **How fast** he runs!（他跑得多快啊！）\n- **How well** she sings!（她唱得多好啊！）\n- **How carefully** he works!（他工作得多仔细啊！）\n\n**3. How + 主语 + 谓语：**（强调动词）\n- **How I love** you!（我多爱你啊！）\n- **How time flies**!（时光飞逝！）\n- **How he laughed**!（他大笑！）"
+    },
+    {
+      "type": "rule",
+      "title": "What vs How 转换",
+      "content": "同一个意思可以用 What 或 How 表达：\n- **What a beautiful day it is!** = **How beautiful the day is!**\n- **What clever the boy is!** ❌\n- **How clever the boy is!** ✅\n- **What a clever boy he is!** ✅"
+    },
+    {
+      "type": "mistake",
+      "title": "常见错误",
+      "content": "❌ 错误：**What** beautiful the girl is!（What 修饰名词，How 修饰形容词）\n✅ 正确：**How** beautiful the girl is! / **What a beautiful** girl she is!\n\n❌ 错误：**How a** beautiful day it is!（本课普通How + 形容词结构不用How a...；另有How beautiful a day it is!等正式结构，不可概括成How后任何位置都禁止冠词）\n✅ 正确：**What a** beautiful day it is! / **How beautiful** the day is!\n\n---"
+    }
+  ],
+  "sent_type_06": [
+    {
+      "type": "rule",
+      "title": "什么是 There be 句型？",
+      "content": "There be表达某处存在某物或某人。按本课程传统分析，把there视为引导存在结构的形式成分，be后的名词组视为存在对象，并据此学习单复数。不同语法体系的主语术语有差异，题目不以术语差异制造单选。"
+    },
+    {
+      "type": "rule",
+      "title": "There be 的结构",
+      "content": "**There + be + 主语 + 地点/时间状语**\n\n**例句：**\n- **There is** a book **on the desk**.（桌子上有一本书。）\n- **There are** many students **in the classroom**.（教室里有很多学生。）\n- **There was** a concert **last night**.（昨晚有一场音乐会。）\n- **There will be** a meeting **tomorrow**.（明天将有一个会议。）"
+    },
+    {
+      "type": "rule",
+      "title": "be 动词的单复数",
+      "content": "**be 动词要和后面的主语保持一致（就近原则）：**\n\n| 后面的主语 | be 动词 | 例句 |\n|-----------|--------|------|\n| 单数/不可数 | is / was | There **is a cat** under the tree. |\n| 复数 | are / were | There **are many birds** in the sky. |\n| 多个主语（就近原则） | 依最近的主语 | There **is a pen and two books** on the desk. |"
+    },
+    {
+      "type": "rule",
+      "title": "时态变化",
+      "content": "| 时态 | 结构 | 例句 |\n|------|------|------|\n| 一般现在时 | There is/are... | There **is** a book on the desk. |\n| 一般过去时 | There was/were... | There **was** a party yesterday. |\n| 一般将来时 | There will be... | There **will be** a test tomorrow. |\n| 现在完成时 | There have/has been... | There **has been** much progress. |\n| 含情态动词 | There may/must be... | There **may be** rain tonight. |"
+    },
+    {
+      "type": "rule",
+      "title": "否定和疑问",
+      "content": "简单be存在句的否定可在be后加not：There is not a chair here. / There is no chair here.；复数或不可数常用not any，但不是必须加any。\n一般疑问把有限助动词放到there前：Is there a bench? / Will there be a show? / Has there been a change?。情态、完成结构不应把最后的be或been直接提前。\nHow many chairs are there?保留存在结构；What is in the box?也可问盒中物品，但不是字面含there的同一公式。\nIs there some water left?在期待肯定或具体指称等语境可以成立，不可仅见疑问句就判some错。"
+    },
+    {
+      "type": "rule",
+      "title": "There be vs have/has 区别",
+      "content": "| 对比 | There be | have/has |\n|------|---------|----------|\n| 含义 | 某处存在（客观） | 某人/某物拥有（主动） |\n| 例句 | There **is a book** on the desk. | I **have a book**. |\n| 主语 | 后面才是真主语 | 句首主语是所有者 |"
+    },
+    {
+      "type": "rule",
+      "title": "就近原则",
+      "content": "并列存在对象有不同表达习惯，本课先学单一单数、复数或不可数名词组与be的一致。\n入门材料中常按靠近be的名词组配合，如There is a pen and two books...；正式写作也有用复数统摄并列整体的表达。命题避免把这两种在无语境时互设唯一正误。"
+    },
+    {
+      "type": "mistake",
+      "title": "常见错误",
+      "content": "There are many students here.中many students为复数，按本题单一复数名词组用are。\n表达简单存在不用There have a book；但完成存在结构There has been a change.合法，不能把have/has在there后的任何出现都禁掉。\n一般疑问句常用any，也可在预期肯定等语境用some；选词要提供足够语境。"
+    }
+  ],
+  "sent_type_07": [
+    {
+      "type": "rule",
+      "title": "什么是倒装句？",
+      "content": "倒装句（Inversion）就是把**谓语或谓语的一部分放在主语前面**，用于强调或语法结构需要。"
+    },
+    {
+      "type": "rule",
+      "title": "完全倒装",
+      "content": "**结构：谓语副词/介词短语 + 谓语 + 主语**（整个谓语提前）\n\n**1. Here / There 开头的句子（跟动词 go / come 等）：**\n- **Here comes** the bus!（公交车来了！）\n- **Here comes** the teacher.（老师来了。）\n- **There goes** the bell!（铃响了！）\n- **Here is** your book.（这是你的书。）\n- **There is** the problem.（这就是问题。）\n\n**注意：** 主语是代词时不倒装：\n- ✅ Here **it is**.（它在这儿。）\n- ❌ Here is it.\n\n**2. 表示方位的副词开头（in / out / up / down / away）：**\n- **Out rushed** the children.（孩子们冲了出去。）\n- **Up flew** the bird.（鸟儿飞走了。）\n- **Away went** the train.（火车开走了。）\n\n**3. 地点状语 + 谓语 + 主语：**\n- **Under the tree sits** an old man.（树下坐着一位老人。）\n- **On the wall hangs** a picture.（墙上挂着一幅画。）"
+    },
+    {
+      "type": "rule",
+      "title": "部分倒装",
+      "content": "**只把助动词/be/情态动词提前，实义动词仍在主语后。**\n\n**1. 一般疑问句：**\n- **Are** you happy?（你开心吗？）\n- **Do** you like music?（你喜欢音乐吗？）\n\n**2. Only + 状语放在句首：**\n- **Only then did I understand** it.（那时我才明白。）\n- **Only in this way can you** solve it.（只有这样你才能解决。）\n\n**3. Not 类否定词开头：**\n- **Never have I seen** such a beautiful place.（我从未见过这么美的地方。）\n- **Seldom does he** come late.（他很少迟到。）\n- **Not until yesterday did I know** it.（直到昨天我才知道。）\n\n**4. So / Neither 表示\"也/也不\"：**\n- He likes music, **so do I**.（他喜欢音乐，我也是。）\n- She can swim, **so can he**.（她会游泳，他也会。）\n- He doesn't like fish, **neither do I**.（他不喜欢鱼，我也不喜欢。）\n\nOnly修饰主语时不按Only+状语倒装：Only Lena knew the answer.。否定或限制性状语前置才依相应规则部分倒装。嵌入疑问如I know where he lives.也不能机械套直接问句倒装。"
+    },
+    {
+      "type": "mistake",
+      "title": "倒装句的常见错误",
+      "content": "❌ 错误：Here **is it**.（代词主语不倒装）\n✅ 正确：Here **it is**.\n\n❌ 错误：So I like.（So 开头的\"我也\"要部分倒装）\n✅ 正确：So **do I**.\n\n❌ 错误：Never I have seen it.（Never 开头要部分倒装）\n✅ 正确：Never **have I** seen it.\n\n---"
+    }
+  ],
+  "sent_type_08": [
+    {
+      "type": "rule",
+      "title": "简介",
+      "content": "这些句式不是新的“第六种句子类型”，而是小学交流中经常整块使用的表达。学习时要把**功能、结构和合适回应**放在一起，而不只是背中文意思。"
+    },
+    {
+      "type": "rule",
+      "title": "按交际功能分类",
+      "content": "| 想完成的任务 | 常用开头 | 例子 |\n|---|---|---|\n| 提建议 | Let's... / Why don't we...? | Let's read together. |\n| 礼貌请求 | Could you...? / Would you...? | Could you open the window? |\n| 邀请或询问意愿 | Would you like...? | Would you like some juice? |\n| 祝愿与祝贺 | Have... / Happy... / Congratulations! | Have a good trip! |\n| 禁止与警告 | Don't... / No... / Be careful! | Don't run here! |"
+    },
+    {
+      "type": "rule",
+      "title": "表达建议/请求",
+      "content": "- **Would you like** some tea?（你想喝茶吗？）\n- **Could you** help me?（你能帮我吗？）\n- **Let's** go home.（我们回家吧。）\n- **Shall we** play football?（我们踢足球好吗？）\n- **Why don't you** try again?（你为什么不试试？）\n- **How/What about** going home?（回家怎么样？）"
+    },
+    {
+      "type": "rule",
+      "title": "表达祝愿/问候",
+      "content": "- **Good luck**!（祝你好运！）\n- **Congratulations**!（祝贺！）\n- **Have a good day**!（祝你今天愉快！）\n- **Merry Christmas**!（圣诞快乐！）\n- **Happy New Year**!（新年快乐！）\n- **Best wishes**!（最好的祝福！）"
+    },
+    {
+      "type": "rule",
+      "title": "表达禁止/警告",
+      "content": "- **No smoking!**（禁止吸烟！）\n- **Don't touch!**（别碰！）\n- **Watch out!**（小心！）\n- **Look out!**（当心！）\n- **Be careful!**（小心！）\n- **Keep off the grass!**（别踩草地！）"
+    },
+    {
+      "type": "rule",
+      "title": "怎样礼貌回应",
+      "content": "- Would you like some tea? — **Yes, please. / No, thanks.**\n- Could you help me? — **Sure. / Of course. / Sorry, I can't right now.**\n- Let's play football. — **Good idea! / I'd love to, but I have homework.**\n- Happy birthday! — **Thank you!**\n- Good luck! — **Thanks!**\n\n回应要和前面的交际任务匹配。例如，别人祝你生日快乐时回答 Thank you，而不是 Yes, please。"
+    },
+    {
+      "type": "mistake",
+      "title": "易混提醒",
+      "content": "- `Let's...` 后接动词原形：`Let's go.`，不能说 `Let's goes.`\n- `How about...` 和 `What about...` 后常接名词或 V-ing：`How about a walk?` / `What about playing chess?`\n- `Would you like...` 表示邀请或询问意愿；`Do you like...` 询问一般喜好。\n- `No + 名词/V-ing` 常见于标志：`No photos.` / `No parking.`\n- `Don't + 动词原形` 是否定祈使句：`Don't touch.`"
+    },
+    {
+      "type": "rule",
+      "title": "情境小测",
+      "content": "1. 邀请同学喝果汁：`___ you like some juice?`\n2. 建议一起回家：`___ go home together.`\n3. 回应别人的祝福：`Have a good day!` — `___!`\n4. 图书馆禁止大声说话：`Don't ___ loudly.`\n\n答案：1. Would；2. Let's；3. Thanks / Thank you；4. talk。"
+    }
+  ]
+}

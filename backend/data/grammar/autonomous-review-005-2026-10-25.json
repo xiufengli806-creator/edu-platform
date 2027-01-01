@@ -1,0 +1,1274 @@
+{
+  "method": "assistant_semantic_self_review",
+  "reviewer_kind": "assistant",
+  "reviewer_name": "Codex",
+  "blind_attempt": false,
+  "same_author_and_reviewer": true,
+  "authorization": "用户2026-10-25授权长程推进，不需用户评审；助手按实际自主复核验收，不冒充人类教师或独立盲审。",
+  "batches": [
+    "grammar-p2-complex-20261025-v2"
+  ],
+  "scope": "P2题位257—326：补齐句子篇70道；14个主题按剩余配额，判断正6误5，嵌套because读法已明确；按实际要求将3题难度降至2。",
+  "items": [
+    {
+      "id": "6705fea8-a44a-5b43-a5f7-6291bca37bc3",
+      "batch_item_id": "P2-257",
+      "fingerprint": "cc71a938e86b7538e218ba380f0a305e853c267eee981408f71ae85ee42000f8",
+      "checked_answer": "A",
+      "reason": "已阅读本题与各选项，核对事实/假设、条件/是否、事件先后、否定及修饰范围；不以口诀排除合法表达。but连接灯熄灭与演出继续这两个独立陈述，属于并列关系。",
+      "option_reviews": {
+        "A": "but连接灯熄灭与演出继续这两个独立陈述，属于并列关系。",
+        "B": "went out在这里不以the show continued作宾语，but连接平等分句。",
+        "C": "原句连词是but，强调转折而非because原因。",
+        "D": "两个分句也可平等并列，动词数量不足以判断从属。"
+      },
+      "checks": {
+        "context_sufficient": true,
+        "unique_answer": true,
+        "explanation_consistent": true,
+        "answer_supported": true
+      }
+    },
+    {
+      "id": "79a33b6b-ed4d-5246-b757-24e6c84383d4",
+      "batch_item_id": "P2-258",
+      "fingerprint": "cdab6e6bd31ed8d2b51d9bb8d0d4b5950a0bbd506a2e7108fe90ffdc2392276e",
+      "checked_answer": "B",
+      "reason": "已阅读本题与各选项，核对事实/假设、条件/是否、事件先后、否定及修饰范围；不以口诀排除合法表达。知道的是新图书馆周一开放这一整件事，that引出的完整从句作know的宾语。",
+      "option_reviews": {
+        "A": "Monday在时间短语内，不是know的完整宾语内容。",
+        "B": "知道的是新图书馆周一开放这一整件事，that引出的完整从句作know的宾语。",
+        "C": "只圈从句主语，漏掉开馆时间和谓语。",
+        "D": "这是主句框架，不是know后嵌入的内容。"
+      },
+      "checks": {
+        "context_sufficient": true,
+        "unique_answer": true,
+        "explanation_consistent": true,
+        "answer_supported": true
+      }
+    },
+    {
+      "id": "249c5fdb-cead-56b4-86cc-1e417642ae0e",
+      "batch_item_id": "P2-259",
+      "fingerprint": "a0a9853726845fb9ca60bb09f7c66c7ed6c05df4b541fd3c5e540ae5ac586fbd",
+      "checked_answer": "C",
+      "reason": "已阅读本题与各选项，核对事实/假设、条件/是否、事件先后、否定及修饰范围；不以口诀排除合法表达。先圈出that的宾语范围，再识别其内because原因从句，不能把所有连词当同一层。",
+      "option_reviews": {
+        "A": "在给定自然读法中because附着于Maya stayed inside，说明她不外出的原因。",
+        "B": "这两个引导词在这里形成嵌入和原因从属关系，不是and/but式平等连接。",
+        "C": "先圈出that的宾语范围，再识别其内because原因从句，不能把所有连词当同一层。",
+        "D": "icy描述path状态；主句及嵌入从句各有其主语。"
+      },
+      "checks": {
+        "context_sufficient": true,
+        "unique_answer": true,
+        "explanation_consistent": true,
+        "answer_supported": true
+      }
+    },
+    {
+      "id": "47c757c2-c3e5-5ad6-b911-875decc68b0f",
+      "batch_item_id": "P2-260",
+      "fingerprint": "4eacc87380c59f9bf5e4b2beb36ee76cd4ccf2aa656f4a8ae206bf11d1110259",
+      "checked_answer": "D",
+      "reason": "已阅读本题与各选项，核对事实/假设、条件/是否、事件先后、否定及修饰范围；不以口诀排除合法表达。前后分别有the rabbit—hid和the fox—waited，是两组独立陈述。",
+      "option_reviews": {
+        "A": "这里and连接并列主语，只有一组共同谓语。",
+        "B": "这里同一主语对应并列动作，未出现第二个独立主语。",
+        "C": "and连接形容词，不连接两个独立分句。",
+        "D": "前后分别有the rabbit—hid和the fox—waited，是两组独立陈述。"
+      },
+      "checks": {
+        "context_sufficient": true,
+        "unique_answer": true,
+        "explanation_consistent": true,
+        "answer_supported": true
+      }
+    },
+    {
+      "id": "163134c5-7ac9-50ee-ade1-4213e8417119",
+      "batch_item_id": "P2-261",
+      "fingerprint": "083789007dd58af25a0d420623e88457291d2bd79c37ffb49799564e58950b7b",
+      "checked_answer": "A",
+      "reason": "已阅读本题与各选项，核对事实/假设、条件/是否、事件先后、否定及修饰范围；不以口诀排除合法表达。so前给停泵的原因，后给水箱未装满的结果。",
+      "option_reviews": {
+        "A": "so前给停泵的原因，后给水箱未装满的结果。",
+        "B": "把给定原因与结果对换。",
+        "C": "or表示选择等关系，未按要求用so明确后果。",
+        "D": "because把未装满设为停泵的原因，反转给定关系。"
+      },
+      "checks": {
+        "context_sufficient": true,
+        "unique_answer": true,
+        "explanation_consistent": true,
+        "answer_supported": true
+      }
+    },
+    {
+      "id": "23f08a90-eac7-5fbf-83d1-49305d0aff7c",
+      "batch_item_id": "P2-262",
+      "fingerprint": "f40e61dbd6d67bbb085c137b56aef7f4f2f046fdc0fc91ed7b0f1f442623f70d",
+      "checked_answer": "正确",
+      "reason": "已阅读本题与各选项，核对事实/假设、条件/是否、事件先后、否定及修饰范围；不以口诀排除合法表达。并列分句常用逗号帮助分界，但短而紧密时可不加。结构分析不能把逗号作为唯一正误依据。",
+      "option_reviews": {},
+      "checks": {
+        "context_sufficient": true,
+        "unique_answer": true,
+        "explanation_consistent": true,
+        "answer_supported": true
+      }
+    },
+    {
+      "id": "2a929a4d-9da7-52ae-a727-7516bd862e6c",
+      "batch_item_id": "P2-263",
+      "fingerprint": "3e9eac548b7622fac0279400c5a1533e2f9f6d80fd153d555f04493bcf8ec3fe",
+      "checked_answer": "B",
+      "reason": "已阅读本题与各选项，核对事实/假设、条件/是否、事件先后、否定及修饰范围；不以口诀排除合法表达。or在这类警告中引出不执行前面指令的可能后果，may也不能读成必然已经发生。",
+      "option_reviews": {
+        "A": "把警告的不保存条件反转成保存条件。",
+        "B": "or在这类警告中引出不执行前面指令的可能后果，may也不能读成必然已经发生。",
+        "C": "or在这里警告不照做的可能后果，并非同时要求两项动作。",
+        "D": "may表达可能性，不宣告丢失已经发生。"
+      },
+      "checks": {
+        "context_sufficient": true,
+        "unique_answer": true,
+        "explanation_consistent": true,
+        "answer_supported": true
+      }
+    },
+    {
+      "id": "2f1fa4b0-cf01-5b3f-bb4c-be59ce468061",
+      "batch_item_id": "P2-264",
+      "fingerprint": "1a2433665370c46d1c57093f232359b949b98f9af94ac13bb11a58ce4331310f",
+      "checked_answer": "C",
+      "reason": "已阅读本题与各选项，核对事实/假设、条件/是否、事件先后、否定及修饰范围；不以口诀排除合法表达。保留rain was heavy和game continued，用but表达出乎预期的转折。",
+      "option_reviews": {
+        "A": "改了继续比赛的事实，并把转折改成因果。",
+        "B": "在同层关系中重复使用although和but，不满足要求。",
+        "C": "保留rain was heavy和game continued，用but表达出乎预期的转折。",
+        "D": "否定了大雨事实，并改变关系。"
+      },
+      "checks": {
+        "context_sufficient": true,
+        "unique_answer": true,
+        "explanation_consistent": true,
+        "answer_supported": true
+      }
+    },
+    {
+      "id": "961d228e-4a43-55fd-bdca-ab43d112dec2",
+      "batch_item_id": "P2-265",
+      "fingerprint": "4089f9118df483bdbe3eafcdd21b1d5ace8c88732bd379a034882e0bbdcefe18",
+      "checked_answer": "D",
+      "reason": "已阅读本题与各选项，核对事实/假设、条件/是否、事件先后、否定及修饰范围；不以口诀排除合法表达。if引出间接的是非疑问，作wonder的宾语，含义是是否。",
+      "option_reviews": {
+        "A": "if这里引入wonder的内容，不表示只有到达才会想知道。",
+        "B": "地点用where等询问，这里问的是到没到。",
+        "C": "wonder if表示不确定，不等于断言否定。",
+        "D": "if引出间接的是非疑问，作wonder的宾语，含义是是否。"
+      },
+      "checks": {
+        "context_sufficient": true,
+        "unique_answer": true,
+        "explanation_consistent": true,
+        "answer_supported": true
+      }
+    },
+    {
+      "id": "49dc4d47-e4ac-5ce1-802e-61d2d47df9da",
+      "batch_item_id": "P2-266",
+      "fingerprint": "afcedb3e9a4f5eb750965a533a39b00dd059c7124e84227bf847c9ca225725f4",
+      "checked_answer": "A",
+      "reason": "已阅读本题与各选项，核对事实/假设、条件/是否、事件先后、否定及修饰范围；不以口诀排除合法表达。外层Could you...为直接问句；内层where the post office is用正常主谓顺序，两层不可混淆。",
+      "option_reviews": {
+        "A": "外层Could you...为直接问句；内层where the post office is用正常主谓顺序，两层不可混淆。",
+        "B": "保留了直接问句的倒装，不合本题宾语从句语序。",
+        "C": "把does与is叠放且仍倒装，不能这样组成从句。",
+        "D": "引导词与主谓顺序被打乱，不是目标嵌入问句。"
+      },
+      "checks": {
+        "context_sufficient": true,
+        "unique_answer": true,
+        "explanation_consistent": true,
+        "answer_supported": true
+      }
+    },
+    {
+      "id": "68319d47-2e3a-5a7b-803f-c4b1aba39bb9",
+      "batch_item_id": "P2-267",
+      "fingerprint": "a586ed4c3afea2dfad7f41cf0880afff7077bb4db38ddd0456d660db366a70b2",
+      "checked_answer": "错误",
+      "reason": "已阅读本题与各选项，核对事实/假设、条件/是否、事件先后、否定及修饰范围；不以口诀排除合法表达。在承诺仍适用、明天尚未来到的语境可保留will。would也是常见后移形式，但不能据said无条件排除will。",
+      "option_reviews": {},
+      "checks": {
+        "context_sufficient": true,
+        "unique_answer": true,
+        "explanation_consistent": true,
+        "answer_supported": true
+      }
+    },
+    {
+      "id": "b8d3cc24-5951-5adf-9eac-bf61cf261369",
+      "batch_item_id": "P2-268",
+      "fingerprint": "fc3339246e91f62bd43515ef1f95c496520583580ff137e7f26de990ec68b87a",
+      "checked_answer": "B",
+      "reason": "已阅读本题与各选项，核对事实/假设、条件/是否、事件先后、否定及修饰范围；不以口诀排除合法表达。先分辨是否的宾语从句与如果的条件从句，再判断未来表达，不能只找同一词形。",
+      "option_reviews": {
+        "A": "①是know的宾语内容，不是控制开门行为的条件。",
+        "B": "先分辨是否的宾语从句与如果的条件从句，再判断未来表达，不能只找同一词形。",
+        "C": "②明确给出开门条件，不按宾语疑问处理。",
+        "D": "will可出现在主句或适当的宾语从句中。"
+      },
+      "checks": {
+        "context_sufficient": true,
+        "unique_answer": true,
+        "explanation_consistent": true,
+        "answer_supported": true
+      }
+    },
+    {
+      "id": "68e6e532-2893-5801-8780-cca21ef4aa26",
+      "batch_item_id": "P2-269",
+      "fingerprint": "04b00c3a594619404c4f60ce8cdec71fc34dd1c01f111da5e1da49a251d5be28",
+      "checked_answer": "C",
+      "reason": "已阅读本题与各选项，核对事实/假设、条件/是否、事件先后、否定及修饰范围；不以口诀排除合法表达。who本身占留便条者的主语位置，保留who left the note，不再额外添加he或常规do倒装。",
+      "option_reviews": {
+        "A": "题目排除强调do，且整体已是陈述，不能照搬直接问句标点。",
+        "B": "who已询问留便条者，再添he使角色冲突。",
+        "C": "who本身占留便条者的主语位置，保留who left the note，不再额外添加he或常规do倒装。",
+        "D": "把便条变成leave的主体，改变原问题。"
+      },
+      "checks": {
+        "context_sufficient": true,
+        "unique_answer": true,
+        "explanation_consistent": true,
+        "answer_supported": true
+      }
+    },
+    {
+      "id": "79e1e3cc-3058-5996-9224-d2ade1f858b3",
+      "batch_item_id": "P2-270",
+      "fingerprint": "4d24f34fb40a0f72616f2bbd7572a55c2371465598bce766b62c3cfe904e2d0f",
+      "checked_answer": "D",
+      "reason": "已阅读本题与各选项，核对事实/假设、条件/是否、事件先后、否定及修饰范围；不以口诀排除合法表达。if给出条件而非宣告已发生事实，can也不等于已经完成进入。",
+      "option_reviews": {
+        "A": "条件句不自动断言条件成立或结果已经实现。",
+        "B": "颠倒条件关系，也添加了使门打开的因果。",
+        "C": "这里不问地点，而说明进入条件。",
+        "D": "if给出条件而非宣告已发生事实，can也不等于已经完成进入。"
+      },
+      "checks": {
+        "context_sufficient": true,
+        "unique_answer": true,
+        "explanation_consistent": true,
+        "answer_supported": true
+      }
+    },
+    {
+      "id": "d86ac9cf-d38b-51c3-91c4-bee095df7965",
+      "batch_item_id": "P2-271",
+      "fingerprint": "1827d4c702509e835599e46b517a42e9bdb160da9a451900aac497bfe4195f64",
+      "checked_answer": "A",
+      "reason": "已阅读本题与各选项，核对事实/假设、条件/是否、事件先后、否定及修饰范围；不以口诀排除合法表达。未来条件常用arrives，主句用will call；保留tomorrow的未来条件时间。",
+      "option_reviews": {
+        "A": "未来条件常用arrives，主句用will call；保留tomorrow的未来条件时间。",
+        "B": "will后不接arrives，且普通条件不这样重复表达将来。",
+        "C": "改成昨天已到的条件，改变指定时间。",
+        "D": "三单条件谓语及will后原形两处形式都不合要求。"
+      },
+      "checks": {
+        "context_sufficient": true,
+        "unique_answer": true,
+        "explanation_consistent": true,
+        "answer_supported": true
+      }
+    },
+    {
+      "id": "c95780bb-affa-56f9-afd5-c4f725e6781e",
+      "batch_item_id": "P2-272",
+      "fingerprint": "5630168d4c1f862133f1e1235dc1e3179598b4ac4c4d25867d6782b380362f92",
+      "checked_answer": "正确",
+      "reason": "已阅读本题与各选项，核对事实/假设、条件/是否、事件先后、否定及修饰范围；不以口诀排除合法表达。条件从句限定需要铅笔的情况，ask me是主句祈使。主将从现是常见模式，不是所有条件句必须有will。",
+      "option_reviews": {},
+      "checks": {
+        "context_sufficient": true,
+        "unique_answer": true,
+        "explanation_consistent": true,
+        "answer_supported": true
+      }
+    },
+    {
+      "id": "89de44ea-7900-5e35-bfc0-8f120dc53e14",
+      "batch_item_id": "P2-273",
+      "fingerprint": "d849f07fbf444ecc9790135bb847fb97289a942fea53ed57afcefb0cf987bb00",
+      "checked_answer": "B",
+      "reason": "已阅读本题与各选项，核对事实/假设、条件/是否、事件先后、否定及修饰范围；不以口诀排除合法表达。unless约为except if，被排除的条件是the bus is not running；这种安排可有特定理由，不能只凭不常见就改写意义。",
+      "option_reviews": {
+        "A": "not有其否定内容，不能把它当成无效词删去。",
+        "B": "unless约为except if，被排除的条件是the bus is not running；这种安排可有特定理由，不能只凭不常见就改写意义。",
+        "C": "unless保留条件例外，不是无条件承诺。",
+        "D": "句子讨论将来安排，不断言两个动作都已完成。"
+      },
+      "checks": {
+        "context_sufficient": true,
+        "unique_answer": true,
+        "explanation_consistent": true,
+        "answer_supported": true
+      }
+    },
+    {
+      "id": "79dd4e96-4f75-513c-954d-7cb65786544b",
+      "batch_item_id": "P2-274",
+      "fingerprint": "fdfdbff1a3dea5239e5bc51178b662f364a6269c6c3edb05d5acfd7f9de8de10",
+      "checked_answer": "Unless",
+      "reason": "已阅读本题与各选项，核对事实/假设、条件/是否、事件先后、否定及修饰范围；不以口诀排除合法表达。此处Unless the door is locked等于If the door is not locked，表示门未锁时可以进；不是说门一锁就能进。",
+      "option_reviews": {},
+      "checks": {
+        "context_sufficient": true,
+        "unique_answer": true,
+        "explanation_consistent": true,
+        "answer_supported": true
+      }
+    },
+    {
+      "id": "ac7c25d3-2917-51b4-986b-38dac7d744d4",
+      "batch_item_id": "P2-275",
+      "fingerprint": "fe2783191438008bb0f5dbcd209a9050cd428d3406e638f865ce046ba1c46b24",
+      "checked_answer": "C",
+      "reason": "已阅读本题与各选项，核对事实/假设、条件/是否、事件先后、否定及修饰范围；不以口诀排除合法表达。主句closed the doors发生在before引出的left事件之前。",
+      "option_reviews": {
+        "A": "before the train left表示关门发生在离开之前。",
+        "B": "before表达先后，不要求两动作完全同时。",
+        "C": "主句closed the doors发生在before引出的left事件之前。",
+        "D": "句中没有取消或因果结论。"
+      },
+      "checks": {
+        "context_sufficient": true,
+        "unique_answer": true,
+        "explanation_consistent": true,
+        "answer_supported": true
+      }
+    },
+    {
+      "id": "04d5eb86-cd22-5b8b-aad8-901d3b6bb91b",
+      "batch_item_id": "P2-276",
+      "fingerprint": "d0031f182a525c910d622046f4e8ef2f8d0feb444c8c71d4879e9cf887fb7c73",
+      "checked_answer": "D",
+      "reason": "已阅读本题与各选项，核对事实/假设、条件/是否、事件先后、否定及修饰范围；不以口诀排除合法表达。after the paint dried给出先完成的背景事件，moved发生在其后。",
+      "option_reviews": {
+        "A": "这把after前后事件先后颠倒。",
+        "B": "句子叙述油漆干后搬回，不是否定两事件。",
+        "C": "目的及湿漆情境均非原句信息。",
+        "D": "after the paint dried给出先完成的背景事件，moved发生在其后。"
+      },
+      "checks": {
+        "context_sufficient": true,
+        "unique_answer": true,
+        "explanation_consistent": true,
+        "answer_supported": true
+      }
+    },
+    {
+      "id": "a64bc05b-5e26-5538-8401-9861d4e24d51",
+      "batch_item_id": "P2-277",
+      "fingerprint": "5f5885cbfe1adb86501b9228785abf741c38a868283812c95843982d080c6f74",
+      "checked_answer": "错误",
+      "reason": "已阅读本题与各选项，核对事实/假设、条件/是否、事件先后、否定及修饰范围；不以口诀排除合法表达。给定语境中when the ferry will leave是tell的内容，不是告知动作发生的时间状语，可用will。须先判断从句作用。",
+      "option_reviews": {},
+      "checks": {
+        "context_sufficient": true,
+        "unique_answer": true,
+        "explanation_consistent": true,
+        "answer_supported": true
+      }
+    },
+    {
+      "id": "9ebc751e-94a4-5836-9ca6-53143a2573fa",
+      "batch_item_id": "P2-278",
+      "fingerprint": "ee911645dea0fe4f3800b59482ab15c023a46463ea59ec231e9a669aac00d980",
+      "checked_answer": "A",
+      "reason": "已阅读本题与各选项，核对事实/假设、条件/是否、事件先后、否定及修饰范围；不以口诀排除合法表达。否定落在start上，until提供解除这段未开始状态的时点，不可读成野餐持续到雨停。",
+      "option_reviews": {
+        "A": "否定落在start上，until提供解除这段未开始状态的时点，不可读成野餐持续到雨停。",
+        "B": "那是持续动作until的另一关系，不是did not start until。",
+        "C": "与not start的否定范围相反。",
+        "D": "句子谈开始时间，没有给出结束这一信息。"
+      },
+      "checks": {
+        "context_sufficient": true,
+        "unique_answer": true,
+        "explanation_consistent": true,
+        "answer_supported": true
+      }
+    },
+    {
+      "id": "db318e64-2499-53ec-8929-178f7f73d5dc",
+      "batch_item_id": "P2-279",
+      "fingerprint": "ba0de3429214eb42ffdec5981a4841383797f0c24bc110386a66ee6cffa9bddc",
+      "checked_answer": "B",
+      "reason": "已阅读本题与各选项，核对事实/假设、条件/是否、事件先后、否定及修饰范围；不以口诀排除合法表达。as soon as引出先发生的到达，主句发消息随即跟上；普通将来时间从句用arrives。",
+      "option_reviews": {
+        "A": "到达与发消息的先后及动作主体关系被反转。",
+        "B": "as soon as引出先发生的到达，主句发消息随即跟上；普通将来时间从句用arrives。",
+        "C": "改为到达前发消息，不再一到就发。",
+        "D": "时间从句普通将来不用此形式，且will后不接arrives。"
+      },
+      "checks": {
+        "context_sufficient": true,
+        "unique_answer": true,
+        "explanation_consistent": true,
+        "answer_supported": true
+      }
+    },
+    {
+      "id": "3127d585-f1a5-5dde-bd64-79b11409c09d",
+      "batch_item_id": "P2-280",
+      "fingerprint": "89d4dc0ce601aa5520d1334a6f0fc4f851283d82b4b786c5a98c6773fea5a57c",
+      "checked_answer": "C",
+      "reason": "已阅读本题与各选项，核对事实/假设、条件/是否、事件先后、否定及修饰范围；不以口诀排除合法表达。although承认重这一事实，同时主句说仍搬上楼，形成出乎通常预期的对照。",
+      "option_reviews": {
+        "A": "把让步改因果并改变动作执行者。",
+        "B": "although承认从句内容，不把heavy变成否定。",
+        "C": "although承认重这一事实，同时主句说仍搬上楼，形成出乎通常预期的对照。",
+        "D": "主句明确说carried it upstairs。"
+      },
+      "checks": {
+        "context_sufficient": true,
+        "unique_answer": true,
+        "explanation_consistent": true,
+        "answer_supported": true
+      }
+    },
+    {
+      "id": "b90cc765-334a-5ab3-8d4d-df3fceef983b",
+      "batch_item_id": "P2-281",
+      "fingerprint": "27278c24ba0e1b0710a8dfd6bd3cc1483723dbab6c14fb179851ecf64accf443",
+      "checked_answer": "D",
+      "reason": "已阅读本题与各选项，核对事实/假设、条件/是否、事件先后、否定及修饰范围；不以口诀排除合法表达。the fact that...整体提供despite所接的名词框架，不能把它误归为despite直接接有限从句。",
+      "option_reviews": {
+        "A": "缺少把有限从句接在despite后的名词框架，通常用despite the fact that或although。",
+        "B": "despite直接接名词组，不加of；in spite of才含of。",
+        "C": "although不按although of加名词的形式使用。",
+        "D": "the fact that...整体提供despite所接的名词框架，不能把它误归为despite直接接有限从句。"
+      },
+      "checks": {
+        "context_sufficient": true,
+        "unique_answer": true,
+        "explanation_consistent": true,
+        "answer_supported": true
+      }
+    },
+    {
+      "id": "f8c919a4-e3d3-5867-8a6e-f058aa0c09b4",
+      "batch_item_id": "P2-282",
+      "fingerprint": "7523aaaa3808001bcbbf74eb9419261f7ab83913fff93bb16e1fc2523ab568e7",
+      "checked_answer": "正确",
+      "reason": "已阅读本题与各选项，核对事实/假设、条件/是否、事件先后、否定及修饰范围；不以口诀排除合法表达。although已经标出让步，主句直接we continued即可；同层再配but是本课应避免的重复连接。",
+      "option_reviews": {},
+      "checks": {
+        "context_sufficient": true,
+        "unique_answer": true,
+        "explanation_consistent": true,
+        "answer_supported": true
+      }
+    },
+    {
+      "id": "c4438292-c88a-58ab-8790-dfb53477dd10",
+      "batch_item_id": "P2-283",
+      "fingerprint": "efef148d14cf936b42b28e198f6d545a1596895db9b287f54ddeab2ab721631e",
+      "checked_answer": "A",
+      "reason": "已阅读本题与各选项，核对事实/假设、条件/是否、事件先后、否定及修饰范围；不以口诀排除合法表达。未知的明天下雪是假设，even if突出即便条件成立也开放；不能改成已知昨天下雪的事实。",
+      "option_reviews": {
+        "A": "未知的明天下雪是假设，even if突出即便条件成立也开放；不能改成已知昨天下雪的事实。",
+        "B": "承认昨天事实并改成过去，未保留明天未知假设。",
+        "C": "把假设变确定原因，还把开放改为关闭。",
+        "D": "把展览开放当下雪条件，关系颠倒。"
+      },
+      "checks": {
+        "context_sufficient": true,
+        "unique_answer": true,
+        "explanation_consistent": true,
+        "answer_supported": true
+      }
+    },
+    {
+      "id": "cce4f069-92bc-51e5-aef3-f47c8c29cc7f",
+      "batch_item_id": "P2-284",
+      "fingerprint": "b5fdc41ec240e2a822357c1212da18784c9d344f78c91538fe88de14529208fc",
+      "checked_answer": "B",
+      "reason": "已阅读本题与各选项，核对事实/假设、条件/是否、事件先后、否定及修饰范围；不以口诀排除合法表达。however carefully表示不论多仔细的程度让步，作用与However, ...的转折连接不同。",
+      "option_reviews": {
+        "A": "原句强调仔细程度不能避免一个遗漏，不断言粗心或全部。",
+        "B": "however carefully表示不论多仔细的程度让步，作用与However, ...的转折连接不同。",
+        "C": "carefully修饰checked的方式，不是检查对象。",
+        "D": "这里是however carefully引导让步，不是独立转折副词however。"
+      },
+      "checks": {
+        "context_sufficient": true,
+        "unique_answer": true,
+        "explanation_consistent": true,
+        "answer_supported": true
+      }
+    },
+    {
+      "id": "b89100e5-4f96-5abf-a7f8-c4d4172e937e",
+      "batch_item_id": "P2-285",
+      "fingerprint": "cc19776efe185112c196a67d8c9b2ca0bff1959a0973bdee4784826071398cca",
+      "checked_answer": "C",
+      "reason": "已阅读本题与各选项，核对事实/假设、条件/是否、事件先后、否定及修饰范围；不以口诀排除合法表达。the strong wind为名词组，接在despite后；主句仍说船到达。",
+      "option_reviews": {
+        "A": "不能按本题名词组要求直接接这段有限从句。",
+        "B": "把strong改weak，改变原事实。",
+        "C": "the strong wind为名词组，接在despite后；主句仍说船到达。",
+        "D": "把已到达改未到达，改变主句事实。"
+      },
+      "checks": {
+        "context_sufficient": true,
+        "unique_answer": true,
+        "explanation_consistent": true,
+        "answer_supported": true
+      }
+    },
+    {
+      "id": "5fd3eb00-247e-5169-885f-2291d397faea",
+      "batch_item_id": "P2-286",
+      "fingerprint": "813a824ff8d073ca20584ebde32848c145f23555c58c23994284f7d08ba206f0",
+      "checked_answer": "D",
+      "reason": "已阅读本题与各选项，核对事实/假设、条件/是否、事件先后、否定及修饰范围；不以口诀排除合法表达。同级比较用as long as，中间保留long原级。",
+      "option_reviews": {
+        "A": "as...as中间用原级long，不能用longer。",
+        "B": "同级比较配as...as，不在后面换than。",
+        "C": "额外more破坏本题指定的常见同级比较结构。",
+        "D": "同级比较用as long as，中间保留long原级。"
+      },
+      "checks": {
+        "context_sufficient": true,
+        "unique_answer": true,
+        "explanation_consistent": true,
+        "answer_supported": true
+      }
+    },
+    {
+      "id": "193e7886-34ae-5082-aa7b-310a68671d65",
+      "batch_item_id": "P2-287",
+      "fingerprint": "c2fc5d06f87f7f7b037f512ffbfe0ec5994e80b1ee4c97a92486e4fe553fe245",
+      "checked_answer": "A",
+      "reason": "已阅读本题与各选项，核对事实/假设、条件/是否、事件先后、否定及修饰范围；不以口诀排除合法表达。than后可出现常见宾格比较，也可用主语加有限动词的完整从句；给定两式意义方向一致。",
+      "option_reviews": {
+        "A": "than后可出现常见宾格比较，也可用主语加有限动词的完整从句；给定两式意义方向一致。",
+        "B": "than me是常见合法比较表达，不应全盘否定。",
+        "C": "than I am为完整从句，am可以保留。",
+        "D": "方向为Lena更高，不能把比较双方调换。"
+      },
+      "checks": {
+        "context_sufficient": true,
+        "unique_answer": true,
+        "explanation_consistent": true,
+        "answer_supported": true
+      }
+    },
+    {
+      "id": "6ae59527-4ab0-5a57-ab77-7e319cb0842c",
+      "batch_item_id": "P2-288",
+      "fingerprint": "aafba472a9c8f00cefdbb564c1cc035e6635848ccf61c229dd964d7ed6f97028",
+      "checked_answer": "错误",
+      "reason": "已阅读本题与各选项，核对事实/假设、条件/是否、事件先后、否定及修饰范围；不以口诀排除合法表达。taller为比较级，常用much taller等表达高得多；本题very taller不是目标规范搭配。不能把very修饰原级的规则直接套到比较级。",
+      "option_reviews": {},
+      "checks": {
+        "context_sufficient": true,
+        "unique_answer": true,
+        "explanation_consistent": true,
+        "answer_supported": true
+      }
+    },
+    {
+      "id": "dc62bf2a-2651-5df6-b34f-0da67f6dceb4",
+      "batch_item_id": "P2-289",
+      "fingerprint": "0a86255280373f148d64338bddefc43215d1e19a48b6e96ad98a0d602f56e039",
+      "checked_answer": "B",
+      "reason": "已阅读本题与各选项，核对事实/假设、条件/是否、事件先后、否定及修饰范围；不以口诀排除合法表达。前后the加比较级组成程度对应，carefully修饰测量方式，fewer描述可数mistakes数量下降。",
+      "option_reviews": {
+        "A": "fewer表示更少，不能反向理解。",
+        "B": "前后the加比较级组成程度对应，carefully修饰测量方式，fewer描述可数mistakes数量下降。",
+        "C": "这些是关联比较结构，不是专名。",
+        "D": "more carefully和fewer构成相关变化的比较，不是最高级命名。"
+      },
+      "checks": {
+        "context_sufficient": true,
+        "unique_answer": true,
+        "explanation_consistent": true,
+        "answer_supported": true
+      }
+    },
+    {
+      "id": "d3250da7-796b-52fb-84e0-0db223072cd2",
+      "batch_item_id": "P2-290",
+      "fingerprint": "500b2be8d55de28e2da3c838de7c5ee042a8043ac109558ea5d8ae4e6b27a5b5",
+      "checked_answer": "C",
+      "reason": "已阅读本题与各选项，核对事实/假设、条件/是否、事件先后、否定及修饰范围；不以口诀排除合法表达。not as strong as说明这根rope在强度上未达到cable，不可忽略否定。",
+      "option_reviews": {
+        "A": "not as strong as表达前项不及后项，不是更强。",
+        "B": "删除not会把未达变成相同，改变意思。",
+        "C": "not as strong as说明这根rope在强度上未达到cable，不可忽略否定。",
+        "D": "strong比较强度而非长度。"
+      },
+      "checks": {
+        "context_sufficient": true,
+        "unique_answer": true,
+        "explanation_consistent": true,
+        "answer_supported": true
+      }
+    },
+    {
+      "id": "a5b63514-20e0-567b-9a39-ebb7d69aa7f7",
+      "batch_item_id": "P2-291",
+      "fingerprint": "abf968c0ac79684c8244f4751c9c669821f92d57c7cbd6c98cdd1a6be2b5f131",
+      "checked_answer": "D",
+      "reason": "已阅读本题与各选项，核对事实/假设、条件/是否、事件先后、否定及修饰范围；不以口诀排除合法表达。给定具体容量避免模糊程度，A大于B；交换比较双方要用more water保持容量关系。",
+      "option_reviews": {
+        "A": "把容量大小方向反了。",
+        "B": "给定800与500不相等，不能改为等量。",
+        "C": "容量大小不能直接推出高度，改变比较维度。",
+        "D": "给定具体容量避免模糊程度，A大于B；交换比较双方要用more water保持容量关系。"
+      },
+      "checks": {
+        "context_sufficient": true,
+        "unique_answer": true,
+        "explanation_consistent": true,
+        "answer_supported": true
+      }
+    },
+    {
+      "id": "5ba369cd-90ed-56e8-a4a3-73851c30d066",
+      "batch_item_id": "P2-292",
+      "fingerprint": "1c32a4485aa106a2db7160ee7a992b3ad6315674d6f7be68f2b3a286762fefe1",
+      "checked_answer": "A",
+      "reason": "已阅读本题与各选项，核对事实/假设、条件/是否、事件先后、否定及修饰范围；不以口诀排除合法表达。so loud that...由程度导出后果，不能把无意后果自动当成目的。",
+      "option_reviews": {
+        "A": "so loud that...由程度导出后果，不能把无意后果自动当成目的。",
+        "B": "句子给结果，没有说明谁故意追求该目标。",
+        "C": "原句不是if条件，也没说音乐停止。",
+        "D": "从句说听不见铃声，不问播放地点。"
+      },
+      "checks": {
+        "context_sufficient": true,
+        "unique_answer": true,
+        "explanation_consistent": true,
+        "answer_supported": true
+      }
+    },
+    {
+      "id": "94e68901-acaa-58a6-9c8b-b5110c5308e7",
+      "batch_item_id": "P2-293",
+      "fingerprint": "afa1dcd4e12d15d4aff9e4af8d97bfea637608211a588a7f24d93ec12d2c6adf",
+      "checked_answer": "B",
+      "reason": "已阅读本题与各选项，核对事实/假设、条件/是否、事件先后、否定及修饰范围；不以口诀排除合法表达。such a funny story为名词组，that后接everyone laughed结果。",
+      "option_reviews": {
+        "A": "在这个普通结构中such后缺名词组，应有a funny story。",
+        "B": "such a funny story为名词组，that后接everyone laughed结果。",
+        "C": "目标普通名词结构用such a funny story，不是so a funny story。",
+        "D": "改为无人笑的原因表达，未保持给定结果。"
+      },
+      "checks": {
+        "context_sufficient": true,
+        "unique_answer": true,
+        "explanation_consistent": true,
+        "answer_supported": true
+      }
+    },
+    {
+      "id": "f044a523-9b36-5f7a-803a-3ff62fce877f",
+      "batch_item_id": "P2-294",
+      "fingerprint": "aa017ac7415cf54ba8b97487378879726c09aa0f06e973d1cf39e4214a2817de",
+      "checked_answer": "正确",
+      "reason": "已阅读本题与各选项，核对事实/假设、条件/是否、事件先后、否定及修饰范围；不以口诀排除合法表达。many表示数量，so many visitors that...是常见结构。so/such不能简化成任何名词前一律such，否则会破坏本例。",
+      "option_reviews": {},
+      "checks": {
+        "context_sufficient": true,
+        "unique_answer": true,
+        "explanation_consistent": true,
+        "answer_supported": true
+      }
+    },
+    {
+      "id": "e01e4702-c19a-5c43-982c-50712b4568ed",
+      "batch_item_id": "P2-295",
+      "fingerprint": "75663aafcc21edd211ccd84e08accc15317464c8a1f08606733ad047cd98e2b3",
+      "checked_answer": "C",
+      "reason": "已阅读本题与各选项，核对事实/假设、条件/是否、事件先后、否定及修饰范围；不以口诀排除合法表达。so that he would not forget交代写提醒的用意；要知道后来是否忘记还需后续证据。",
+      "option_reviews": {
+        "A": "目的不等于成功结果，原句没有后续成败信息。",
+        "B": "既未给已经忘记事实，也不能据此否定目的。",
+        "C": "so that he would not forget交代写提醒的用意；要知道后来是否忘记还需后续证据。",
+        "D": "这混淆参与者与目的关系，没有语法根据。"
+      },
+      "checks": {
+        "context_sufficient": true,
+        "unique_answer": true,
+        "explanation_consistent": true,
+        "answer_supported": true
+      }
+    },
+    {
+      "id": "e8a26bf2-6c7b-5b27-997d-0e650ac99ab5",
+      "batch_item_id": "P2-296",
+      "fingerprint": "40ee7f922cfcb3949d3e6ca9c37cb0169ddd897378a8d8ac2eeb918ed2cd171f",
+      "checked_answer": "so",
+      "reason": "已阅读本题与各选项，核对事实/假设、条件/是否、事件先后、否定及修饰范围；不以口诀排除合法表达。so many + 复数名词 + that表示数量多到引起后果；本题填so，不用such many。boot在此指汽车后备厢。",
+      "option_reviews": {},
+      "checks": {
+        "context_sufficient": true,
+        "unique_answer": true,
+        "explanation_consistent": true,
+        "answer_supported": true
+      }
+    },
+    {
+      "id": "f8b3e405-972e-536d-a4e3-0711890634ce",
+      "batch_item_id": "P2-297",
+      "fingerprint": "0373ce21432863da0e788d0dd869a06df8f27beb26c9b66030115a1394aade53",
+      "checked_answer": "D",
+      "reason": "已阅读本题与各选项，核对事实/假设、条件/是否、事件先后、否定及修饰范围；不以口诀排除合法表达。crate过重导致我抬不动它，that从句中I为抬举者，it指crate，并保留cannot。",
+      "option_reviews": {
+        "A": "把抬举者与对象调换。",
+        "B": "把不能改为能，反转原意。",
+        "C": "把重的主体也换成我，完全改变原关系。",
+        "D": "crate过重导致我抬不动它，that从句中I为抬举者，it指crate，并保留cannot。"
+      },
+      "checks": {
+        "context_sufficient": true,
+        "unique_answer": true,
+        "explanation_consistent": true,
+        "answer_supported": true
+      }
+    },
+    {
+      "id": "973046f7-9846-52d2-b06e-26ed84dac135",
+      "batch_item_id": "P2-298",
+      "fingerprint": "ec38af89bfb27df513783ee910cfbe15ae90ce22d583622f598b39047a6bb2bf",
+      "checked_answer": "A",
+      "reason": "已阅读本题与各选项，核对事实/假设、条件/是否、事件先后、否定及修饰范围；不以口诀排除合法表达。Twice a month是每月次数，对应how often询问频率。",
+      "option_reviews": {
+        "A": "Twice a month是每月次数，对应how often询问频率。",
+        "B": "这问每次持续多久，Twice a month回答频率而非时长。",
+        "C": "这问距离，不能用每月两次回答。",
+        "D": "这问人数，不问活动频率。"
+      },
+      "checks": {
+        "context_sufficient": true,
+        "unique_answer": true,
+        "explanation_consistent": true,
+        "answer_supported": true
+      }
+    },
+    {
+      "id": "b9fe5f96-3c52-5de0-82bd-297442cb8ef1",
+      "batch_item_id": "P2-299",
+      "fingerprint": "96b31f0013cf203f671bc708ac9ef97bab0a05c00a9ded42b9b1d515853daa9e",
+      "checked_answer": "错误",
+      "reason": "已阅读本题与各选项，核对事实/假设、条件/是否、事件先后、否定及修饰范围；不以口诀排除合法表达。who本身询问打破杯子的人，作主语，broke直接作谓语即可；普通主语问句不按宾语问句添加did。",
+      "option_reviews": {},
+      "checks": {
+        "context_sufficient": true,
+        "unique_answer": true,
+        "explanation_consistent": true,
+        "answer_supported": true
+      }
+    },
+    {
+      "id": "01d73c3b-4e3d-573f-a512-54e78a9c16d1",
+      "batch_item_id": "P2-300",
+      "fingerprint": "7eb102017ee0fce10da4cdb6a66dff5c982d32ad4cf6fb1a54da2e20724de876",
+      "checked_answer": "B",
+      "reason": "已阅读本题与各选项，核对事实/假设、条件/是否、事件先后、否定及修饰范围；不以口诀排除合法表达。Neither拒绝两个选项，随后礼貌提出water；选择问句并不强迫接受其中一种。",
+      "option_reviews": {
+        "A": "这选择咖啡，与两种都不要的事实不符。",
+        "B": "Neither拒绝两个选项，随后礼貌提出water；选择问句并不强迫接受其中一种。",
+        "C": "这要两种，反转给定意愿。",
+        "D": "这选择茶，不符合目标回应。"
+      },
+      "checks": {
+        "context_sufficient": true,
+        "unique_answer": true,
+        "explanation_consistent": true,
+        "answer_supported": true
+      }
+    },
+    {
+      "id": "301772ee-c8d9-55d0-9ba9-0ae79009fa40",
+      "batch_item_id": "P2-301",
+      "fingerprint": "0baf71046d07367820bf4463ff7810278e9311f9d8c8337477ccdd5a9059e950",
+      "checked_answer": "C",
+      "reason": "已阅读本题与各选项，核对事实/假设、条件/是否、事件先后、否定及修饰范围；不以口诀排除合法表达。wait为祈使原形，默认面向听话者；省略you是常见结构。",
+      "option_reviews": {
+        "A": "祈使原形不表达这项过去自述。",
+        "B": "please是礼貌标记，不是等待者姓名。",
+        "C": "wait为祈使原形，默认面向听话者；省略you是常见结构。",
+        "D": "outside给位置，不是行动的人。"
+      },
+      "checks": {
+        "context_sufficient": true,
+        "unique_answer": true,
+        "explanation_consistent": true,
+        "answer_supported": true
+      }
+    },
+    {
+      "id": "5f691e9d-c557-5c1c-9d98-2137bf33d1df",
+      "batch_item_id": "P2-302",
+      "fingerprint": "9764bae849f9284d71089fd534dc3f6eb2846317af541fc7fd44a1cf73c189e9",
+      "checked_answer": "D",
+      "reason": "已阅读本题与各选项，核对事实/假设、条件/是否、事件先后、否定及修饰范围；不以口诀排除合法表达。否定祈使用do not加动词原形，be作为原形保留。",
+      "option_reviews": {
+        "A": "do not后接原形be，不插to。",
+        "B": "is不是do not后所需原形。",
+        "C": "不能用not are替代本题do not be否定祈使。",
+        "D": "否定祈使用do not加动词原形，be作为原形保留。"
+      },
+      "checks": {
+        "context_sufficient": true,
+        "unique_answer": true,
+        "explanation_consistent": true,
+        "answer_supported": true
+      }
+    },
+    {
+      "id": "a5b99c83-ae19-59c0-8171-1f60fc618894",
+      "batch_item_id": "P2-303",
+      "fingerprint": "4bf36474866015e3bdd871106ba3e78d80de548692b19ce975a101b4066aa744",
+      "checked_answer": "正确",
+      "reason": "已阅读本题与各选项，核对事实/假设、条件/是否、事件先后、否定及修饰范围；不以口诀排除合法表达。祈使通常省略you，但强调分工时可说You stay here!；不能只看出现you就排除祈使功能。",
+      "option_reviews": {},
+      "checks": {
+        "context_sufficient": true,
+        "unique_answer": true,
+        "explanation_consistent": true,
+        "answer_supported": true
+      }
+    },
+    {
+      "id": "04869960-a07d-509e-ab12-557e1a14ab35",
+      "batch_item_id": "P2-304",
+      "fingerprint": "0447436a9f5310db86dbe058998fac4bf53a24ca86f67d615cbc5902d8251fe3",
+      "checked_answer": "A",
+      "reason": "已阅读本题与各选项，核对事实/假设、条件/是否、事件先后、否定及修饰范围；不以口诀排除合法表达。let us加sort原形构成一起整理工具的建议。",
+      "option_reviews": {
+        "A": "let us加sort原形构成一起整理工具的建议。",
+        "B": "let后该动作用原形sort，不加to。",
+        "C": "不能在let us后加第三人称单数s。",
+        "D": "过去式sorted不符合本题原形结构。"
+      },
+      "checks": {
+        "context_sufficient": true,
+        "unique_answer": true,
+        "explanation_consistent": true,
+        "answer_supported": true
+      }
+    },
+    {
+      "id": "c5359a13-1f24-51aa-abe8-32724e533b45",
+      "batch_item_id": "P2-305",
+      "fingerprint": "cd1dc3c4572e575c9eb1ec158b7af20f785b539ed218dd3e6f28ce8446ce8342",
+      "checked_answer": "B",
+      "reason": "已阅读本题与各选项，核对事实/假设、条件/是否、事件先后、否定及修饰范围；不以口诀排除合法表达。No feeding...的feeding在标志结构中合法；换成Do not后要用feed，并保留birds对象。",
+      "option_reviews": {
+        "A": "do not后用feed原形，不保留标志中的ing。",
+        "B": "No feeding...的feeding在标志结构中合法；换成Do not后要用feed，并保留birds对象。",
+        "C": "把禁止喂食改成禁止观看，改变动作。",
+        "D": "肯定强调祈使反而鼓励喂食，反转禁令。"
+      },
+      "checks": {
+        "context_sufficient": true,
+        "unique_answer": true,
+        "explanation_consistent": true,
+        "answer_supported": true
+      }
+    },
+    {
+      "id": "5635d20b-1874-56dd-857c-e9c84c2c5460",
+      "batch_item_id": "P2-306",
+      "fingerprint": "1319b71891356e2d5d7e5e57416d6a77b1e618d4bb829dc9ebbbedb3839e8b6a",
+      "checked_answer": "C",
+      "reason": "已阅读本题与各选项，核对事实/假设、条件/是否、事件先后、否定及修饰范围；不以口诀排除合法表达。news为不可数名词，普通感叹用What good news，不加a/an。",
+      "option_reviews": {
+        "A": "news在此不可数，不能直接加a。",
+        "B": "不符合本题普通How/What感叹结构，且news也不按单数可数使用。",
+        "C": "news为不可数名词，普通感叹用What good news，不加a/an。",
+        "D": "冠词位置与news不可数用法均不合本题常见结构。"
+      },
+      "checks": {
+        "context_sufficient": true,
+        "unique_answer": true,
+        "explanation_consistent": true,
+        "answer_supported": true
+      }
+    },
+    {
+      "id": "066b52df-37d8-5699-bce7-859034354eba",
+      "batch_item_id": "P2-307",
+      "fingerprint": "17906f7fde560bd0dc1616d7dd81bbe5e3b22bbf3991569b227a2212a4cd61df",
+      "checked_answer": "D",
+      "reason": "已阅读本题与各选项，核对事实/假设、条件/是否、事件先后、否定及修饰范围；不以口诀排除合法表达。carefully说明checks的方式，How carefully后跟she checks...的正常主谓顺序。",
+      "option_reviews": {
+        "A": "此处修饰checks方式，应为carefully，不是形容词careful。",
+        "B": "普通What感叹需名词核心，不直接这样接方式副词。",
+        "C": "这是问句语序及问号，不是要求的感叹陈述结构。",
+        "D": "carefully说明checks的方式，How carefully后跟she checks...的正常主谓顺序。"
+      },
+      "checks": {
+        "context_sufficient": true,
+        "unique_answer": true,
+        "explanation_consistent": true,
+        "answer_supported": true
+      }
+    },
+    {
+      "id": "13c79cc4-fa9d-5b31-a383-5abe7f19c17e",
+      "batch_item_id": "P2-308",
+      "fingerprint": "a41b939fed40a560596131d2c28e17cc8fe2fee778b305a1756a39a680412da9",
+      "checked_answer": "错误",
+      "reason": "已阅读本题与各选项，核对事实/假设、条件/是否、事件先后、否定及修饰范围；不以口诀排除合法表达。Do not move为否定祈使，可因强烈警告使用感叹号。标点不能代替结构与用途分析。",
+      "option_reviews": {},
+      "checks": {
+        "context_sufficient": true,
+        "unique_answer": true,
+        "explanation_consistent": true,
+        "answer_supported": true
+      }
+    },
+    {
+      "id": "89280c5c-e18d-52d9-9d6b-5ef4e62a6382",
+      "batch_item_id": "P2-309",
+      "fingerprint": "10dcc60cdb7d7040eb2e16776c31386c48f3c5d2b0528923943691647a388d79",
+      "checked_answer": "A",
+      "reason": "已阅读本题与各选项，核对事实/假设、条件/是否、事件先后、否定及修饰范围；不以口诀排除合法表达。design是单数可数名词，unusual开头为元音音素，故用What an unusual design。",
+      "option_reviews": {
+        "A": "design是单数可数名词，unusual开头为元音音素，故用What an unusual design。",
+        "B": "unusual以元音音素开头，选an而非a。",
+        "C": "这里是一个单数可数design，普通目标结构需an。",
+        "D": "不符合本题指定的普通What名词组感叹结构。"
+      },
+      "checks": {
+        "context_sufficient": true,
+        "unique_answer": true,
+        "explanation_consistent": true,
+        "answer_supported": true
+      }
+    },
+    {
+      "id": "d30e118c-91a1-5673-9f4f-31678da5fa66",
+      "batch_item_id": "P2-310",
+      "fingerprint": "a96f50aa7194d2535012a3074fc32d9db118ac1c445b044c2ce237a5e875845b",
+      "checked_answer": "B",
+      "reason": "已阅读本题与各选项，核对事实/假设、条件/是否、事件先后、否定及修饰范围；不以口诀排除合法表达。How peaceful后接the garden is，保留安静园子的对象与性质，不使用普通问句倒装。",
+      "option_reviews": {
+        "A": "此处描述garden性质，用形容词peaceful，不换成方式副词。",
+        "B": "How peaceful后接the garden is，保留安静园子的对象与性质，不使用普通问句倒装。",
+        "C": "改成询问句，未保持感叹陈述结构。",
+        "D": "仍以What直接接形容词加主谓，未完成目标改写。"
+      },
+      "checks": {
+        "context_sufficient": true,
+        "unique_answer": true,
+        "explanation_consistent": true,
+        "answer_supported": true
+      }
+    },
+    {
+      "id": "e4cb77ce-bb2f-5d6a-b2f2-9cde44464735",
+      "batch_item_id": "P2-311",
+      "fingerprint": "a71308d973b3fd00c771c60ed5025edddb7f7084afd03b8aca53922203028a90",
+      "checked_answer": "C",
+      "reason": "已阅读本题与各选项，核对事实/假设、条件/是否、事件先后、否定及修饰范围；不以口诀排除合法表达。There is引出一个箱子的存在，in the corner交代位置；不是说角落就是箱子。",
+      "option_reviews": {
+        "A": "简单存在不用There have a box这一结构。",
+        "B": "把角落与箱子说成同一物，改变存在关系。",
+        "C": "There is引出一个箱子的存在，in the corner交代位置；不是说角落就是箱子。",
+        "D": "把箱子设为拥有角落的主体，不是目标存在表达。"
+      },
+      "checks": {
+        "context_sufficient": true,
+        "unique_answer": true,
+        "explanation_consistent": true,
+        "answer_supported": true
+      }
+    },
+    {
+      "id": "6b32976d-4684-5eea-a846-1012260bc915",
+      "batch_item_id": "P2-312",
+      "fingerprint": "6a6123f31b86b30e48499c9cf28112cf47d0523b2c1949269ffce68ac44d966b",
+      "checked_answer": "D",
+      "reason": "已阅读本题与各选项，核对事实/假设、条件/是否、事件先后、否定及修饰范围；不以口诀排除合法表达。完成结构has been中has承担有限助动词功能，疑问提前has，there后保留been。",
+      "option_reviews": {
+        "A": "应提前有限助动词has，不是把过去分词been提到句首。",
+        "B": "已有完成助动词has，不再这样叠加does。",
+        "C": "常规存在疑问为Has there been，不能把整个has been都放there前。",
+        "D": "完成结构has been中has承担有限助动词功能，疑问提前has，there后保留been。"
+      },
+      "checks": {
+        "context_sufficient": true,
+        "unique_answer": true,
+        "explanation_consistent": true,
+        "answer_supported": true
+      }
+    },
+    {
+      "id": "0403f2f1-521c-51d4-a3e6-16f304b714b6",
+      "batch_item_id": "P2-313",
+      "fingerprint": "99bd3f968ef4bc306499d655a476156f4af91da91a972403e3e9a2fd1d48b9ab",
+      "checked_answer": "正确",
+      "reason": "已阅读本题与各选项，核对事实/假设、条件/是否、事件先后、否定及修饰范围；不以口诀排除合法表达。疑问句常见any，但期待肯定或指具体剩余量时some也可用；给定语境不足以把some判为语法错误。",
+      "option_reviews": {},
+      "checks": {
+        "context_sufficient": true,
+        "unique_answer": true,
+        "explanation_consistent": true,
+        "answer_supported": true
+      }
+    },
+    {
+      "id": "9ddf2218-f8d0-51d0-916f-37169381ccfe",
+      "batch_item_id": "P2-314",
+      "fingerprint": "e1bd470e3283b528953669fd17b48e35d4d544aad7012e500dbe3f7704e5d89a",
+      "checked_answer": "be",
+      "reason": "已阅读本题与各选项，核对事实/假设、条件/是否、事件先后、否定及修饰范围；不以口诀排除合法表达。普通将来存在用There will be，will后是be原形；不能填is、are或have。",
+      "option_reviews": {},
+      "checks": {
+        "context_sufficient": true,
+        "unique_answer": true,
+        "explanation_consistent": true,
+        "answer_supported": true
+      }
+    },
+    {
+      "id": "e723b024-a05a-545f-bc25-b3c653db610d",
+      "batch_item_id": "P2-315",
+      "fingerprint": "0ecde409aeb907b8ae80c0f1ab5c7e3c9ae796ab04601af5692bfc7eebc38bae",
+      "checked_answer": "A",
+      "reason": "已阅读本题与各选项，核对事实/假设、条件/是否、事件先后、否定及修饰范围；不以口诀排除合法表达。人称代词it在这里放is前，Here it is是常用呈现表达。",
+      "option_reviews": {
+        "A": "人称代词it在这里放is前，Here it is是常用呈现表达。",
+        "B": "这类here呈现句中it为人称代词，通常不按名词主语完全倒装。",
+        "C": "已有is，不叠加does，也不符合目标语序。",
+        "D": "it单数与are不一致。"
+      },
+      "checks": {
+        "context_sufficient": true,
+        "unique_answer": true,
+        "explanation_consistent": true,
+        "answer_supported": true
+      }
+    },
+    {
+      "id": "c6d0490f-8b61-5494-a40a-2ff5a22c69d8",
+      "batch_item_id": "P2-316",
+      "fingerprint": "69d7f0aa414b10270caec8bc4f0386de9c27d9dbcf0c25ce622b392f17ce2d83",
+      "checked_answer": "B",
+      "reason": "已阅读本题与各选项，核对事实/假设、条件/是否、事件先后、否定及修饰范围；不以口诀排除合法表达。two volunteers位于动词后仍是数配合依据，地点短语中的door不控制stand。",
+      "option_reviews": {
+        "A": "真正的名词主体two volunteers为复数，本题用stand。",
+        "B": "two volunteers位于动词后仍是数配合依据，地点短语中的door不控制stand。",
+        "C": "没有按指定完全倒装表达，还用does配复数。",
+        "D": "把志愿者与门调换，改变给定位置和数量。"
+      },
+      "checks": {
+        "context_sufficient": true,
+        "unique_answer": true,
+        "explanation_consistent": true,
+        "answer_supported": true
+      }
+    },
+    {
+      "id": "7c9aa0af-8e7d-5a1a-85b5-0c737d1c5742",
+      "batch_item_id": "P2-317",
+      "fingerprint": "c755d9e2d52f6e92eae41a810ddd73428a9ca20530970de4990bd3b28781c506",
+      "checked_answer": "C",
+      "reason": "已阅读本题与各选项，核对事实/假设、条件/是否、事件先后、否定及修饰范围；不以口诀排除合法表达。先看Only的修饰范围：Only Lena是主语组，正常谓语knew放其后；Only then才是另一种状语前置。",
+      "option_reviews": {
+        "A": "Only修饰主语与Only then等限制状语不同。",
+        "B": "这也误用倒装，不能把knew这样移到主语前。",
+        "C": "先看Only的修饰范围：Only Lena是主语组，正常谓语knew放其后；Only then才是另一种状语前置。",
+        "D": "Only可限定主语，表示只有Lena。"
+      },
+      "checks": {
+        "context_sufficient": true,
+        "unique_answer": true,
+        "explanation_consistent": true,
+        "answer_supported": true
+      }
+    },
+    {
+      "id": "72f43ceb-2cbc-5168-bb2f-099329f10219",
+      "batch_item_id": "P2-318",
+      "fingerprint": "febd568f4f58543802e186fc1d242ec1e88c7f1a99a74bc42f380e30e597e42e",
+      "checked_answer": "D",
+      "reason": "已阅读本题与各选项，核对事实/假设、条件/是否、事件先后、否定及修饰范围；不以口诀排除合法表达。Only then限制时间，前置触发did I understand，助动词承担过去时，实义动词回原形。",
+      "option_reviews": {
+        "A": "本题指定限制状语前置的常见部分倒装，需did置于I前。",
+        "B": "did后需understand原形，不保留understood。",
+        "C": "普通实义动词此处不按整体直接提前，常用助动词did。",
+        "D": "Only then限制时间，前置触发did I understand，助动词承担过去时，实义动词回原形。"
+      },
+      "checks": {
+        "context_sufficient": true,
+        "unique_answer": true,
+        "explanation_consistent": true,
+        "answer_supported": true
+      }
+    },
+    {
+      "id": "a3362429-b8b3-5577-8ed6-ac0c4bd22090",
+      "batch_item_id": "P2-319",
+      "fingerprint": "5bc5de6bcf2628bf7a1307cdd762a6e0a6a604c140830d42ad43ef012861e38a",
+      "checked_answer": "A",
+      "reason": "已阅读本题与各选项，核对事实/假设、条件/是否、事件先后、否定及修饰范围；不以口诀排除合法表达。前句cannot为否定能力表达，另一个人也不会用Neither can I，保持情态和主语格。",
+      "option_reviews": {
+        "A": "前句cannot为否定能力表达，另一个人也不会用Neither can I，保持情态和主语格。",
+        "B": "so can I表示我也能，与自己也不会相反。",
+        "C": "前句情态动词can应对应can，不能在本题改用do。",
+        "D": "倒装后仍需主格I，不用me作主语。"
+      },
+      "checks": {
+        "context_sufficient": true,
+        "unique_answer": true,
+        "explanation_consistent": true,
+        "answer_supported": true
+      }
+    },
+    {
+      "id": "fda31575-b04a-58c1-af32-ee8808fa1159",
+      "batch_item_id": "P2-320",
+      "fingerprint": "36540f49a829bf061e69aca59d9d80a9de52d85ecbf9bd470ac9b5f0d36059ec",
+      "checked_answer": "B",
+      "reason": "已阅读本题与各选项，核对事实/假设、条件/是否、事件先后、否定及修饰范围；不以口诀排除合法表达。Not until the light came on整体前置，主句用did I notice，从句仍the light came on。",
+      "option_reviews": {
+        "A": "把倒装放在until从句，主句反而没按目标倒装。",
+        "B": "Not until the light came on整体前置，主句用did I notice，从句仍the light came on。",
+        "C": "did后的notice不能仍写过去式noticed。",
+        "D": "交换亮灯与发现裂缝的先后关系，改变原意。"
+      },
+      "checks": {
+        "context_sufficient": true,
+        "unique_answer": true,
+        "explanation_consistent": true,
+        "answer_supported": true
+      }
+    },
+    {
+      "id": "6fa1eeeb-8f23-5e70-8efc-b16f590bf988",
+      "batch_item_id": "P2-321",
+      "fingerprint": "9f2c6c88894ba326e8ddaa09cb9a140ab7cf02d79be2c2d49fea543ee4b9b3ed",
+      "checked_answer": "C",
+      "reason": "已阅读本题与各选项，核对事实/假设、条件/是否、事件先后、否定及修饰范围；不以口诀排除合法表达。Would you like some...是当下提供或邀请的常用表达，不能只凭都含like就视作一般喜好问题。",
+      "option_reviews": {
+        "A": "这问通常喜好，不直接提出当下这杯饮料邀请。",
+        "B": "这问昨天是否制作，不是邀请喝。",
+        "C": "Would you like some...是当下提供或邀请的常用表达，不能只凭都含like就视作一般喜好问题。",
+        "D": "这问销售数量，不是给访客饮料。"
+      },
+      "checks": {
+        "context_sufficient": true,
+        "unique_answer": true,
+        "explanation_consistent": true,
+        "answer_supported": true
+      }
+    },
+    {
+      "id": "617fa1f8-439b-5f38-9b6e-8d92d4cccb2e",
+      "batch_item_id": "P2-322",
+      "fingerprint": "1a8fc48e0fe414dc45054e0ae4d8c1a4cc854c0d248a78a5bb74a81d1f8562c6",
+      "checked_answer": "D",
+      "reason": "已阅读本题与各选项，核对事实/假设、条件/是否、事件先后、否定及修饰范围；不以口诀排除合法表达。Could you help...?是请求，做不到时可礼貌拒绝并给简短原因；此处只讨论回应匹配。",
+      "option_reviews": {
+        "A": "回应成接受饮食邀请，没有回答搬桌请求。",
+        "B": "祝贺与搬桌请求不匹配。",
+        "C": "与给定无法搬动的事实相反。",
+        "D": "Could you help...?是请求，做不到时可礼貌拒绝并给简短原因；此处只讨论回应匹配。"
+      },
+      "checks": {
+        "context_sufficient": true,
+        "unique_answer": true,
+        "explanation_consistent": true,
+        "answer_supported": true
+      }
+    },
+    {
+      "id": "3a1c0a46-3915-5912-b0b7-f68719f8936c",
+      "batch_item_id": "P2-323",
+      "fingerprint": "0e402135537f0857db1085f5a977272051a748f599e492bc35bdf4172e87ae1f",
+      "checked_answer": "A",
+      "reason": "已阅读本题与各选项，核对事实/假设、条件/是否、事件先后、否定及修饰范围；不以口诀排除合法表达。What about watering...?用动名词短语提出建议，不与Let us water的原形混用。",
+      "option_reviews": {
+        "A": "What about watering...?用动名词短语提出建议，不与Let us water的原形混用。",
+        "B": "本题about后用动名词watering，不是直接原形water加宾语。",
+        "C": "不按本题常用about加动名词结构。",
+        "D": "第三人称形式waters不能直接这样接about。"
+      },
+      "checks": {
+        "context_sufficient": true,
+        "unique_answer": true,
+        "explanation_consistent": true,
+        "answer_supported": true
+      }
+    },
+    {
+      "id": "32251e28-3cf6-5669-84b5-87e9696fe2a8",
+      "batch_item_id": "P2-324",
+      "fingerprint": "0b5673294c9a4e72e88f522d0c801930c9a261b741bb0bdd966a8d31e2e5aa36",
+      "checked_answer": "B",
+      "reason": "已阅读本题与各选项，核对事实/假设、条件/是否、事件先后、否定及修饰范围；不以口诀排除合法表达。生日祝福的直接回应可为Thank you，先理解祝福功能再选回应。",
+      "option_reviews": {
+        "A": "回答能否做某事，不表达对生日祝福的感谢。",
+        "B": "生日祝福的直接回应可为Thank you，先理解祝福功能再选回应。",
+        "C": "常用于接受提供的东西，不是本题感谢祝福的目标。",
+        "D": "这是禁停标志，与祝福回应无关。"
+      },
+      "checks": {
+        "context_sufficient": true,
+        "unique_answer": true,
+        "explanation_consistent": true,
+        "answer_supported": true
+      }
+    },
+    {
+      "id": "af07e2a3-087c-555a-9590-2078468c681d",
+      "batch_item_id": "P2-325",
+      "fingerprint": "58a2caf6e4a0ea6f4db3eed238314b95a5bc204440457f9c874b7eaaed800549",
+      "checked_answer": "C",
+      "reason": "已阅读本题与各选项，核对事实/假设、条件/是否、事件先后、否定及修饰范围；不以口诀排除合法表达。Keep off the grass表示避免踏入草坪，符合提示的行为是沿路绕行。",
+      "option_reviews": {
+        "A": "keep off表示不要进入或踩上，不是继续穿过。",
+        "B": "标志未要求浇水，而限制进入草坪。",
+        "C": "Keep off the grass表示避免踏入草坪，符合提示的行为是沿路绕行。",
+        "D": "保持清洁不能代替不踩入这项要求。"
+      },
+      "checks": {
+        "context_sufficient": true,
+        "unique_answer": true,
+        "explanation_consistent": true,
+        "answer_supported": true
+      }
+    },
+    {
+      "id": "5c06cf27-93ed-59d1-ac57-270d9430eeeb",
+      "batch_item_id": "P2-326",
+      "fingerprint": "1cdc4f2883b430817dfc4809781b69f7a4e77db9e8232dbb6841b66cc450fa47",
+      "checked_answer": "D",
+      "reason": "已阅读本题与各选项，核对事实/假设、条件/是否、事件先后、否定及修饰范围；不以口诀排除合法表达。Why don’t you...?可在合适语境提出建议；理解交际作用要结合前后话语，不只逐字翻译why。",
+      "option_reviews": {
+        "A": "给定语境明确当前温和建议，不追问过去事件。",
+        "B": "提出试法不等于报告完成。",
+        "C": "建议尝试转动，与禁止相反。",
+        "D": "Why don’t you...?可在合适语境提出建议；理解交际作用要结合前后话语，不只逐字翻译why。"
+      },
+      "checks": {
+        "context_sufficient": true,
+        "unique_answer": true,
+        "explanation_consistent": true,
+        "answer_supported": true
+      }
+    }
+  ]
+}

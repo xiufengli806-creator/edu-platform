@@ -1,0 +1,4238 @@
+{
+ "subject": "MA",
+ "generated": true,
+ "batches": [
+  {
+   "dim": "数学概念",
+   "items": [
+    {
+     "id": "e68b6eba-f40f-44a3-9599-de4ca1dc6c33",
+     "code": "MA-0842AE8A",
+     "name": "圆的认识",
+     "unit": "U01",
+     "level": "一年下"
+    },
+    {
+     "id": "36c1e6eb-42f9-45ec-b4bc-70d07305e04d",
+     "code": "MA-542E2DF2",
+     "name": "三角形的认识",
+     "unit": "U01",
+     "level": "一年下"
+    },
+    {
+     "id": "7ee75cd2-b806-4065-ba34-150f197ce3c4",
+     "code": "MA-7E53EBA0",
+     "name": "平行四边形的认识",
+     "unit": "U01",
+     "level": "一年下"
+    },
+    {
+     "id": "2c74da08-131c-4f27-ac1a-d618091a5d0b",
+     "code": "MA-D625789F",
+     "name": "长方形的认识",
+     "unit": "U01",
+     "level": "一年下"
+    },
+    {
+     "id": "4f4e1581-e801-44ec-b58e-8c764468797f",
+     "code": "MA-EF710274",
+     "name": "图形的拼组",
+     "unit": "U01",
+     "level": "一年下"
+    },
+    {
+     "id": "fc4c8b67-8609-49dc-87d4-da50f4f25ba3",
+     "code": "MA-F069BA04",
+     "name": "正方形的认识",
+     "unit": "U01",
+     "level": "一年下"
+    },
+    {
+     "id": "0ca5716e-eba6-49d7-8635-0aaabe91260d",
+     "code": "MA-330CBA27",
+     "name": "平十法（连减法）",
+     "unit": "U02",
+     "level": "一年下"
+    },
+    {
+     "id": "0c9dd6ee-ab02-4297-9ab1-9577bb59ba4e",
+     "code": "MA-35DB1057",
+     "name": "十几减6的退位减法",
+     "unit": "U02",
+     "level": "一年下"
+    },
+    {
+     "id": "128f35e1-228a-4e27-9d6f-f94378a27852",
+     "code": "MA-475725AC",
+     "name": "有多余条件的问题",
+     "unit": "U02",
+     "level": "一年下"
+    },
+    {
+     "id": "e58a666a-0ac9-4a60-8c93-9eb749a8c7df",
+     "code": "MA-4D88E594",
+     "name": "想加算减",
+     "unit": "U02",
+     "level": "一年下"
+    },
+    {
+     "id": "c20b9128-7b0c-4ba0-b538-8416ae389182",
+     "code": "MA-56FC12D8",
+     "name": "求相差的问题",
+     "unit": "U02",
+     "level": "一年下"
+    },
+    {
+     "id": "538ef216-7994-4fe6-9512-dc02bbea1fb5",
+     "code": "MA-616A2426",
+     "name": "十几减8的退位减法",
+     "unit": "U02",
+     "level": "一年下"
+    },
+    {
+     "id": "61b034ac-3741-4b58-b200-42a983ecaa2f",
+     "code": "MA-6FA69350",
+     "name": "十几减9的退位减法",
+     "unit": "U02",
+     "level": "一年下"
+    },
+    {
+     "id": "a714d4dd-5346-47f1-82cc-16575cb410d8",
+     "code": "MA-85E386CB",
+     "name": "十几减5、4、3、2的退位减法",
+     "unit": "U02",
+     "level": "一年下"
+    },
+    {
+     "id": "051b176e-b8ee-4766-a7e1-631989b240cc",
+     "code": "MA-BBD86D6F",
+     "name": "破十法",
+     "unit": "U02",
+     "level": "一年下"
+    },
+    {
+     "id": "d91031fd-ccfd-49f9-8a85-bce607c5fe91",
+     "code": "MA-CC0F476F",
+     "name": "点数法",
+     "unit": "U02",
+     "level": "一年下"
+    },
+    {
+     "id": "5cc0fbee-d677-4be5-ba9d-3fa85ed90286",
+     "code": "MA-DF32EECB",
+     "name": "求剩余的问题",
+     "unit": "U02",
+     "level": "一年下"
+    },
+    {
+     "id": "fa5efa69-34c9-4653-96cb-a81e386a90e5",
+     "code": "MA-E147BF14",
+     "name": "十几减7的退位减法",
+     "unit": "U02",
+     "level": "一年下"
+    }
+   ]
+  },
+  {
+   "dim": "数学概念",
+   "items": [
+    {
+     "id": "5514e6c7-3817-4765-b90a-8ffb459904e4",
+     "code": "MA-4DE0F665",
+     "name": "分类的含义",
+     "unit": "U03",
+     "level": "一年下"
+    },
+    {
+     "id": "c5b78918-f69c-4693-b363-45942aafc93f",
+     "code": "MA-56AAEEF3",
+     "name": "分类的标准",
+     "unit": "U03",
+     "level": "一年下"
+    },
+    {
+     "id": "2994eca8-5769-47a3-b37f-10837c91cf63",
+     "code": "MA-65626499",
+     "name": "整理数据",
+     "unit": "U03",
+     "level": "一年下"
+    },
+    {
+     "id": "5471b528-1f7a-40e2-a502-fe8714da2b6d",
+     "code": "MA-AA7846B3",
+     "name": "分类的方法",
+     "unit": "U03",
+     "level": "一年下"
+    },
+    {
+     "id": "3fb66423-212f-401e-89e7-60e9e051e632",
+     "code": "MA-B3083824",
+     "name": "根据统计结果回答问题",
+     "unit": "U03",
+     "level": "一年下"
+    },
+    {
+     "id": "1acabbf6-cbf8-47ee-b327-28c877739423",
+     "code": "MA-3269CA52",
+     "name": "数的大小比较",
+     "unit": "U04",
+     "level": "一年下"
+    },
+    {
+     "id": "ff5bdd6d-859b-4037-a237-c3913fe0039e",
+     "code": "MA-37821297",
+     "name": "数位的认识",
+     "unit": "U04",
+     "level": "一年下"
+    },
+    {
+     "id": "bd14b90b-f451-4c34-a2f2-d6a52f7ed765",
+     "code": "MA-3C31FD2C",
+     "name": "摆一摆，想一想",
+     "unit": "U04",
+     "level": "一年下"
+    },
+    {
+     "id": "b891f654-fa7c-406b-912c-47b3ae5ff102",
+     "code": "MA-3F2A162D",
+     "name": "数的顺序",
+     "unit": "U04",
+     "level": "一年下"
+    },
+    {
+     "id": "e8fb1fc2-579b-4495-af54-beec8c11c444",
+     "code": "MA-7D9093F3",
+     "name": "整十数加一位数及相应的减法",
+     "unit": "U04",
+     "level": "一年下"
+    },
+    {
+     "id": "9342083b-f659-446c-ade4-45bb7fa9bde8",
+     "code": "MA-8E8F65D8",
+     "name": "读数",
+     "unit": "U04",
+     "level": "一年下"
+    },
+    {
+     "id": "9e9750bf-e695-4e66-bc10-7d25b398e300",
+     "code": "MA-951C37B8",
+     "name": "写数",
+     "unit": "U04",
+     "level": "一年下"
+    },
+    {
+     "id": "7da2873e-24ed-44e2-b889-ef027c496183",
+     "code": "MA-A2F9B8DC",
+     "name": "数的组成",
+     "unit": "U04",
+     "level": "一年下"
+    },
+    {
+     "id": "d231744e-7b66-44c2-97f4-e6c80020f2db",
+     "code": "MA-A5CB2BD8",
+     "name": "多一些、少一些、多得多、少得多",
+     "unit": "U04",
+     "level": "一年下"
+    },
+    {
+     "id": "6f0b8af8-c65a-4891-b7b1-da85277992ea",
+     "code": "MA-B3ED0B24",
+     "name": "数数",
+     "unit": "U04",
+     "level": "一年下"
+    },
+    {
+     "id": "0fe032ed-6a15-44d7-ac21-b410f9a726b0",
+     "code": "MA-5A1A5579",
+     "name": "人民币的进率",
+     "unit": "U05",
+     "level": "一年下"
+    },
+    {
+     "id": "4f7790f4-90c4-4a9b-8ba1-9eec9f55974c",
+     "code": "MA-5D89D61D",
+     "name": "人民币的单位",
+     "unit": "U05",
+     "level": "一年下"
+    },
+    {
+     "id": "5c7ef0ba-02b9-4164-a079-c68d6a954b78",
+     "code": "MA-7C08D3D2",
+     "name": "简单的计算",
+     "unit": "U05",
+     "level": "一年下"
+    }
+   ]
+  },
+  {
+   "dim": "数学概念",
+   "items": [
+    {
+     "id": "4a55b9f6-dd32-4ca6-98b6-bd454a741a88",
+     "code": "MA-9FEF53B0",
+     "name": "认识人民币",
+     "unit": "U05",
+     "level": "一年下"
+    },
+    {
+     "id": "d733fd29-cbe0-4adc-8fa2-ced0377efeeb",
+     "code": "MA-A18925C3",
+     "name": "人民币的换算",
+     "unit": "U05",
+     "level": "一年下"
+    },
+    {
+     "id": "f200eee9-2cde-4aab-b45a-fbe15a1fe8c9",
+     "code": "MA-ECC32E3F",
+     "name": "解决问题",
+     "unit": "U05",
+     "level": "一年下"
+    },
+    {
+     "id": "25c4eb78-fda9-4e0d-b8ee-9de224b1db10",
+     "code": "MA-032B0A75",
+     "name": "求剩余的问题",
+     "unit": "U06",
+     "level": "一年下"
+    },
+    {
+     "id": "4625e6e7-9f7e-44f5-9941-30ae86fd9845",
+     "code": "MA-0EBC82DC",
+     "name": "两位数加一位数（不进位）",
+     "unit": "U06",
+     "level": "一年下"
+    },
+    {
+     "id": "e6aecca4-f2fd-431e-b098-a84ff96311ef",
+     "code": "MA-17F38C6E",
+     "name": "求总数的问题",
+     "unit": "U06",
+     "level": "一年下"
+    },
+    {
+     "id": "5bfa6d53-2cb4-4344-b04c-f1e944640746",
+     "code": "MA-30849845",
+     "name": "求相差的问题",
+     "unit": "U06",
+     "level": "一年下"
+    },
+    {
+     "id": "3dfa8798-3008-4f59-a111-2c42cce34de8",
+     "code": "MA-328D7767",
+     "name": "整十数加整十数",
+     "unit": "U06",
+     "level": "一年下"
+    },
+    {
+     "id": "ce24d224-5d8e-4099-add1-133b0cdeef99",
+     "code": "MA-5F4FD22B",
+     "name": "整十数减整十数",
+     "unit": "U06",
+     "level": "一年下"
+    },
+    {
+     "id": "4acfee90-5cf9-4b4e-8d0e-3c9d9554339b",
+     "code": "MA-7ED0C4E8",
+     "name": "认识小括号",
+     "unit": "U06",
+     "level": "一年下"
+    },
+    {
+     "id": "48cb73c2-0ccc-4332-ade8-538983e2ccee",
+     "code": "MA-B8953ED9",
+     "name": "两位数减一位数（退位）",
+     "unit": "U06",
+     "level": "一年下"
+    },
+    {
+     "id": "e066513d-fcaa-42ba-8aae-fb1f5e0dc73d",
+     "code": "MA-D66A8942",
+     "name": "两位数减整十数",
+     "unit": "U06",
+     "level": "一年下"
+    },
+    {
+     "id": "589c9304-0e4c-463a-9feb-42d97130a344",
+     "code": "MA-E2B5FCAA",
+     "name": "两位数加一位数（进位）",
+     "unit": "U06",
+     "level": "一年下"
+    },
+    {
+     "id": "5bba6289-6b91-4035-929c-22e46cb8d288",
+     "code": "MA-EA5B5EAB",
+     "name": "两位数加整十数",
+     "unit": "U06",
+     "level": "一年下"
+    },
+    {
+     "id": "c0a939e4-6449-4014-8561-4fc8fcea93f8",
+     "code": "MA-F6A2BFBF",
+     "name": "两位数减一位数（不退位）",
+     "unit": "U06",
+     "level": "一年下"
+    },
+    {
+     "id": "309da1b6-4625-4d83-b358-5e800f3f1264",
+     "code": "MA-0B3F1859",
+     "name": "图形的排列规律",
+     "unit": "U07",
+     "level": "一年下"
+    },
+    {
+     "id": "a828495b-704f-43fb-909f-5142c9048228",
+     "code": "MA-1C9D4606",
+     "name": "数字的排列规律",
+     "unit": "U07",
+     "level": "一年下"
+    },
+    {
+     "id": "18c42a25-1776-4fba-a00d-2ab6f76e3bbf",
+     "code": "MA-2A009288",
+     "name": "创造规律",
+     "unit": "U07",
+     "level": "一年下"
+    }
+   ]
+  },
+  {
+   "dim": "数学概念",
+   "items": [
+    {
+     "id": "4ec5d527-72fb-45ee-a4ee-a83f0eef6a3a",
+     "code": "MA-D8EC755D",
+     "name": "运用规律",
+     "unit": "U07",
+     "level": "一年下"
+    },
+    {
+     "id": "40a04e18-4cbb-486f-b559-b5ff4cbad0fd",
+     "code": "MA-F2814EBA",
+     "name": "找规律的方法",
+     "unit": "U07",
+     "level": "一年下"
+    },
+    {
+     "id": "e54673f5-afb3-4930-aff4-a349d4cc16cb",
+     "code": "MA-0CF8E7A3",
+     "name": "认识米（m）",
+     "unit": "U01",
+     "level": "二年上"
+    },
+    {
+     "id": "01156593-49b5-4426-b9d0-210b0df3b70c",
+     "code": "MA-0ED1A1D8",
+     "name": "认识厘米（cm）",
+     "unit": "U01",
+     "level": "二年上"
+    },
+    {
+     "id": "0a87f036-2b97-49b0-9863-dd78a538fab6",
+     "code": "MA-375E3FBC",
+     "name": "线段的认识",
+     "unit": "U01",
+     "level": "二年上"
+    },
+    {
+     "id": "918a739d-0a24-46e6-9743-ed37be0b20b7",
+     "code": "MA-9B35FC26",
+     "name": "统一长度单位的必要性",
+     "unit": "U01",
+     "level": "二年上"
+    },
+    {
+     "id": "d5dad54f-930e-4cbf-9a3d-b2e75926e438",
+     "code": "MA-CAECB44A",
+     "name": "解决问题",
+     "unit": "U01",
+     "level": "二年上"
+    },
+    {
+     "id": "9a2a14ea-dd96-4c86-bd58-de4c8045f084",
+     "code": "MA-E6101163",
+     "name": "厘米和米的关系",
+     "unit": "U01",
+     "level": "二年上"
+    },
+    {
+     "id": "cf1ba5ea-30ad-4575-a07d-d3274710d983",
+     "code": "MA-03C008F9",
+     "name": "连加",
+     "unit": "U02",
+     "level": "二年上"
+    },
+    {
+     "id": "c25988dd-3ced-4747-b695-c0034972f0f7",
+     "code": "MA-150D10FA",
+     "name": "退位减法",
+     "unit": "U02",
+     "level": "二年上"
+    },
+    {
+     "id": "0afb1b7a-540a-4539-b448-dc0ad8fd88fa",
+     "code": "MA-16CF19FF",
+     "name": "连续两问的问题",
+     "unit": "U02",
+     "level": "二年上"
+    },
+    {
+     "id": "c649267a-beb2-4f50-b100-089c5dbd8b5c",
+     "code": "MA-2031E9F6",
+     "name": "求比一个数少几的数是多少",
+     "unit": "U02",
+     "level": "二年上"
+    },
+    {
+     "id": "17b88c5f-db12-48c4-a003-33767bd20653",
+     "code": "MA-2C23A7FB",
+     "name": "解决实际问题",
+     "unit": "U02",
+     "level": "二年上"
+    },
+    {
+     "id": "12ed23d6-3afc-4b43-bcbc-eab2fd28e542",
+     "code": "MA-31F8318E",
+     "name": "加减混合",
+     "unit": "U02",
+     "level": "二年上"
+    },
+    {
+     "id": "dbd6d574-49cd-46f5-932a-811cae2de795",
+     "code": "MA-645CAE24",
+     "name": "进位加法",
+     "unit": "U02",
+     "level": "二年上"
+    },
+    {
+     "id": "355e938a-54fb-4b7c-8443-3d2c387411b8",
+     "code": "MA-6F39C782",
+     "name": "求比一个数多几的数是多少",
+     "unit": "U02",
+     "level": "二年上"
+    },
+    {
+     "id": "c00670ae-8ab8-4146-86fe-e8b8f759f893",
+     "code": "MA-809B1484",
+     "name": "不进位加法",
+     "unit": "U02",
+     "level": "二年上"
+    },
+    {
+     "id": "776ad17b-ce83-447f-ba43-b8565480b12b",
+     "code": "MA-953E3743",
+     "name": "连减",
+     "unit": "U02",
+     "level": "二年上"
+    }
+   ]
+  },
+  {
+   "dim": "数学概念",
+   "items": [
+    {
+     "id": "5ca77018-ec11-452b-9dc7-d7ad4cae491f",
+     "code": "MA-AE9F01F1",
+     "name": "不退位减法",
+     "unit": "U02",
+     "level": "二年上"
+    },
+    {
+     "id": "b7277a6b-96ee-499a-9d9d-782a7a984c52",
+     "code": "MA-BBB952D5",
+     "name": "加减法的估算",
+     "unit": "U02",
+     "level": "二年上"
+    },
+    {
+     "id": "4be383af-93bf-4b48-9832-0776546ed7cc",
+     "code": "MA-43804497",
+     "name": "角的大小比较",
+     "unit": "U03",
+     "level": "二年上"
+    },
+    {
+     "id": "14b25d04-78d3-4765-ac92-4ff759f724c1",
+     "code": "MA-652A411E",
+     "name": "画角",
+     "unit": "U03",
+     "level": "二年上"
+    },
+    {
+     "id": "c15847b3-6a8d-4895-88e3-bdb640b81eed",
+     "code": "MA-98A65210",
+     "name": "角的各部分名称",
+     "unit": "U03",
+     "level": "二年上"
+    },
+    {
+     "id": "cd1a8921-7c43-4db7-8450-b4c9014b50f5",
+     "code": "MA-A90B834E",
+     "name": "认识直角",
+     "unit": "U03",
+     "level": "二年上"
+    },
+    {
+     "id": "3f416e07-c025-4859-aa22-28bda2daec0a",
+     "code": "MA-AC8289FF",
+     "name": "角的认识",
+     "unit": "U03",
+     "level": "二年上"
+    },
+    {
+     "id": "a3daa6d7-68e9-42e3-b09d-c4ce9c39b1c6",
+     "code": "MA-05961C5B",
+     "name": "乘法算式各部分的名称",
+     "unit": "U04",
+     "level": "二年上"
+    },
+    {
+     "id": "95536813-c672-468a-ab72-fd2449e8e194",
+     "code": "MA-2BE34DFC",
+     "name": "6的乘法口诀",
+     "unit": "U04",
+     "level": "二年上"
+    },
+    {
+     "id": "f9c816b6-b52e-4a55-b2c5-3d86ee30825e",
+     "code": "MA-3ADB58B0",
+     "name": "4的乘法口诀",
+     "unit": "U04",
+     "level": "二年上"
+    },
+    {
+     "id": "d2afe99d-d717-4f3c-b851-e2aa37fc49cf",
+     "code": "MA-3BD03317",
+     "name": "2的乘法口诀",
+     "unit": "U04",
+     "level": "二年上"
+    },
+    {
+     "id": "aa3aee3f-ab8c-466d-85d8-f4e99d5876c7",
+     "code": "MA-478468DC",
+     "name": "3的乘法口诀",
+     "unit": "U04",
+     "level": "二年上"
+    },
+    {
+     "id": "53b0af4c-c6ff-4750-aa23-c32050b48d75",
+     "code": "MA-4FEE293D",
+     "name": "乘法的意义",
+     "unit": "U04",
+     "level": "二年上"
+    },
+    {
+     "id": "73018b81-f5ac-4e13-a5fc-530cdf016eed",
+     "code": "MA-672E206D",
+     "name": "乘加、乘减",
+     "unit": "U04",
+     "level": "二年上"
+    },
+    {
+     "id": "c6177391-f752-4e23-9b78-92363f3ed95e",
+     "code": "MA-82DFC760",
+     "name": "乘法算式的读法和写法",
+     "unit": "U04",
+     "level": "二年上"
+    },
+    {
+     "id": "2099f4d1-3f92-46f9-b6a9-238c5b8cf5c7",
+     "code": "MA-A9F8C02D",
+     "name": "用乘法解决简单的实际问题",
+     "unit": "U04",
+     "level": "二年上"
+    },
+    {
+     "id": "17ae42bd-08df-4a1d-93dc-3b1d0a8f0507",
+     "code": "MA-B68A8B22",
+     "name": "5的乘法口诀",
+     "unit": "U04",
+     "level": "二年上"
+    },
+    {
+     "id": "53b7ed28-6958-4c3f-ab86-660a5fc88ba5",
+     "code": "MA-082AB486",
+     "name": "根据看到的形状判断观察位置",
+     "unit": "U05",
+     "level": "二年上"
+    }
+   ]
+  },
+  {
+   "dim": "数学概念",
+   "items": [
+    {
+     "id": "a17a2610-a508-44f6-84c0-68623623696d",
+     "code": "MA-2AFC38FF",
+     "name": "观察到的形状可能不同",
+     "unit": "U05",
+     "level": "二年上"
+    },
+    {
+     "id": "d6eebd7c-5f06-4179-befd-f926f18d4acb",
+     "code": "MA-71140479",
+     "name": "辨认观察到的形状",
+     "unit": "U05",
+     "level": "二年上"
+    },
+    {
+     "id": "71bef841-3da9-44d9-b28f-b8fb41739b6c",
+     "code": "MA-9B639612",
+     "name": "从不同位置观察物体",
+     "unit": "U05",
+     "level": "二年上"
+    },
+    {
+     "id": "acbb8384-0b0f-458d-bec7-4d9fe1c36a4c",
+     "code": "MA-00AEA883",
+     "name": "乘加、乘减",
+     "unit": "U06",
+     "level": "二年上"
+    },
+    {
+     "id": "9f5d684d-a868-4ff7-835e-b35ba713ccf7",
+     "code": "MA-21AB09E5",
+     "name": "乘法估算",
+     "unit": "U06",
+     "level": "二年上"
+    },
+    {
+     "id": "fa6d995e-e428-43d3-9103-dff1359ff4b8",
+     "code": "MA-39AA2BFD",
+     "name": "8的乘法口诀",
+     "unit": "U06",
+     "level": "二年上"
+    },
+    {
+     "id": "96097039-4c93-44f8-89f0-61b8ed306eab",
+     "code": "MA-3E9F2E3E",
+     "name": "解决实际问题",
+     "unit": "U06",
+     "level": "二年上"
+    },
+    {
+     "id": "73772413-cefc-4924-b40a-6fb4d2166115",
+     "code": "MA-6EA72744",
+     "name": "用乘法解决问题",
+     "unit": "U06",
+     "level": "二年上"
+    },
+    {
+     "id": "e2604856-7cc4-460a-9bda-01e29c7f4594",
+     "code": "MA-70450C62",
+     "name": "9的乘法口诀",
+     "unit": "U06",
+     "level": "二年上"
+    },
+    {
+     "id": "907c2340-92b9-4acb-99e5-5b58028238ff",
+     "code": "MA-7064106F",
+     "name": "乘法口诀表",
+     "unit": "U06",
+     "level": "二年上"
+    },
+    {
+     "id": "6557eb5c-f6f0-4d85-84a6-38a9704f1af2",
+     "code": "MA-B6F7BBBB",
+     "name": "7的乘法口诀",
+     "unit": "U06",
+     "level": "二年上"
+    },
+    {
+     "id": "cd47f52a-5fbe-42c9-83c1-0328916e357c",
+     "code": "MA-0432E87D",
+     "name": "认识时",
+     "unit": "U07",
+     "level": "二年上"
+    },
+    {
+     "id": "0b972fd4-ed3e-4f06-8981-dae1c19dd021",
+     "code": "MA-5295BCEF",
+     "name": "时和分的关系",
+     "unit": "U07",
+     "level": "二年上"
+    },
+    {
+     "id": "7bf76d03-188e-4975-b73a-aa98893f3033",
+     "code": "MA-7E6AF92A",
+     "name": "认识钟面",
+     "unit": "U07",
+     "level": "二年上"
+    },
+    {
+     "id": "1fc367dd-71d3-4bd2-af13-511937f40ee4",
+     "code": "MA-F489FEE9",
+     "name": "认识分",
+     "unit": "U07",
+     "level": "二年上"
+    },
+    {
+     "id": "ef69ec06-59d1-4093-a69c-c976abb31b14",
+     "code": "MA-FB4E32A1",
+     "name": "认识几时几分",
+     "unit": "U07",
+     "level": "二年上"
+    },
+    {
+     "id": "480a3e67-3f72-4bf7-a1de-c15beb41bb69",
+     "code": "MA-0D6DF119",
+     "name": "解决简单的实际问题",
+     "unit": "U08",
+     "level": "二年上"
+    },
+    {
+     "id": "b5d5d8d8-24cf-43e7-bde2-6125eefe56c9",
+     "code": "MA-56C3B5F1",
+     "name": "简单的组合",
+     "unit": "U08",
+     "level": "二年上"
+    }
+   ]
+  },
+  {
+   "dim": "数学概念",
+   "items": [
+    {
+     "id": "5354ce69-7077-4c1f-913e-622bf08140de",
+     "code": "MA-CB59EB62",
+     "name": "简单的排列",
+     "unit": "U08",
+     "level": "二年上"
+    },
+    {
+     "id": "24739954-06db-44a8-a204-0a4163be65ba",
+     "code": "MA-F010DF6F",
+     "name": "排列与组合的区别",
+     "unit": "U08",
+     "level": "二年上"
+    },
+    {
+     "id": "1da0b5bf-60ca-4489-ae84-9f495fd4a01e",
+     "code": "MA-45F5D033",
+     "name": "数据分析",
+     "unit": "U01",
+     "level": "二年下"
+    },
+    {
+     "id": "68d7122f-4c22-494c-a212-38dd90c58207",
+     "code": "MA-4EB75928",
+     "name": "数据收集的方法",
+     "unit": "U01",
+     "level": "二年下"
+    },
+    {
+     "id": "4eb00b29-ba3d-4d67-a7c9-ac06aa0abb60",
+     "code": "MA-84F567E1",
+     "name": "数据整理的方法",
+     "unit": "U01",
+     "level": "二年下"
+    },
+    {
+     "id": "f83ff7f0-f452-4a8c-b5be-fa768b502597",
+     "code": "MA-90ABF2E4",
+     "name": "认识条形统计图",
+     "unit": "U01",
+     "level": "二年下"
+    },
+    {
+     "id": "e4b7400b-607c-44c2-b891-faaed96eb720",
+     "code": "MA-CCB53590",
+     "name": "认识统计表",
+     "unit": "U01",
+     "level": "二年下"
+    },
+    {
+     "id": "9721548a-eb20-4cff-b13f-7551149b4289",
+     "code": "MA-022444A9",
+     "name": "平均分",
+     "unit": "U02",
+     "level": "二年下"
+    },
+    {
+     "id": "2bf2be81-7f3f-46cd-87a2-e631054f8488",
+     "code": "MA-14AFAC9E",
+     "name": "除法算式的读法和写法",
+     "unit": "U02",
+     "level": "二年下"
+    },
+    {
+     "id": "6940d0ab-ac00-4b15-bb81-52698663b4d4",
+     "code": "MA-22D70DBF",
+     "name": "用2的乘法口诀求商**\n7. **用3的乘法口诀求商**\n8. **用4的乘法口诀求商**\n9. **用5的乘法口诀求商**\n10. **用6的乘法口诀求商**\n\n**解决问题",
+     "unit": "U02",
+     "level": "二年下"
+    },
+    {
+     "id": "d72b7afc-bb3b-465b-b281-5d910f6a3b93",
+     "code": "MA-232E6623",
+     "name": "用乘法口诀求商的方法",
+     "unit": "U02",
+     "level": "二年下"
+    },
+    {
+     "id": "bd46505e-09d8-431d-9c98-d2961578a3e2",
+     "code": "MA-2A791902",
+     "name": "除法算式各部分的名称",
+     "unit": "U02",
+     "level": "二年下"
+    },
+    {
+     "id": "5a552753-0214-4d73-a85c-a4477ca93bf0",
+     "code": "MA-9498BBE7",
+     "name": "除法的意义",
+     "unit": "U02",
+     "level": "二年下"
+    },
+    {
+     "id": "df4bad59-7a9b-49b9-84b6-6e20eb7a6245",
+     "code": "MA-22F8818F",
+     "name": "画平移后的图形",
+     "unit": "U03",
+     "level": "二年下"
+    },
+    {
+     "id": "bb1b12f1-4b5e-4e44-ad39-0b3ad3d9f4ac",
+     "code": "MA-3FA969C4",
+     "name": "轴对称图形",
+     "unit": "U03",
+     "level": "二年下"
+    },
+    {
+     "id": "41e6cc4d-ac7e-473a-b91e-94dc6d5d9e6d",
+     "code": "MA-57831F1A",
+     "name": "解决问题",
+     "unit": "U03",
+     "level": "二年下"
+    },
+    {
+     "id": "ef0e57c5-a633-4ca1-a123-47984f795897",
+     "code": "MA-5930296A",
+     "name": "辨认平移后的图形",
+     "unit": "U03",
+     "level": "二年下"
+    },
+    {
+     "id": "8eb28c48-d3cb-4513-9fc0-5a39dfd59510",
+     "code": "MA-69739B46",
+     "name": "平移",
+     "unit": "U03",
+     "level": "二年下"
+    }
+   ]
+  },
+  {
+   "dim": "数学概念",
+   "items": [
+    {
+     "id": "ce892050-0643-4c67-831a-5c404dc9645f",
+     "code": "MA-D7113F08",
+     "name": "旋转",
+     "unit": "U03",
+     "level": "二年下"
+    },
+    {
+     "id": "6740f06b-0b96-48a6-a131-a50ecbb4a4b1",
+     "code": "MA-1E488E30",
+     "name": "乘除混合运算",
+     "unit": "U04",
+     "level": "二年下"
+    },
+    {
+     "id": "102e7024-c2f0-4bd0-b343-e0ac995ff7f0",
+     "code": "MA-483CF911",
+     "name": "用除法解决问题",
+     "unit": "U04",
+     "level": "二年下"
+    },
+    {
+     "id": "4962efc6-feca-4b59-957b-9519cfb50f74",
+     "code": "MA-68556320",
+     "name": "乘法口诀表",
+     "unit": "U04",
+     "level": "二年下"
+    },
+    {
+     "id": "0765339b-b123-48c6-a357-264f09ae0093",
+     "code": "MA-6A4AB01A",
+     "name": "用7的乘法口诀求商",
+     "unit": "U04",
+     "level": "二年下"
+    },
+    {
+     "id": "17535468-8ab1-4e07-a42e-1e8d95a086d8",
+     "code": "MA-7A242B40",
+     "name": "用8的乘法口诀求商",
+     "unit": "U04",
+     "level": "二年下"
+    },
+    {
+     "id": "6ecf0647-0622-44b4-a8e0-03c2c9ac4767",
+     "code": "MA-87CECB51",
+     "name": "乘除法的关系",
+     "unit": "U04",
+     "level": "二年下"
+    },
+    {
+     "id": "84df2253-2923-4cf1-ac02-49256a33a8e9",
+     "code": "MA-8CBFD665",
+     "name": "用9的乘法口诀求商",
+     "unit": "U04",
+     "level": "二年下"
+    },
+    {
+     "id": "9d52c27c-0dc1-4ec8-8413-29777b436742",
+     "code": "MA-A6D7E14F",
+     "name": "解决实际问题",
+     "unit": "U04",
+     "level": "二年下"
+    },
+    {
+     "id": "2e6fc66b-4033-4c75-a9d9-96c32377ba46",
+     "code": "MA-3080986D",
+     "name": "两级运算",
+     "unit": "U05",
+     "level": "二年下"
+    },
+    {
+     "id": "b0fd581a-3c89-41ff-8437-6f45cf91d553",
+     "code": "MA-41279441",
+     "name": "有小括号的混合运算",
+     "unit": "U05",
+     "level": "二年下"
+    },
+    {
+     "id": "693e6532-f19e-47b1-8839-3cdc97732a2e",
+     "code": "MA-43A05F3B",
+     "name": "同级运算",
+     "unit": "U05",
+     "level": "二年下"
+    },
+    {
+     "id": "37384ff8-f58b-4789-83f2-1c0032772a9c",
+     "code": "MA-7B9BE81D",
+     "name": "列综合算式",
+     "unit": "U05",
+     "level": "二年下"
+    },
+    {
+     "id": "49abe2bb-7d93-4c0b-b5d6-a5d1c9778738",
+     "code": "MA-ACC9D5EC",
+     "name": "解决问题",
+     "unit": "U05",
+     "level": "二年下"
+    },
+    {
+     "id": "b3660120-8152-4197-a187-816bc33d30d1",
+     "code": "MA-D68E1076",
+     "name": "混合运算的书写格式",
+     "unit": "U05",
+     "level": "二年下"
+    },
+    {
+     "id": "9b76efbc-22fe-4d73-bd44-7a3a33b23c95",
+     "code": "MA-007810A8",
+     "name": "除法竖式",
+     "unit": "U06",
+     "level": "二年下"
+    },
+    {
+     "id": "0f83360a-5b3c-44e9-a27d-0494e8a33a35",
+     "code": "MA-1B5C0F1C",
+     "name": "试商的方法",
+     "unit": "U06",
+     "level": "二年下"
+    },
+    {
+     "id": "e6765dec-28d5-4f10-b936-ec48554cb999",
+     "code": "MA-501178C7",
+     "name": "解决问题（去尾法）",
+     "unit": "U06",
+     "level": "二年下"
+    }
+   ]
+  },
+  {
+   "dim": "数学概念",
+   "items": [
+    {
+     "id": "c55d8c41-388c-4b94-9338-dbf20a1b9df2",
+     "code": "MA-5191A4A5",
+     "name": "解决问题（进一法）",
+     "unit": "U06",
+     "level": "二年下"
+    },
+    {
+     "id": "ebe25e6e-2b7b-4963-b82a-32625a5581fc",
+     "code": "MA-7A298498",
+     "name": "解决问题（找规律）",
+     "unit": "U06",
+     "level": "二年下"
+    },
+    {
+     "id": "9bdefbdf-d10c-4892-b2a8-39d2a5426701",
+     "code": "MA-818B514C",
+     "name": "有余数除法的意义",
+     "unit": "U06",
+     "level": "二年下"
+    },
+    {
+     "id": "4753231f-662f-4681-a700-55c90cc43c12",
+     "code": "MA-CC5F7196",
+     "name": "有余数除法的计算",
+     "unit": "U06",
+     "level": "二年下"
+    },
+    {
+     "id": "2fd02c8f-3729-41f2-8f59-c2ef5e755b69",
+     "code": "MA-D2712109",
+     "name": "余数和除数的关系",
+     "unit": "U06",
+     "level": "二年下"
+    },
+    {
+     "id": "db9a4f4c-ad52-4138-a2c1-5a9c0e03d6e1",
+     "code": "MA-043769BB",
+     "name": "数位顺序",
+     "unit": "U07",
+     "level": "二年下"
+    },
+    {
+     "id": "28b877ba-ee04-4018-94f7-be956de41692",
+     "code": "MA-2C083F62",
+     "name": "写数",
+     "unit": "U07",
+     "level": "二年下"
+    },
+    {
+     "id": "1d424ba9-00b9-489c-947b-d0663185eecf",
+     "code": "MA-3C038013",
+     "name": "数的组成",
+     "unit": "U07",
+     "level": "二年下"
+    },
+    {
+     "id": "cd321e0b-40d8-4e2d-9532-4ba4c22ffbf8",
+     "code": "MA-57E99090",
+     "name": "估算",
+     "unit": "U07",
+     "level": "二年下"
+    },
+    {
+     "id": "ac2ca56e-b5d3-4c51-9421-db1733639cf1",
+     "code": "MA-7138A99C",
+     "name": "近似数",
+     "unit": "U07",
+     "level": "二年下"
+    },
+    {
+     "id": "7003cf98-ed56-432c-9c8a-da628f65e58a",
+     "code": "MA-99CC3904",
+     "name": "计数单位",
+     "unit": "U07",
+     "level": "二年下"
+    },
+    {
+     "id": "ccae629c-c93f-4eac-8d24-88cebae58ee2",
+     "code": "MA-A08E99FC",
+     "name": "读数",
+     "unit": "U07",
+     "level": "二年下"
+    },
+    {
+     "id": "f3c4ee68-c0b6-45cf-bbbe-5ffab6c71a50",
+     "code": "MA-A9268ECF",
+     "name": "整百、整千数的加减法",
+     "unit": "U07",
+     "level": "二年下"
+    },
+    {
+     "id": "dfbffd3f-b6ed-49d4-8601-6d8387f6183f",
+     "code": "MA-B8E13F10",
+     "name": "数的大小比较",
+     "unit": "U07",
+     "level": "二年下"
+    },
+    {
+     "id": "c5b9380b-011f-443d-9a3c-1b7c8f113252",
+     "code": "MA-BDEDA126",
+     "name": "数的顺序",
+     "unit": "U07",
+     "level": "二年下"
+    },
+    {
+     "id": "a84379cb-8e8a-46e6-8af8-1cd9ec4681d9",
+     "code": "MA-227939EB",
+     "name": "克和千克的关系",
+     "unit": "U08",
+     "level": "二年下"
+    },
+    {
+     "id": "d7dec8a5-7f19-4e0f-af1d-769c3f77efa5",
+     "code": "MA-438DAEA2",
+     "name": "解决问题",
+     "unit": "U08",
+     "level": "二年下"
+    },
+    {
+     "id": "6916ec8a-8924-4865-aa6d-9de41d790ad0",
+     "code": "MA-546E3091",
+     "name": "认识克（g）",
+     "unit": "U08",
+     "level": "二年下"
+    }
+   ]
+  },
+  {
+   "dim": "数学概念",
+   "items": [
+    {
+     "id": "76a2523e-4908-441f-bec3-b1cf1906e103",
+     "code": "MA-8E510B66",
+     "name": "认识秤",
+     "unit": "U08",
+     "level": "二年下"
+    },
+    {
+     "id": "6a1ed44b-0c2e-4e6f-aa61-2e1cd253f232",
+     "code": "MA-E7ABB0E9",
+     "name": "认识千克（kg）",
+     "unit": "U08",
+     "level": "二年下"
+    },
+    {
+     "id": "021c116e-28da-4464-9826-c17728fd3e5c",
+     "code": "MA-13EC6990",
+     "name": "简单的推理（两个条件）",
+     "unit": "U09",
+     "level": "二年下"
+    },
+    {
+     "id": "019cc3d0-2232-49cc-9e42-a76a92dabaf7",
+     "code": "MA-900BFEF4",
+     "name": "数独（简单的）",
+     "unit": "U09",
+     "level": "二年下"
+    },
+    {
+     "id": "9ceca317-8f24-4aa8-8603-957a14c583f3",
+     "code": "MA-AF0C12F8",
+     "name": "解决简单的推理问题",
+     "unit": "U09",
+     "level": "二年下"
+    },
+    {
+     "id": "2f67776c-448b-4e4c-b8f1-ef889a064f54",
+     "code": "MA-DC014DDC",
+     "name": "简单的推理（三个条件）",
+     "unit": "U09",
+     "level": "二年下"
+    },
+    {
+     "id": "7ec0f74b-ab0d-4bac-a1d2-2662bdb71ae1",
+     "code": "MA-97AAE269",
+     "name": "认识秒",
+     "unit": "U01",
+     "level": "三年上"
+    },
+    {
+     "id": "89699030-84af-4c68-baf7-c52bdeb1781e",
+     "code": "MA-CC032998",
+     "name": "估计时间",
+     "unit": "U01",
+     "level": "三年上"
+    },
+    {
+     "id": "d5864b69-3865-4552-b1de-08768ce254fd",
+     "code": "MA-EC8FC2DB",
+     "name": "分和秒的关系",
+     "unit": "U01",
+     "level": "三年上"
+    },
+    {
+     "id": "64c0c981-7c86-41e3-9f6a-69de046b7e21",
+     "code": "MA-2CC39A94",
+     "name": "几百几十加几百几十",
+     "unit": "U02",
+     "level": "三年上"
+    },
+    {
+     "id": "cf1658e2-ce91-47e5-aee2-c10144d1be5f",
+     "code": "MA-2CC95153",
+     "name": "选择合适的计算策略",
+     "unit": "U02",
+     "level": "三年上"
+    },
+    {
+     "id": "cbb32bea-511f-473e-896d-d9027a9b8fc2",
+     "code": "MA-5D77F9A2",
+     "name": "几百几十减几百几十",
+     "unit": "U02",
+     "level": "三年上"
+    },
+    {
+     "id": "1f6b50fc-2ee1-446f-9f66-9eb05c40edc3",
+     "code": "MA-7665D9FB",
+     "name": "加减法的估算",
+     "unit": "U02",
+     "level": "三年上"
+    },
+    {
+     "id": "78d779f0-7b1a-446b-b77f-d90a092702b1",
+     "code": "MA-BF64C6F2",
+     "name": "两位数加两位数（口算）",
+     "unit": "U02",
+     "level": "三年上"
+    },
+    {
+     "id": "4d34b835-aa2a-46e1-b20b-a7a23516f19c",
+     "code": "MA-7860D06E",
+     "name": "解决实际问题",
+     "unit": "U03",
+     "level": "三年上"
+    },
+    {
+     "id": "25fdd49a-0e08-41fd-bfaa-0c5c44b7c64f",
+     "code": "MA-A89E6DFA",
+     "name": "选择合适的单位",
+     "unit": "U03",
+     "level": "三年上"
+    },
+    {
+     "id": "6a22fa37-0b9a-4e8f-a1ee-e787d8e6901f",
+     "code": "MA-211DF3EC",
+     "name": "三位数减三位数（不退位）",
+     "unit": "U04",
+     "level": "三年上"
+    },
+    {
+     "id": "1c92a5eb-48a9-4932-a1be-6991462e3755",
+     "code": "MA-3D563978",
+     "name": "加法的验算",
+     "unit": "U04",
+     "level": "三年上"
+    }
+   ]
+  },
+  {
+   "dim": "数学概念",
+   "items": [
+    {
+     "id": "e5ddd7a3-2e25-4978-a674-c186ef70fb5a",
+     "code": "MA-41D7378A",
+     "name": "被减数中间有0的减法",
+     "unit": "U04",
+     "level": "三年上"
+    },
+    {
+     "id": "36f59c24-73e6-42fe-99f4-87ccb78ecb97",
+     "code": "MA-99F46F0C",
+     "name": "减法的验算",
+     "unit": "U04",
+     "level": "三年上"
+    },
+    {
+     "id": "7dc0a63f-8071-4997-84b6-63bd3f5b43f0",
+     "code": "MA-A70CACA8",
+     "name": "三位数加三位数（一次进位）",
+     "unit": "U04",
+     "level": "三年上"
+    },
+    {
+     "id": "1bf18ac9-76f6-433e-80aa-fcf66cf06e34",
+     "code": "MA-AC77E0CD",
+     "name": "三位数加三位数（不进位）",
+     "unit": "U04",
+     "level": "三年上"
+    },
+    {
+     "id": "ecc3e37d-9482-471a-82cd-88ae38704062",
+     "code": "MA-B4F77D05",
+     "name": "三位数加三位数（连续进位）",
+     "unit": "U04",
+     "level": "三年上"
+    },
+    {
+     "id": "e2d29497-1da7-4607-b8ba-e8d5cc287e5a",
+     "code": "MA-BD0C753E",
+     "name": "三位数减三位数（一次退位）",
+     "unit": "U04",
+     "level": "三年上"
+    },
+    {
+     "id": "dfcb85ab-12a1-42de-b6f4-1f6fe83bc77c",
+     "code": "MA-E047FECC",
+     "name": "三位数减三位数（连续退位）",
+     "unit": "U04",
+     "level": "三年上"
+    },
+    {
+     "id": "7a63159f-87ba-49e0-80a9-7b01d26255d4",
+     "code": "MA-8FA6F90E",
+     "name": "求一个数是另一个数的几倍",
+     "unit": "U05",
+     "level": "三年上"
+    },
+    {
+     "id": "1e0f00d4-81d7-4923-bbbd-0ee47a694237",
+     "code": "MA-095F811F",
+     "name": "估算",
+     "unit": "U06",
+     "level": "三年上"
+    },
+    {
+     "id": "3cab355b-3207-47ad-8999-38118088e85e",
+     "code": "MA-16EE643F",
+     "name": "多位数乘一位数（中间有0）",
+     "unit": "U06",
+     "level": "三年上"
+    },
+    {
+     "id": "6861181e-c8d9-466e-b6cf-9e7b6a39a34e",
+     "code": "MA-30B76987",
+     "name": "多位数乘一位数（末尾有0）",
+     "unit": "U06",
+     "level": "三年上"
+    },
+    {
+     "id": "4ddac4c5-99bd-4737-bc04-b84f150d2365",
+     "code": "MA-42D58A5D",
+     "name": "多位数乘一位数（一次进位）",
+     "unit": "U06",
+     "level": "三年上"
+    },
+    {
+     "id": "901d0221-a73f-4ebb-99a1-b297b8b1f129",
+     "code": "MA-B5C21120",
+     "name": "归总问题",
+     "unit": "U06",
+     "level": "三年上"
+    },
+    {
+     "id": "2a7acaff-9e2d-4890-8d99-651280dc9ae2",
+     "code": "MA-EA94D30E",
+     "name": "归一问题",
+     "unit": "U06",
+     "level": "三年上"
+    },
+    {
+     "id": "9bc09bb8-86c2-448b-87b1-540a9403d89a",
+     "code": "MA-F9B601D5",
+     "name": "多位数乘一位数（连续进位）",
+     "unit": "U06",
+     "level": "三年上"
+    },
+    {
+     "id": "9c5ede2b-28ff-4032-98c1-44552dec2dda",
+     "code": "MA-79F6ABCC",
+     "name": "正方形的周长",
+     "unit": "U07",
+     "level": "三年上"
+    },
+    {
+     "id": "087a80d0-9132-47db-bd84-454e9ebc61d7",
+     "code": "MA-B4BB1A5F",
+     "name": "正方形的特征",
+     "unit": "U07",
+     "level": "三年上"
+    },
+    {
+     "id": "8da2e4af-53dc-4dfc-84d9-c063bad234bb",
+     "code": "MA-B8B41889",
+     "name": "长方形的特征",
+     "unit": "U07",
+     "level": "三年上"
+    }
+   ]
+  },
+  {
+   "dim": "数学概念",
+   "items": [
+    {
+     "id": "0acb3ccd-8235-46f0-8c0b-bd38a92d448c",
+     "code": "MA-CEB9B31D",
+     "name": "长方形的周长",
+     "unit": "U07",
+     "level": "三年上"
+    },
+    {
+     "id": "7a9792b0-249d-4541-b7aa-8b0ae60d5836",
+     "code": "MA-D444210A",
+     "name": "四边形的认识",
+     "unit": "U07",
+     "level": "三年上"
+    },
+    {
+     "id": "6870a8c9-e1d1-45ea-b16d-e4aa1c69dd68",
+     "code": "MA-0C0E376A",
+     "name": "同分子分数的大小比较",
+     "unit": "U08",
+     "level": "三年上"
+    },
+    {
+     "id": "cea2e747-4cfc-43a7-959c-2ffdd4f6005c",
+     "code": "MA-5897B66A",
+     "name": "分数的读法",
+     "unit": "U08",
+     "level": "三年上"
+    },
+    {
+     "id": "273282a2-8477-4d26-b10a-1d8f24b63e23",
+     "code": "MA-7FA99012",
+     "name": "几分之几",
+     "unit": "U08",
+     "level": "三年上"
+    },
+    {
+     "id": "5e6191c4-25dc-45fb-b536-a57b7302c27c",
+     "code": "MA-BE645CDA",
+     "name": "同分母分数的减法",
+     "unit": "U08",
+     "level": "三年上"
+    },
+    {
+     "id": "a50c3de7-934c-4bcb-974f-6c5f508019ed",
+     "code": "MA-FCA6966A",
+     "name": "同分母分数的加法",
+     "unit": "U08",
+     "level": "三年上"
+    },
+    {
+     "id": "fffe8937-ec6a-48f1-a51d-4f179b894951",
+     "code": "MA-0069BBD3",
+     "name": "两个集合的交集",
+     "unit": "U09",
+     "level": "三年上"
+    },
+    {
+     "id": "c11b55c3-1e34-49a9-acc0-99688e6804d2",
+     "code": "MA-40CE5D19",
+     "name": "两个集合的并集",
+     "unit": "U09",
+     "level": "三年上"
+    },
+    {
+     "id": "1aa73ec6-1488-4746-98ba-32b6ddfbfb3c",
+     "code": "MA-780239DE",
+     "name": "集合的认识",
+     "unit": "U09",
+     "level": "三年上"
+    },
+    {
+     "id": "6574030c-db56-418b-b89a-77842ff74f2d",
+     "code": "MA-899FB6FA",
+     "name": "解决实际问题",
+     "unit": "U09",
+     "level": "三年上"
+    },
+    {
+     "id": "075bd70b-bf63-40f7-a240-c531916cea59",
+     "code": "MA-020677A4",
+     "name": "辨认方向的方法",
+     "unit": "U01",
+     "level": "三年下"
+    },
+    {
+     "id": "ff4ad946-0a8a-42db-aecb-ac1de7b8ded7",
+     "code": "MA-10C30DA5",
+     "name": "认识东、南、西、北四个方向",
+     "unit": "U01",
+     "level": "三年下"
+    },
+    {
+     "id": "6562b267-9311-471a-9c0e-7c335b2a7443",
+     "code": "MA-1108EB9F",
+     "name": "描述物体的位置",
+     "unit": "U01",
+     "level": "三年下"
+    },
+    {
+     "id": "bfeef982-7569-42c7-975e-2e55a4dd796d",
+     "code": "MA-362E6EBD",
+     "name": "认识东北、西北、东南、西南四个方向",
+     "unit": "U01",
+     "level": "三年下"
+    },
+    {
+     "id": "ebb5dda7-7bcb-4cc1-9b41-3aef9e580227",
+     "code": "MA-51E7076E",
+     "name": "描述行走路线",
+     "unit": "U01",
+     "level": "三年下"
+    },
+    {
+     "id": "83fb1e15-b462-49bc-a616-5c8d210b37e5",
+     "code": "MA-9DF5ADCA",
+     "name": "认识地图上的方向",
+     "unit": "U01",
+     "level": "三年下"
+    },
+    {
+     "id": "db34082b-d5d1-4db5-80bf-649d1023d88d",
+     "code": "MA-0D1F131C",
+     "name": "估算",
+     "unit": "U02",
+     "level": "三年下"
+    }
+   ]
+  },
+  {
+   "dim": "数学概念",
+   "items": [
+    {
+     "id": "a407568c-547c-4ccc-ae45-d264c4142e28",
+     "code": "MA-19809313",
+     "name": "商中间有0的除法",
+     "unit": "U02",
+     "level": "三年下"
+    },
+    {
+     "id": "9c1d3d73-2c1f-49e8-88a1-04b12f02ac3e",
+     "code": "MA-385096AB",
+     "name": "商末尾有0的除法",
+     "unit": "U02",
+     "level": "三年下"
+    },
+    {
+     "id": "737dbfa3-6387-4a02-8eaa-7c1efca03216",
+     "code": "MA-3DADD90C",
+     "name": "整十、整百数除以一位数",
+     "unit": "U02",
+     "level": "三年下"
+    },
+    {
+     "id": "176fb93a-ffbe-487d-974f-552b59b01e60",
+     "code": "MA-509A72F8",
+     "name": "有余数的除法的验算",
+     "unit": "U02",
+     "level": "三年下"
+    },
+    {
+     "id": "abfa54bd-0cee-4363-898d-a5dbd5dddb7c",
+     "code": "MA-85FF2460",
+     "name": "两位数除以一位数（商是两位数）",
+     "unit": "U02",
+     "level": "三年下"
+    },
+    {
+     "id": "94f1c20a-4bef-482f-8458-07148f8b737a",
+     "code": "MA-88FF2565",
+     "name": "三位数除以一位数（商是两位数）",
+     "unit": "U02",
+     "level": "三年下"
+    },
+    {
+     "id": "5ddc760c-75c7-4db9-8ead-c2d0c61350f6",
+     "code": "MA-9BA342C3",
+     "name": "三位数除以一位数（商是三位数）",
+     "unit": "U02",
+     "level": "三年下"
+    },
+    {
+     "id": "63409e02-b194-4a79-94b0-0a58461a3570",
+     "code": "MA-B730DFA7",
+     "name": "用除法解决实际问题",
+     "unit": "U02",
+     "level": "三年下"
+    },
+    {
+     "id": "691d2dca-3852-4cdd-aae2-7b4a4ed9bce0",
+     "code": "MA-CC743949",
+     "name": "没有余数的除法的验算",
+     "unit": "U02",
+     "level": "三年下"
+    },
+    {
+     "id": "8d6353a4-bda1-41cf-bf42-1a79439b16e5",
+     "code": "MA-D396F747",
+     "name": "复式统计表的结构",
+     "unit": "U03",
+     "level": "三年下"
+    },
+    {
+     "id": "8da0f2a9-bef2-4b90-ab7c-1bf4162df427",
+     "code": "MA-16BCD223",
+     "name": "连乘问题",
+     "unit": "U04",
+     "level": "三年下"
+    },
+    {
+     "id": "02913f0f-1784-411c-91b7-c8f81b6e57bd",
+     "code": "MA-99C32223",
+     "name": "选择合适的计算策略",
+     "unit": "U04",
+     "level": "三年下"
+    },
+    {
+     "id": "6a207037-f1ab-4bc1-b09b-437d0a39427e",
+     "code": "MA-BDD206D2",
+     "name": "乘除混合问题",
+     "unit": "U04",
+     "level": "三年下"
+    },
+    {
+     "id": "8c6ecaf0-52f5-4365-ae0e-26db224f46d7",
+     "code": "MA-DFF4D154",
+     "name": "估算",
+     "unit": "U04",
+     "level": "三年下"
+    },
+    {
+     "id": "b5c68a25-c3d2-4b60-bad4-b7144a0d0864",
+     "code": "MA-E1DD0516",
+     "name": "连除问题",
+     "unit": "U04",
+     "level": "三年下"
+    },
+    {
+     "id": "320a370e-c43d-4bdc-979d-c68ba358be0e",
+     "code": "MA-862C29EB",
+     "name": "面积和周长的区别",
+     "unit": "U05",
+     "level": "三年下"
+    },
+    {
+     "id": "55ad205b-e836-492e-8cdd-ef309424e1c4",
+     "code": "MA-94F28100",
+     "name": "面积和周长的联系",
+     "unit": "U05",
+     "level": "三年下"
+    },
+    {
+     "id": "5462e4d0-1338-4d4f-a30f-a07efa0309de",
+     "code": "MA-005C74D1",
+     "name": "记忆大月、小月的方法",
+     "unit": "U06",
+     "level": "三年下"
+    }
+   ]
+  },
+  {
+   "dim": "数学概念",
+   "items": [
+    {
+     "id": "d1aa4df8-1ccc-4eeb-92b3-611d62ea6c3f",
+     "code": "MA-DCD6D77A",
+     "name": "解决实际问题",
+     "unit": "U06",
+     "level": "三年下"
+    },
+    {
+     "id": "4c60e29a-2003-4b48-8677-923c3edbf006",
+     "code": "MA-3E6B5433",
+     "name": "稍复杂的组合",
+     "unit": "U08",
+     "level": "三年下"
+    },
+    {
+     "id": "d997090a-6c19-411f-a556-17f5f7c594f1",
+     "code": "MA-A06EC14B",
+     "name": "搭配问题",
+     "unit": "U08",
+     "level": "三年下"
+    },
+    {
+     "id": "3aa7616b-153b-4c4b-9e4b-b2a31911b60f",
+     "code": "MA-A861D767",
+     "name": "解决简单的实际问题",
+     "unit": "U08",
+     "level": "三年下"
+    },
+    {
+     "id": "56e6c060-1e65-47ca-a439-773db3e5389f",
+     "code": "MA-C8AB93F5",
+     "name": "稍复杂的排列",
+     "unit": "U08",
+     "level": "三年下"
+    },
+    {
+     "id": "a862db51-f4d8-49d8-8a9a-afeab283e3c4",
+     "code": "MA-1716145B",
+     "name": "数的大小比较",
+     "unit": "U01",
+     "level": "四年上"
+    },
+    {
+     "id": "e9bf4211-9f0f-4147-9ffb-6f5fe87b4667",
+     "code": "MA-1BA01DAF",
+     "name": "用计算器计算",
+     "unit": "U01",
+     "level": "四年上"
+    },
+    {
+     "id": "85c8a241-1ceb-4498-89f3-02992e27e0e6",
+     "code": "MA-2626729D",
+     "name": "整亿数的改写",
+     "unit": "U01",
+     "level": "四年上"
+    },
+    {
+     "id": "ffa177b0-4e55-4ea9-932a-3438dcbc74f0",
+     "code": "MA-3A915D71",
+     "name": "数位顺序表",
+     "unit": "U01",
+     "level": "四年上"
+    },
+    {
+     "id": "6665538b-ef99-4796-a5f9-2e7eadcbf1c2",
+     "code": "MA-4C62BE9F",
+     "name": "计数单位",
+     "unit": "U01",
+     "level": "四年上"
+    },
+    {
+     "id": "4b6ce791-fd94-4f6e-a3a6-87cd031faf33",
+     "code": "MA-8940452E",
+     "name": "整万数的改写",
+     "unit": "U01",
+     "level": "四年上"
+    },
+    {
+     "id": "148ba969-8614-4b8e-b79d-e09604fc18ea",
+     "code": "MA-9024C1AB",
+     "name": "求近似数",
+     "unit": "U01",
+     "level": "四年上"
+    },
+    {
+     "id": "2bce2334-6927-4218-917a-a563e76f2278",
+     "code": "MA-911E88AC",
+     "name": "亿以内数的读法",
+     "unit": "U01",
+     "level": "四年上"
+    },
+    {
+     "id": "603c76b8-acbd-463d-853c-c3d77b26d24b",
+     "code": "MA-91B95B50",
+     "name": "亿以内数的写法",
+     "unit": "U01",
+     "level": "四年上"
+    },
+    {
+     "id": "aa744a12-7fd2-4cdd-9d16-d50ea6f86ed7",
+     "code": "MA-BEFABFAD",
+     "name": "亿以上数的写法",
+     "unit": "U01",
+     "level": "四年上"
+    },
+    {
+     "id": "13e71191-97c8-49b3-a4bb-ab69163e9be3",
+     "code": "MA-ED8C3C1D",
+     "name": "计算工具的认识",
+     "unit": "U01",
+     "level": "四年上"
+    },
+    {
+     "id": "712760a6-d0b0-49e3-b8d2-99e1592a7e5d",
+     "code": "MA-F8483426",
+     "name": "亿以上数的读法",
+     "unit": "U01",
+     "level": "四年上"
+    },
+    {
+     "id": "dc301968-0232-47c1-90b1-15e0e1d77baa",
+     "code": "MA-213401C1",
+     "name": "公顷的认识",
+     "unit": "U02",
+     "level": "四年上"
+    }
+   ]
+  },
+  {
+   "dim": "数学概念",
+   "items": [
+    {
+     "id": "c60cb56b-8233-41ef-b279-cc7e3751dfc8",
+     "code": "MA-8836B0B4",
+     "name": "面积单位的换算",
+     "unit": "U02",
+     "level": "四年上"
+    },
+    {
+     "id": "f9b22e67-4c11-4f72-8c23-ddbd1ef6a87d",
+     "code": "MA-BAC4A655",
+     "name": "选择合适的面积单位",
+     "unit": "U02",
+     "level": "四年上"
+    },
+    {
+     "id": "06e321b2-f067-4842-8962-d292212525e6",
+     "code": "MA-C3A76D93",
+     "name": "平方千米的认识",
+     "unit": "U02",
+     "level": "四年上"
+    },
+    {
+     "id": "82dfe32f-5568-46ad-a67b-1b7f008786e8",
+     "code": "MA-E86E1E80",
+     "name": "解决实际问题",
+     "unit": "U02",
+     "level": "四年上"
+    },
+    {
+     "id": "a08e5bb5-17c4-482b-aeaf-be18c7d9f4e1",
+     "code": "MA-07485A43",
+     "name": "线段、直线、射线",
+     "unit": "U03",
+     "level": "四年上"
+    },
+    {
+     "id": "40b58b06-2d83-4e47-81e4-fc375e1b2c4a",
+     "code": "MA-10F08E62",
+     "name": "角的分类",
+     "unit": "U03",
+     "level": "四年上"
+    },
+    {
+     "id": "da2cb376-bdc3-4695-97cb-981a2ade6c08",
+     "code": "MA-2C0F5198",
+     "name": "用量角器量角的方法",
+     "unit": "U03",
+     "level": "四年上"
+    },
+    {
+     "id": "e2776b01-5432-48d0-a9a4-0b5242a547d5",
+     "code": "MA-45B4C227",
+     "name": "角的度量",
+     "unit": "U03",
+     "level": "四年上"
+    },
+    {
+     "id": "5861b899-de3a-488b-96ee-0de5a0b38186",
+     "code": "MA-7C472565",
+     "name": "画角",
+     "unit": "U03",
+     "level": "四年上"
+    },
+    {
+     "id": "bcf9ffc5-88a3-4a2a-8c23-bde37fe4e207",
+     "code": "MA-920B1840",
+     "name": "角的认识",
+     "unit": "U03",
+     "level": "四年上"
+    },
+    {
+     "id": "9e1c7ae2-13c6-4414-87e7-96a684df35f0",
+     "code": "MA-0BE88F21",
+     "name": "三位数乘两位数（进位）",
+     "unit": "U04",
+     "level": "四年上"
+    },
+    {
+     "id": "73ab6d95-b24a-4d74-a4b3-d5d122b0e6ef",
+     "code": "MA-18AC0310",
+     "name": "乘法估算",
+     "unit": "U04",
+     "level": "四年上"
+    },
+    {
+     "id": "7b16a600-5b67-46b1-9f32-6a032e204138",
+     "code": "MA-2CB0FBF4",
+     "name": "速度、时间和路程",
+     "unit": "U04",
+     "level": "四年上"
+    },
+    {
+     "id": "2788f149-dac2-498c-aa15-952e1effa8ab",
+     "code": "MA-9EA33E5A",
+     "name": "因数末尾有0的乘法",
+     "unit": "U04",
+     "level": "四年上"
+    },
+    {
+     "id": "bd8a3730-0437-4d56-b7cf-6c5b396b3b9f",
+     "code": "MA-C3F5280F",
+     "name": "单价、数量和总价",
+     "unit": "U04",
+     "level": "四年上"
+    },
+    {
+     "id": "e760ee59-4992-47aa-9412-8924ad4481b7",
+     "code": "MA-DE04C356",
+     "name": "积的变化规律",
+     "unit": "U04",
+     "level": "四年上"
+    },
+    {
+     "id": "00cc7443-d28f-4c73-8e03-1b7dbda705a9",
+     "code": "MA-DFF633FF",
+     "name": "因数中间有0的乘法",
+     "unit": "U04",
+     "level": "四年上"
+    },
+    {
+     "id": "8610a248-96cd-40ff-8f70-5cb7a9f731db",
+     "code": "MA-F405633D",
+     "name": "三位数乘两位数（不进位）",
+     "unit": "U04",
+     "level": "四年上"
+    }
+   ]
+  },
+  {
+   "dim": "数学概念",
+   "items": [
+    {
+     "id": "1dd7e8ed-a7d7-4712-89a5-973ebb4957da",
+     "code": "MA-33C0E686",
+     "name": "四边形之间的关系",
+     "unit": "U05",
+     "level": "四年上"
+    },
+    {
+     "id": "120b382b-d6e2-4f42-bb19-999997d0d44d",
+     "code": "MA-824F2B0C",
+     "name": "平行四边形的认识",
+     "unit": "U05",
+     "level": "四年上"
+    },
+    {
+     "id": "2888af25-52e4-4670-bfa0-7e83d12ad38a",
+     "code": "MA-8DC22799",
+     "name": "点到直线的距离",
+     "unit": "U05",
+     "level": "四年上"
+    },
+    {
+     "id": "b42437f1-e099-4090-9409-d7242aee25fd",
+     "code": "MA-AD3CF4C5",
+     "name": "画平行线",
+     "unit": "U05",
+     "level": "四年上"
+    },
+    {
+     "id": "f90067b6-ca0f-470e-ae3c-ff86a2d1f515",
+     "code": "MA-C8E2494D",
+     "name": "平行的概念",
+     "unit": "U05",
+     "level": "四年上"
+    },
+    {
+     "id": "77480801-80ff-4934-9594-806bcbf5f737",
+     "code": "MA-E7AAEDE7",
+     "name": "梯形的认识",
+     "unit": "U05",
+     "level": "四年上"
+    },
+    {
+     "id": "8f94e036-9426-4bd4-ae18-270d91f0d9ca",
+     "code": "MA-F56EF385",
+     "name": "画垂线",
+     "unit": "U05",
+     "level": "四年上"
+    },
+    {
+     "id": "e09c7374-7cd7-4ca0-bc97-09bfb293e613",
+     "code": "MA-FED12682",
+     "name": "垂直的概念",
+     "unit": "U05",
+     "level": "四年上"
+    },
+    {
+     "id": "57f4324d-4de2-493c-81bf-5000ce911018",
+     "code": "MA-06BAE5C7",
+     "name": "除数不接近整十数的除法",
+     "unit": "U06",
+     "level": "四年上"
+    },
+    {
+     "id": "062e9c57-2f2b-446c-903a-6b761afa8582",
+     "code": "MA-06F77B95",
+     "name": "整十数除整十数",
+     "unit": "U06",
+     "level": "四年上"
+    },
+    {
+     "id": "53566f5f-a86d-4c1f-8b6a-76a841a4bbd8",
+     "code": "MA-46FC6487",
+     "name": "商的变化规律",
+     "unit": "U06",
+     "level": "四年上"
+    },
+    {
+     "id": "2b617c85-2b7e-4806-aa87-a1510eca1094",
+     "code": "MA-76B8E6A6",
+     "name": "除数是整十数的除法",
+     "unit": "U06",
+     "level": "四年上"
+    },
+    {
+     "id": "3b885fa2-0d4b-4146-b28f-cad625f872f2",
+     "code": "MA-A1520C96",
+     "name": "有余数的除法的验算",
+     "unit": "U06",
+     "level": "四年上"
+    },
+    {
+     "id": "4042f749-9b75-469b-9c80-84369b84e4c0",
+     "code": "MA-A495875E",
+     "name": "整十数除几百几十数",
+     "unit": "U06",
+     "level": "四年上"
+    },
+    {
+     "id": "b07ede11-c4de-4db3-a6fb-b379de0eb688",
+     "code": "MA-A4C44198",
+     "name": "没有余数的除法的验算",
+     "unit": "U06",
+     "level": "四年上"
+    },
+    {
+     "id": "a6d307e2-ec00-400c-bb35-7a732d6426ce",
+     "code": "MA-A5DAC1A2",
+     "name": "估算",
+     "unit": "U06",
+     "level": "四年上"
+    },
+    {
+     "id": "caa85ee3-22f7-4549-a68f-b28d74550ac3",
+     "code": "MA-AD0CD73E",
+     "name": "用\"四舍\"法试商",
+     "unit": "U06",
+     "level": "四年上"
+    },
+    {
+     "id": "172fc7f8-5434-429b-a5d0-c612e29f1525",
+     "code": "MA-B666C72D",
+     "name": "用\"五入\"法试商",
+     "unit": "U06",
+     "level": "四年上"
+    }
+   ]
+  },
+  {
+   "dim": "数学概念",
+   "items": [
+    {
+     "id": "2dd2b1e7-6115-4911-b57c-36c39ecb9c67",
+     "code": "MA-E283E810",
+     "name": "商不变规律的应用",
+     "unit": "U06",
+     "level": "四年上"
+    },
+    {
+     "id": "2b4abb8d-fb7d-4c34-8af4-1142b04d6c4c",
+     "code": "MA-F9B424B9",
+     "name": "商是两位数的除法",
+     "unit": "U06",
+     "level": "四年上"
+    },
+    {
+     "id": "aacae18d-f811-4839-abec-d965b730596a",
+     "code": "MA-27D8F3CB",
+     "name": "1格代表多个单位的条形统计图",
+     "unit": "U07",
+     "level": "四年上"
+    },
+    {
+     "id": "eec50af7-0c06-4141-89ae-e16c2fcc8923",
+     "code": "MA-AB7D56DD",
+     "name": "条形统计图的优点",
+     "unit": "U07",
+     "level": "四年上"
+    },
+    {
+     "id": "12c7b592-2bb2-497d-9103-ac85c89c5444",
+     "code": "MA-ABDA733E",
+     "name": "绘制条形统计图",
+     "unit": "U07",
+     "level": "四年上"
+    },
+    {
+     "id": "0b69cd06-c36a-4584-9478-c76f24985f9e",
+     "code": "MA-B10CB504",
+     "name": "1格代表1个单位的条形统计图",
+     "unit": "U07",
+     "level": "四年上"
+    },
+    {
+     "id": "d8f262d0-5eaf-4add-bfc2-8f9ef125920e",
+     "code": "MA-FD74FB30",
+     "name": "条形统计图的认识",
+     "unit": "U07",
+     "level": "四年上"
+    },
+    {
+     "id": "5a51365a-fffc-46d3-ab76-a8a9f7abbdd1",
+     "code": "MA-2BB3A97F",
+     "name": "田忌赛马",
+     "unit": "U08",
+     "level": "四年上"
+    },
+    {
+     "id": "b1565f5c-b430-4bf6-adfe-ed663fb889c4",
+     "code": "MA-45D18942",
+     "name": "烙饼问题",
+     "unit": "U08",
+     "level": "四年上"
+    },
+    {
+     "id": "6b99e154-d201-423c-a936-5efa33274716",
+     "code": "MA-8E9BFFB6",
+     "name": "排队问题",
+     "unit": "U08",
+     "level": "四年上"
+    },
+    {
+     "id": "fbc2e1d2-a2ac-4172-85ef-8479efd86c24",
+     "code": "MA-FEBA4FD2",
+     "name": "沏茶问题",
+     "unit": "U08",
+     "level": "四年上"
+    },
+    {
+     "id": "5ce813b8-7a0d-4536-b295-6d3adecc6134",
+     "code": "MA-1C16CB9D",
+     "name": "括号",
+     "unit": "U01",
+     "level": "四年下"
+    },
+    {
+     "id": "4e4484cb-23be-48c2-90d7-8f0ccc626897",
+     "code": "MA-4530C2D3",
+     "name": "四则运算各部分之间的关系",
+     "unit": "U01",
+     "level": "四年下"
+    },
+    {
+     "id": "a5c54bef-effb-4feb-8d01-24e2b3158fe2",
+     "code": "MA-5E3C4B07",
+     "name": "四则混合运算的顺序",
+     "unit": "U01",
+     "level": "四年下"
+    },
+    {
+     "id": "a380832b-9cd3-44cc-b582-d831609b4d69",
+     "code": "MA-6CC3C6E6",
+     "name": "解决问题",
+     "unit": "U01",
+     "level": "四年下"
+    },
+    {
+     "id": "97e654b1-a6fe-4809-b045-8da7d07a59b0",
+     "code": "MA-CA43CF58",
+     "name": "有关0的运算",
+     "unit": "U01",
+     "level": "四年下"
+    },
+    {
+     "id": "e089048b-2ce8-4291-a02c-4b5938b1cadd",
+     "code": "MA-EC53A3D1",
+     "name": "加法、减法、乘法、除法的意义",
+     "unit": "U01",
+     "level": "四年下"
+    },
+    {
+     "id": "e98871ff-9e43-4f02-a9ea-0d5420545f77",
+     "code": "MA-208214BF",
+     "name": "从同一位置观察不同物体",
+     "unit": "U02",
+     "level": "四年下"
+    }
+   ]
+  },
+  {
+   "dim": "数学概念",
+   "items": [
+    {
+     "id": "d703a59c-9015-4bf1-aa4e-285ddbc95b11",
+     "code": "MA-2CE78B1A",
+     "name": "培养空间观念",
+     "unit": "U02",
+     "level": "四年下"
+    },
+    {
+     "id": "13a02802-0d95-443b-8cb5-23f6f4e51ee4",
+     "code": "MA-6BB90C7E",
+     "name": "根据看到的形状摆几何体",
+     "unit": "U02",
+     "level": "四年下"
+    },
+    {
+     "id": "9a85463a-8617-4700-be64-24535a56c457",
+     "code": "MA-C7A73DF8",
+     "name": "从不同位置观察同一物体",
+     "unit": "U02",
+     "level": "四年下"
+    },
+    {
+     "id": "cddccb45-ce48-4235-b756-1743b0cb7e98",
+     "code": "MA-0016EFF2",
+     "name": "减法的性质",
+     "unit": "U03",
+     "level": "四年下"
+    },
+    {
+     "id": "3268924f-eef7-493a-bc4d-497a90482ffc",
+     "code": "MA-2C8A51A2",
+     "name": "乘法结合律",
+     "unit": "U03",
+     "level": "四年下"
+    },
+    {
+     "id": "6840c56f-bc62-406c-a861-b93f63fd6274",
+     "code": "MA-5A903508",
+     "name": "运用运算定律进行简便计算",
+     "unit": "U03",
+     "level": "四年下"
+    },
+    {
+     "id": "1c6f00a2-ad6f-471b-bac3-80c5878394db",
+     "code": "MA-7C8ECA8E",
+     "name": "乘法交换律",
+     "unit": "U03",
+     "level": "四年下"
+    },
+    {
+     "id": "e8575210-b64e-44b8-970e-34a0e3807c78",
+     "code": "MA-995C24D1",
+     "name": "加法交换律",
+     "unit": "U03",
+     "level": "四年下"
+    },
+    {
+     "id": "5f149ead-f641-4d8b-89f7-50116e4bb2f3",
+     "code": "MA-B1F2A0E2",
+     "name": "加法结合律",
+     "unit": "U03",
+     "level": "四年下"
+    },
+    {
+     "id": "8753c7c8-0b35-457b-9c84-7d2949edff0e",
+     "code": "MA-DB1365AD",
+     "name": "乘法分配律",
+     "unit": "U03",
+     "level": "四年下"
+    },
+    {
+     "id": "922a2677-a1cb-48b9-a137-72154426d0c8",
+     "code": "MA-DD514FF1",
+     "name": "除法的性质",
+     "unit": "U03",
+     "level": "四年下"
+    },
+    {
+     "id": "4a3a5376-10cd-4294-ae81-a9946c5b303d",
+     "code": "MA-1030D588",
+     "name": "求小数的近似数",
+     "unit": "U04",
+     "level": "四年下"
+    },
+    {
+     "id": "365b65bd-de45-45f3-a8f4-bd75a2d535b6",
+     "code": "MA-15D2C5A0",
+     "name": "小数的读法",
+     "unit": "U04",
+     "level": "四年下"
+    },
+    {
+     "id": "1c0e8350-9fff-4e85-a0e4-b3cf7e72a368",
+     "code": "MA-4901CB8D",
+     "name": "小数的数位顺序表",
+     "unit": "U04",
+     "level": "四年下"
+    },
+    {
+     "id": "d3a81fdb-9153-4c47-ab54-8ddf60a24239",
+     "code": "MA-54330189",
+     "name": "小数与单位换算",
+     "unit": "U04",
+     "level": "四年下"
+    },
+    {
+     "id": "4d044cac-793e-46f7-bccf-a838b5fd6d96",
+     "code": "MA-59EFB18B",
+     "name": "小数的化简",
+     "unit": "U04",
+     "level": "四年下"
+    },
+    {
+     "id": "00ac2e79-69be-448a-8efd-b0e63a48c4d5",
+     "code": "MA-66E54AF2",
+     "name": "小数的计数单位",
+     "unit": "U04",
+     "level": "四年下"
+    },
+    {
+     "id": "ecd3cee2-c91e-41d5-b189-a6ea0be81e58",
+     "code": "MA-744DCF8F",
+     "name": "小数的改写",
+     "unit": "U04",
+     "level": "四年下"
+    }
+   ]
+  },
+  {
+   "dim": "数学概念",
+   "items": [
+    {
+     "id": "2a309c77-a6ec-4ba7-87df-b2087ef05571",
+     "code": "MA-9221EB45",
+     "name": "把较大的数改写成用\"万\"或\"亿\"作单位的数",
+     "unit": "U04",
+     "level": "四年下"
+    },
+    {
+     "id": "7e5d116a-32da-436a-894e-0c42a1a5b76c",
+     "code": "MA-A8D9147B",
+     "name": "小数的性质",
+     "unit": "U04",
+     "level": "四年下"
+    },
+    {
+     "id": "1182c00b-fc45-49c9-8b8c-ba963ad0e9c1",
+     "code": "MA-AFC2F091",
+     "name": "小数的大小比较",
+     "unit": "U04",
+     "level": "四年下"
+    },
+    {
+     "id": "b943ed23-b0e1-4aa9-a6c3-b1ed0c5c5857",
+     "code": "MA-CC201682",
+     "name": "小数的写法",
+     "unit": "U04",
+     "level": "四年下"
+    },
+    {
+     "id": "76889c7a-d155-4636-bdc3-898371ab2309",
+     "code": "MA-D45E1A1C",
+     "name": "小数的意义",
+     "unit": "U04",
+     "level": "四年下"
+    },
+    {
+     "id": "5a38f2e2-3e67-4a55-98f2-3986886ef53c",
+     "code": "MA-E923C154",
+     "name": "小数点移动引起小数大小的变化规律",
+     "unit": "U04",
+     "level": "四年下"
+    },
+    {
+     "id": "e790df96-ee83-437d-9ebd-c87208d9d4d2",
+     "code": "MA-0099FE12",
+     "name": "三角形的分类",
+     "unit": "U05",
+     "level": "四年下"
+    },
+    {
+     "id": "24b911c8-5486-4621-b3ff-59e03384f4ad",
+     "code": "MA-1A55FAD1",
+     "name": "三角形的认识",
+     "unit": "U05",
+     "level": "四年下"
+    },
+    {
+     "id": "df46eadf-dabb-47f2-8ed9-20a528c3ae84",
+     "code": "MA-930B46F0",
+     "name": "三角形内角和的应用",
+     "unit": "U05",
+     "level": "四年下"
+    },
+    {
+     "id": "1ee656a4-70b6-4178-96fb-cbdcc92d905d",
+     "code": "MA-B8623BDA",
+     "name": "三角形三边的关系",
+     "unit": "U05",
+     "level": "四年下"
+    },
+    {
+     "id": "de66f391-4fc0-4cf4-9899-f1542209df48",
+     "code": "MA-C2817AC5",
+     "name": "三角形的高和底",
+     "unit": "U05",
+     "level": "四年下"
+    },
+    {
+     "id": "2db1101b-a095-4abd-9ec8-f855135cdc47",
+     "code": "MA-DAB870CE",
+     "name": "三角形的特性",
+     "unit": "U05",
+     "level": "四年下"
+    },
+    {
+     "id": "6e76092f-94d0-4a1a-8f6e-ab1a7f5a1f3d",
+     "code": "MA-DE7CF75D",
+     "name": "多边形的内角和",
+     "unit": "U05",
+     "level": "四年下"
+    },
+    {
+     "id": "045c9df4-81eb-493b-aa6f-c8d0934972c5",
+     "code": "MA-FFA01CD9",
+     "name": "三角形的内角和",
+     "unit": "U05",
+     "level": "四年下"
+    },
+    {
+     "id": "8c5e9eba-9ede-4022-933b-0a2cfc706264",
+     "code": "MA-0C2F8CF7",
+     "name": "整数加法运算定律推广到小数",
+     "unit": "U06",
+     "level": "四年下"
+    },
+    {
+     "id": "8fe08440-86ad-4151-932c-a36c21f2d928",
+     "code": "MA-499966C6",
+     "name": "减法的性质推广到小数",
+     "unit": "U06",
+     "level": "四年下"
+    },
+    {
+     "id": "abc7dd91-1261-4f52-9571-a38caf8c2571",
+     "code": "MA-7F504019",
+     "name": "小数加减法的简便计算",
+     "unit": "U06",
+     "level": "四年下"
+    },
+    {
+     "id": "0db7dc6c-de0a-4afc-a6e2-962a0774d7dc",
+     "code": "MA-DC39D895",
+     "name": "小数加减混合运算",
+     "unit": "U06",
+     "level": "四年下"
+    }
+   ]
+  },
+  {
+   "dim": "数学概念",
+   "items": [
+    {
+     "id": "bab74d27-9dbc-446c-af9b-7cd35efac600",
+     "code": "MA-EA6BDDC5",
+     "name": "小数减法",
+     "unit": "U06",
+     "level": "四年下"
+    },
+    {
+     "id": "ade8d636-84df-45a5-9410-1045d0f5c86e",
+     "code": "MA-FE8D1AD7",
+     "name": "小数加法",
+     "unit": "U06",
+     "level": "四年下"
+    },
+    {
+     "id": "7c0a205a-7852-4f65-b120-bf924c36a1cd",
+     "code": "MA-05A89375",
+     "name": "画轴对称图形的另一半",
+     "unit": "U07",
+     "level": "四年下"
+    },
+    {
+     "id": "593fabf9-6fe7-4af0-99c1-be33fca54a76",
+     "code": "MA-3B0EB3E2",
+     "name": "轴对称图形的认识",
+     "unit": "U07",
+     "level": "四年下"
+    },
+    {
+     "id": "41beb62c-6a6b-4d4a-80f0-8df34a74e563",
+     "code": "MA-4B036477",
+     "name": "运用平移解决问题",
+     "unit": "U07",
+     "level": "四年下"
+    },
+    {
+     "id": "1759e672-8daa-4229-84c8-38c5dd185735",
+     "code": "MA-9E1AC576",
+     "name": "平移的认识",
+     "unit": "U07",
+     "level": "四年下"
+    },
+    {
+     "id": "eee4d7d4-263d-47f8-bd26-4d55b0147630",
+     "code": "MA-E45A55B2",
+     "name": "画平移后的图形",
+     "unit": "U07",
+     "level": "四年下"
+    },
+    {
+     "id": "8a26268e-b721-4d57-bee4-59eeac56d131",
+     "code": "MA-1BFF4CDD",
+     "name": "复式条形统计图的认识",
+     "unit": "U08",
+     "level": "四年下"
+    },
+    {
+     "id": "3aea078d-21bc-432d-978e-26e79de4bd47",
+     "code": "MA-1DBC6081",
+     "name": "复式条形统计图的绘制",
+     "unit": "U08",
+     "level": "四年下"
+    },
+    {
+     "id": "b893cc78-208a-48af-9fea-34ab5cc2f94c",
+     "code": "MA-214DA3DE",
+     "name": "平均数的意义",
+     "unit": "U08",
+     "level": "四年下"
+    },
+    {
+     "id": "8f1e1eb6-ed2b-4fb4-858b-7772cfb124db",
+     "code": "MA-31092BE1",
+     "name": "平均数的应用",
+     "unit": "U08",
+     "level": "四年下"
+    },
+    {
+     "id": "e2a6fb16-6607-4350-b725-788e81dcce58",
+     "code": "MA-9DF422D3",
+     "name": "复式条形统计图的分析",
+     "unit": "U08",
+     "level": "四年下"
+    },
+    {
+     "id": "19e717af-a19c-49b9-95ed-b2c2f105310a",
+     "code": "MA-BBA283ED",
+     "name": "求平均数的方法",
+     "unit": "U08",
+     "level": "四年下"
+    },
+    {
+     "id": "b88bf153-dd79-444b-ae45-867c18713aa1",
+     "code": "MA-4CAE6F57",
+     "name": "假设法",
+     "unit": "U09",
+     "level": "四年下"
+    },
+    {
+     "id": "1cfdef2e-073a-49d0-8b90-24c66781ec8a",
+     "code": "MA-FDFB2BBB",
+     "name": "列表法",
+     "unit": "U09",
+     "level": "四年下"
+    },
+    {
+     "id": "40f3f6c4-0d8a-421a-887c-67815f090236",
+     "code": "MA-FEFC6810",
+     "name": "解决实际问题",
+     "unit": "U09",
+     "level": "四年下"
+    },
+    {
+     "id": "f578ad79-9f0a-4d62-af77-249207882c2e",
+     "code": "MA-16286BDA",
+     "name": "小数乘小数的计算方法",
+     "unit": "U01",
+     "level": "五年上"
+    },
+    {
+     "id": "5de56f5a-cf19-40a2-a227-6d2a47f18f84",
+     "code": "MA-4DE5B4F6",
+     "name": "小数乘整数的意义",
+     "unit": "U01",
+     "level": "五年上"
+    }
+   ]
+  },
+  {
+   "dim": "数学概念",
+   "items": [
+    {
+     "id": "4d6e1558-a594-4386-8ed3-6ddaaf353c50",
+     "code": "MA-51B1B284",
+     "name": "乘法结合律",
+     "unit": "U01",
+     "level": "五年上"
+    },
+    {
+     "id": "c87ce87d-17fb-4be0-9530-63632d10b40e",
+     "code": "MA-599B9C75",
+     "name": "乘法分配律",
+     "unit": "U01",
+     "level": "五年上"
+    },
+    {
+     "id": "a42681fd-e92d-4d56-9f1b-32aeba894457",
+     "code": "MA-5B7C4E75",
+     "name": "小数乘法的实际应用",
+     "unit": "U01",
+     "level": "五年上"
+    },
+    {
+     "id": "9c268f27-e4a9-4c2e-b259-763634878196",
+     "code": "MA-78CE14B1",
+     "name": "乘法交换律",
+     "unit": "U01",
+     "level": "五年上"
+    },
+    {
+     "id": "a0002a45-7074-4cc5-896b-f923507f7cea",
+     "code": "MA-8A507E5D",
+     "name": "积的近似数",
+     "unit": "U01",
+     "level": "五年上"
+    },
+    {
+     "id": "b54994dd-0f63-44e0-a510-bb751b96a07e",
+     "code": "MA-9290742A",
+     "name": "小数乘整数的计算方法",
+     "unit": "U01",
+     "level": "五年上"
+    },
+    {
+     "id": "232131ba-18fe-41f1-917e-cc7d98e7a9e7",
+     "code": "MA-C37ADC78",
+     "name": "估算",
+     "unit": "U01",
+     "level": "五年上"
+    },
+    {
+     "id": "e7c985df-e70d-4b2f-b1a8-f4bf6690bba5",
+     "code": "MA-F84A0987",
+     "name": "积与因数的关系",
+     "unit": "U01",
+     "level": "五年上"
+    },
+    {
+     "id": "eabf20dd-4066-47a8-9975-7d0a51e07ec7",
+     "code": "MA-086EF0A6",
+     "name": "在方格纸上用数对确定位置",
+     "unit": "U02",
+     "level": "五年上"
+    },
+    {
+     "id": "e99bad8a-ce19-4f4f-b750-8fd102825488",
+     "code": "MA-336E3715",
+     "name": "运用数对解决问题",
+     "unit": "U02",
+     "level": "五年上"
+    },
+    {
+     "id": "f3446eb7-a1d7-4d47-a41a-e6ca3632e7b7",
+     "code": "MA-979082C5",
+     "name": "用数对表示位置",
+     "unit": "U02",
+     "level": "五年上"
+    },
+    {
+     "id": "1dfbb7d9-a9dd-4c90-bb03-02b21e854ab3",
+     "code": "MA-0F1F3664",
+     "name": "除数是整数的小数除法（除到被除数的末尾仍有余数）",
+     "unit": "U03",
+     "level": "五年上"
+    },
+    {
+     "id": "b2312e89-ff40-4871-ab73-c9272f636212",
+     "code": "MA-27E236B2",
+     "name": "进一法",
+     "unit": "U03",
+     "level": "五年上"
+    },
+    {
+     "id": "bfde4614-53fb-4da9-a24a-2a129c380c1f",
+     "code": "MA-383121BA",
+     "name": "一个数除以小数的计算方法",
+     "unit": "U03",
+     "level": "五年上"
+    },
+    {
+     "id": "301f32db-b847-4419-865b-f277a03a73db",
+     "code": "MA-40640319",
+     "name": "除数是整数的小数除法（除到被除数的末尾没有余数）",
+     "unit": "U03",
+     "level": "五年上"
+    },
+    {
+     "id": "f402ea0e-4073-4c74-9abf-128bf28c74df",
+     "code": "MA-4CBD257C",
+     "name": "循环小数的认识",
+     "unit": "U03",
+     "level": "五年上"
+    },
+    {
+     "id": "928ab238-32e7-403a-b1f1-da905ee6cf30",
+     "code": "MA-631D5AAF",
+     "name": "商与被除数的关系",
+     "unit": "U03",
+     "level": "五年上"
+    },
+    {
+     "id": "3c150ac4-29fe-49f8-bc6f-b76936b56e60",
+     "code": "MA-686CA8C4",
+     "name": "除数是整数的小数除法（被除数的整数部分不够除）",
+     "unit": "U03",
+     "level": "五年上"
+    }
+   ]
+  },
+  {
+   "dim": "数学概念",
+   "items": [
+    {
+     "id": "1cb08142-9fe8-40d3-a8bb-961b4dfaaa3c",
+     "code": "MA-9DAFF07C",
+     "name": "有限小数和无限小数",
+     "unit": "U03",
+     "level": "五年上"
+    },
+    {
+     "id": "5970b347-71ef-44c6-9d23-bc6c54e8570e",
+     "code": "MA-A1968D55",
+     "name": "商的近似数",
+     "unit": "U03",
+     "level": "五年上"
+    },
+    {
+     "id": "5d838901-a640-4272-bbe9-7e6630a7abcf",
+     "code": "MA-B82792DB",
+     "name": "循环节",
+     "unit": "U03",
+     "level": "五年上"
+    },
+    {
+     "id": "13f4054a-07fb-4b15-bfaf-1fd6a869e3e9",
+     "code": "MA-EF2622C4",
+     "name": "去尾法",
+     "unit": "U03",
+     "level": "五年上"
+    },
+    {
+     "id": "9fc071f3-8cbd-4ff8-8d3b-2ce5f63fbacf",
+     "code": "MA-FA99CAEB",
+     "name": "用小数除法解决实际问题",
+     "unit": "U03",
+     "level": "五年上"
+    },
+    {
+     "id": "005eb7b1-c9c4-4929-ad02-cded5ee1fdf2",
+     "code": "MA-01A156D5",
+     "name": "事件发生的确定性和不确定性",
+     "unit": "U04",
+     "level": "五年上"
+    },
+    {
+     "id": "2f00dd0c-40c5-4f36-9450-b7de16c25b3a",
+     "code": "MA-0BC947F4",
+     "name": "根据可能性的大小推测",
+     "unit": "U04",
+     "level": "五年上"
+    },
+    {
+     "id": "070c9e21-5207-41f7-a63d-be9a0f62e77d",
+     "code": "MA-28DC715E",
+     "name": "游戏规则的公平性",
+     "unit": "U04",
+     "level": "五年上"
+    },
+    {
+     "id": "d894682c-e17a-422d-8a3f-f84399e408fc",
+     "code": "MA-925227AD",
+     "name": "可能性的大小",
+     "unit": "U04",
+     "level": "五年上"
+    },
+    {
+     "id": "1ce95cf2-6eb7-4e2e-bf26-ffdc3e045430",
+     "code": "MA-0D02658C",
+     "name": "等式的性质",
+     "unit": "U05",
+     "level": "五年上"
+    },
+    {
+     "id": "09d43652-bb77-45c8-9eb8-4e78b6188e0f",
+     "code": "MA-115E4DB6",
+     "name": "列方程解决实际问题的步骤",
+     "unit": "U05",
+     "level": "五年上"
+    },
+    {
+     "id": "2707761b-90cb-4da1-8ae3-225b732a29d3",
+     "code": "MA-21A48B0B",
+     "name": "列方程解决稍复杂的实际问题",
+     "unit": "U05",
+     "level": "五年上"
+    },
+    {
+     "id": "663fe8c3-625d-47fa-84e3-230a6c31c87b",
+     "code": "MA-2D37B437",
+     "name": "用字母表示计算公式",
+     "unit": "U05",
+     "level": "五年上"
+    },
+    {
+     "id": "9fadb174-0a93-4e0f-a5ef-77117606d01d",
+     "code": "MA-63EE1F1F",
+     "name": "用字母表示运算定律",
+     "unit": "U05",
+     "level": "五年上"
+    },
+    {
+     "id": "9e5a7bb0-274a-43c1-89c6-4bf8eb94d65a",
+     "code": "MA-7A3577CA",
+     "name": "方程的意义",
+     "unit": "U05",
+     "level": "五年上"
+    },
+    {
+     "id": "81ffc7c2-6c96-4511-8392-fa729c0e7021",
+     "code": "MA-8B0AB30A",
+     "name": "用字母表示数量关系",
+     "unit": "U05",
+     "level": "五年上"
+    },
+    {
+     "id": "569550e2-e6e1-4091-a491-651f6889e0f7",
+     "code": "MA-A0F75146",
+     "name": "列方程解决简单的实际问题",
+     "unit": "U05",
+     "level": "五年上"
+    },
+    {
+     "id": "97ed0a45-f351-4d40-a60f-da52bd84d37e",
+     "code": "MA-A4127D44",
+     "name": "解不同类型的方程",
+     "unit": "U05",
+     "level": "五年上"
+    }
+   ]
+  },
+  {
+   "dim": "数学概念",
+   "items": [
+    {
+     "id": "98d5eb9a-803b-44e5-9abd-5abe77e5e17e",
+     "code": "MA-D00D2752",
+     "name": "用字母表示数",
+     "unit": "U05",
+     "level": "五年上"
+    },
+    {
+     "id": "427bffa8-b9a2-4476-baa9-66d442735fd3",
+     "code": "MA-D17A749B",
+     "name": "含有字母的式子的书写规则",
+     "unit": "U05",
+     "level": "五年上"
+    },
+    {
+     "id": "91604be3-78d5-46b1-acc4-7ad643f4e1da",
+     "code": "MA-FE8FB5BF",
+     "name": "解方程",
+     "unit": "U05",
+     "level": "五年上"
+    },
+    {
+     "id": "1f19d89e-28e9-4ab4-8499-b62896d88924",
+     "code": "MA-2F12FE87",
+     "name": "梯形的面积公式",
+     "unit": "U06",
+     "level": "五年上"
+    },
+    {
+     "id": "3bfa2055-e15d-437d-82bb-a70c2dfd7c3a",
+     "code": "MA-3EC6EC83",
+     "name": "平行四边形面积公式的应用",
+     "unit": "U06",
+     "level": "五年上"
+    },
+    {
+     "id": "b3a59d0f-c03d-4da3-9d25-2d96c7c5bd45",
+     "code": "MA-4B8D3F85",
+     "name": "组合图形的认识",
+     "unit": "U06",
+     "level": "五年上"
+    },
+    {
+     "id": "243e56ac-788b-4991-9994-be3bf378d5ce",
+     "code": "MA-7A09D3BC",
+     "name": "三角形面积公式的应用",
+     "unit": "U06",
+     "level": "五年上"
+    },
+    {
+     "id": "9765e93b-3e55-4472-ba27-8be924626262",
+     "code": "MA-80DC541C",
+     "name": "梯形面积公式的应用",
+     "unit": "U06",
+     "level": "五年上"
+    },
+    {
+     "id": "7e1f2986-be3e-4d07-8d45-a82fa0d0159c",
+     "code": "MA-8D6E68E6",
+     "name": "面积的实际应用",
+     "unit": "U06",
+     "level": "五年上"
+    },
+    {
+     "id": "55fb08ab-0368-4730-a5b3-3ea3244eb88f",
+     "code": "MA-AF4F7B35",
+     "name": "三角形的面积公式",
+     "unit": "U06",
+     "level": "五年上"
+    },
+    {
+     "id": "d2140780-3680-4135-8c50-c5633bfcae86",
+     "code": "MA-BEB27E83",
+     "name": "面积单位的换算",
+     "unit": "U06",
+     "level": "五年上"
+    },
+    {
+     "id": "611a24d3-990f-482b-997a-e59b9269f25a",
+     "code": "MA-F225BEA9",
+     "name": "组合图形的面积计算",
+     "unit": "U06",
+     "level": "五年上"
+    },
+    {
+     "id": "ba5f0bf3-5898-4339-98ad-a6c9255db477",
+     "code": "MA-F6241DF9",
+     "name": "平行四边形的面积公式",
+     "unit": "U06",
+     "level": "五年上"
+    },
+    {
+     "id": "c2b8ee26-1772-43a7-81ed-9520baf8fac2",
+     "code": "MA-10697E4D",
+     "name": "封闭图形的植树问题",
+     "unit": "U07",
+     "level": "五年上"
+    },
+    {
+     "id": "b3fe21e6-9704-4f30-bcfa-9d8fb10a990b",
+     "code": "MA-588540C1",
+     "name": "两端都栽的植树问题",
+     "unit": "U07",
+     "level": "五年上"
+    },
+    {
+     "id": "d284317c-5ffb-4cef-8294-b5354f4268e6",
+     "code": "MA-944CD63A",
+     "name": "两端都不栽的植树问题",
+     "unit": "U07",
+     "level": "五年上"
+    },
+    {
+     "id": "8d60ee58-9404-4400-89de-51007a5c2495",
+     "code": "MA-D6DC0C08",
+     "name": "一端栽一端不栽的植树问题",
+     "unit": "U07",
+     "level": "五年上"
+    },
+    {
+     "id": "470df39e-55ea-49ae-bb5b-20638504858f",
+     "code": "MA-1431062B",
+     "name": "根据从三个方向看到的图形摆几何体",
+     "unit": "U01",
+     "level": "五年下"
+    }
+   ]
+  },
+  {
+   "dim": "数学概念",
+   "items": [
+    {
+     "id": "2dad2182-fd40-4f6e-a421-cbd85563815a",
+     "code": "MA-78EE40E6",
+     "name": "培养空间观念",
+     "unit": "U01",
+     "level": "五年下"
+    },
+    {
+     "id": "a08cdfd1-eee2-4b0f-a222-f7f396c3dafc",
+     "code": "MA-A80C0E19",
+     "name": "根据从一个方向看到的图形摆几何体",
+     "unit": "U01",
+     "level": "五年下"
+    },
+    {
+     "id": "f321163d-b5b8-4a42-8272-6b960866e6a3",
+     "code": "MA-133CA391",
+     "name": "奇数和偶数的运算性质",
+     "unit": "U02",
+     "level": "五年下"
+    },
+    {
+     "id": "ed7099ba-9137-4695-ad64-7e4a158e277c",
+     "code": "MA-46DEEDD2",
+     "name": "找一个数的因数的方法",
+     "unit": "U02",
+     "level": "五年下"
+    },
+    {
+     "id": "802176cd-ce65-426d-8b87-399fd6b89003",
+     "code": "MA-65B7BE29",
+     "name": "分解质因数",
+     "unit": "U02",
+     "level": "五年下"
+    },
+    {
+     "id": "d53eb81b-bfdf-4ff2-9c17-90114c968ef3",
+     "code": "MA-8667D005",
+     "name": "找一个数的倍数的方法",
+     "unit": "U02",
+     "level": "五年下"
+    },
+    {
+     "id": "6392f388-38d8-437f-a1c4-534282861fd4",
+     "code": "MA-A75358EC",
+     "name": "3的倍数的特征",
+     "unit": "U02",
+     "level": "五年下"
+    },
+    {
+     "id": "bd794114-8965-4d65-ac9d-01836e97facc",
+     "code": "MA-A9EE173B",
+     "name": "5的倍数的特征",
+     "unit": "U02",
+     "level": "五年下"
+    },
+    {
+     "id": "f184f83c-f99d-4f93-a64a-f3470caa72f6",
+     "code": "MA-AD290611",
+     "name": "质数和合数的意义",
+     "unit": "U02",
+     "level": "五年下"
+    },
+    {
+     "id": "0a971c64-7cee-46ff-922d-f844da409d7e",
+     "code": "MA-D15DDC3D",
+     "name": "100以内的质数",
+     "unit": "U02",
+     "level": "五年下"
+    },
+    {
+     "id": "18a04977-72ab-47ac-993d-fa70cc0f0269",
+     "code": "MA-D348E158",
+     "name": "因数和倍数的意义",
+     "unit": "U02",
+     "level": "五年下"
+    },
+    {
+     "id": "ff98ef32-0930-4440-bda4-f6279fc473ec",
+     "code": "MA-F9309DA8",
+     "name": "2的倍数的特征",
+     "unit": "U02",
+     "level": "五年下"
+    },
+    {
+     "id": "8e5d5cda-5b06-40b9-a48a-8703306108fb",
+     "code": "MA-02CFBBED",
+     "name": "容积的意义",
+     "unit": "U03",
+     "level": "五年下"
+    },
+    {
+     "id": "4b884bc5-8a82-41b7-9529-131dfd74758e",
+     "code": "MA-23B74A3A",
+     "name": "容积的计算",
+     "unit": "U03",
+     "level": "五年下"
+    },
+    {
+     "id": "c0a01abe-cde3-413a-82f7-28e0922c3122",
+     "code": "MA-25934F01",
+     "name": "体积单位",
+     "unit": "U03",
+     "level": "五年下"
+    },
+    {
+     "id": "39247772-5c52-4a38-8b5f-0afa49cdde6c",
+     "code": "MA-33D1FA08",
+     "name": "表面积的意义",
+     "unit": "U03",
+     "level": "五年下"
+    },
+    {
+     "id": "49197cb6-dfef-4739-9a9b-465d7f85fa0e",
+     "code": "MA-3BFC9875",
+     "name": "长方体的体积",
+     "unit": "U03",
+     "level": "五年下"
+    },
+    {
+     "id": "a1e6dc3d-e160-4e28-a0b8-39c3e2ba853c",
+     "code": "MA-5A6D40E2",
+     "name": "正方体的特征",
+     "unit": "U03",
+     "level": "五年下"
+    }
+   ]
+  },
+  {
+   "dim": "数学概念",
+   "items": [
+    {
+     "id": "eb375415-b69b-4d53-b8ff-8bd68d1c4ab6",
+     "code": "MA-5DCA0A7A",
+     "name": "长方体的表面积",
+     "unit": "U03",
+     "level": "五年下"
+    },
+    {
+     "id": "e79ee96c-d0aa-485c-8174-002a09dfe342",
+     "code": "MA-7A3F20F4",
+     "name": "长方体和正方体的棱长总和",
+     "unit": "U03",
+     "level": "五年下"
+    },
+    {
+     "id": "2ef424c5-3259-4092-8ac9-4105a703def1",
+     "code": "MA-85C1F2D9",
+     "name": "长方体和正方体体积的统一公式",
+     "unit": "U03",
+     "level": "五年下"
+    },
+    {
+     "id": "8efd9ee2-e792-45b4-b214-038c23e448e8",
+     "code": "MA-86B367B5",
+     "name": "正方体的表面积",
+     "unit": "U03",
+     "level": "五年下"
+    },
+    {
+     "id": "29b05aaa-d285-45e2-963e-16cd084ae4b3",
+     "code": "MA-CEACBB0C",
+     "name": "容积单位",
+     "unit": "U03",
+     "level": "五年下"
+    },
+    {
+     "id": "ff00c9b9-8d84-49cb-b222-94f626282b39",
+     "code": "MA-DE228FDD",
+     "name": "长方体的特征",
+     "unit": "U03",
+     "level": "五年下"
+    },
+    {
+     "id": "8fd301e5-24ef-4bf8-a2c4-d840d7db8f59",
+     "code": "MA-F0E32878",
+     "name": "正方体的体积",
+     "unit": "U03",
+     "level": "五年下"
+    },
+    {
+     "id": "d8f23022-4948-4372-913b-8dde0b114d39",
+     "code": "MA-F261BC5B",
+     "name": "不规则物体的体积",
+     "unit": "U03",
+     "level": "五年下"
+    },
+    {
+     "id": "ad21b46f-0543-4849-9e6b-8d9cea50dad6",
+     "code": "MA-FDD00984",
+     "name": "体积的意义",
+     "unit": "U03",
+     "level": "五年下"
+    },
+    {
+     "id": "b484080c-fd39-4e52-bb7a-8963053db484",
+     "code": "MA-008E2167",
+     "name": "分数单位",
+     "unit": "U04",
+     "level": "五年下"
+    },
+    {
+     "id": "856046af-0568-4dda-b590-451ee563c038",
+     "code": "MA-1E4AE434",
+     "name": "约分",
+     "unit": "U04",
+     "level": "五年下"
+    },
+    {
+     "id": "5c98ab6b-abf7-40c6-ba72-74c3908daf26",
+     "code": "MA-30A32D8F",
+     "name": "求一个数是另一个数的几分之几",
+     "unit": "U04",
+     "level": "五年下"
+    },
+    {
+     "id": "2fc22b09-9702-4f9b-a7e9-31d84d20cdf1",
+     "code": "MA-35CD5A82",
+     "name": "分数与除法",
+     "unit": "U04",
+     "level": "五年下"
+    },
+    {
+     "id": "178ccd3c-4b1d-46c0-9915-65ada8278c96",
+     "code": "MA-548C4003",
+     "name": "通分",
+     "unit": "U04",
+     "level": "五年下"
+    },
+    {
+     "id": "42801b3b-ac60-466b-908c-31dfcedce0dc",
+     "code": "MA-6D478117",
+     "name": "小数化成分数",
+     "unit": "U04",
+     "level": "五年下"
+    },
+    {
+     "id": "22ebac0e-3a82-4f56-b912-27be3bd35bd1",
+     "code": "MA-7DF1031C",
+     "name": "分数的产生",
+     "unit": "U04",
+     "level": "五年下"
+    },
+    {
+     "id": "577d8205-8e64-49ce-9b79-808ed00f8632",
+     "code": "MA-9EE41CA2",
+     "name": "分数的意义",
+     "unit": "U04",
+     "level": "五年下"
+    },
+    {
+     "id": "f29d870a-ee6b-4e61-ae40-7159fec65f6b",
+     "code": "MA-AEAD5228",
+     "name": "分数的基本性质",
+     "unit": "U04",
+     "level": "五年下"
+    }
+   ]
+  },
+  {
+   "dim": "数学概念",
+   "items": [
+    {
+     "id": "76a04884-8a39-4d58-a36f-cc04e9e77170",
+     "code": "MA-C8C3CB8E",
+     "name": "分数化成小数",
+     "unit": "U04",
+     "level": "五年下"
+    },
+    {
+     "id": "e940c555-815f-4807-883b-c8ed9ba0c94a",
+     "code": "MA-D99D4934",
+     "name": "分数各部分的名称",
+     "unit": "U04",
+     "level": "五年下"
+    },
+    {
+     "id": "c35bbdb7-0355-4367-9df8-17e1b07a21b3",
+     "code": "MA-E796A60C",
+     "name": "假分数",
+     "unit": "U04",
+     "level": "五年下"
+    },
+    {
+     "id": "98b9c2bf-a933-4d45-a805-092eaa75c223",
+     "code": "MA-E9890D38",
+     "name": "假分数化成整数或带分数",
+     "unit": "U04",
+     "level": "五年下"
+    },
+    {
+     "id": "3c210031-42b7-49f6-a4b7-41547b013b5c",
+     "code": "MA-ECF08A95",
+     "name": "带分数",
+     "unit": "U04",
+     "level": "五年下"
+    },
+    {
+     "id": "56e65ee6-c1d7-4bfb-a8b1-5604c4565c9e",
+     "code": "MA-F3450A3A",
+     "name": "真分数",
+     "unit": "U04",
+     "level": "五年下"
+    },
+    {
+     "id": "958d10c8-06e6-4c1e-ae67-b16846004433",
+     "code": "MA-20B06780",
+     "name": "旋转的方向",
+     "unit": "U05",
+     "level": "五年下"
+    },
+    {
+     "id": "85af22de-f9ac-48bd-9855-54b45ff09fb3",
+     "code": "MA-400F4C5A",
+     "name": "旋转的特征",
+     "unit": "U05",
+     "level": "五年下"
+    },
+    {
+     "id": "4f3f6776-4677-4414-b6d6-e75c3d1919f1",
+     "code": "MA-4C3005B1",
+     "name": "画旋转后的图形",
+     "unit": "U05",
+     "level": "五年下"
+    },
+    {
+     "id": "794ac5f7-928e-4943-9c9f-e98845b0cc2c",
+     "code": "MA-9FDDBA36",
+     "name": "旋转的认识",
+     "unit": "U05",
+     "level": "五年下"
+    },
+    {
+     "id": "896605b0-94f1-4c36-834f-46156f8822b5",
+     "code": "MA-222B3142",
+     "name": "异分母分数减法",
+     "unit": "U06",
+     "level": "五年下"
+    },
+    {
+     "id": "9fc0e6a3-ef5b-47ca-ac23-26146225e68d",
+     "code": "MA-5B5859F7",
+     "name": "同分母分数加法",
+     "unit": "U06",
+     "level": "五年下"
+    },
+    {
+     "id": "05b5951a-2137-4b92-a563-564ec62cd3b0",
+     "code": "MA-76167914",
+     "name": "分数加减混合运算的顺序",
+     "unit": "U06",
+     "level": "五年下"
+    },
+    {
+     "id": "69ddf7c2-69ac-4d4b-b179-870db95123c1",
+     "code": "MA-804D7E44",
+     "name": "分数加减混合运算的计算方法",
+     "unit": "U06",
+     "level": "五年下"
+    },
+    {
+     "id": "cb3c1c60-a970-4207-9090-1cb7fd248b93",
+     "code": "MA-B2F4DD1C",
+     "name": "异分母分数加法",
+     "unit": "U06",
+     "level": "五年下"
+    },
+    {
+     "id": "1ca1af8f-a02e-427b-8a98-73ffd39fabb7",
+     "code": "MA-DD78E7D6",
+     "name": "分数加减法的简便计算",
+     "unit": "U06",
+     "level": "五年下"
+    },
+    {
+     "id": "acf88d83-1d17-4bab-a409-9f7767bfc730",
+     "code": "MA-E1E27BF7",
+     "name": "整数加法运算定律推广到分数",
+     "unit": "U06",
+     "level": "五年下"
+    },
+    {
+     "id": "f23108c8-05aa-43f1-8fc7-60fef4e1611f",
+     "code": "MA-FFCC8C78",
+     "name": "同分母分数减法",
+     "unit": "U06",
+     "level": "五年下"
+    }
+   ]
+  },
+  {
+   "dim": "数学概念",
+   "items": [
+    {
+     "id": "9dc2a865-a82e-4cef-82e1-8f3ba020768c",
+     "code": "MA-05812540",
+     "name": "复式折线统计图",
+     "unit": "U07",
+     "level": "五年下"
+    },
+    {
+     "id": "5146257e-49ed-4f12-af7f-50ef7794e706",
+     "code": "MA-B15D4170",
+     "name": "绘制折线统计图",
+     "unit": "U07",
+     "level": "五年下"
+    },
+    {
+     "id": "086d90b6-5c6f-438a-864e-a51f44342385",
+     "code": "MA-D4D7FE1B",
+     "name": "折线统计图的认识",
+     "unit": "U07",
+     "level": "五年下"
+    },
+    {
+     "id": "a2360957-dd75-4738-8b6a-0a5a61c81f6a",
+     "code": "MA-EC71CACE",
+     "name": "折线统计图的特点",
+     "unit": "U07",
+     "level": "五年下"
+    },
+    {
+     "id": "f701c505-7bac-4fc3-a947-d0b9e65715a8",
+     "code": "MA-054A7845",
+     "name": "最优策略",
+     "unit": "U08",
+     "level": "五年下"
+    },
+    {
+     "id": "92b4c525-11b0-4712-ab6f-a6c8acbd5d72",
+     "code": "MA-B7BBB9ED",
+     "name": "找次品的方法",
+     "unit": "U08",
+     "level": "五年下"
+    },
+    {
+     "id": "2d0a284b-1d52-4b93-8911-a29015e93c60",
+     "code": "MA-F9B40670",
+     "name": "找次品的规律",
+     "unit": "U08",
+     "level": "五年下"
+    },
+    {
+     "id": "e98bdff1-475c-4699-acf2-f12425553387",
+     "code": "MA-35598B8F",
+     "name": "整数乘法运算定律推广到分数",
+     "unit": "U01",
+     "level": "六年上"
+    },
+    {
+     "id": "6a32962b-4b89-4736-9b36-f2d26c4dd74d",
+     "code": "MA-403E9A05",
+     "name": "求一个数的几分之几是多少",
+     "unit": "U01",
+     "level": "六年上"
+    },
+    {
+     "id": "8ec016fa-6c54-4c00-bd62-7c2688a9658a",
+     "code": "MA-4F9623A0",
+     "name": "连续求一个数的几分之几是多少",
+     "unit": "U01",
+     "level": "六年上"
+    },
+    {
+     "id": "a783c4fc-bdcb-4257-9875-ffff712320df",
+     "code": "MA-5B3B780E",
+     "name": "求比一个数多（或少）几分之几的数是多少",
+     "unit": "U01",
+     "level": "六年上"
+    },
+    {
+     "id": "e1f61423-13f1-44e0-91a8-d05e163cf694",
+     "code": "MA-5EA4C093",
+     "name": "分数乘整数的意义",
+     "unit": "U01",
+     "level": "六年上"
+    },
+    {
+     "id": "9795e927-456b-4689-b183-ad5b673475b0",
+     "code": "MA-9779E7B9",
+     "name": "分数混合运算的顺序",
+     "unit": "U01",
+     "level": "六年上"
+    },
+    {
+     "id": "d0c5b2a3-c6ce-4b9e-9f64-5f681a5fb7d9",
+     "code": "MA-98790408",
+     "name": "分数乘分数的计算方法",
+     "unit": "U01",
+     "level": "六年上"
+    },
+    {
+     "id": "6fbc99ca-7de9-4f2b-bb66-33b9969b0588",
+     "code": "MA-BD35BF0C",
+     "name": "分数乘分数的意义",
+     "unit": "U01",
+     "level": "六年上"
+    },
+    {
+     "id": "5972ac37-e354-4884-85f6-74ffedf00b8d",
+     "code": "MA-DAC20CEE",
+     "name": "分数乘整数的计算方法",
+     "unit": "U01",
+     "level": "六年上"
+    },
+    {
+     "id": "0d0f2f44-1e2e-40da-bb46-011acd8bb333",
+     "code": "MA-DFEAB711",
+     "name": "分数乘小数",
+     "unit": "U01",
+     "level": "六年上"
+    },
+    {
+     "id": "6006f43e-22a8-4468-bf8b-ed9b325b9e79",
+     "code": "MA-78C3CF9F",
+     "name": "在平面图上标出物体的位置",
+     "unit": "U02",
+     "level": "六年上"
+    }
+   ]
+  },
+  {
+   "dim": "数学概念",
+   "items": [
+    {
+     "id": "f37363a3-072b-4a25-90d4-4d1abf2119cd",
+     "code": "MA-7CDFE532",
+     "name": "描述简单的路线图",
+     "unit": "U02",
+     "level": "六年上"
+    },
+    {
+     "id": "426d0288-331d-4d0f-859e-acec14c646e2",
+     "code": "MA-89152A41",
+     "name": "位置的相对性",
+     "unit": "U02",
+     "level": "六年上"
+    },
+    {
+     "id": "dffc6a70-cddc-4bf4-a88f-d2332514404c",
+     "code": "MA-D621FDD9",
+     "name": "绘制简单的路线图",
+     "unit": "U02",
+     "level": "六年上"
+    },
+    {
+     "id": "bddcdc7b-6828-41d0-832d-f02e7c7f4c64",
+     "code": "MA-DCB5AD53",
+     "name": "根据方向和距离确定物体的位置",
+     "unit": "U02",
+     "level": "六年上"
+    },
+    {
+     "id": "2330092d-c190-480b-9615-57e08b4d9b52",
+     "code": "MA-28D7386E",
+     "name": "分数混合运算",
+     "unit": "U03",
+     "level": "六年上"
+    },
+    {
+     "id": "5a06680a-a9a2-4025-993f-d3cdb3953182",
+     "code": "MA-2CE9DB16",
+     "name": "分数除以整数",
+     "unit": "U03",
+     "level": "六年上"
+    },
+    {
+     "id": "f2b2a853-6563-4e11-b4e5-5d8fb26791c1",
+     "code": "MA-3B7B0794",
+     "name": "一个数除以分数",
+     "unit": "U03",
+     "level": "六年上"
+    },
+    {
+     "id": "e3ac33f7-46cf-4a3b-a96a-e5f114745364",
+     "code": "MA-4A56FF01",
+     "name": "倒数的意义",
+     "unit": "U03",
+     "level": "六年上"
+    },
+    {
+     "id": "3c57c3c7-c670-4f7a-a305-a0e92d957760",
+     "code": "MA-50367D96",
+     "name": "和倍问题",
+     "unit": "U03",
+     "level": "六年上"
+    },
+    {
+     "id": "99518c64-d7a9-419f-a552-15c58db9eb81",
+     "code": "MA-50E803A9",
+     "name": "已知比一个数多（或少）几分之几的数是多少，求这个数",
+     "unit": "U03",
+     "level": "六年上"
+    },
+    {
+     "id": "3ba5574a-5aa5-477c-8509-6318f9631083",
+     "code": "MA-9D3FC419",
+     "name": "已知一个数的几分之几是多少，求这个数",
+     "unit": "U03",
+     "level": "六年上"
+    },
+    {
+     "id": "4cc9d87e-a128-4c0c-84f0-ad329488c667",
+     "code": "MA-A9150BC3",
+     "name": "分数乘除法应用题的对比",
+     "unit": "U03",
+     "level": "六年上"
+    },
+    {
+     "id": "3034732d-e0b3-479e-87cf-fd13be7dfeb1",
+     "code": "MA-D144B354",
+     "name": "工程问题",
+     "unit": "U03",
+     "level": "六年上"
+    },
+    {
+     "id": "9416e105-7a35-4bc8-864c-dbff94777215",
+     "code": "MA-EC184E5D",
+     "name": "求倒数的方法",
+     "unit": "U03",
+     "level": "六年上"
+    },
+    {
+     "id": "02db01b1-51d8-43fe-829c-64510a514120",
+     "code": "MA-0C0A84F1",
+     "name": "求比值",
+     "unit": "U04",
+     "level": "六年上"
+    },
+    {
+     "id": "fcb0665a-10f6-458a-ae3a-bc9153591a9d",
+     "code": "MA-1D3AA2FA",
+     "name": "比与分数、除法的联系与区别",
+     "unit": "U04",
+     "level": "六年上"
+    },
+    {
+     "id": "fbfbc534-ff4a-404f-93d8-3ca9454b526b",
+     "code": "MA-3CE2D7F6",
+     "name": "比的应用",
+     "unit": "U04",
+     "level": "六年上"
+    },
+    {
+     "id": "60fc6ada-0337-40ff-939e-e1fa9b5f487a",
+     "code": "MA-45413059",
+     "name": "比的基本性质",
+     "unit": "U04",
+     "level": "六年上"
+    }
+   ]
+  },
+  {
+   "dim": "数学概念",
+   "items": [
+    {
+     "id": "18c17d07-711c-4cac-b15f-0619670c9881",
+     "code": "MA-A210D64D",
+     "name": "比与除法、分数的关系",
+     "unit": "U04",
+     "level": "六年上"
+    },
+    {
+     "id": "817ee5d4-8d1b-4fa0-9244-a6f733af1ab3",
+     "code": "MA-AE5ED9AD",
+     "name": "化简比",
+     "unit": "U04",
+     "level": "六年上"
+    },
+    {
+     "id": "862e4a8f-f7e0-4ddb-be96-3f634b968fcb",
+     "code": "MA-B9B24E5E",
+     "name": "比的应用（按比分配）",
+     "unit": "U04",
+     "level": "六年上"
+    },
+    {
+     "id": "a2528e50-1dda-4f67-a208-ee8e0cfca1d2",
+     "code": "MA-D34DEB4F",
+     "name": "比的意义",
+     "unit": "U04",
+     "level": "六年上"
+    },
+    {
+     "id": "25f4cf0b-d8f9-4916-94e3-dde2cc5bbea4",
+     "code": "MA-0BDDCE43",
+     "name": "圆的周长的意义",
+     "unit": "U05",
+     "level": "六年上"
+    },
+    {
+     "id": "13b4f270-fedd-4ff1-8ebc-2269f96ad930",
+     "code": "MA-245AD348",
+     "name": "扇形的认识",
+     "unit": "U05",
+     "level": "六年上"
+    },
+    {
+     "id": "02a7c337-873b-4ab8-82cc-ccb11709871b",
+     "code": "MA-36581898",
+     "name": "圆的面积公式的应用",
+     "unit": "U05",
+     "level": "六年上"
+    },
+    {
+     "id": "66c8b382-1074-4369-b1fe-41cf0873f88e",
+     "code": "MA-64129379",
+     "name": "圆的周长公式的应用",
+     "unit": "U05",
+     "level": "六年上"
+    },
+    {
+     "id": "36cad571-c0eb-4877-a89c-73fb18b406d0",
+     "code": "MA-66E6AF7C",
+     "name": "圆的特征",
+     "unit": "U05",
+     "level": "六年上"
+    },
+    {
+     "id": "ed505a33-73ef-489d-ba1f-10423dd31795",
+     "code": "MA-771F3EE9",
+     "name": "圆周率",
+     "unit": "U05",
+     "level": "六年上"
+    },
+    {
+     "id": "502353d1-e8e7-4bcb-80df-c7c473c2ff75",
+     "code": "MA-78840B01",
+     "name": "圆的面积公式",
+     "unit": "U05",
+     "level": "六年上"
+    },
+    {
+     "id": "8a317a10-0860-4f62-aa9a-f0454f88b498",
+     "code": "MA-805E01B5",
+     "name": "圆的周长公式",
+     "unit": "U05",
+     "level": "六年上"
+    },
+    {
+     "id": "b8602687-1f8e-4ce2-b901-46028867b250",
+     "code": "MA-83E1027B",
+     "name": "圆的认识",
+     "unit": "U05",
+     "level": "六年上"
+    },
+    {
+     "id": "6e7f1aba-3c78-433f-9f9d-c3a8ad43bb71",
+     "code": "MA-AC92BBDC",
+     "name": "圆环的面积",
+     "unit": "U05",
+     "level": "六年上"
+    },
+    {
+     "id": "d03ab780-88e6-4a55-8b9e-b6be1001dda9",
+     "code": "MA-BA763BB6",
+     "name": "圆的面积的意义",
+     "unit": "U05",
+     "level": "六年上"
+    },
+    {
+     "id": "77dc4ea4-f2c5-44b9-9f06-7629beb4601a",
+     "code": "MA-D41466C3",
+     "name": "圆心和半径的作用",
+     "unit": "U05",
+     "level": "六年上"
+    },
+    {
+     "id": "0a36a4ed-245b-4db9-add8-9ab78a69024c",
+     "code": "MA-E84C163A",
+     "name": "用圆规画圆",
+     "unit": "U05",
+     "level": "六年上"
+    },
+    {
+     "id": "732958b4-00b0-4a62-9881-523b5b3b659c",
+     "code": "MA-42E9CE58",
+     "name": "百分数的写法",
+     "unit": "U06",
+     "level": "六年上"
+    }
+   ]
+  },
+  {
+   "dim": "数学概念",
+   "items": [
+    {
+     "id": "7f9b951a-45be-4b42-bd14-65a39a059bb5",
+     "code": "MA-4F308EDB",
+     "name": "百分数化成小数",
+     "unit": "U06",
+     "level": "六年上"
+    },
+    {
+     "id": "9bc1fff8-e1f3-4cfd-a346-6893b7f1bd2e",
+     "code": "MA-6589F17D",
+     "name": "求一个数比另一个数多（或少）百分之几",
+     "unit": "U06",
+     "level": "六年上"
+    },
+    {
+     "id": "d7a7ce6e-cfbb-4d63-9b66-1d8e29d306e0",
+     "code": "MA-6CC7805E",
+     "name": "分数化成百分数",
+     "unit": "U06",
+     "level": "六年上"
+    },
+    {
+     "id": "8621fc17-f6b8-4ccd-8375-bb58027883be",
+     "code": "MA-70835803",
+     "name": "求百分率",
+     "unit": "U06",
+     "level": "六年上"
+    },
+    {
+     "id": "13cef768-97e4-4e11-ab64-b8d0fceb21a6",
+     "code": "MA-78780AC9",
+     "name": "百分数化成分数",
+     "unit": "U06",
+     "level": "六年上"
+    },
+    {
+     "id": "9647e59c-f94d-47f8-9eae-bd92d7d7fb89",
+     "code": "MA-83305489",
+     "name": "涨幅和降幅问题",
+     "unit": "U06",
+     "level": "六年上"
+    },
+    {
+     "id": "b7de9926-d40f-489e-92eb-c7459e053338",
+     "code": "MA-8B2626A9",
+     "name": "百分数与分数的联系与区别",
+     "unit": "U06",
+     "level": "六年上"
+    },
+    {
+     "id": "0de15747-91d4-47d4-bc8b-3df30d704342",
+     "code": "MA-93F7C184",
+     "name": "求比一个数多（或少）百分之几的数是多少",
+     "unit": "U06",
+     "level": "六年上"
+    },
+    {
+     "id": "d818ac92-6e11-4418-abdf-164036a512f3",
+     "code": "MA-96764766",
+     "name": "百分数的意义",
+     "unit": "U06",
+     "level": "六年上"
+    },
+    {
+     "id": "5fd36dfe-4883-44d3-a469-8a3934e89637",
+     "code": "MA-B4AA78C9",
+     "name": "小数化成百分数",
+     "unit": "U06",
+     "level": "六年上"
+    },
+    {
+     "id": "e6ce0675-5281-4345-8db8-6c2d3b8ee346",
+     "code": "MA-5DF49B30",
+     "name": "扇形统计图的认识",
+     "unit": "U07",
+     "level": "六年上"
+    },
+    {
+     "id": "17075f84-4447-4a68-bf1b-395061464ec4",
+     "code": "MA-8DF13FE3",
+     "name": "选择合适的统计图",
+     "unit": "U07",
+     "level": "六年上"
+    },
+    {
+     "id": "485c9381-9758-4fcc-b973-43b41bc85234",
+     "code": "MA-90C62DFE",
+     "name": "三种统计图的特点对比",
+     "unit": "U07",
+     "level": "六年上"
+    },
+    {
+     "id": "a279a7dd-b137-4f18-8c98-5dc31d1cd567",
+     "code": "MA-FF1B605D",
+     "name": "扇形统计图的特点",
+     "unit": "U07",
+     "level": "六年上"
+    },
+    {
+     "id": "3aac402d-d178-4551-884e-fafcf8f23014",
+     "code": "MA-00675CD6",
+     "name": "利用图形解决数的问题",
+     "unit": "U08",
+     "level": "六年上"
+    },
+    {
+     "id": "a2398d41-c5bd-476b-9b83-eb1dacd80a5c",
+     "code": "MA-02F7B099",
+     "name": "利用数解决图形的问题",
+     "unit": "U08",
+     "level": "六年上"
+    },
+    {
+     "id": "bb479adc-616e-4cea-a56c-49fe695039b9",
+     "code": "MA-E8C842FD",
+     "name": "数与形的结合",
+     "unit": "U08",
+     "level": "六年上"
+    },
+    {
+     "id": "725d178e-c0dd-420d-8b62-d4eae512b5e0",
+     "code": "MA-093E02E1",
+     "name": "用正负数表示相反意义的量",
+     "unit": "U01",
+     "level": "六年下"
+    }
+   ]
+  },
+  {
+   "dim": "数学概念",
+   "items": [
+    {
+     "id": "ff1a393a-2250-4ef9-b0b4-574afa6793ca",
+     "code": "MA-4ECC2980",
+     "name": "负数的认识",
+     "unit": "U01",
+     "level": "六年下"
+    },
+    {
+     "id": "48e19fe2-9f0a-4c46-b4be-7c19f112991b",
+     "code": "MA-77A49E57",
+     "name": "数轴",
+     "unit": "U01",
+     "level": "六年下"
+    },
+    {
+     "id": "9eec5983-64c1-46c3-ae92-de24dfeb66b0",
+     "code": "MA-88D96399",
+     "name": "0的特殊性",
+     "unit": "U01",
+     "level": "六年下"
+    },
+    {
+     "id": "ac54418e-84a8-417f-9ed8-e35164b92202",
+     "code": "MA-BED924CF",
+     "name": "正数和负数的表示方法",
+     "unit": "U01",
+     "level": "六年下"
+    },
+    {
+     "id": "3131b997-d989-4b51-b520-d6624a88f371",
+     "code": "MA-0B3D065D",
+     "name": "成数问题的计算",
+     "unit": "U02",
+     "level": "六年下"
+    },
+    {
+     "id": "62a4789f-d46f-442d-8951-38a6406e4194",
+     "code": "MA-19436FDC",
+     "name": "税率的意义",
+     "unit": "U02",
+     "level": "六年下"
+    },
+    {
+     "id": "5cf78a94-61b6-4db8-9575-e502cb8c3468",
+     "code": "MA-7F9E43B4",
+     "name": "成数的意义",
+     "unit": "U02",
+     "level": "六年下"
+    },
+    {
+     "id": "e805c9dc-1b80-40a1-9d81-83caecbf5d34",
+     "code": "MA-C9B177DD",
+     "name": "折扣的意义",
+     "unit": "U02",
+     "level": "六年下"
+    },
+    {
+     "id": "4031d1b6-f63d-4380-bc5f-e93b7d5e724c",
+     "code": "MA-D09798EE",
+     "name": "税率问题的计算",
+     "unit": "U02",
+     "level": "六年下"
+    },
+    {
+     "id": "fd439964-5dd9-400b-aff9-f26b63cf64d4",
+     "code": "MA-DB420584",
+     "name": "折扣问题的计算",
+     "unit": "U02",
+     "level": "六年下"
+    },
+    {
+     "id": "08b78970-8ed1-4129-9377-9d179de0d0b1",
+     "code": "MA-DDE17378",
+     "name": "选择最优方案",
+     "unit": "U02",
+     "level": "六年下"
+    },
+    {
+     "id": "a59704bc-f4b3-44d3-a40b-d299c44783eb",
+     "code": "MA-E2297C2E",
+     "name": "利率问题的计算",
+     "unit": "U02",
+     "level": "六年下"
+    },
+    {
+     "id": "5ffd7d47-ab35-4db0-9db8-41d75d9478ce",
+     "code": "MA-F40AC623",
+     "name": "百分数应用题的综合应用",
+     "unit": "U02",
+     "level": "六年下"
+    },
+    {
+     "id": "01442438-1a31-4d6b-b6ac-cf5006b3330a",
+     "code": "MA-F50323B8",
+     "name": "利率的意义",
+     "unit": "U02",
+     "level": "六年下"
+    },
+    {
+     "id": "f9e1faf5-331b-4e7a-8d2e-7012cbd0d3d4",
+     "code": "MA-04475169",
+     "name": "圆柱的侧面展开图",
+     "unit": "U03",
+     "level": "六年下"
+    },
+    {
+     "id": "5c6e24d0-73d6-4e31-b270-8c2336c25d55",
+     "code": "MA-18A94867",
+     "name": "圆柱体积公式的应用",
+     "unit": "U03",
+     "level": "六年下"
+    },
+    {
+     "id": "005da69f-c84d-4897-b6e5-410039808ccc",
+     "code": "MA-2B4FCA41",
+     "name": "圆锥的体积公式",
+     "unit": "U03",
+     "level": "六年下"
+    },
+    {
+     "id": "a91b4fbb-56e6-40f1-adc7-fd921ea4dd88",
+     "code": "MA-30B8E36B",
+     "name": "圆柱的特征",
+     "unit": "U03",
+     "level": "六年下"
+    }
+   ]
+  },
+  {
+   "dim": "数学概念",
+   "items": [
+    {
+     "id": "4583161d-8792-4934-969e-754826630281",
+     "code": "MA-7868099C",
+     "name": "圆柱体积的意义",
+     "unit": "U03",
+     "level": "六年下"
+    },
+    {
+     "id": "424ec411-7be0-4749-8e61-7d592d620b45",
+     "code": "MA-9735B6EC",
+     "name": "圆柱的体积公式",
+     "unit": "U03",
+     "level": "六年下"
+    },
+    {
+     "id": "0f08943b-13c0-408f-94ad-b84d63829ad6",
+     "code": "MA-A11E8E9F",
+     "name": "圆柱的侧面积",
+     "unit": "U03",
+     "level": "六年下"
+    },
+    {
+     "id": "91cb5b6f-636c-45a7-a372-7c7d432ac7de",
+     "code": "MA-B1402C2B",
+     "name": "圆锥体积公式的应用",
+     "unit": "U03",
+     "level": "六年下"
+    },
+    {
+     "id": "3cb1cc5f-c229-4075-94b1-3d949ba3fd8c",
+     "code": "MA-E5E204E2",
+     "name": "圆柱的表面积",
+     "unit": "U03",
+     "level": "六年下"
+    },
+    {
+     "id": "6526eec4-e7f2-44ee-b76f-daed9daa6078",
+     "code": "MA-E7C8C273",
+     "name": "圆锥的侧面展开图",
+     "unit": "U03",
+     "level": "六年下"
+    },
+    {
+     "id": "b45b6ede-f3c8-4a4b-a90d-b02cd10ffa4a",
+     "code": "MA-F7566DFC",
+     "name": "圆柱表面积的实际应用",
+     "unit": "U03",
+     "level": "六年下"
+    },
+    {
+     "id": "c4cef263-226b-4e8b-a265-a1a236eedd5b",
+     "code": "MA-F81BCFCA",
+     "name": "圆锥的特征",
+     "unit": "U03",
+     "level": "六年下"
+    },
+    {
+     "id": "cbbaec7d-b949-4f0c-812d-4b281a36dd3a",
+     "code": "MA-06664CE5",
+     "name": "正比例关系的图像",
+     "unit": "U04",
+     "level": "六年下"
+    },
+    {
+     "id": "f49db69d-1040-43fc-9250-e9b4872a7ad6",
+     "code": "MA-261A9FA1",
+     "name": "比例尺",
+     "unit": "U04",
+     "level": "六年下"
+    },
+    {
+     "id": "5f6a48df-3be9-492f-9da1-017d0eeb9daa",
+     "code": "MA-33E89330",
+     "name": "解比例",
+     "unit": "U04",
+     "level": "六年下"
+    },
+    {
+     "id": "69d927f3-cb8b-43ca-8349-8514f3312edd",
+     "code": "MA-37A5C718",
+     "name": "比例的意义",
+     "unit": "U04",
+     "level": "六年下"
+    },
+    {
+     "id": "123c2f2c-2f36-4cce-987d-b4c21a3af9e2",
+     "code": "MA-3825292F",
+     "name": "反比例的意义",
+     "unit": "U04",
+     "level": "六年下"
+    },
+    {
+     "id": "b63c9dd6-2ada-463a-aac5-8ca4a8b23ec9",
+     "code": "MA-57F0BF94",
+     "name": "图形的放大与缩小",
+     "unit": "U04",
+     "level": "六年下"
+    },
+    {
+     "id": "2fd4adbb-45e9-4e01-b76a-29e563c97b64",
+     "code": "MA-5DE5650D",
+     "name": "比例的基本性质",
+     "unit": "U04",
+     "level": "六年下"
+    },
+    {
+     "id": "168b8e07-7ba5-47de-b5ca-f403c6e4ed5c",
+     "code": "MA-6F2F1333",
+     "name": "正比例的意义",
+     "unit": "U04",
+     "level": "六年下"
+    },
+    {
+     "id": "51e6ad55-59ed-4551-9bbd-24e212ca1239",
+     "code": "MA-83FEFE21",
+     "name": "比例尺的应用",
+     "unit": "U04",
+     "level": "六年下"
+    },
+    {
+     "id": "e6ea1798-b74c-4dae-acba-ebe403422fe7",
+     "code": "MA-955BA2FB",
+     "name": "正比例和反比例的对比",
+     "unit": "U04",
+     "level": "六年下"
+    }
+   ]
+  },
+  {
+   "dim": "数学概念",
+   "items": [
+    {
+     "id": "121b1e9b-015c-424e-93b9-462cf5b92dd7",
+     "code": "MA-9D42B6CB",
+     "name": "比例的综合应用",
+     "unit": "U04",
+     "level": "六年下"
+    },
+    {
+     "id": "27579e07-6090-40e0-a6cd-2cd38bf2a3a7",
+     "code": "MA-C25AEAC8",
+     "name": "用比例解决问题",
+     "unit": "U04",
+     "level": "六年下"
+    },
+    {
+     "id": "09fa8efc-d3a8-46fb-8dd0-9576167e8dc1",
+     "code": "MA-0D472DC1",
+     "name": "鸽巢原理的应用",
+     "unit": "U05",
+     "level": "六年下"
+    },
+    {
+     "id": "f0ced139-f471-4603-bf38-a0019804fd19",
+     "code": "MA-691C5FC8",
+     "name": "鸽巢原理（二）",
+     "unit": "U05",
+     "level": "六年下"
+    },
+    {
+     "id": "b11530e5-e5e7-4eb0-b3e0-0ea64aaf30bc",
+     "code": "MA-9F7B5D40",
+     "name": "鸽巢原理（一）",
+     "unit": "U05",
+     "level": "六年下"
+    }
+   ]
+  }
+ ]
+}

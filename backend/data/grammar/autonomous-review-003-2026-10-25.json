@@ -1,0 +1,1165 @@
+{
+  "method": "assistant_semantic_self_review",
+  "reviewer_kind": "assistant",
+  "reviewer_name": "Codex",
+  "blind_attempt": false,
+  "same_author_and_reviewer": true,
+  "authorization": "用户2026-10-25授权长程推进，无需用户评审；由助手真实标注地自主语义复核验收，不冒充人类教师或独立盲审。",
+  "batches": [
+    "grammar-p2-words-20261025-v2"
+  ],
+  "scope": "P2题位129—192：补齐词性篇剩61道并衔接3道基础句型/成分；已针对重复风险更换物主代词视角及撇号辨析，并校准难度。",
+  "items": [
+    {
+      "id": "19ff34fd-83d4-5b87-a5dd-2c45d34aa36d",
+      "batch_item_id": "P2-129",
+      "fingerprint": "cbd99790a7cccb2208b040b61ce688967c864201d2608cfe94c565a29cf7e79a",
+      "checked_answer": "C",
+      "reason": "已逐题阅读、代入选项；核对词性与成分、语境指称及语域，不将常见倾向误当绝对规则。smooth 放在 stone 前描述光滑的性质，是形容词作修饰语；它不是地点、时间或动作名称。",
+      "option_reviews": {
+        "A": "smooth 描述性质，不是给石头命名。",
+        "B": "smooth 没有提供钟点或发生时间。",
+        "C": "smooth 放在 stone 前描述光滑的性质，是形容词作修饰语；它不是地点、时间或动作名称。",
+        "D": "smooth 在这里不是动作谓语，而是修饰 stone 的形容词。"
+      },
+      "checks": {
+        "context_sufficient": true,
+        "unique_answer": true,
+        "explanation_consistent": true,
+        "answer_supported": true
+      }
+    },
+    {
+      "id": "6c977698-0207-52bc-875e-faf382b1874f",
+      "batch_item_id": "P2-130",
+      "fingerprint": "b24972cb6be52fee231a4c8f2a4d11a11f9b1f88743f038a2cb6c76cddc8b586",
+      "checked_answer": "D",
+      "reason": "已逐题阅读、代入选项；核对词性与成分、语境指称及语域，不将常见倾向误当绝对规则。green 说明 fence 被刷成绿色，是补充宾语状态的形容词；不能因其不在名词前就认不出它的词性。",
+      "option_reviews": {
+        "A": "green 描述 fence 的颜色，不说明动作速度或方式。",
+        "B": "green 是颜色词，不给出日期。",
+        "C": "green 不表示次数，而补充说明宾语状态。",
+        "D": "green 说明 fence 被刷成绿色，是补充宾语状态的形容词；不能因其不在名词前就认不出它的词性。"
+      },
+      "checks": {
+        "context_sufficient": true,
+        "unique_answer": true,
+        "explanation_consistent": true,
+        "answer_supported": true
+      }
+    },
+    {
+      "id": "2749f253-1626-5b0b-9e91-3c709e85a7ce",
+      "batch_item_id": "P2-131",
+      "fingerprint": "bd948d46cb9c4f24f77c23f9b67c7cbf86f591ff1fd45940d3587f74bf15cfaa",
+      "checked_answer": "错误",
+      "reason": "已逐题阅读、代入选项；核对词性与成分、语境指称及语域，不将常见倾向误当绝对规则。friendly 在该短语中修饰 neighbour，表示友好的，是形容词。判断词性要结合实际作用，不能只按词尾 ly 判定。",
+      "option_reviews": {},
+      "checks": {
+        "context_sufficient": true,
+        "unique_answer": true,
+        "explanation_consistent": true,
+        "answer_supported": true
+      }
+    },
+    {
+      "id": "6d4ac87f-8fae-58eb-b15e-bab14e7bd1b6",
+      "batch_item_id": "P2-132",
+      "fingerprint": "b3ef28de36ce449ccf90d99e532749354882180ebbe89193167319b48c0ae23d",
+      "checked_answer": "A",
+      "reason": "已逐题阅读、代入选项；核对词性与成分、语境指称及语域，不将常见倾向误当绝对规则。Luckily 是对整个情况的评价性副词，不是车的特征，也不是承担时态的谓语动词。",
+      "option_reviews": {
+        "A": "Luckily 是对整个情况的评价性副词，不是车的特征，也不是承担时态的谓语动词。",
+        "B": "Luckily 不描写公交车颜色，而评价整个事情。",
+        "C": "副词不负责改变 nobody 的数。",
+        "D": "Luckily 不是有限动词，句子的动作是 missed。"
+      },
+      "checks": {
+        "context_sufficient": true,
+        "unique_answer": true,
+        "explanation_consistent": true,
+        "answer_supported": true
+      }
+    },
+    {
+      "id": "66c2fe72-4bae-5074-b3f2-9a4620befac2",
+      "batch_item_id": "P2-133",
+      "fingerprint": "adc339fcef66f4a358ed3d2de0d527b83309d8110143deee54c36a4afe2f5222",
+      "checked_answer": "B",
+      "reason": "已逐题阅读、代入选项；核对词性与成分、语境指称及语域，不将常见倾向误当绝对规则。a fast train 中 fast 描写火车；moves fast 中 fast 描写运动的方式。词性取决于用法，不只由拼写决定。",
+      "option_reviews": {
+        "A": "fast 两处都不命名物体，而分别说明特点和运动方式。",
+        "B": "a fast train 中 fast 描写火车；moves fast 中 fast 描写运动的方式。词性取决于用法，不只由拼写决定。",
+        "C": "同一拼写不保证词性固定，应看修饰对象。",
+        "D": "fast 在这些结构中既非动作谓语，也非冠词。"
+      },
+      "checks": {
+        "context_sufficient": true,
+        "unique_answer": true,
+        "explanation_consistent": true,
+        "answer_supported": true
+      }
+    },
+    {
+      "id": "ad329e11-296e-5bbe-b713-0237fb223cdd",
+      "batch_item_id": "P2-134",
+      "fingerprint": "ceec7213c81c7bffde15f5233db47c7d54f674536a99e43be57bebe2c964219a",
+      "checked_answer": "错误",
+      "reason": "已逐题阅读、代入选项；核对词性与成分、语境指称及语域，不将常见倾向误当绝对规则。very 在这里修饰形容词 happy 的程度，仍是副词。副词除修饰动词外，也可修饰形容词或其他副词，不能把作用范围缩成只修饰动作。",
+      "option_reviews": {},
+      "checks": {
+        "context_sufficient": true,
+        "unique_answer": true,
+        "explanation_consistent": true,
+        "answer_supported": true
+      }
+    },
+    {
+      "id": "d0d171cc-d844-530c-a6bd-a89313e8905c",
+      "batch_item_id": "P2-135",
+      "fingerprint": "83624906722520266e10c7d9d473b2b6db7d0d001c1e373b8dc7a0a02a855dda",
+      "checked_answer": "C",
+      "reason": "已逐题阅读、代入选项；核对词性与成分、语境指称及语域，不将常见倾向误当绝对规则。冠词帮助限定名词的指称，不能据此判断名词一定作什么成分，也不负责时态或复数变化。",
+      "option_reviews": {
+        "A": "名词没有这种由冠词形成的过去式变化。",
+        "B": "带冠词的名词短语也可以作宾语等其他成分。",
+        "C": "冠词帮助限定名词的指称，不能据此判断名词一定作什么成分，也不负责时态或复数变化。",
+        "D": "冠词不构成名词复数，复数还需 boats 等形式。"
+      },
+      "checks": {
+        "context_sufficient": true,
+        "unique_answer": true,
+        "explanation_consistent": true,
+        "answer_supported": true
+      }
+    },
+    {
+      "id": "85f43c46-277c-556e-99cb-ad4970e3bd18",
+      "batch_item_id": "P2-136",
+      "fingerprint": "e81fcdd3dbfa42c8d12d3c3d7233eed0aff03bf58bdca07e119c1f392dea7125",
+      "checked_answer": "D",
+      "reason": "已逐题阅读、代入选项；核对词性与成分、语境指称及语域，不将常见倾向误当绝对规则。a/an 看紧随词的首音素。useful 以辅音 /j/ 开头，所以 a useful map 正确，不能机械按字母 u 选 an。",
+      "option_reviews": {
+        "A": "元音字母不等于元音音素，useful 的首音不是元音。",
+        "B": "单数可数名词泛指时正可用 a/an。",
+        "C": "形容词修饰不取消冠词，本题仍需要表示一个的限定。",
+        "D": "a/an 看紧随词的首音素。useful 以辅音 /j/ 开头，所以 a useful map 正确，不能机械按字母 u 选 an。"
+      },
+      "checks": {
+        "context_sufficient": true,
+        "unique_answer": true,
+        "explanation_consistent": true,
+        "answer_supported": true
+      }
+    },
+    {
+      "id": "e7981a29-459c-5970-ac19-56f167a4f249",
+      "batch_item_id": "P2-137",
+      "fingerprint": "ad86ec378c0072aa6b1853027b8210e10bfbfb0896456a6e6b2a58865c0c2650",
+      "checked_answer": "错误",
+      "reason": "已逐题阅读、代入选项；核对词性与成分、语境指称及语域，不将常见倾向误当绝对规则。the 可以限定复数 children，后面的 in our class 进一步说明指哪一群孩子。the 既可用于单数，也可用于复数或特指的不可数名词。",
+      "option_reviews": {},
+      "checks": {
+        "context_sufficient": true,
+        "unique_answer": true,
+        "explanation_consistent": true,
+        "answer_supported": true
+      }
+    },
+    {
+      "id": "5aa7ad05-71f2-52b7-9a90-58c4de04e9a0",
+      "batch_item_id": "P2-138",
+      "fingerprint": "500b68d3a454a07c34b81e40a6c412f66046b0902d77945b3ee7d837f938390e",
+      "checked_answer": "A",
+      "reason": "已逐题阅读、代入选项；核对词性与成分、语境指称及语域，不将常见倾向误当绝对规则。and 常连接平行内容，because 引出原因从句。连词的分类依据连接方式，不是只按句子长短或单词数量。",
+      "option_reviews": {
+        "A": "and 常连接平行内容，because 引出原因从句。连词的分类依据连接方式，不是只按句子长短或单词数量。",
+        "B": "两者在这些用法中是连接词，不是给物品命名。",
+        "C": "because 可引导含主谓结构的原因从句。",
+        "D": "and 也可连接名词等平等的词或短语。"
+      },
+      "checks": {
+        "context_sufficient": true,
+        "unique_answer": true,
+        "explanation_consistent": true,
+        "answer_supported": true
+      }
+    },
+    {
+      "id": "226b6a1e-ab48-57f9-81d2-09c4f74d964f",
+      "batch_item_id": "P2-139",
+      "fingerprint": "53b89c44fef609d5b3a492510e1c4083184cd6cf4182ea3940081ad210beaa72",
+      "checked_answer": "B",
+      "reason": "已逐题阅读、代入选项；核对词性与成分、语境指称及语域，不将常见倾向误当绝对规则。if 引出的条件是天气干燥，主句说明满足条件时将采取的活动，不能理解为已完成事件或反向因果。",
+      "option_reviews": {
+        "A": "will 指向安排，if 条件并未报告已经吃完。",
+        "B": "if 引出的条件是天气干燥，主句说明满足条件时将采取的活动，不能理解为已完成事件或反向因果。",
+        "C": "颠倒了关系，条件不是由吃饭造成的天气变化。",
+        "D": "天气条件不等于具体几点钟。"
+      },
+      "checks": {
+        "context_sufficient": true,
+        "unique_answer": true,
+        "explanation_consistent": true,
+        "answer_supported": true
+      }
+    },
+    {
+      "id": "f5bd03d1-3168-5549-bcd6-7473f23672b9",
+      "batch_item_id": "P2-140",
+      "fingerprint": "670309d5bad19bab30410502623bd7211b5aba214fc440e314e38ddc1fcf153e",
+      "checked_answer": "错误",
+      "reason": "已逐题阅读、代入选项；核对词性与成分、语境指称及语域，不将常见倾向误当绝对规则。and 连接 bread 和 milk 两种物品，but 连接买了东西与忘记鸡蛋之间的转折，两者连接不同层次，结构和关系清楚，可以共现。",
+      "option_reviews": {},
+      "checks": {
+        "context_sufficient": true,
+        "unique_answer": true,
+        "explanation_consistent": true,
+        "answer_supported": true
+      }
+    },
+    {
+      "id": "64509205-f740-58ea-bb6c-24017e74d61b",
+      "batch_item_id": "P2-141",
+      "fingerprint": "9c645eebe09b0b3af712c47a3ba83dba9a284d3cf096b89a16cc6848a27616bf",
+      "checked_answer": "C",
+      "reason": "已逐题阅读、代入选项；核对词性与成分、语境指称及语域，不将常见倾向误当绝对规则。before 引导 the guests arrive 这个时间从句，说明整理动作在到客之前；不能换成 after 的先后关系。",
+      "option_reviews": {
+        "A": "这把 before 表达的先后关系颠倒了。",
+        "B": "句子给时间先后，不表达客人到来这个因果结果。",
+        "C": "before 引导 the guests arrive 这个时间从句，说明整理动作在到客之前；不能换成 after 的先后关系。",
+        "D": "before 明确建立了两个事件的时间关系。"
+      },
+      "checks": {
+        "context_sufficient": true,
+        "unique_answer": true,
+        "explanation_consistent": true,
+        "answer_supported": true
+      }
+    },
+    {
+      "id": "e809c90c-98bc-55af-9750-a0890d6a5cc4",
+      "batch_item_id": "P2-142",
+      "fingerprint": "6c1ceb40f956f54607e21b7bfa74bc4d44001ad6ea71c042832be98e0f3cc6ac",
+      "checked_answer": "D",
+      "reason": "已逐题阅读、代入选项；核对词性与成分、语境指称及语域，不将常见倾向误当绝对规则。完整书面复合句通常有主句和从句；但在该Why问答里，Because it needs light. 自然承接原因，不能把对话省略一概判错。",
+      "option_reviews": {
+        "A": "这个结论忽略了对话允许省略已知内容。",
+        "B": "because of 后不能直接接 it needs light 这个完整从句。",
+        "C": "needs light 解释为什么放窗边，正是原因信息。",
+        "D": "完整书面复合句通常有主句和从句；但在该Why问答里，Because it needs light. 自然承接原因，不能把对话省略一概判错。"
+      },
+      "checks": {
+        "context_sufficient": true,
+        "unique_answer": true,
+        "explanation_consistent": true,
+        "answer_supported": true
+      }
+    },
+    {
+      "id": "b189d599-f0ad-5af0-89a9-b219c2e2432f",
+      "batch_item_id": "P2-143",
+      "fingerprint": "27dea24a45964657a17de2193746e2591a78a7cc6e78c43d7292017884ebce41",
+      "checked_answer": "A",
+      "reason": "已逐题阅读、代入选项；核对词性与成分、语境指称及语域，不将常见倾向误当绝对规则。Wow 在该话语中直接表示惊叹。后面的句子再说明惊叹对象，不能把感叹词误当作数词或因果连接词。",
+      "option_reviews": {
+        "A": "Wow 在该话语中直接表示惊叹。后面的句子再说明惊叹对象，不能把感叹词误当作数词或因果连接词。",
+        "B": "Wow 不是数词，也不把 model 变成复数。",
+        "C": "Wow 不是动词时态变化的组成部分。",
+        "D": "Wow 独立表达情绪，不是引导原因从句的连词。"
+      },
+      "checks": {
+        "context_sufficient": true,
+        "unique_answer": true,
+        "explanation_consistent": true,
+        "answer_supported": true
+      }
+    },
+    {
+      "id": "b8f7ff59-2ec8-5b44-bb0c-b4575848c7b5",
+      "batch_item_id": "P2-144",
+      "fingerprint": "6674a9dc4d458f2aeba036455781cb6cdf54b73e5d41b8eb02468a19145a8c8b",
+      "checked_answer": "B",
+      "reason": "已逐题阅读、代入选项；核对词性与成分、语境指称及语域，不将常见倾向误当绝对规则。动作情境是手肘碰桌子，Ouch! 表示即时疼痛反应，不是告别、所属关系或价格提问。",
+      "option_reviews": {
+        "A": "道别通常用 goodbye 等表达，不是此处撞到手肘的反应。",
+        "B": "动作情境是手肘碰桌子，Ouch! 表示即时疼痛反应，不是告别、所属关系或价格提问。",
+        "C": "Ouch 不提供桌子的所有者。",
+        "D": "Ouch 在这里不是询问价格的疑问词。"
+      },
+      "checks": {
+        "context_sufficient": true,
+        "unique_answer": true,
+        "explanation_consistent": true,
+        "answer_supported": true
+      }
+    },
+    {
+      "id": "3238532c-0bec-544b-a5e4-18a87e9ff113",
+      "batch_item_id": "P2-145",
+      "fingerprint": "56cb4944cdf3e566a137b56a6358a265b442a8909f4921a3468fa6919699dd43",
+      "checked_answer": "错误",
+      "reason": "已逐题阅读、代入选项；核对词性与成分、语境指称及语域，不将常见倾向误当绝对规则。感叹词可独立用感叹号，也可在句首后接逗号衔接后面的句子。Wow, that is impressive. 可以成立，不是所有情绪表达都必须切成两个感叹句。",
+      "option_reviews": {},
+      "checks": {
+        "context_sufficient": true,
+        "unique_answer": true,
+        "explanation_consistent": true,
+        "answer_supported": true
+      }
+    },
+    {
+      "id": "eb15084c-b3d2-56c1-b8f9-2cc816be5bd9",
+      "batch_item_id": "P2-146",
+      "fingerprint": "2dd7a955de4f0d78aa6de26f51fc9c551c7145831ee30f097fda72544075c8b7",
+      "checked_answer": "C",
+      "reason": "已逐题阅读、代入选项；核对词性与成分、语境指称及语域，不将常见倾向误当绝对规则。happiness 是抽象名词，happy 是形容词，happily 是副词。词是否可见、可触摸，不是判定名词的必要条件。",
+      "option_reviews": {
+        "A": "happy 通常是形容词，描述开心的状态。",
+        "B": "happily 是副词，常说明动作方式。",
+        "C": "happiness 是抽象名词，happy 是形容词，happily 是副词。词是否可见、可触摸，不是判定名词的必要条件。",
+        "D": "这是动词加形容词的结构，不是一个表示幸福的名词。"
+      },
+      "checks": {
+        "context_sufficient": true,
+        "unique_answer": true,
+        "explanation_consistent": true,
+        "answer_supported": true
+      }
+    },
+    {
+      "id": "0f71c6fe-903a-5eee-91f8-b75784c481e6",
+      "batch_item_id": "P2-147",
+      "fingerprint": "3ee160f8b4bf528e2743a0834752150de232fa1c9659a3cd96a07faa60e53579",
+      "checked_answer": "D",
+      "reason": "已逐题阅读、代入选项；核对词性与成分、语境指称及语域，不将常见倾向误当绝对规则。boats 是物体名称，the、two、small、wooden 分别限定或修饰它。找中心名词不能只看哪个词靠前或哪个词描述得具体。",
+      "option_reviews": {
+        "A": "two 给出数量，但不是所指物体的名称。",
+        "B": "small 描写大小，不能代替物体名称作为该小组中心。",
+        "C": "wooden 说明材质，修饰的对象仍是 boats。",
+        "D": "boats 是物体名称，the、two、small、wooden 分别限定或修饰它。找中心名词不能只看哪个词靠前或哪个词描述得具体。"
+      },
+      "checks": {
+        "context_sufficient": true,
+        "unique_answer": true,
+        "explanation_consistent": true,
+        "answer_supported": true
+      }
+    },
+    {
+      "id": "8260dccf-aea8-50a5-bc99-f2faf8b54a91",
+      "batch_item_id": "P2-148",
+      "fingerprint": "b8b202b4c7e2078b75d1a9e919c4405057bc0bf831fd1f65705724a8f50aa6ee",
+      "checked_answer": "错误",
+      "reason": "已逐题阅读、代入选项；核对词性与成分、语境指称及语域，不将常见倾向误当绝对规则。music 仍是名词，在本句中作 enjoy 的宾语。名词可以作主语、宾语、表语等成分，不能把一种句子岗位当成该词性的唯一用途。",
+      "option_reviews": {},
+      "checks": {
+        "context_sufficient": true,
+        "unique_answer": true,
+        "explanation_consistent": true,
+        "answer_supported": true
+      }
+    },
+    {
+      "id": "e3f983a0-2660-58c0-8fe3-9fd763449070",
+      "batch_item_id": "P2-149",
+      "fingerprint": "acfa3783ef9f9616775de814e6e43f5685a43d1a4ac47c0bdb2468de438136c1",
+      "checked_answer": "A",
+      "reason": "已逐题阅读、代入选项；核对词性与成分、语境指称及语域，不将常见倾向误当绝对规则。six 为基数词，sixth 为序数词；数量与次序是不同的信息，不能仅因都与6有关就互换。",
+      "option_reviews": {
+        "A": "six 为基数词，sixth 为序数词；数量与次序是不同的信息，不能仅因都与6有关就互换。",
+        "B": "把基数词和序数词的用途颠倒了。",
+        "C": "两者是数词用法，不是某件物品的名称。",
+        "D": "数词常与名词组合，如 six books 或 the sixth book。"
+      },
+      "checks": {
+        "context_sufficient": true,
+        "unique_answer": true,
+        "explanation_consistent": true,
+        "answer_supported": true
+      }
+    },
+    {
+      "id": "4ad2e072-4e9c-53d5-bc9a-19eab9d10c76",
+      "batch_item_id": "P2-150",
+      "fingerprint": "4ef8a975f1ff55ba13579cd69ba09439c398d9865a64e650779e10852fe35423",
+      "checked_answer": "B",
+      "reason": "已逐题阅读、代入选项；核对词性与成分、语境指称及语域，不将常见倾向误当绝对规则。the fourth book 指第四本；four books 只给出数量。总共有九本不妨碍其中一本位于第四，须分开判断总量与位置。",
+      "option_reviews": {
+        "A": "这表示四本书的数量，不定位其中第四本。",
+        "B": "the fourth book 指第四本；four books 只给出数量。总共有九本不妨碍其中一本位于第四，须分开判断总量与位置。",
+        "C": "这指整组九本书，没有选出第四本。",
+        "D": "题干定位单独一本，不能把 book 写为复数。"
+      },
+      "checks": {
+        "context_sufficient": true,
+        "unique_answer": true,
+        "explanation_consistent": true,
+        "answer_supported": true
+      }
+    },
+    {
+      "id": "5e4b3274-a17e-5f8b-8aa3-d3174f14e414",
+      "batch_item_id": "P2-151",
+      "fingerprint": "51f8140c66d40653b5bc294f779b205878cbcc879f56fd4bb87822a489494432",
+      "checked_answer": "C",
+      "reason": "已逐题阅读、代入选项；核对词性与成分、语境指称及语域，不将常见倾向误当绝对规则。定位第五次要用 fifth，且 attempt 保持单数。my 已充当限定词，不再加入 the，也不能把这个位置表达改成五次的总量。",
+      "option_reviews": {
+        "A": "这改成五次尝试的数量，不再定位第五次这一次。",
+        "B": "my 已限定名词，不能在这里叠加 the。",
+        "C": "定位第五次要用 fifth，且 attempt 保持单数。my 已充当限定词，不再加入 the，也不能把这个位置表达改成五次的总量。",
+        "D": "five 的序数词是 fifth，不是直接加 th 的 fiveth。"
+      },
+      "checks": {
+        "context_sufficient": true,
+        "unique_answer": true,
+        "explanation_consistent": true,
+        "answer_supported": true
+      }
+    },
+    {
+      "id": "67886b0b-522c-5d8a-9431-0e0b29fd81d2",
+      "batch_item_id": "P2-152",
+      "fingerprint": "28976ed55f3ad441e250de0e99823ac681b347a2cf3d9e5a3b380175cefd829c",
+      "checked_answer": "D",
+      "reason": "已逐题阅读、代入选项；核对词性与成分、语境指称及语域，不将常见倾向误当绝对规则。adj. 是 adjective 的常见缩写，提示形容词用法。它不等于时态、数量或固定句首位置。",
+      "option_reviews": {
+        "A": "adj. 标记词性，不给出名词复数变化。",
+        "B": "adj. 不是过去时标记。",
+        "C": "词性标签不规定这个词只可出现在句首。",
+        "D": "adj. 是 adjective 的常见缩写，提示形容词用法。它不等于时态、数量或固定句首位置。"
+      },
+      "checks": {
+        "context_sufficient": true,
+        "unique_answer": true,
+        "explanation_consistent": true,
+        "answer_supported": true
+      }
+    },
+    {
+      "id": "b7acf402-ffd9-5215-8cd7-6bc6cd4a9c96",
+      "batch_item_id": "P2-153",
+      "fingerprint": "06ecc6fec4b8eb8dced36fb61717394d983399083f605bb0cc228ef556939ff0",
+      "checked_answer": "A",
+      "reason": "已逐题阅读、代入选项；核对词性与成分、语境指称及语域，不将常见倾向误当绝对规则。a watch 是买到的物品，watch the birds 是观察动作。不能先给某个拼写固定一个词性，再忽略具体句子的使用。",
+      "option_reviews": {
+        "A": "a watch 是买到的物品，watch the birds 是观察动作。不能先给某个拼写固定一个词性，再忽略具体句子的使用。",
+        "B": "上下文分别是购买的物品和观察动作，不是人名。",
+        "C": "同样拼写可有不同词性，第二句 watch 充当动作谓语。",
+        "D": "a watch 中 watch 是名词，后一句中的 watch 也不是冠词。"
+      },
+      "checks": {
+        "context_sufficient": true,
+        "unique_answer": true,
+        "explanation_consistent": true,
+        "answer_supported": true
+      }
+    },
+    {
+      "id": "42405750-2336-531f-ba9f-6f5c1a7a58a2",
+      "batch_item_id": "P2-154",
+      "fingerprint": "e5ba7c154fc65faaf97a6441d412d8eb88f83accfae87e7d1fb208d3ce121603",
+      "checked_answer": "错误",
+      "reason": "已逐题阅读、代入选项；核对词性与成分、语境指称及语域，不将常见倾向误当绝对规则。narrow 的词性是形容词，在该句中作表语；is 是系动词。表语是句子成分名称，动词是词性名称，不能由担任表语推成动词。",
+      "option_reviews": {},
+      "checks": {
+        "context_sufficient": true,
+        "unique_answer": true,
+        "explanation_consistent": true,
+        "answer_supported": true
+      }
+    },
+    {
+      "id": "130f73c0-b33f-5909-8f66-0a5d99bece35",
+      "batch_item_id": "P2-155",
+      "fingerprint": "5043e120395d3ab69cf0ad4a52c319f357156b51d05c69d6b4c2032fa6e89511",
+      "checked_answer": "B",
+      "reason": "已逐题阅读、代入选项；核对词性与成分、语境指称及语域，不将常见倾向误当绝对规则。on 与 the shelf 组成位置短语，说明物体与架子的关系；词短不短不是分类依据。",
+      "option_reviews": {
+        "A": "on 不是复数标记，不能把 shelf 变成复数。",
+        "B": "on 与 the shelf 组成位置短语，说明物体与架子的关系；词短不短不是分类依据。",
+        "C": "shelf 在此是名词，on 也不是过去时变化。",
+        "D": "on 在此是表示位置的介词，不是情绪感叹词。"
+      },
+      "checks": {
+        "context_sufficient": true,
+        "unique_answer": true,
+        "explanation_consistent": true,
+        "answer_supported": true
+      }
+    },
+    {
+      "id": "a1531702-90b4-5449-a89e-825e07b56669",
+      "batch_item_id": "P2-156",
+      "fingerprint": "28702edb45eee19ff9ac822167d25974b69f32ba4c949d0c2f21792d0e1dbd41",
+      "checked_answer": "C",
+      "reason": "已逐题阅读、代入选项；核对词性与成分、语境指称及语域，不将常见倾向误当绝对规则。in red 以衣着特征修饰 girl，在两人中确定穿红衣者；介词短语的作用不能只理解为句末地点状语。",
+      "option_reviews": {
+        "A": "in red 明确指穿红色衣服，不是蓝色衣服。",
+        "B": "这个短语识别其中一人，不表达两人的所属关系。",
+        "C": "in red 以衣着特征修饰 girl，在两人中确定穿红衣者；介词短语的作用不能只理解为句末地点状语。",
+        "D": "题干说的是衣着，不能忽略语境改成城市位置。"
+      },
+      "checks": {
+        "context_sufficient": true,
+        "unique_answer": true,
+        "explanation_consistent": true,
+        "answer_supported": true
+      }
+    },
+    {
+      "id": "d905292b-c509-5c84-873c-1d42ddaa071b",
+      "batch_item_id": "P2-157",
+      "fingerprint": "64491277bbd404c8fd2b3acaf88169ca50789ebae739a688f821b6a3c5c6f54a",
+      "checked_answer": "错误",
+      "reason": "已逐题阅读、代入选项；核对词性与成分、语境指称及语域，不将常见倾向误当绝对规则。after 可与 washing the dishes 这样的动名词结构组合，表示洗完碗之后。介词后常接名词、代词或动名词，不能仅据 ing 形式判错。",
+      "option_reviews": {},
+      "checks": {
+        "context_sufficient": true,
+        "unique_answer": true,
+        "explanation_consistent": true,
+        "answer_supported": true
+      }
+    },
+    {
+      "id": "6cac6caf-9754-5329-a0f0-5846f2de1df3",
+      "batch_item_id": "P2-158",
+      "fingerprint": "dc823f665d0a1a2898bbb42778aaca1fcbc7e2cff6a340d7b1ca88a520c159cf",
+      "checked_answer": "D",
+      "reason": "已逐题阅读、代入选项；核对词性与成分、语境指称及语域，不将常见倾向误当绝对规则。on Friday evening 指明确的周五晚上。泛指晚间常用 in the evening，不能不看具体日期信息机械套用。",
+      "option_reviews": {
+        "A": "此处明确为周五晚上，不是泛指的 in the evening。",
+        "B": "at 常用于具体钟点，Friday evening 是具体某天的一段时间。",
+        "C": "since 表从某起点延续，不符合这一次相约见面的安排。",
+        "D": "on Friday evening 指明确的周五晚上。泛指晚间常用 in the evening，不能不看具体日期信息机械套用。"
+      },
+      "checks": {
+        "context_sufficient": true,
+        "unique_answer": true,
+        "explanation_consistent": true,
+        "answer_supported": true
+      }
+    },
+    {
+      "id": "ff1fe948-7ed1-50c6-b4a2-af5ce64cb72a",
+      "batch_item_id": "P2-159",
+      "fingerprint": "160891a4510699f6e78ee911a2a9b7cd2952311bc13b8bc2a55d88e8c46a6408",
+      "checked_answer": "A",
+      "reason": "已逐题阅读、代入选项；核对词性与成分、语境指称及语域，不将常见倾向误当绝对规则。on Christmas Day 指具体一天；at Christmas 是常见的节日期间表达。不能仅看到节日名称就套用不区分形式的规则。",
+      "option_reviews": {
+        "A": "on Christmas Day 指具体一天；at Christmas 是常见的节日期间表达。不能仅看到节日名称就套用不区分形式的规则。",
+        "B": "明确的一天与节日期间应区分，不能忽略 Day。",
+        "C": "换成另一个绝对规则也不正确，需看时间表达具体形式。",
+        "D": "具体一天可以作为时间状语，没有必须删除的规则。"
+      },
+      "checks": {
+        "context_sufficient": true,
+        "unique_answer": true,
+        "explanation_consistent": true,
+        "answer_supported": true
+      }
+    },
+    {
+      "id": "c5c48c13-297c-536e-abf5-39af968d4585",
+      "batch_item_id": "P2-160",
+      "fingerprint": "cb3544f664d22df8bb1209c1110006d71572f1b254d3abbdbadd177b1e94d511",
+      "checked_answer": "B",
+      "reason": "已逐题阅读、代入选项；核对词性与成分、语境指称及语域，不将常见倾向误当绝对规则。with a broken strap 补充描述 backpack 的构造状态，即有一根断带。with 的意义应结合所修饰名词判断。",
+      "option_reviews": {
+        "A": "句子在描述背包特征，没有写字动作。",
+        "B": "with a broken strap 补充描述 backpack 的构造状态，即有一根断带。with 的意义应结合所修饰名词判断。",
+        "C": "with 不在此表达来源，也没有这样的人名信息。",
+        "D": "strap 是带子，短语在说明背包具有的部分而非旁边的人。"
+      },
+      "checks": {
+        "context_sufficient": true,
+        "unique_answer": true,
+        "explanation_consistent": true,
+        "answer_supported": true
+      }
+    },
+    {
+      "id": "c84234b2-d6c4-5053-936b-e6d5bddd3e51",
+      "batch_item_id": "P2-161",
+      "fingerprint": "146acc55b6aff47350931b3ef08b02ea0a53def697b42c19f2b523bc0ae97481",
+      "checked_answer": "C",
+      "reason": "已逐题阅读、代入选项；核对词性与成分、语境指称及语域，不将常见倾向误当绝对规则。looks like a bird 中 like 连接比较对象，表示像；I like the kite 中 like 表喜欢，充当实义谓语。词性及意义须按句子判断。",
+      "option_reviews": {
+        "A": "前句已有 looks，like a bird 在此是像一只鸟的补充内容。",
+        "B": "like 在这两处都不是时态或复数词尾。",
+        "C": "looks like a bird 中 like 连接比较对象，表示像；I like the kite 中 like 表喜欢，充当实义谓语。词性及意义须按句子判断。",
+        "D": "like 可表示像，与 looks 一起构成常见表达。"
+      },
+      "checks": {
+        "context_sufficient": true,
+        "unique_answer": true,
+        "explanation_consistent": true,
+        "answer_supported": true
+      }
+    },
+    {
+      "id": "b155bc0b-04fe-5c2f-8d85-f2c653318781",
+      "batch_item_id": "P2-162",
+      "fingerprint": "ffbe17fc1dcba2905ac9bc863af8e489b2ceb4bc8e5342ab61ac09f22a6a1501",
+      "checked_answer": "D",
+      "reason": "已逐题阅读、代入选项；核对词性与成分、语境指称及语域，不将常见倾向误当绝对规则。They 在此接续明确的复数名词短语 The players，避免再次重复队员名称；需结合句意确定指称。",
+      "option_reviews": {
+        "A": "They 是复数人称代词，此处衔接 players，不是单个 hall。",
+        "B": "代词在此有明确人群指称，不是整句文字本身。",
+        "C": "They 指执行动作的人，不是 left 这个动作。",
+        "D": "They 在此接续明确的复数名词短语 The players，避免再次重复队员名称；需结合句意确定指称。"
+      },
+      "checks": {
+        "context_sufficient": true,
+        "unique_answer": true,
+        "explanation_consistent": true,
+        "answer_supported": true
+      }
+    },
+    {
+      "id": "5fa71d53-afe7-56ed-b3cf-dcbf3d280acd",
+      "batch_item_id": "P2-163",
+      "fingerprint": "6728b682978a2676131fe1df80f792a8662e9bcad2843632bffec2cdcd544e6e",
+      "checked_answer": "A",
+      "reason": "已逐题阅读、代入选项；核对词性与成分、语境指称及语域，不将常见倾向误当绝对规则。前句有 mug 和 jug 两个可由 it 指代的物体，要明确杯子裂了，直接写 The mug was cracked.，不能换成壶或添加两者都裂。",
+      "option_reviews": {
+        "A": "前句有 mug 和 jug 两个可由 it 指代的物体，要明确杯子裂了，直接写 The mug was cracked.，不能换成壶或添加两者都裂。",
+        "B": "这明确说的是壶裂了，改变了要求表达的对象。",
+        "C": "把一件明确裂了的杯子扩大为两件都裂，添加未给事实。",
+        "D": "He 在该叙述中容易指Oliver，不能明确指杯子。"
+      },
+      "checks": {
+        "context_sufficient": true,
+        "unique_answer": true,
+        "explanation_consistent": true,
+        "answer_supported": true
+      }
+    },
+    {
+      "id": "7f7d3a5e-129e-538b-a9a9-4bfff9af69f3",
+      "batch_item_id": "P2-164",
+      "fingerprint": "039fe91019c149eb4e340089514ca43fd91a38939e120ca540a7ba4d54b34b6c",
+      "checked_answer": "B",
+      "reason": "已逐题阅读、代入选项；核对词性与成分、语境指称及语域，不将常见倾向误当绝对规则。正式语域可能使用 It is I.，但 It’s me. 是自然常见口语。不能把正式主格偏好推广为排除所有口语宾格形式的规则。",
+      "option_reviews": {
+        "A": "me 可作宾语及常见口语表语，不能全盘否定。",
+        "B": "正式语域可能使用 It is I.，但 It’s me. 是自然常见口语。不能把正式主格偏好推广为排除所有口语宾格形式的规则。",
+        "C": "该语序破坏了常见句子结构，不能解决所谓问题。",
+        "D": "It’s me. 用来确认说话者身份，不是数人。"
+      },
+      "checks": {
+        "context_sufficient": true,
+        "unique_answer": true,
+        "explanation_consistent": true,
+        "answer_supported": true
+      }
+    },
+    {
+      "id": "91b91b24-140c-5ebc-99c1-930a36f5f4ff",
+      "batch_item_id": "P2-165",
+      "fingerprint": "7d09c1de92fb682a108b5f05b63bcdc1368c06dbe937889f72301d971d617cc1",
+      "checked_answer": "C",
+      "reason": "已逐题阅读、代入选项；核对词性与成分、语境指称及语域，不将常见倾向误当绝对规则。说话者和朋友为我们，作 Can ... help? 的主语用 we。疑问句把 can 提前，并不改变主语所需的主格。",
+      "option_reviews": {
+        "A": "该位置是 help 的主语，规范结构用主格 we，不是宾格 us。",
+        "B": "our 是名词前的物主限定词，不能单独作此处主语。",
+        "C": "说话者和朋友为我们，作 Can ... help? 的主语用 we。疑问句把 can 提前，并不改变主语所需的主格。",
+        "D": "ours 表所属，不表示包括说话者在内的动作主体人称。"
+      },
+      "checks": {
+        "context_sufficient": true,
+        "unique_answer": true,
+        "explanation_consistent": true,
+        "answer_supported": true
+      }
+    },
+    {
+      "id": "569b1bbf-5056-5619-9094-106c557eceb6",
+      "batch_item_id": "P2-166",
+      "fingerprint": "0b66d9e8d85919dcaec017597840a238cf24328003b069a07df0f708d057c2c0",
+      "checked_answer": "D",
+      "reason": "已逐题阅读、代入选项；核对词性与成分、语境指称及语域，不将常见倾向误当绝对规则。Are they ready? 中 they 仍指准备好的人，是主语；are 的提前不会让主语变成宾语。",
+      "option_reviews": {
+        "A": "词的位置编号不能决定代词的格，需看它作什么成分。",
+        "B": "their 需要修饰名词，不能单独作该句主语。",
+        "C": "一般疑问句通常仍有主语，只是部分谓语提前。",
+        "D": "Are they ready? 中 they 仍指准备好的人，是主语；are 的提前不会让主语变成宾语。"
+      },
+      "checks": {
+        "context_sufficient": true,
+        "unique_answer": true,
+        "explanation_consistent": true,
+        "answer_supported": true
+      }
+    },
+    {
+      "id": "14511286-1d22-5665-a6d7-c50ac8630db5",
+      "batch_item_id": "P2-167",
+      "fingerprint": "db2dfa1bc2d91c07313c3d2244a243688c349719e95c8737fae7994bf204c47d",
+      "checked_answer": "A",
+      "reason": "已逐题阅读、代入选项；核对词性与成分、语境指称及语域，不将常见倾向误当绝对规则。介词 between 的补足内容包括 the coach 和 me。并列中的 and 不取消介词对代词格的要求。",
+      "option_reviews": {
+        "A": "介词 between 的补足内容包括 the coach 和 me。并列中的 and 不取消介词对代词格的要求。",
+        "B": "整个并列名词组作 between 的宾语，代词用宾格 me。",
+        "C": "my 需要修饰名词，不能在此单独作宾语。",
+        "D": "mine 表我的某物，不是这里“我本人”这个参与者。"
+      },
+      "checks": {
+        "context_sufficient": true,
+        "unique_answer": true,
+        "explanation_consistent": true,
+        "answer_supported": true
+      }
+    },
+    {
+      "id": "ad9752a9-0b4b-55e7-8424-ef80dcc3b020",
+      "batch_item_id": "P2-168",
+      "fingerprint": "f1b9bcccb8e962e2d20c3333c114e4de1d9c26e4e955aaf3309ffe9d4ea36eb8",
+      "checked_answer": "us",
+      "reason": "已逐题阅读、代入选项；核对词性与成分、语境指称及语域，不将常见倾向误当绝对规则。my sister and me 包括说话者且是两个人，作 led 的宾语时用 us。we 是主格，our 是物主限定词，均不能代替这里的宾语人群。",
+      "option_reviews": {},
+      "checks": {
+        "context_sufficient": true,
+        "unique_answer": true,
+        "explanation_consistent": true,
+        "answer_supported": true
+      }
+    },
+    {
+      "id": "f1114248-1b7d-5688-a0c7-1b5d4ac930ba",
+      "batch_item_id": "P2-169",
+      "fingerprint": "95542e2fd60d59d712d6f71d04c2c93cd159eaff9c2b3033128451a324aeb15e",
+      "checked_answer": "B",
+      "reason": "已逐题阅读、代入选项；核对词性与成分、语境指称及语域，不将常见倾向误当绝对规则。Eli口中的mine表示Eli自己所有；Mei转述时仍指这位男孩的手套，用his。所有者不变，但人称视角不能机械照抄。",
+      "option_reviews": {
+        "A": "Mei若直接说mine就变成她自己的手套，改变原有所有者。",
+        "B": "Eli口中的mine表示Eli自己所有；Mei转述时仍指这位男孩的手套，用his。所有者不变，但人称视角不能机械照抄。",
+        "C": "yours会把主人改成当前听者，而题目指定仍属于Eli。",
+        "D": "ours会变成包括Mei在内的共同所属，原文没有这个信息。"
+      },
+      "checks": {
+        "context_sufficient": true,
+        "unique_answer": true,
+        "explanation_consistent": true,
+        "answer_supported": true
+      }
+    },
+    {
+      "id": "eaafd4fb-a571-5f00-83ab-e3dcc4fd39aa",
+      "batch_item_id": "P2-170",
+      "fingerprint": "402a22f02eed4058e9dd8d3b6a985380d36faee65ab4c67833f3e99f0de75019",
+      "checked_answer": "C",
+      "reason": "已逐题阅读、代入选项；核对词性与成分、语境指称及语域，不将常见倾向误当绝对规则。theirs已经具有他们的这一所属含义，可独立使用；不能把普通名词students’等所有格的撇号规则套在theirs上。",
+      "option_reviews": {
+        "A": "their’s不是该名词性物主代词的标准形式。",
+        "B": "改变物品数量不能修正theirs多出的撇号。",
+        "C": "theirs已经具有他们的这一所属含义，可独立使用；不能把普通名词students’等所有格的撇号规则套在theirs上。",
+        "D": "theirs可单独表达他们的座位，不必在此重复名词。"
+      },
+      "checks": {
+        "context_sufficient": true,
+        "unique_answer": true,
+        "explanation_consistent": true,
+        "answer_supported": true
+      }
+    },
+    {
+      "id": "9faf9836-ddbd-5125-a74e-55b6b3267cf4",
+      "batch_item_id": "P2-171",
+      "fingerprint": "21aa85bb8d6d10ef43b3b228a1e0bcdb00025d3d51996f6621baac0bfea60d7f",
+      "checked_answer": "Those",
+      "reason": "已逐题阅读、代入选项；核对词性与成分、语境指称及语域，不将常见倾向误当绝对规则。题目明确要求远指且对象是两张地图，使用 Those，谓语与复数搭配为 are。these 是近指复数，that 是远指单数，不符合全部限制。",
+      "option_reviews": {},
+      "checks": {
+        "context_sufficient": true,
+        "unique_answer": true,
+        "explanation_consistent": true,
+        "answer_supported": true
+      }
+    },
+    {
+      "id": "f126fedb-fb6a-5ea3-9a78-0e40b44036d4",
+      "batch_item_id": "P2-172",
+      "fingerprint": "2f4567780fe245436ff14f3883b089a5bd55509b58cd6c5b45fe957bd384fbec",
+      "checked_answer": "D",
+      "reason": "已逐题阅读、代入选项；核对词性与成分、语境指称及语域，不将常见倾向误当绝对规则。that 对应那个，those 对应那些，都可远指。选指示形式要同时看距离和数量，不套用人称代词的格变化。",
+      "option_reviews": {
+        "A": "those 为复数指示形式，不能忽略对象数量。",
+        "B": "指示形式的差别不是动词时态。",
+        "C": "that/those 是单复数区别，不是人称代词主宾格对应。",
+        "D": "that 对应那个，those 对应那些，都可远指。选指示形式要同时看距离和数量，不套用人称代词的格变化。"
+      },
+      "checks": {
+        "context_sufficient": true,
+        "unique_answer": true,
+        "explanation_consistent": true,
+        "answer_supported": true
+      }
+    },
+    {
+      "id": "6f6c550b-9d02-52be-b683-dd9604e78977",
+      "batch_item_id": "P2-173",
+      "fingerprint": "215922cfaf9fe2edf6be7818fd5733664357f6e89c31eaf4d01fed44e8f6646f",
+      "checked_answer": "A",
+      "reason": "已逐题阅读、代入选项；核对词性与成分、语境指称及语域，不将常见倾向误当绝对规则。any book 在许可语境里表示任意一本。some/any 的常见句型分布不是互斥禁令，要结合具体语义。",
+      "option_reviews": {
+        "A": "any book 在许可语境里表示任意一本。some/any 的常见句型分布不是互斥禁令，要结合具体语义。",
+        "B": "any 在这里给自由选择，不是在否定书的存在。",
+        "C": "任意一本不等于必须全部拿走。",
+        "D": "any 可在肯定句中表达自由选择，不能被句型标签排除。"
+      },
+      "checks": {
+        "context_sufficient": true,
+        "unique_answer": true,
+        "explanation_consistent": true,
+        "answer_supported": true
+      }
+    },
+    {
+      "id": "a6581cae-6b56-5592-91c5-618b095be79e",
+      "batch_item_id": "P2-174",
+      "fingerprint": "62b4fd75ba52686f675306bcd12422c81c9edfe871ac6b40549bf53338a1e12e",
+      "checked_answer": "错误",
+      "reason": "已逐题阅读、代入选项；核对词性与成分、语境指称及语域，不将常见倾向误当绝对规则。some 常用于提供饮料等邀请或希望肯定回应的提问，原句可以成立。any 在某些问法也能成立，但不能由此排斥所有疑问句中的some。",
+      "option_reviews": {},
+      "checks": {
+        "context_sufficient": true,
+        "unique_answer": true,
+        "explanation_consistent": true,
+        "answer_supported": true
+      }
+    },
+    {
+      "id": "b22ec3e0-ce4e-5313-9109-c76478490258",
+      "batch_item_id": "P2-175",
+      "fingerprint": "6d4ca550ab623cfb14d1b57949f3a3bd2cffe9ba224023d0cf936c5e8efc871b",
+      "checked_answer": "B",
+      "reason": "已逐题阅读、代入选项；核对词性与成分、语境指称及语域，不将常见倾向误当绝对规则。by himself 表Leo独自重建，关注任务完成方式；不能改释为属于谁、为谁保管或他人代做。",
+      "option_reviews": {
+        "A": "by himself 不表达模型所有权或禁止触碰。",
+        "B": "by himself 表Leo独自重建，关注任务完成方式；不能改释为属于谁、为谁保管或他人代做。",
+        "C": "by himself 表独自，不等于for someone所表达的受益对象。",
+        "D": "该句没有说他人代做，反而强调自己完成。"
+      },
+      "checks": {
+        "context_sufficient": true,
+        "unique_answer": true,
+        "explanation_consistent": true,
+        "answer_supported": true
+      }
+    },
+    {
+      "id": "249192ed-06d5-5d1e-a062-5ce2361318f2",
+      "batch_item_id": "P2-176",
+      "fingerprint": "f86db2b2828a16079edfc87803371945cc773a9b71aa577567f959ba9e2c2a52",
+      "checked_answer": "C",
+      "reason": "已逐题阅读、代入选项；核对词性与成分、语境指称及语域，不将常见倾向误当绝对规则。herself 紧跟主语强调亲自行动，checked 的宾语是 the locks。这与直接把自己作为动作对象的用法不同。",
+      "option_reviews": {
+        "A": "反身代词还有强调用法，不能把它们都强制解释为宾语。",
+        "B": "herself 是单数反身形式，也不负责增加人数。",
+        "C": "herself 紧跟主语强调亲自行动，checked 的宾语是 the locks。这与直接把自己作为动作对象的用法不同。",
+        "D": "反身代词不构成动词时态，checked 本身为过去式。"
+      },
+      "checks": {
+        "context_sufficient": true,
+        "unique_answer": true,
+        "explanation_consistent": true,
+        "answer_supported": true
+      }
+    },
+    {
+      "id": "16065fc8-9163-5072-9b5c-9790a796ec86",
+      "batch_item_id": "P2-177",
+      "fingerprint": "a00bcb8fcf33fc94fbfa601f58fc34ced3ddbe14ddc277431fa0f08e2723bbdc",
+      "checked_answer": "D",
+      "reason": "已逐题阅读、代入选项；核对词性与成分、语境指称及语域，不将常见倾向误当绝对规则。Whose scarf is this? 询问这是谁的围巾。即使题干提到了红色，询问意图仍是所有者，不能被额外描述带偏。",
+      "option_reviews": {
+        "A": "这个问题问颜色，不问谁是所有者。",
+        "B": "这个问题问数量，不问所有者。",
+        "C": "这个问题问时间，不问所属关系。",
+        "D": "Whose scarf is this? 询问这是谁的围巾。即使题干提到了红色，询问意图仍是所有者，不能被额外描述带偏。"
+      },
+      "checks": {
+        "context_sufficient": true,
+        "unique_answer": true,
+        "explanation_consistent": true,
+        "answer_supported": true
+      }
+    },
+    {
+      "id": "a6ac6321-4ede-502b-80a6-21c570d0f620",
+      "batch_item_id": "P2-178",
+      "fingerprint": "660b42fc2ab7a62cc93b89d1da220ea724f690923db1f27a8bdf3ea222b283dd",
+      "checked_answer": "A",
+      "reason": "已逐题阅读、代入选项；核对词性与成分、语境指称及语域，不将常见倾向误当绝对规则。Whom 可用于较正式的宾语提问，Who did you call? 则是常见口语。把正式形式当成排除自然口语的唯一规则不准确。",
+      "option_reviews": {
+        "A": "Whom 可用于较正式的宾语提问，Who did you call? 则是常见口语。把正式形式当成排除自然口语的唯一规则不准确。",
+        "B": "日常英语中who作宾语很常见，不能忽略语域。",
+        "C": "whose 表所属，不等同于询问拨电话给谁。",
+        "D": "不能将两个疑问代词在该位置直接堆叠。"
+      },
+      "checks": {
+        "context_sufficient": true,
+        "unique_answer": true,
+        "explanation_consistent": true,
+        "answer_supported": true
+      }
+    },
+    {
+      "id": "f10c80c1-d089-5b74-823b-f4e2822dd8c5",
+      "batch_item_id": "P2-179",
+      "fingerprint": "0e71cc5b24a9b5c6df4717eac93bc2de5e0a5c02aefd406ad3486f01fd33fb57",
+      "checked_answer": "B",
+      "reason": "已逐题阅读、代入选项；核对词性与成分、语境指称及语域，不将常见倾向误当绝对规则。who 把 holding the flag 的说明连接到 boy，帮助识别作为队长的男孩。理解关系从句要找其所说明的名词。",
+      "option_reviews": {
+        "A": "who 指人，举旗的是boy，不是flag。",
+        "B": "who 把 holding the flag 的说明连接到 boy，帮助识别作为队长的男孩。理解关系从句要找其所说明的名词。",
+        "C": "从句限定的是该男孩，不能扩大为所有看到旗子的人。",
+        "D": "句中已经把描述连接到the boy，没有引入不相关游客。"
+      },
+      "checks": {
+        "context_sufficient": true,
+        "unique_answer": true,
+        "explanation_consistent": true,
+        "answer_supported": true
+      }
+    },
+    {
+      "id": "a9021781-090c-5472-a8f8-1244ce4be672",
+      "batch_item_id": "P2-180",
+      "fingerprint": "7ec980ed5825755d6b493b772e0ca5a94315b0db6186bf2d1e9bf760dc8aff47",
+      "checked_answer": "C",
+      "reason": "已逐题阅读、代入选项；核对词性与成分、语境指称及语域，不将常见倾向误当绝对规则。互相帮助和各自帮助自己不是同一事件。即使都涉及多人，代词表达的动作关系仍不同，不能只看主语的复数形式。",
+      "option_reviews": {
+        "A": "人数相同不能抹去相互行为与对自身行为的差别。",
+        "B": "each other 常用于人之间相互做事，不限无生命物体。",
+        "C": "互相帮助和各自帮助自己不是同一事件。即使都涉及多人，代词表达的动作关系仍不同，不能只看主语的复数形式。",
+        "D": "themselves 正是第三人称复数反身形式。"
+      },
+      "checks": {
+        "context_sufficient": true,
+        "unique_answer": true,
+        "explanation_consistent": true,
+        "answer_supported": true
+      }
+    },
+    {
+      "id": "1bf59ebc-c855-5162-85bd-caf4fd5f98f7",
+      "batch_item_id": "P2-181",
+      "fingerprint": "4e6914ee731875fbca7c05b083d78eeb43b4451ff18202bc16750f8f74cce436",
+      "checked_answer": "D",
+      "reason": "已逐题阅读、代入选项；核对词性与成分、语境指称及语域，不将常见倾向误当绝对规则。have 与过去分词 prepared 一起组成谓语动词组；the pupils 是主语，the display 是宾语，不能把宾语并入动词组。",
+      "option_reviews": {
+        "A": "the display 是宾语，不属于所问的完整动词组。",
+        "B": "这是主语人群，不是动词组。",
+        "C": "这是准备的对象，不是谓语动词组。",
+        "D": "have 与过去分词 prepared 一起组成谓语动词组；the pupils 是主语，the display 是宾语，不能把宾语并入动词组。"
+      },
+      "checks": {
+        "context_sufficient": true,
+        "unique_answer": true,
+        "explanation_consistent": true,
+        "answer_supported": true
+      }
+    },
+    {
+      "id": "f7cd39ef-8308-5d23-af88-a2695d96967a",
+      "batch_item_id": "P2-182",
+      "fingerprint": "664c04be7227f5b02e42c51dc599dc454b7841e77c70f5cd584dd09431b78230",
+      "checked_answer": "A",
+      "reason": "已逐题阅读、代入选项；核对词性与成分、语境指称及语域，不将常见倾向误当绝对规则。waters是第三人称单数动词形式，搭配the gardener。不能把名词复数常见的s规则直接套到谓语动词上推算人数。",
+      "option_reviews": {
+        "A": "waters是第三人称单数动词形式，搭配the gardener。不能把名词复数常见的s规则直接套到谓语动词上推算人数。",
+        "B": "主语gardener是单数，动词s不是主语复数标记。",
+        "C": "waters在本句仍是浇水的动词，plants才是植物名词。",
+        "D": "动词s在此不表示过去，every morning还给出习惯语境。"
+      },
+      "checks": {
+        "context_sufficient": true,
+        "unique_answer": true,
+        "explanation_consistent": true,
+        "answer_supported": true
+      }
+    },
+    {
+      "id": "19cf6ca6-19a9-561a-8c89-74c84813eca4",
+      "batch_item_id": "P2-183",
+      "fingerprint": "2f49fea72000cd1efed9a34d4ba8f9edab4502503d67ef46a590f9f88144f714",
+      "checked_answer": "B",
+      "reason": "已逐题阅读、代入选项；核对词性与成分、语境指称及语域，不将常见倾向误当绝对规则。规范完整陈述句通常需要谓语，但交际中的祝福、标题和简短回答不都采用完整陈述句形式。Happy birthday! 可自然使用。",
+      "option_reviews": {
+        "A": "自然交际允许省略和短语话语，不能用这种绝对规则排除。",
+        "B": "规范完整陈述句通常需要谓语，但交际中的祝福、标题和简短回答不都采用完整陈述句形式。Happy birthday! 可自然使用。",
+        "C": "任意添加动词不保证语义或结构成立。",
+        "D": "Happy 是形容词，不是该短语中的过去式动词。"
+      },
+      "checks": {
+        "context_sufficient": true,
+        "unique_answer": true,
+        "explanation_consistent": true,
+        "answer_supported": true
+      }
+    },
+    {
+      "id": "2f426d55-5f10-5b0a-b7c7-01ebae9b88ad",
+      "batch_item_id": "P2-184",
+      "fingerprint": "44d6a12c85cb1a5287a0ba3f60473dc71c42ab4998e6815a22feaf4e0af11a31",
+      "checked_answer": "C",
+      "reason": "已逐题阅读、代入选项；核对词性与成分、语境指称及语域，不将常见倾向误当绝对规则。remember 有记得的实际意义，在这里作谓语核心。实义动词不限于跑、跳等外显动作，也包括理解、喜欢、记得等状态。",
+      "option_reviews": {
+        "A": "remember 在此提供记得的内容，不是单纯疑问助动词。",
+        "B": "remember 在本句中表达状态，不是家具名词。",
+        "C": "remember 有记得的实际意义，在这里作谓语核心。实义动词不限于跑、跳等外显动作，也包括理解、喜欢、记得等状态。",
+        "D": "实义动词也可表心理状态，不能只按是否看见动作判断。"
+      },
+      "checks": {
+        "context_sufficient": true,
+        "unique_answer": true,
+        "explanation_consistent": true,
+        "answer_supported": true
+      }
+    },
+    {
+      "id": "76b382bb-4670-5ef6-a924-b0fbf532559a",
+      "batch_item_id": "P2-185",
+      "fingerprint": "45ec5fb609e7fce51e9421e2847741a9fe3e9d4feef11ee498d618ea9167179c",
+      "checked_answer": "D",
+      "reason": "已逐题阅读、代入选项；核对词性与成分、语境指称及语域，不将常见倾向误当绝对规则。has a telescope 表示拥有望远镜。has既能在完成时中帮助另一个动词，也可在本句中独立表达拥有，应按用法区分。",
+      "option_reviews": {
+        "A": "重复添加has不能形成该拥有表达的规范结构。",
+        "B": "telescope 是被拥有的物品，句子已有has作谓语。",
+        "C": "have/has也有拥有的实义用法，不能一律当助动词。",
+        "D": "has a telescope 表示拥有望远镜。has既能在完成时中帮助另一个动词，也可在本句中独立表达拥有，应按用法区分。"
+      },
+      "checks": {
+        "context_sufficient": true,
+        "unique_answer": true,
+        "explanation_consistent": true,
+        "answer_supported": true
+      }
+    },
+    {
+      "id": "7139f46f-e20d-5a5b-b5d9-57a304dfeb50",
+      "batch_item_id": "P2-186",
+      "fingerprint": "3fd630d7161ff8333a18509516c45e81c2e112257bc7aa71483109454a74dc4d",
+      "checked_answer": "A",
+      "reason": "已逐题阅读、代入选项；核对词性与成分、语境指称及语域，不将常见倾向误当绝对规则。smells the roses 带动作对象，可由carefully说明方式；roses smell sweet 用sweet描述玫瑰的气味，smell作系动词。",
+      "option_reviews": {
+        "A": "smells the roses 带动作对象，可由carefully说明方式；roses smell sweet 用sweet描述玫瑰的气味，smell作系动词。",
+        "B": "前句执行者是florist，后句描述气味，没有玫瑰主动闻的意思。",
+        "C": "carefully是方式副词，sweet在后句说明主语特征，不是物品名。",
+        "D": "感官词可有动作与系动词用法，需看结构和意义。"
+      },
+      "checks": {
+        "context_sufficient": true,
+        "unique_answer": true,
+        "explanation_consistent": true,
+        "answer_supported": true
+      }
+    },
+    {
+      "id": "d81d526e-4461-5681-a2ff-c17c3e012b70",
+      "batch_item_id": "P2-187",
+      "fingerprint": "743c0e02dba099263e09c7271cb6e78a835619f0cea434f4f8bd0b6463f7a67b",
+      "checked_answer": "错误",
+      "reason": "已逐题阅读、代入选项；核对词性与成分、语境指称及语域，不将常见倾向误当绝对规则。well 在健康语境中可作形容词，She looks well now. 可以成立。它也可作副词，但不能仅凭常见副词用法排除形容词词义。",
+      "option_reviews": {},
+      "checks": {
+        "context_sufficient": true,
+        "unique_answer": true,
+        "explanation_consistent": true,
+        "answer_supported": true
+      }
+    },
+    {
+      "id": "180b0217-fd5e-5b29-92b4-76da4cf58ad6",
+      "batch_item_id": "P2-188",
+      "fingerprint": "d40f2882f74e686f103a53c955b80da4350d1e23d809c5e4efd89658862183d3",
+      "checked_answer": "B",
+      "reason": "已逐题阅读、代入选项；核对词性与成分、语境指称及语域，不将常见倾向误当绝对规则。第一个Do是疑问助动词，第二个do在do their homework中有做的实际意义。相同拼写不等于同一种功能。",
+      "option_reviews": {
+        "A": "do不是作业纸的名称，两个位置承担不同动词作用。",
+        "B": "第一个Do是疑问助动词，第二个do在do their homework中有做的实际意义。相同拼写不等于同一种功能。",
+        "C": "该句是一般现在时疑问，没有完成时或过去分词结构。",
+        "D": "助动词do和实义动词do可在同句共现，不能因此删除。"
+      },
+      "checks": {
+        "context_sufficient": true,
+        "unique_answer": true,
+        "explanation_consistent": true,
+        "answer_supported": true
+      }
+    },
+    {
+      "id": "7c90385c-bda1-5589-a9b8-b2834a1bc1c7",
+      "batch_item_id": "P2-189",
+      "fingerprint": "bf19a943982a4179602218df2a4a5ce74e5e3d564367ace6482d3128b09b995f",
+      "checked_answer": "does",
+      "reason": "已逐题阅读、代入选项；核对词性与成分、语境指称及语域，不将常见倾向误当绝对规则。Liam为第三人称单数，一般现在时强调用does，加原形speak。did会改为过去语境，do不与该主语在此搭配。",
+      "option_reviews": {},
+      "checks": {
+        "context_sufficient": true,
+        "unique_answer": true,
+        "explanation_consistent": true,
+        "answer_supported": true
+      }
+    },
+    {
+      "id": "500e5bf1-a376-5f13-9b5f-3263bcd841c3",
+      "batch_item_id": "P2-190",
+      "fingerprint": "6b52b16a0c4d60d2d8cac1b00c29d0e419e8e7e4abc53d19aa6de67f8c5a2def",
+      "checked_answer": "C",
+      "reason": "已逐题阅读、代入选项；核对词性与成分、语境指称及语域，不将常见倾向误当绝对规则。gave Maya a badge 中，接受者Maya与物品badge不同，是双宾语；calls Maya captain 中captain描述Maya，是宾语补足语。",
+      "option_reviews": {
+        "A": "Maya不是badge，不能把前句两个宾语误当同一指称。",
+        "B": "gave和calls在这两句不是连接主语与表语的系动词。",
+        "C": "gave Maya a badge 中，接受者Maya与物品badge不同，是双宾语；calls Maya captain 中captain描述Maya，是宾语补足语。",
+        "D": "captain说明Maya是谁，不是给予她的一件物品。"
+      },
+      "checks": {
+        "context_sufficient": true,
+        "unique_answer": true,
+        "explanation_consistent": true,
+        "answer_supported": true
+      }
+    },
+    {
+      "id": "b723be4e-5f07-5d05-8662-391641fd74f9",
+      "batch_item_id": "P2-191",
+      "fingerprint": "692f93d8690769067e51884e64c2a3ecc04312835c7b8cc108f0a3c19adcd096",
+      "checked_answer": "D",
+      "reason": "已逐题阅读、代入选项；核对词性与成分、语境指称及语域，不将常见倾向误当绝对规则。made在这里表示制作，后面a paper boat是整体名词宾语。make在其他句中可带宾补，但不能把词条某种用法强加给所有句子。",
+      "option_reviews": {
+        "A": "paper在名词组中修饰boat，不是独立第二个宾语或宾补。",
+        "B": "made就是动词，表示制作动作。",
+        "C": "名词boat本身不能决定动词是否为系动词或句型。",
+        "D": "made在这里表示制作，后面a paper boat是整体名词宾语。make在其他句中可带宾补，但不能把词条某种用法强加给所有句子。"
+      },
+      "checks": {
+        "context_sufficient": true,
+        "unique_answer": true,
+        "explanation_consistent": true,
+        "answer_supported": true
+      }
+    },
+    {
+      "id": "4c85a697-48f7-521e-a933-7e5ff044c872",
+      "batch_item_id": "P2-192",
+      "fingerprint": "505e0e99b150a4e8369588a833df211292719ff18f62155b9163d539a87035ce",
+      "checked_answer": "A",
+      "reason": "已逐题阅读、代入选项；核对词性与成分、语境指称及语域，不将常见倾向误当绝对规则。完整主语是整组The two cheerful children，中心children；sang表达动作，softly补充怎样唱。不能把数量、特征修饰语或方式词与整组主语混为一谈。",
+      "option_reviews": {
+        "A": "完整主语是整组The two cheerful children，中心children；sang表达动作，softly补充怎样唱。不能把数量、特征修饰语或方式词与整组主语混为一谈。",
+        "B": "softly补充怎样唱，children命名人群，sang才是动作谓语，不能互换。",
+        "C": "two只是限定数量，cheerful描述特点，完整主语要包括中心名词children。",
+        "D": "句首位置不使名词短语变成动词谓语，应按实际成分作用判断。"
+      },
+      "checks": {
+        "context_sufficient": true,
+        "unique_answer": true,
+        "explanation_consistent": true,
+        "answer_supported": true
+      }
+    }
+  ]
+}

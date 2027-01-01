@@ -1,0 +1,110 @@
+[
+  {
+    "kp_id": "f5f736d0-b847-4013-9d2b-fcc579d29306",
+    "title": "用现在进行时讲将来的安排",
+    "summary": "语法：已经计划好、约好的将来事情，英语常用现在进行时（be + doing）来说，比 ",
+    "file": "01-present-continuous-future.md"
+  },
+  {
+    "kp_id": "4a598a1d-146f-4e9b-9f2b-b4467c02d83e",
+    "title": "现在进行时：正在发生的事",
+    "summary": "语法：现在进行时说“此刻正在做”的事，常和 now、at the moment、Loo",
+    "file": "02-present-continuous.md"
+  },
+  {
+    "kp_id": "268d8ede-5e75-411c-9f72-84de83b1d031",
+    "title": "have to、must 与 mustn't",
+    "summary": "语法：have to 说客观需要（不得不），must 说主观必须，mustn't 说禁",
+    "file": "03-have-to-must.md"
+  },
+  {
+    "kp_id": "f595c9f1-33fb-4251-a565-5272a9bd3511",
+    "title": "点餐与礼貌请求的说法",
+    "summary": "语法：在餐厅点餐、要东西，用 Could / Can 开头最自然，Could 比 Ca",
+    "file": "04-polite-requests.md"
+  },
+  {
+    "kp_id": "71926b5a-df1d-491c-9e16-340b4b5f54d4",
+    "title": "用 too 和 enough 评价食物",
+    "summary": "语法：评价一道菜“太咸”“不够热”，用 too + 形容词 和 not + 形容词 +",
+    "file": "05-too-enough-food.md"
+  },
+  {
+    "kp_id": "1924ac1f-1fd0-4adf-b458-7e935b0df49f",
+    "title": "物主代词：my、your、its",
+    "summary": "语法：说“我的、你的、它的”，用物主代词，它们后面一定跟名词。",
+    "file": "06-possessive-adjectives.md"
+  },
+  {
+    "kp_id": "41037525-cff4-4980-a92c-222efc47372c",
+    "title": "too much、too many 怎么用",
+    "summary": "语法：说东西“太多”还是“不够”，要看名词可数还是不可数，enough 的位置也有讲究",
+    "file": "07-too-much-many-enough.md"
+  },
+  {
+    "kp_id": "42d73e30-c91a-4855-903e-39a5e1cce22b",
+    "title": "can 和 can't 说能力",
+    "summary": "语法：说“会 / 不会”做某事，用 can / can't，所有人称形式都一样。",
+    "file": "08-can-ability.md"
+  },
+  {
+    "kp_id": "69c8cabd-1b33-491f-bc5f-e2bf4393d121",
+    "title": "规则动词过去式加 -ed",
+    "summary": "语法：讲过去发生的事，规则动词的过去式有四种加法，按词尾决定。",
+    "file": "09-regular-past.md"
+  },
+  {
+    "kp_id": "9308c2ca-b54c-4ad0-883e-777594e93c78",
+    "title": "Who is she? 问人是谁",
+    "summary": "语法：问“这个人是谁”，用 Who is she / he?，回答用 She's / ",
+    "file": "10-who-is-she.md"
+  },
+  {
+    "kp_id": "80220f56-5d7c-4565-b95b-6a73e45577de",
+    "title": "现在完成时：have/has + 过去分词",
+    "summary": "语法：现在完成时说“已经做完了”，强调结果对现在的影响，形式是 have / has ",
+    "file": "11-present-perfect.md"
+  },
+  {
+    "kp_id": "79c8ca64-68f1-4cfe-ae14-e5c97210de46",
+    "title": "一般现在时与频率副词",
+    "summary": "语法：一般现在时说习惯和经常发生的事，第三人称单数动词要变形。",
+    "file": "12-present-simple.md"
+  },
+  {
+    "kp_id": "2b1f654a-9769-47e4-aaa6-5c55f1731dd0",
+    "title": "already 和 yet 的位置",
+    "summary": "语法：already 说“已经”，yet 说“还没 / 已经了吗”，两者位置完全不同。",
+    "file": "13-already-yet.md"
+  },
+  {
+    "kp_id": "0ba279dc-a5eb-44cf-a14a-bbbd11406216",
+    "title": "一般过去时与 ago",
+    "summary": "语法：说过去某时发生的事用一般过去时，ago 是常见的过去时间标志。",
+    "file": "14-past-simple.md"
+  },
+  {
+    "kp_id": "55be2437-f9a5-4d58-8f18-c497def54a4b",
+    "title": "常用不规则动词过去分词",
+    "summary": "语法：现在完成时要用过去分词，不规则动词要单独记，规则动词仍是加 -ed。",
+    "file": "15-irregular-past-participles.md"
+  },
+  {
+    "kp_id": "42d0ced6-bb6e-412a-a024-a469577b061d",
+    "title": "现在进行时：此刻正在做",
+    "summary": "语法：说此刻正在进行的动作，用现在进行时；at the moment、today 常是",
+    "file": "16-present-continuous-2.md"
+  },
+  {
+    "kp_id": "cb27224b-70c7-48d4-b36b-5025895f0b05",
+    "title": "现在完成时说已经做完的事",
+    "summary": "语法：已经完成、结果留在现在的动作，用现在完成时 have / has + 过去分词。",
+    "file": "17-present-perfect-2.md"
+  },
+  {
+    "kp_id": "5b7c0190-c73d-4dd6-a95a-7141b38b6374",
+    "title": "形容词放名词前还是 be 后",
+    "summary": "语法：形容词描述名词，可以放在名词前面，也可以放在 be 动词后面，两种说法都对。",
+    "file": "18-adjective-position.md"
+  }
+]

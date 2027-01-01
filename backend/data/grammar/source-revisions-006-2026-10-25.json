@@ -1,0 +1,73 @@
+{
+  "review_method": "assistant_content_revision",
+  "changes": [
+    {
+      "code": "sent_type_01",
+      "expected_sections": [
+        {
+          "type": "rule",
+          "title": "什么是句子类型？",
+          "content": "按**用途和语气**，句子可以分为不同类型。同一件事用不同的句子类型来表达，语气和情感完全不同：\n\n| 类型 | 用途 | 结尾标点 | 例句 |\n|------|------|---------|------|\n| 陈述句 | 说明事实/观点 | 句号 。 | I like apples. |\n| 疑问句 | 提出问题 | 问号 ？ | Do you like apples? |\n| 祈使句 | 命令/请求/建议 | 句号/感叹号 | Open the window! |\n| 感叹句 | 表达强烈情感 | 感叹号 ！ | What a beautiful day! |\n| There be 句型 | 表示\"存在\" | 句号 。 | There is a book on the desk. |\n| 倒装句 | 强调/修辞 | 句号/感叹号 | Here comes the bus! |"
+        },
+        {
+          "type": "rule",
+          "title": "分类时要看三件事",
+          "content": "1. **说话目的**：是陈述、提问、请求还是感叹？\n2. **句子结构**：是否有疑问语序、省略主语的祈使结构、There be 或特殊倒装？\n3. **标点和语调**：句号、问号、感叹号是重要线索，但还要结合句意。"
+        },
+        {
+          "type": "rule",
+          "title": "同一个场景用不同句子类型",
+          "content": "情景：教室里很热，我们想打开窗户。\n\n- 陈述句：The classroom is hot.\n- 一般疑问句：Is the classroom hot?\n- 特殊疑问句：Why is the classroom so hot?\n- 祈使句：Please open the window.\n- 感叹句：How hot the classroom is!\n- There be：There are two windows in the classroom."
+        },
+        {
+          "type": "rule",
+          "title": "句子类型判断步骤",
+          "content": "1. 先看句子的交际目的。\n2. 再找 be、do/does/did、情态动词、疑问词或 There。\n3. 检查主语是否被省略，语序是否发生变化。\n4. 最后核对句末标点。"
+        },
+        {
+          "type": "rule",
+          "title": "学习路线",
+          "content": "先学陈述句和疑问句，再学祈使句和感叹句；There be 用来表示“某处有某物”，倒装句作为常见表达识读。"
+        },
+        {
+          "type": "rule",
+          "title": "入门自测",
+          "content": "1. Do you like apples? 是什么句？\n2. Don't run in the classroom. 是什么句？\n3. What a beautiful flower! 是什么句？\n4. There is some milk in the glass. 是什么句型？\n\n**答案：**1. 疑问句；2. 否定祈使句；3. 感叹句；4. There be 句型。\n\n---"
+        }
+      ],
+      "revised_sections": [
+        {
+          "type": "rule",
+          "title": "什么是句子类型？",
+          "content": "句子可按不同维度分类。按说话目的，主要区分陈述句、疑问句、祈使句和感叹句。\nThere be存在结构、倒装等描述句法结构，不是与上述用途互相排斥的同层类别。\n例如 Are there any seats left? 按用途是疑问句，结构上使用There be存在结构的疑问形式；同一句可同时具有两个维度的标签。"
+        },
+        {
+          "type": "rule",
+          "title": "分类时要看三件事",
+          "content": "1. **说话目的**：是陈述、提问、请求还是感叹？\n2. **句子结构**：是否有疑问语序、省略主语的祈使结构、There be 或特殊倒装？\n3. **标点和语调**：句号、问号、感叹号是重要线索，但还要结合句意。"
+        },
+        {
+          "type": "rule",
+          "title": "同一个场景用不同句子类型",
+          "content": "情景：教室里很热，我们想打开窗户。\n\n- 陈述句：The classroom is hot.\n- 一般疑问句：Is the classroom hot?\n- 特殊疑问句：Why is the classroom so hot?\n- 祈使句：Please open the window.\n- 感叹句：How hot the classroom is!\n- There be：There are two windows in the classroom.\n\nThere be是结构标签，可以构成陈述、疑问等不同用途的句子；不要把存在句与疑问句当作只能二选一的类别。"
+        },
+        {
+          "type": "rule",
+          "title": "句子类型判断步骤",
+          "content": "1. 先看句子的交际目的。\n2. 再找 be、do/does/did、情态动词、疑问词或 There。\n3. 检查主语是否被省略，语序是否发生变化。\n4. 最后核对句末标点。"
+        },
+        {
+          "type": "rule",
+          "title": "学习路线",
+          "content": "先学陈述句和疑问句，再学祈使句和感叹句；There be 用来表示“某处有某物”，倒装句作为常见表达识读。"
+        },
+        {
+          "type": "rule",
+          "title": "入门自测",
+          "content": "1. Do you like apples? 是什么句？\n2. Don't run in the classroom. 是什么句？\n3. What a beautiful flower! 是什么句？\n4. There is some milk in the glass. 是什么句型？\n\n**答案：**1. 疑问句；2. 否定祈使句；3. 感叹句；4. There be 句型。\n\n---"
+        }
+      ],
+      "reason": "区分交际用途与句法结构，避免把存在疑问句误判成只能归一个类别。"
+    }
+  ]
+}

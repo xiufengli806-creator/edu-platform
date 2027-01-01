@@ -1,0 +1,405 @@
+{
+  "plan_id": "grammar-double-20261024",
+  "authorization": "用户授权长程自主修复，无需用户评审；助手非盲审，保留历史ID及原始记录。",
+  "items": [
+    {
+      "id": "095354dc-b263-42c1-84c3-22fca0769d70",
+      "expected_fingerprint": "e5c196638e299fcfd448a12443c00740a3789dab5236257b3bc6ea608360a60e",
+      "post_fingerprint": "c93442431afe572b21e84c64cbebe597ad65de2d8705d5b5e47e751618d2db2f",
+      "patch": {
+        "explanation": "本题表达想让你来，常用want somebody to do结构，选to come。come原形、coming分词、came过去式不符合这个指定结构；不把want等动词的所有其他用法都硬套同一公式。"
+      },
+      "reason": "逐题内容影响复核发现多解、语境缺失或解析绝对化，保留ID修订为明确目标。指定想让你来，want somebody to come，B符合；come/coming/came不合该目标结构。"
+    },
+    {
+      "id": "474eb41e-6a36-457c-b80f-b0f425c22427",
+      "expected_fingerprint": "3a41f55d6f2e7e20403b5fa56821eee877c0ecad375278d109ed2abf7ee11c85",
+      "post_fingerprint": "03e1df718046eb74d8d71e57c60a870457aa3124294b2c8d77a72574f0f1262c",
+      "patch": {
+        "explanation": "本题说明me的开心状态，形容词happy作宾补。happily为副词、happiness为名词，都不表达这里要求的形容词状态，to happy结构也不合；不能由此推断名词在任何句子都不能作宾补。"
+      },
+      "reason": "逐题内容影响复核发现多解、语境缺失或解析绝对化，保留ID修订为明确目标。本题me的开心状态用形容词happy；其他选项不合指定状态表达，已去除所有名词不得作宾补的错解。"
+    },
+    {
+      "id": "b59ada05-f65a-4777-87c0-a52e224d6bb3",
+      "expected_fingerprint": "76473f560305a61708acf1b032eac07921464db01315f11671c6292bfd076a7d",
+      "post_fingerprint": "3ad9e778bfe47fe8d2466c2bf800df0210949ad21f83e542fb9eef4cf14ba255",
+      "patch": {
+        "explanation": "本题see加宾语加原形，saw her dance成立；dances/danced不能在此直接作目标宾补，主动see结构也不使用to dance。原形常把动作作为整体呈现，但单凭句子不保证看完了毫无间断的全过程。"
+      },
+      "reason": "逐题内容影响复核发现多解、语境缺失或解析绝对化，保留ID修订为明确目标。原形dance符合本题主动see宾补；dances/danced/to dance不合该目标，已限制全过程推断。"
+    },
+    {
+      "id": "db5d4f71-404f-41fa-8f9e-2c191c0fd304",
+      "expected_fingerprint": "18e4383ca0ca84a9d25860fc7b4bf8fecc33b239928c8c80588fd6b7e545e9eb",
+      "post_fingerprint": "8fb98e0440da64f678a0d840baf5eb74d959055fdd4b454cb42d551e630d8585",
+      "patch": {
+        "explanation": "本题let somebody do使用不带to的原形，应为Let him go.，不能写Let him to go.。这是该let结构，不把所有含make/have的其他义项都套为永远不许to。"
+      },
+      "reason": "逐题内容影响复核发现多解、语境缺失或解析绝对化，保留ID修订为明确目标。Let him to go在本题let加宾语加原形中错，应为Let him go，不将结论扩成所有相关词义禁to。"
+    },
+    {
+      "id": "80930e80-382c-4d87-a412-9883c54e512d",
+      "expected_fingerprint": "8797efca2d5844945fba1e98868939bf00b0fe8d9be3825d01a3723a746ac87f",
+      "post_fingerprint": "a485db0eef3129b504919ee4bcb25a49b27fa21e838e445cfca1e5036554c934",
+      "patch": {
+        "explanation": "本课主从复合句按主句框架与从句分析，选B。主语谓语是句子成分，陈述/疑问是用途，单词/短语也不是主从关系。删去从句后剩余内容不一定仍信息完整，不能机械声称都能单独说。"
+      },
+      "reason": "逐题内容影响复核发现多解、语境缺失或解析绝对化，保留ID修订为明确目标。按主句框架与从句划分，B正确；修正删去从句后主句必然信息完整的说法。"
+    },
+    {
+      "id": "172dc941-90f1-47c0-91bd-9f7e6105348f",
+      "expected_fingerprint": "9f4ed4588c1aaf774b5acf4821acaf00bc6e2c9ff32e56294805d1a54678dfc9",
+      "post_fingerprint": "d0ddd9198e0c0b2c88163c2dba876044f8073738ef72aae81ab91bf1aa908c31",
+      "patch": {
+        "explanation": "本题同一层原因与结果通常不重复配because和so，可说Because he was sick, he did not come.或He was sick, so he did not come.。这不是一整段或嵌套结构永不能同时出现两个词。"
+      },
+      "reason": "逐题内容影响复核发现多解、语境缺失或解析绝对化，保留ID修订为明确目标。同层原因结果重复because与so不合本课目标；两种去重写法均可，解析限定同层范围。"
+    },
+    {
+      "id": "5f794030-d77c-46ee-90e2-4596b52fda55",
+      "expected_fingerprint": "4be9c1e6bcb71f2de3b774e96d8dd4caef81683f6e62f605705985202c589b6c",
+      "post_fingerprint": "a0c4731d26f8b6733a949a7e03cfe595e33b5e8f23def4694090fd709b86e681",
+      "patch": {
+        "text": "明确用转折连词表达“喜欢苹果，但不喜欢香蕉”，不只作平行列举：I like apples, ____ I do not like bananas.",
+        "explanation": "本题明确要求转折，用but；and可并列叙述但不满足指定转折，or表选择等，so引出结果。不同水果偏好不是逻辑互相否定，连接关系由给定意图确定。"
+      },
+      "reason": "逐题内容影响复核发现多解、语境缺失或解析绝对化，保留ID修订为明确目标。已指定转折意图，but唯一符合；and虽可平列但不满足任务，or/so关系不同。"
+    },
+    {
+      "id": "95c13fd4-6ca8-4665-8aab-94a5f5594838",
+      "expected_fingerprint": "0397226e9ac49c510794f7942727b05609e247a9e39e28ec40928c846178d78a",
+      "post_fingerprint": "916b7533267e07005d8d2ecc088f0cc0ad6193b6f1ed9ff0f0a9761a7eab451f",
+      "patch": {
+        "text": "下雨是原因，待在家是结果；请选择明确引出结果的并列连词：It was raining, ____ I stayed at home.",
+        "explanation": "指定明确结果关系选so。and可在其他语境作顺承并列，不能一概判它语法错误；but/or分别不满足本题结果关系。"
+      },
+      "reason": "逐题内容影响复核发现多解、语境缺失或解析绝对化，保留ID修订为明确目标。已指定明确结果连词，so符合；and在其他关系可成立，不能伪称语法错误。"
+    },
+    {
+      "id": "1cd3efd8-0a2a-486b-bc99-97e6c6203538",
+      "expected_fingerprint": "6b2187037f745c2836581c875628e3462327c0b9022f71ebd1ff83b754093396",
+      "post_fingerprint": "d45def31c5f079d3179afd1b9c4e05617cb44f5db069a3351015119029e6d299",
+      "patch": {
+        "text": "按本课时态后移练习，从当时的过去视点转述原话“I will help you”，把will后移而非谈现在仍适用的承诺：She said that she ____ help me.",
+        "explanation": "本题明确指定将will作过去视点后移，用would。will在某些仍适用语境可成立，但不是本题指定转换；can/shall也不保留原话will的目标后移形式。"
+      },
+      "reason": "逐题内容影响复核发现多解、语境缺失或解析绝对化，保留ID修订为明确目标。已指定将will后移为过去视点would，B符合；其余不满足目标，未将所有said后will判错。"
+    },
+    {
+      "id": "6e4af357-f14c-414f-8384-0d8defbc4b03",
+      "expected_fingerprint": "3d621f482598ea615760f610dcf9cf6f6f9cec97f9b1c46c5ae94fd8ce96badc",
+      "post_fingerprint": "b1bc535aca836349103bfdaa1063ef98372d9c438765a0e6db6bfd20aae0be12",
+      "patch": {
+        "text": "在think后引出肯定的陈述内容“他是对的”，不表达是否或什么：I think ____ he is right.",
+        "explanation": "肯定陈述内容可由that引出，选that；if/whether表示是否，不合指定意思，what不能作为此句不缺成分的陈述引导词。that可在适当结构省略，但不在本题备选项中。"
+      },
+      "reason": "逐题内容影响复核发现多解、语境缺失或解析绝对化，保留ID修订为明确目标。明确肯定陈述内容选that；if/whether询问是否，what不补本句完整主谓，不合意思。"
+    },
+    {
+      "id": "26bc0db5-682c-45f2-bb68-e3d7162d4568",
+      "expected_fingerprint": "e56d81a6ce20af73a66815754ae321260c52c230847c60137d780c4fb4e48364",
+      "post_fingerprint": "27a2fe61e943f205e1fa1e743af4692d8b62e107ef696d035b7832da824a9189",
+      "patch": {
+        "explanation": "在本课简单条件对照中，unless常近似except if或if...not，A最接近。because表示原因、although让步、so that目的或结果；并非所有语境都能机械逐词替换unless和if not。"
+      },
+      "reason": "逐题内容影响复核发现多解、语境缺失或解析绝对化，保留ID修订为明确目标。简单条件中unless最接近if not；原因because、让步although、目的结果so that均不同。"
+    },
+    {
+      "id": "3c1dd71a-6946-4fcb-bf91-c0b63d0e7c1a",
+      "expected_fingerprint": "9ed8083efa131f22094c6a77386b28777635c39f163bc351d24689e3c798b66a",
+      "post_fingerprint": "7437be8b136a250864fee5f147de3a3eb9f1df8eea688ab0c8ec6b51ae757acd",
+      "patch": {
+        "text": "普通真实未来条件，从句按一般现在时，不表达愿意或坚持：If you ____ hard, you will pass the exam.",
+        "explanation": "题目指定普通未来条件的一般现在式，you配study。will study不是指定形式，studied改过去，studying不能单独作有限谓语；特殊will愿意等用法不在范围内。"
+      },
+      "reason": "逐题内容影响复核发现多解、语境缺失或解析绝对化，保留ID修订为明确目标。普通未来条件且明确一般现在，you配study；其他形式不合指定，排除特殊意愿读法。"
+    },
+    {
+      "id": "dfa4d69f-e7b2-4b97-9255-deb12ffca9f8",
+      "expected_fingerprint": "18fcd2aa410f86397984f59167adad9c00bcf77fe0007c6a5ef196dca54bd99f",
+      "post_fingerprint": "e7a8b930cd86a4482bfc613ebdcb8f67e238b88feaf806b2aa4b71e5d9536fb6",
+      "patch": {
+        "text": "按本课普通未来条件从句的一般现在时形式填写，不选过程描写：If it ____ tomorrow, I will stay at home.",
+        "explanation": "题干指定一般现在式，it配rains。is raining在某些条件过程语境可成立，但不满足指定形式；will rain/rained也不属该目标，不泛称所有if后都禁止will。"
+      },
+      "reason": "逐题内容影响复核发现多解、语境缺失或解析绝对化，保留ID修订为明确目标。明确一般现在从句后rains唯一；is raining可有其他过程读法但非本题，已消除双解。"
+    },
+    {
+      "id": "f9ac9f14-9db4-457b-9074-a3fee6c1866d",
+      "expected_fingerprint": "1e867833352ae762b5a6a850d928f42b52ff86a972c4ef77f33a555304fb826e",
+      "post_fingerprint": "9f4de23706c5eecf41241291ac4a3b5bfd5b410444dd7f756ab63d6165d76ee2",
+      "patch": {
+        "text": "判断：所有含if的从句都禁止will，连if表示“是否”的宾语从句也不例外。",
+        "explanation": "错误。if表示是否时可以引导I do not know if she will come.这类宾语内容；普通未来条件常用现在时，不等于所有if用法一律禁用will。"
+      },
+      "reason": "逐题内容影响复核发现多解、语境缺失或解析绝对化，保留ID修订为明确目标。新判断考if是否宾语内容可带will，所有if一律禁will的说法为错，答案有明确反例。"
+    },
+    {
+      "id": "14716ae4-9fc7-4530-b1ee-214a53ae1a77",
+      "expected_fingerprint": "181d9e56f1c038e0a1813e1c22839a059b267d39df93e5b03f39b071061ddfea",
+      "post_fingerprint": "eaf244ecb94704f1d67e49a00a406cd7fb707ac75912730741bf0f7116af54b4",
+      "patch": {
+        "text": "要说电话在阅读过程中响起，不表达原因、阅读之前或持续到终点：____ I was reading, the phone rang.",
+        "options": {
+          "A": "Because",
+          "B": "While",
+          "C": "Before",
+          "D": "Until"
+        },
+        "explanation": "While引出本题阅读中的持续背景。Because改为原因，Before把响铃放到阅读前，Until不表达目标背景关系。原题When也可成立，已移除该合法竞争项，不伪造when/while互斥。"
+      },
+      "reason": "逐题内容影响复核发现多解、语境缺失或解析绝对化，保留ID修订为明确目标。已移除同样合法的When，While表达阅读期间背景；Because原因、Before先于、Until终点不同。"
+    },
+    {
+      "id": "c4e56066-beff-492e-a31b-d6cc65b58115",
+      "expected_fingerprint": "19e22f55c66eced6a55f1de6bd3b95459b9be245756133e3e17f8a4d3b0b914a",
+      "post_fingerprint": "25eac8a517244b8b9d6c122a47948a5da06b8bb6de6ac240126ecec8668cde55",
+      "patch": {
+        "text": "when从句按一般现在时表达将来的到达时点，不选择到达过程的进行式：I will call you when I ____.",
+        "explanation": "题目指定when时间从句采用一般现在式，选arrive。am arriving可在其他语境呈现过程，但不合指定目标；will arrive与arrived也不是本题形式。不能由此宣布所有when后都不能will。"
+      },
+      "reason": "逐题内容影响复核发现多解、语境缺失或解析绝对化，保留ID修订为明确目标。指定when时间从句一般现在到达时点，arrive符合；过程式am arriving及其他形式非目标。"
+    },
+    {
+      "id": "ea565397-9b8c-4cf9-a536-0277df741763",
+      "expected_fingerprint": "c87afe2d31fb0a18d18f83b7ff6baed207ee0dfd6f8f4053cf82441bce87c880",
+      "post_fingerprint": "b3b584ef82826445009eed805bc707f41bb0f1bb4575baaeaa46f7181edb7a36",
+      "patch": {
+        "explanation": "给定when he comes可作为告知发生时间的状语，普通未来时间从句用comes，因此正确。若when从句另作告知内容，结构与意思须另行分析，不能把所有when用法机械统一。"
+      },
+      "reason": "逐题内容影响复核发现多解、语境缺失或解析绝对化，保留ID修订为明确目标。把comes读为告知时间从句可成立，判断正确；解析不扩大到所有when内容结构。"
+    },
+    {
+      "id": "a706805e-3a0a-497a-bf81-2317e81b89d0",
+      "expected_fingerprint": "b67f61413b3c04164b2ec9d1ee1655497094a05e4cad34e8b1401a00adf87b28",
+      "post_fingerprint": "eabe9e657a8677c73843a857c491e1014e5b4f34c4cd41d15f1446567c736d0e",
+      "patch": {
+        "explanation": "本题同层让步通常用Although he is young, he is smart.，不再与but重复配对；也可去掉although保留but。不把这个同层规则扩大为任何嵌套或整段永不能同时出现两个词。"
+      },
+      "reason": "逐题内容影响复核发现多解、语境缺失或解析绝对化，保留ID修订为明确目标。给定同层although重复but不合目标，判断错误，解析限定连接范围而非整段禁同现。"
+    },
+    {
+      "id": "b0086e7c-6807-4e6c-a309-76bc0f252631",
+      "expected_fingerprint": "b13a7e54bca1b36b7fbbe9b4cf20cd4142b6994098aa6811938f38cdb1bfc774",
+      "post_fingerprint": "4486d61c4865b2e19da3e8811dfb1924cd02f1b9278422100a4ce4bf609856db",
+      "patch": {
+        "explanation": "本题空后只有名词组the rain，Despite直接接该名词组表达让步。Although/Though在这里不能直接把the rain当目标有限从句，However也不如此接；不据此否认其他省略让步结构。"
+      },
+      "reason": "逐题内容影响复核发现多解、语境缺失或解析绝对化，保留ID修订为明确目标。Despite接the rain名词组，B符合；其余不能按本句普通结构直接构成目标让步。"
+    },
+    {
+      "id": "bd3abc4f-7ea5-428b-b2a6-f289307c6a48",
+      "expected_fingerprint": "fb70e2f3b8df4591605b044192cf06780abc5fb944e79020001f4383f3389228",
+      "post_fingerprint": "c9335a15872b97f9183b3779e441de4b48ca6d952937de9676e078f1862a4a06",
+      "patch": {
+        "text": "表达承认年轻但仍聪明的让步关系，不说明原因或假设：____ he is young, he is very smart.",
+        "explanation": "指定让步用Although。Because说明原因，If给条件，So不能以本题方式引出让步。年轻与聪明并非天然逻辑反义，关系由题干交际意图给出。"
+      },
+      "reason": "逐题内容影响复核发现多解、语境缺失或解析绝对化，保留ID修订为明确目标。指定让步而非原因或假设，Although符合；其余关系不同，避免年轻聪明天然相反的错解。"
+    },
+    {
+      "id": "ff60eaa7-c3cc-45dc-8b94-59c2eacafd1c",
+      "expected_fingerprint": "c79fe420e070afe61c22117ccb74302ca1711f81f14b645f9a51d44a9e33457b",
+      "post_fingerprint": "717832ebdd1ba02782f685ad19e7f7f964485ba713c71848a849b8c3e7972ca9",
+      "patch": {
+        "text": "已知当时确实寒冷，强调尽管如此他仍只穿一件衬衫，不是假设天气：____ it was cold, he wore only a shirt.",
+        "explanation": "Even though承认当时寒冷事实并突出让步，符合给定语境。Because改原因，If改假设，Unless改条件例外，都不保留本题实际让步关系。"
+      },
+      "reason": "逐题内容影响复核发现多解、语境缺失或解析绝对化，保留ID修订为明确目标。已知实际寒冷，Even though承认事实让步；Because/If/Unless改变关系。"
+    },
+    {
+      "id": "21a92165-1bec-44fe-9e37-c50ec78c9941",
+      "expected_fingerprint": "8bfbc60ca6abe6b152727d7d5607cd3508d14a8d74cd3e9a63a5cc0dbf343b1b",
+      "post_fingerprint": "23d345ded13a5c137096d880889bec1552ad29b6efb691cdcf6ab86498615414",
+      "patch": {
+        "explanation": "本句so a tall boy的普通顺序不合目标，常说such a tall boy that...。也有so tall a boy等正式结构，不能简化成so后任何位置都绝不能接名词或冠词。"
+      },
+      "reason": "逐题内容影响复核发现多解、语境缺失或解析绝对化，保留ID修订为明确目标。so a tall boy的顺序不合普通结构，判断错；已提醒so tall a boy等另有形式。"
+    },
+    {
+      "id": "5f021616-2c43-4049-b480-02dac5a095c5",
+      "expected_fingerprint": "3c28939ea448775cb26694a004a38792004b1eca3f96d03cd3c343b6dd404ef1",
+      "post_fingerprint": "366769c1ee34fec31318fcdab8fbb7a1205c3c9b411f4c67b3088ab278e7c069",
+      "patch": {
+        "text": "He stopped speaking as soon as the bell rang. 哪项准确说明句中的先后关系？",
+        "options": {
+          "A": "铃响以前他就已停止说话。",
+          "B": "铃一响，他就停止说话。",
+          "C": "他说话一直持续到现在还没停。",
+          "D": "他停止说话导致铃响。"
+        },
+        "explanation": "as soon as说明铃响后停止说话随即发生，B符合；A反转时间，C否定停止事实，D把时间关系改成因果。与另一道同干填空区分为意义理解任务。"
+      },
+      "reason": "逐题内容影响复核发现多解、语境缺失或解析绝对化，保留ID修订为明确目标。改为时间意义理解：铃响紧接停止说话，B正确；A反先后，C否定停止，D误作因果。"
+    },
+    {
+      "id": "74fee952-70b0-45e2-9071-6c49de8a6a25",
+      "expected_fingerprint": "1afa476d58b493a4f7358fb62cb39797d17a580cb08b46cfdba29a505db486fd",
+      "post_fingerprint": "194c6e4cec58de18bae76accc6cbc426a226e680bfe795ec3be23c6c39b5899a",
+      "patch": {
+        "text": "要说明下雨是我待在屋里的原因，不改成结果、转折或选择：I stayed at home ____ it was raining.",
+        "explanation": "because引出给定原因。so会把下雨说成待家的结果，but/or不满足指定原因关系；because和so的重复限制应按同层范围判断，而非整句出现即禁。"
+      },
+      "reason": "逐题内容影响复核发现多解、语境缺失或解析绝对化，保留ID修订为明确目标。指定下雨为原因，because符合；so反转因果，but/or不表达目标原因关系。"
+    },
+    {
+      "id": "978d7b31-40b8-478a-96c0-c07b9bf7fc6b",
+      "expected_fingerprint": "7e992c21a8d717d6e12fb2f3366b4a5114f7ff7831fa51f0fa5fd826e5312079",
+      "post_fingerprint": "b28d720c9605cc0352b7161c216d3b8fb8e95ce234e9e50202924e78e31b15dc",
+      "patch": {
+        "text": "要表达“承认年轻但仍聪明”的让步，不表达原因、条件或时间：____ he is young, he is very smart.",
+        "explanation": "让步关系用Although。Because、If、When分别引原因、条件、时间，不能保留指定让步。young与smart并不是天然逻辑反义；同层although通常不再与but重复配对。"
+      },
+      "reason": "逐题内容影响复核发现多解、语境缺失或解析绝对化，保留ID修订为明确目标。明确承认年轻仍聪明的让步，Although符合；Because/If/When分别原因条件时间。"
+    },
+    {
+      "id": "a3fdea23-4819-4834-ad37-c6a1604ff317",
+      "expected_fingerprint": "661e3f339002b184f8da4bac049ad51f4a5cda9083faf25a94853fcb01d41a61",
+      "post_fingerprint": "ba2b1cf246d53f9613bed3a177cb61f93b5ebf6c7a763c4b63fecb2f5b78b70a",
+      "patch": {
+        "text": "对方问Why did you stay home?，回答Because it was raining.。判断：在这个问答语境中，这段原因短答可以成立。",
+        "answer": "正确",
+        "explanation": "正确。because原因从句在完整书面句练习中常依附主句，但在回答Why的对话中可作合理短答；不能把完整句要求变为所有实际话语的禁令。"
+      },
+      "reason": "逐题内容影响复核发现多解、语境缺失或解析绝对化，保留ID修订为明确目标。Why问答中的because短答可成立，改为正确判断，修复所有从句短答一概禁止的风险。"
+    },
+    {
+      "id": "ac48808c-a835-4c20-8cd3-b86455530de8",
+      "expected_fingerprint": "13a537763c7a2dc841b90065aabc1cd65df13db41c38348d8d8a86cfd79b1e36",
+      "post_fingerprint": "1cfa38341195f9492da12bd27c7315f774d46a8394d947b517b3c78fb1c0fac4",
+      "patch": {
+        "text": "用齐所给词，表达因为下雨所以待在家，并把主句I stayed at home放在前面：\nbecause / I / stayed / raining / at home / it / was",
+        "explanation": "A保留主句在前、because引下雨原因，符合目标。C把原因改为待在家且未满足主句在前，不能只凭某种语序在幻想语境能成立就当本题同义答案；B/D不合普通结构。"
+      },
+      "reason": "逐题内容影响复核发现多解、语境缺失或解析绝对化，保留ID修订为明确目标。指定因雨待家且主句在前，A正确；C改变因果并不合指定顺序，B/D结构不合。"
+    },
+    {
+      "id": "f7b16ffb-87bb-45a6-be4a-1b28908e3a33",
+      "expected_fingerprint": "9c0bf5292ccba1db031d059f9d7c2ce486fe6ae53f648c1aa20c423a879d1ff3",
+      "post_fingerprint": "1b1dc58d6299eddde7542739c326565c1288d42cfd7fcb9318e127b94ba7aa5b",
+      "patch": {
+        "explanation": "题目明确要求吃饭前洗手，用before。after表示饭后，改变给定时间；饭后洗手本身不违反常识，不能用常识禁令代替语义辨别。because/although也不表达指定先后关系。"
+      },
+      "reason": "逐题内容影响复核发现多解、语境缺失或解析绝对化，保留ID修订为明确目标。给定饭前关系用before；after饭后与原意不同但并非违反常识，其他两项关系不同。"
+    },
+    {
+      "id": "ff53a078-6799-4b4e-9c28-98f6a5f2171f",
+      "expected_fingerprint": "1bc0388f66ea4ef4ef2c815e288b0dc17036af27ae19764ad33410d93a55e166",
+      "post_fingerprint": "ad1ef2b273630d5171ef391938c9d768531f3c6d719034556cd3181cfe5fdc8c",
+      "patch": {
+        "text": "按普通真实未来天气条件，从句使用一般现在式：If it ____ tomorrow, we will stay at home.",
+        "explanation": "题目指定普通条件的一般现在式，it配rains。will rain不是指定形式，rained过去，rain原形缺三单；特殊预测内容或意愿等语境另论。"
+      },
+      "reason": "逐题内容影响复核发现多解、语境缺失或解析绝对化，保留ID修订为明确目标。明确普通未来条件一般现在，it配rains；将来/过去或缺三单原形不合目标。"
+    },
+    {
+      "id": "1789a66e-d278-5d6f-a271-0277b23cd1ad",
+      "expected_fingerprint": "9165a893cbf8656e4e5d2f4f67d4c7b9fd544261330b2f1e34c76c70da809191",
+      "post_fingerprint": "cde95f13f1b63d5dff3b55715cfaa8382da180ec70e30aeb06c130b6e33ee790",
+      "patch": {
+        "text": "她家在上海，明天将在北京；按普通will将来否定表达：She ____ be at home tomorrow; she will be in Beijing.",
+        "explanation": "给定家在上海且明天在北京，will not be表达明天不在家；did not/does not/has not不能直接这样接be构成本题目标。未把所有人在北京都等同不在家。"
+      },
+      "reason": "逐题内容影响复核发现多解、语境缺失或解析绝对化，保留ID修订为明确目标。已给家在上海明天北京，will not be符合未来否定；其余助动不能这样配be。"
+    },
+    {
+      "id": "fd769e47-ac6c-5302-8704-56cc6901163e",
+      "expected_fingerprint": "eb2698f98466200052c690dc14ea6cdc30be1899cb4292070ce6f4c8618e906b",
+      "post_fingerprint": "dfd8d3eb39e6fedb2d089b4d7e4fd2f952aa0d926dddc4a1de41dbfa5837a56d",
+      "patch": {
+        "text": "按问句对应助动词的常规肯定短答填写：\n— Will you join us tomorrow? — Yes, I ____.",
+        "explanation": "题目指定对应Will的短答，选will；do/am/did不构成这一对应形式。其他上下文可有省略回应，但不满足本题指定助动词结构。"
+      },
+      "reason": "逐题内容影响复核发现多解、语境缺失或解析绝对化，保留ID修订为明确目标。指定对应Will的常规肯定短答，will正确；do/am/did非指定对应。"
+    },
+    {
+      "id": "44fecb06-44ff-45bf-b962-ed01584dafa5",
+      "expected_fingerprint": "60fe7fce6dbdc87c8d75709a049ef43196df088ecb456c26defc2b98b02717f2",
+      "post_fingerprint": "fb13382c59ee073b3e38eeed8661c0a9b4fa0118c5d4477214eb1f39b9db66f7",
+      "patch": {
+        "explanation": "本题A形成it will be fine。B的is going缺to，C的going to缺is，D的am going不配it且缺to；不是仅因I think就排除所有正确的be going to预测。"
+      },
+      "reason": "逐题内容影响复核发现多解、语境缺失或解析绝对化，保留ID修订为明确目标。A有it will be；B缺to、C缺be、D主语配合及to缺失，正确性不靠I think互斥口诀。"
+    },
+    {
+      "id": "7ed6ad84-0ddf-4f74-9490-7927436cae1d",
+      "expected_fingerprint": "b8a6ff89bc3c26e22f3d8e378460fa497218c446f85847dd868c4db8fff32840",
+      "post_fingerprint": "2164be206f26bc8f550fa933bc6d54bb95a7728f21ab48e868ca9faa97d6b6a2",
+      "patch": {
+        "text": "按be提前到主语前的常规一般疑问结构改写You are going to play.。",
+        "explanation": "A把are提前并保留going to play，符合目标。C可用于回声问等但不是指定前置结构；B把Do与分词叠放，D不保留going to，均不合题目要求。"
+      },
+      "reason": "逐题内容影响复核发现多解、语境缺失或解析绝对化，保留ID修订为明确目标。指定be前置疑问后A符合；C回声形式非目标，B/D破坏going to结构。"
+    },
+    {
+      "id": "01fc949b-efec-425d-af96-c30d694b9988",
+      "expected_fingerprint": "a9f25a8faa0dc589e21b5bc0ad5defecada4985ad5d69bcff67db62d27e629e3",
+      "post_fingerprint": "06a762b57c54e3ef5b5b06b703e60e5b146474fb25ec04c3fda1b9dde8feebc4",
+      "patch": {
+        "options": {
+          "A": "in",
+          "B": "ago",
+          "C": "on",
+          "D": "at"
+        },
+        "explanation": "本题从现在起若干天后用in a few days。ago通常置时段后表过去，on/at不这样表达本题从现在起的时长后到达；原after在合适语境可用，已移除合法竞争项。"
+      },
+      "reason": "逐题内容影响复核发现多解、语境缺失或解析绝对化，保留ID修订为明确目标。原after有合法竞争风险已换ago；in符合从现在起数天后，ago/on/at不合此结构。"
+    },
+    {
+      "id": "315d226b-aa1f-4670-96e6-26969a434631",
+      "expected_fingerprint": "379f1f52629b26c35ff43c833503630e4575aff32541857821dc0baf7ca95d6e",
+      "post_fingerprint": "43efe17457d12a15ee77c8f795add91f601dafc939a0f580bcf38749657a50bc",
+      "patch": {
+        "options": {
+          "A": "went",
+          "B": "will go",
+          "C": "goes",
+          "D": "going"
+        },
+        "explanation": "本题给定当前对下周行程的普通将来叙述，will go可用。went过去不合，goes不配They，going不能单独作有限谓语；原go在时刻表等语境可成立，已更换竞争项，不把next week当唯一形式开关。"
+      },
+      "reason": "逐题内容影响复核发现多解、语境缺失或解析绝对化，保留ID修订为明确目标。原go可表未来时刻安排已更换goes；B正确，A过去、C主语不配、D孤立分词。"
+    },
+    {
+      "id": "4ab4010a-930a-4f06-8ed9-671b345c8c1c",
+      "expected_fingerprint": "bd4baae1e6ffed01c09c18ddad9a404d95b28f4c3bf3b9b47ea7531fccafd0b1",
+      "post_fingerprint": "8e41eae96ff5f4c8397f74002164db77b10a0c1c2608b4ef54ed842fe00f092d",
+      "patch": {
+        "text": "站在现在谈尚未发生的下周旅行，不作过去叙事或引述：判断I went to Shanghai next week.是否符合这一语境。",
+        "explanation": "不符合。给定当前未来旅行任务，went表达过去事件与next week冲突；可按将来安排用will go或am going等。其他引述或叙事视点不在本题范围。"
+      },
+      "reason": "逐题内容影响复核发现多解、语境缺失或解析绝对化，保留ID修订为明确目标。明确当前谈未发生下周旅行，went与该语境不符；不扩大到任意过去引述视点。"
+    },
+    {
+      "id": "00ca090a-191b-416f-901b-73095caacdf8",
+      "expected_fingerprint": "9f442ae75e32c021f6e4e43fcfc1784cd2cefdbdb3f0ac4e3759bdb91d294010",
+      "post_fingerprint": "4a6b6f34ba00562b454f59d0148150fd8f87ddcf7fb83d8b089cb85c31dc97fe",
+      "patch": {
+        "explanation": "本题常用the name of the book，选of。at/on不表达该名称关系；把’s直接放在name与the book之间也不合此结构。无生命名词在别的结构可用’s，不能一概禁止。"
+      },
+      "reason": "逐题内容影响复核发现多解、语境缺失或解析绝对化，保留ID修订为明确目标。本结构name of the book正确；直接插’s不合位置，at/on意义不符，无生命’s非一概禁用。"
+    },
+    {
+      "id": "6ffe3948-7bd8-408b-904e-1dad965a58ca",
+      "expected_fingerprint": "ebb440709f3eb7e601e7fc3c0f3829d552053f00991940e05d9e4ae8120e6196",
+      "post_fingerprint": "2d0d028a72252779d33a16c03a2529d5955d46faf8b153c7a07d4d33e44d21cf",
+      "patch": {
+        "text": "（选学）仅比较一般现在和一般过去的简单be被动：The ball is/was kicked. 关于主语、时间与分词变化，哪项概括符合这类结构？",
+        "explanation": "本题限定简单be被动，be按主语与现在/过去选is/are/was/were，kicked分词不随这些变化，C正确。含情态或完成结构还有其他助动词，不能用简单公式否定它们。"
+      },
+      "reason": "逐题内容影响复核发现多解、语境缺失或解析绝对化，保留ID修订为明确目标。限定一般现在/过去简单被动，be形式变化分词不变，C符合；复合助动另论。"
+    },
+    {
+      "id": "a3f22d9d-5fed-4d50-b4b3-4ada98cca0df",
+      "expected_fingerprint": "ce106e51730c1a4db2c2ea0b516e841fa2cdcd726bad5f67114fc0818ca18d1d",
+      "post_fingerprint": "cd698b56cba1d2902b80e25fba33b69881c1ffbd87eb530b06e676ca3f0cedcc",
+      "patch": {
+        "text": "（选学）判断：by后只能用me，任何情况下都禁止by myself这类反身代词短语。",
+        "explanation": "错误。by me可引出动作执行者；by myself还可表示独自或作强调，不能说介词后永远不得用反身代词。具体被动句应按所需角色和语境判断。"
+      },
+      "reason": "逐题内容影响复核发现多解、语境缺失或解析绝对化，保留ID修订为明确目标。by myself有独自等合法用法，任何情况都禁止的判断为错，不把介词后反身代词全禁。"
+    }
+  ]
+}

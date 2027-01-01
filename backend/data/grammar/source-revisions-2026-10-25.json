@@ -1,0 +1,301 @@
+{
+  "review_method": "assistant_content_revision",
+  "changes": [
+    {
+      "code": "future_simple_04",
+      "expected_sections": [
+        {
+          "type": "rule",
+          "title": "三点核心区别",
+          "content": "| 维度 | will | be going to |\n|------|------|-------------|\n| **决定时机** | 说话时临时决定 | 说话前已计划好 |\n| **预测依据** | 主观想法 | 客观迹象 |\n| **语气** | 更正式、书面 | 更口语、日常 |"
+        },
+        {
+          "type": "rule",
+          "title": "详细对比",
+          "content": "### 一、临时决定 vs 事先计划\n\n**will：说话时才决定的（临时）**\n- A: The phone is ringing.\n- B: I **will answer** it.（我去接。—— 临时决定）\n\n**be going to：事先就计划好的**\n- A: What are your plans for tomorrow?\n- B: I **am going to visit** my grandma.（我要去看奶奶。—— 已计划）\n\n### 二、主观意愿 vs 客观预兆\n\n**will：主观想法（我认为会……）**\n- I think it **will rain** tomorrow.（我觉得明天会下雨。）\n- He **will be** successful one day.（他总有一天会成功。—— 我的看法）\n\n**be going to：客观迹象**\n- Look at the dark clouds! It **is going to rain**.（看乌云！要下雨了。—— 有迹象）\n- He is driving too fast! He **is going to crash**!（他开太快了！要撞了！—— 明显征兆）\n\n### 三、正式 vs 口语\n\n**will 更正式：**\n- We **shall overcome** all difficulties.（我们将克服所有困难。）—— 演讲/宣言\n- I **will always love** you.（我会永远爱你。）—— 承诺\n\n**be going to 更口语：**\n- I'm **going to** grab a coffee.（我要去买杯咖啡。）\n- She's **going to** have a baby.（她要生孩子了。）"
+        },
+        {
+          "type": "rule",
+          "title": "何时用哪个",
+          "content": "| 场景 | 用 will | 用 be going to |\n|------|---------|---------------|\n| 临时决定 | ✅ | ❌ |\n| 事先计划 | ❌ | ✅ |\n| 客观预兆 | ❌ | ✅ |\n| 主观预测 | ✅ | ❌ |\n| 承诺 | ✅ | ❌ |\n| 提议 | ✅（Shall we...?） | ❌ |"
+        },
+        {
+          "type": "mistake",
+          "title": "常见错误",
+          "content": "❌ 错误：I **will visit** my grandma tomorrow. I've already told her.（已告诉奶奶 = 有计划，用 be going to）\n✅ 正确：I **am going to visit** my grandma tomorrow.\n\n❌ 错误：Look at him! He **will fall**!（客观迹象，用 be going to）\n✅ 正确：Look at him! He **is going to fall**!\n\n❌ 错误：Someone knocked at the door. — I **am going to open** it.（临时决定，用 will）\n✅ 正确：Someone knocked at the door. — I **will open** it.\n\n---"
+        }
+      ],
+      "revised_sections": [
+        {
+          "type": "rule",
+          "title": "三点核心区别",
+          "content": "will 与 be going to 都可以谈将来，两者的意义和使用范围有交集，不能仅凭已买票、I think、Look! 就断言另一种形式有语法错误。常见倾向：will 可表达当场决定、意愿和承诺；be going to 可突出事先计划或依据眼前迹象的预测。结合交际意图理解，不把倾向当排他规则。"
+        },
+        {
+          "type": "rule",
+          "title": "详细对比",
+          "content": "### 常见用途\n- 当场决定：The phone is ringing. I will answer it.\n- 事先计划：I am going to visit my grandma this weekend.\n- 预测：I think it will rain tomorrow. / Look at those clouds. It is going to rain.\n这些句子示范常见表达，并不证明换成另一形式就一定不合语法。will 也可陈述已确定的将来事件；be going to 也不只用于口语。"
+        },
+        {
+          "type": "rule",
+          "title": "何时用哪个",
+          "content": "### 命题时如何区分\n1. 可以询问给定句子表达的是当场决定、既定计划还是预测。\n2. 可以明确要求按 be going to 或 will 改写，检查结构。\n3. 不出仅靠“已安排”就将 will 判错的二选一题。若两项都能在语境中成立，应改写题干或选项。"
+        },
+        {
+          "type": "mistake",
+          "title": "常见错误",
+          "content": "### 常见误判\n“I will visit my grandma tomorrow. I have already told her.” 并不因已有约定而自动变成语法错句。\n“Look at him! He will fall!” 也不能仅凭 Look 就断言句法错误。\n需要区分表达偏好、交际意图和真正的结构错误：will goes、is going visit 才有本节可明确判定的结构问题。"
+        }
+      ],
+      "reason": "撤销 will / be going to 的排他化判断和简单正式/口语二分。"
+    },
+    {
+      "code": "future_simple_05",
+      "expected_sections": [
+        {
+          "type": "rule",
+          "title": "常用时间状语",
+          "content": "### 一、tomorrow 系列\n\n- **tomorrow**（明天）—— I **will call** you **tomorrow**.\n- **tomorrow morning / afternoon / evening**（明早/午/晚）\n- **the day after tomorrow**（后天）\n\n### 二、next 系列\n\n- **next week / month / year**（下周/月/年）—— She **is coming back next week**.\n- **next Monday / Sunday**（下周一/周日）\n- **next time**（下次）\n\n### 三、in + 一段时间\n\n- **in a few days**（几天后）—— He **will arrive in a few days**.\n- **in two weeks**（两周后）\n- **in the future**（将来）\n\n### 四、soon / later\n\n- **soon**（不久）—— I'll be back **soon**.\n- **later**（以后）—— See you **later**.\n- **any minute now**（随时）\n\n### 五、其他将来时间\n\n- **tonight**（今晚）—— We **will have** dinner out **tonight**.\n- **this evening / weekend**（今晚/这周末）\n- **someday**（某一天）—— You'll understand **someday**."
+        },
+        {
+          "type": "rule",
+          "title": "时间标志词的时态搭配",
+          "content": "| 标志词 | 时态 | 例句 |\n|--------|------|------|\n| tomorrow / next week / in 2025 | 一般将来时 | I **will go** tomorrow. |\n| now / Look! | 现在进行时 | I **am going** now. |\n| always / every day | 一般现在时 | I **go** every day. |\n| yesterday / last week | 一般过去时 | I **went** yesterday. |"
+        },
+        {
+          "type": "mistake",
+          "title": "常见错误",
+          "content": "❌ 错误：I **went** to Shanghai next week.（next week 用将来时）\n✅ 正确：I **will go / am going to go** to Shanghai next week.\n\n❌ 错误：I **will go** to school **now**.（now 用进行时）\n✅ 正确：I **am going** to school now.\n\n---"
+        }
+      ],
+      "revised_sections": [
+        {
+          "type": "rule",
+          "title": "常用时间状语",
+          "content": "### 常见将来时间表达\n- tomorrow / tomorrow morning / the day after tomorrow\n- next week / next month / next Monday\n- in two days / in a few weeks：从现在算起若干时间之后\n- soon / later / tonight / this weekend / someday\n具体日期是否在将来取决于说话日期，不把某个写死的年份永远列为将来。"
+        },
+        {
+          "type": "rule",
+          "title": "时间标志词的时态搭配",
+          "content": "### 时间表达是线索，不是自动时态开关\n- I will call tomorrow.：will 表将来。\n- The train leaves tomorrow morning.：时刻表安排可用一般现在时。\n- We are leaving tomorrow.：已安排的将来活动可用现在进行时。\n- I will go now.：now 也可与即刻决定的 will 连用。\n判断要同时看语境、用途和句子结构。"
+        },
+        {
+          "type": "mistake",
+          "title": "常见错误",
+          "content": "### 真正需要核对的时间冲突\n若说话者明确安排未来某次旅行，不能同时把同一次旅行用 went 叙述为已发生，除非语境另有说明。\nago 指距现在多久以前，in two days 在未来安排中指两天后。\n不能仅因为 now 就断言 will 错误，也不能仅因为 tomorrow 就排除所有一般现在时或现在进行时。"
+        }
+      ],
+      "reason": "去除过期年份示例和时间词强制时态的错误规则。"
+    },
+    {
+      "code": "present_simple_02",
+      "expected_sections": [
+        {
+          "type": "rule",
+          "title": "四种主要用法",
+          "content": "### 一、表示经常性、习惯性的动作\n\n常和**频率副词**（always/often/usually/sometimes/never）或**时间状语**（every day/once a week）连用。\n\n- I **get up** at 6 every day.（我每天 6 点起床。）\n- She **often reads** books before bed.（她经常在睡前看书。）\n- He **never smokes**.（他从不吸烟。）\n- We **go to school** from Monday to Friday.（我们周一到周五上学。）\n- Tom **plays** football every Sunday.（汤姆每个周日踢足球。）\n\n### 二、表示现在的状态、特征、能力\n\n- I **am** a student.（我是学生。）\n- She **looks** young.（她看起来年轻。）\n- He **knows** a lot.（他知道很多。）\n- Birds **fly**.（鸟会飞。）\n- Fish **swim**.（鱼会游泳。）\n\n### 三、表示客观真理、科学事实、自然现象\n\n**永远用一般现在时**，即使主句是过去时：\n\n- The sun **rises** in the east.（太阳从东方升起。）\n- Water **boils** at 100°C.（水在 100 度沸腾。）\n- The earth **moves** around the sun.（地球绕太阳转。）\n- Two and two **is** four.（二加二等于四。）\n- Light **travels** faster than sound.（光比声音传播得快。）\n\n### 四、表示按计划或安排要发生的事（将来含义）\n\n常用于时刻表、日程安排：\n\n- The train **leaves** at 8 tomorrow morning.（火车明早 8 点开。）\n- School **starts** next Monday.（学校下周一开学。）\n- The film **begins** at 7.（电影 7 点开始。）"
+        },
+        {
+          "type": "mistake",
+          "title": "常见错误",
+          "content": "❌ 错误：The sun **rose** in the east.（客观真理用一般现在时）\n✅ 正确：The sun **rises** in the east.\n\n❌ 错误：Water **boiled** at 100°C.（科学事实用一般现在时）\n✅ 正确：Water **boils** at 100°C.\n\n---"
+        }
+      ],
+      "revised_sections": [
+        {
+          "type": "rule",
+          "title": "四种主要用法",
+          "content": "### 一、经常性、习惯性的动作\nShe often reads before bed. / We go to school on weekdays.\n### 二、目前的身份、状态或一般能力\nI am a student. / He knows the answer.\n### 三、概括事实或规律\nThe Earth moves around the Sun.\n一般现在时适合概括规律，但叙述某次过去事件仍可用过去时：The sun rose at 6:10 yesterday.\n### 四、按时刻表安排的将来事件\nThe train leaves at eight tomorrow morning.\n必须结合表达用途，不能仅看 tomorrow 或“自然现象”就机械判时态。"
+        },
+        {
+          "type": "mistake",
+          "title": "常见错误",
+          "content": "### 区分规律概括与某次事件\nThe sun rises in the east. 是概括规律。\nThe sun rose at 6:10 yesterday. 是报告一次过去日出，都可成立。\n描述水的沸点须说明条件，例如在标准大气压下；不能把带有实验条件的陈述当成任何情形都相同的无条件规律。"
+        }
+      ],
+      "reason": "客观事实的概括不排斥某次过去事件的过去时叙述。"
+    },
+    {
+      "code": "past_simple_03",
+      "expected_sections": [
+        {
+          "type": "rule",
+          "title": "四种变化规则",
+          "content": "### 一、一般情况：直接加 -ed\n\n| 原形 | 过去式 | 原形 | 过去式 |\n|------|--------|------|--------|\n| play | played | watch | watched |\n| like | liked | love | loved |\n| live | lived | open | opened |\n| close | closed | clean | cleaned |\n| help | helped | ask | asked |\n| want | wanted | need | needed |\n| visit | visited | listen | listened |\n| talk | talked | walk | walked |\n| work | worked | start | started |\n\n### 二、以 e 结尾：只加 -d\n\n| 原形 | 过去式 |\n|------|--------|\n| like | liked |\n| live | lived |\n| move | moved |\n| dance | danced |\n| drive | drove（不规则） |\n| use | used |\n| smile | smiled |\n| arrive | arrived |\n\n### 三、辅音 + y 结尾：变 y 为 i + ed\n\n| 原形 | 过去式 |\n|------|--------|\n| study | studied |\n| carry | carried |\n| try | tried |\n| hurry | hurried |\n| worry | worried |\n| cry | cried |\n| fly | flew（不规则） |\n| reply | replied |\n| apply | applied |\n| decide | decided |\n\n**⚠️ 元音 + y 结尾直接加 -ed：**\n- play → played（不加 i）\n- stay → stayed\n- enjoy → enjoyed\n- buy → bought（不规则）\n- say → said（不规则）\n\n### 四、重读闭音节且末尾只有一个辅音：双写 + ed\n\n| 原形 | 过去式 |\n|------|--------|\n| stop | stopped |\n| plan | planned |\n| drop | dropped |\n| clap | clapped |\n| knock | knocked |\n| rob | robbed |\n| trim | trimmed |\n| chat | chatted |\n| occur | occurred |\n| prefer | preferred |"
+        },
+        {
+          "type": "rule",
+          "title": "-ed 的三种发音",
+          "content": "| 发音 | 条件 | 例词 |\n|------|------|------|\n| /t/ | 清辅音后 | worked /wɜːkt/，stopped，helped，asked |\n| /d/ | 浊辅音或元音后 | played /pleɪd/，lived，loved，listened |\n| /ɪd/ | t 或 d 后 | wanted /ˈwɒntɪd/，needed，visited，started |"
+        },
+        {
+          "type": "mistake",
+          "title": "常见错误",
+          "content": "❌ 错误：He **stoped** the car.（stop 是闭音节，要双写 p）\n✅ 正确：He **stopped** the car.\n\n❌ 错误：She **studyed** hard.（辅音 + y 变 i 加 ed）\n✅ 正确：She **studied** hard.\n\n---"
+        }
+      ],
+      "revised_sections": [
+        {
+          "type": "rule",
+          "title": "四种变化规则",
+          "content": "### 规则过去式拼写\n1. 一般加 ed：clean → cleaned，watch → watched，knock → knocked。\n2. 末尾已有 e 时加 d：like → liked，move → moved，decide → decided。\n3. 辅音字母加 y：study → studied，carry → carried；元音字母加 y 则保留 y：play → played，enjoy → enjoyed。\n4. 符合重读闭音节且末尾单个辅音字母条件时双写：stop → stopped，plan → planned；open 末音节不重读，写 opened。knock 已以 ck 结束，不属于双写 k。\n不规则词不能套规则：fly → flew，buy → bought，drive → drove，say → said。"
+        },
+        {
+          "type": "rule",
+          "title": "-ed 的三种发音",
+          "content": "### ed 的读音看原词末尾音素\n- 在清辅音（/t/ 除外）后常读 /t/：worked，helped。\n- 在浊辅音（/d/ 除外）或元音后常读 /d/：played，lived。\n- 在 /t/ 或 /d/ 后读 /ɪd/：wanted，needed。\n判断音素而不是仅看最后一个字母。"
+        },
+        {
+          "type": "mistake",
+          "title": "常见错误",
+          "content": "❌ 错误：He **stoped** the car.（stop 是闭音节，要双写 p）\n✅ 正确：He **stopped** the car.\n\n❌ 错误：She **studyed** hard.（辅音 + y 变 i 加 ed）\n✅ 正确：She **studied** hard.\n\n---"
+        }
+      ],
+      "reason": "修正规则词分类和 ed 读音的字母/音素混淆。"
+    },
+    {
+      "code": "present_continuous_03",
+      "expected_sections": [
+        {
+          "type": "rule",
+          "title": "五种变化规则",
+          "content": "### 一、一般情况：直接加 -ing\n\n- play → **playing**\n- read → **reading**\n- write → **writing**\n- sing → **singing**\n- run → **running**（但见下文双写规则）\n\n### 二、以不发音的 e 结尾：去 e 加 -ing\n\n- make → **making**\n- write → **writing**\n- come → **coming**\n- take → **taking**\n- dance → **dancing**\n- live → **living**\n- have → **having**\n- drive → **driving**\n- ride → **riding**\n- love → **loving**\n- move → **moving**\n- use → **using**\n\n**⚠️ 例外：以 -ie 结尾的动词，变 ie 为 y 加 -ing**\n- die → **dying**\n- lie → **lying**\n- tie → **tying**\n\n### 三、重读闭音节且末尾只有一个辅音字母：双写辅音 + ing\n\n**条件：** 单词是重读闭音节（辅+元+辅），且只有一个音节或重音在后。\n\n- run → **running**\n- swim → **swimming**\n- sit → **sitting**\n- stop → **stopping**\n- get → **getting**\n- put → **putting**\n- shop → **shopping**\n- plan → **planning**\n- begin → **beginning**\n- forget → **forgetting**\n- prefer → **preferring**\n\n### 四、以 -ie 结尾：变 ie 为 y + ing\n\n- die → **dying**\n- lie → **lying**\n- tie → **tying**\n\n### 五、以 -l 结尾（英式双写，美式可不双写）\n\n- travel → **travelling**（英）/ traveling（美）\n- cancel → **cancelling**（英）\n- fulfil → **fulfilling**"
+        },
+        {
+          "type": "rule",
+          "title": "常见动词的 V-ing 形式速查",
+          "content": "| 原形 | V-ing | 原形 | V-ing |\n|------|-------|------|-------|\n| be | being | have | having |\n| do | doing | go | going |\n| come | coming | take | taking |\n| make | making | write | writing |\n| read | reading | see | seeing |\n| say | saying | tell | telling |\n| give | giving | find | finding |\n| think | thinking | know | knowing |\n| want | wanting | need | needing |\n| like | liking | love | loving |\n| play | playing | watch | watching |\n| listen | listening | look | looking |\n| open | opening | close | closing |\n| run | running | swim | swimming |\n| sit | sitting | stand | standing |\n| jump | jumping | walk | walking |\n| talk | talking | sing | singing |\n| dance | dancing | draw | drawing |\n| cook | cooking | wash | washing |\n| study | studying | carry | carrying |\n| try | trying | fly | flying |\n| buy | buying | sell | selling |\n| eat | eating | drink | drinking |\n| sleep | sleeping | wake | waking |\n| begin | beginning | finish | finishing |\n| start | starting | stop | stopping |\n| leave | leaving | arrive | arriving |\n| live | living | die | dying |"
+        },
+        {
+          "type": "mistake",
+          "title": "常见错误",
+          "content": "❌ 错误：He is **runing**.（run 是闭音节，要双写 n）\n✅ 正确：He is **running**.\n\n❌ 错误：She is **makeing** a cake.（make 以不发音 e 结尾，去 e 加 ing）\n✅ 正确：She is **making** a cake.\n\n❌ 错误：The baby is **crying**.（cry 以元音+y 结尾，直接加 ing）✅ 正确\n❌ 错误：He is **dyeing** his hair.（这里 dye 变 dying 是\"染色\"，注意与\"垂死\"的 dying 同形）\n\n---"
+        }
+      ],
+      "revised_sections": [
+        {
+          "type": "rule",
+          "title": "五种变化规则",
+          "content": "### V-ing 拼写\n1. 通常直接加 ing：read → reading，play → playing，cry → crying，study → studying。V-ing 一般保留词尾 y。\n2. 不发音的 e 通常去掉再加 ing：make → making，write → writing。\n3. 重读闭音节且末尾单个辅音字母符合条件时双写：run → running，begin → beginning；open → opening 不双写。\n4. ie 变 y 再加 ing：lie → lying，tie → tying，die → dying。\n5. dye 表示染色，保留 e 加 ing，写 dyeing，与 die 的 dying 区分。see → seeing 也保留 e。\n6. travel 常见英式 travelling 与美式 traveling 均可，不能未指定拼写体系就只接受其中一种。"
+        },
+        {
+          "type": "rule",
+          "title": "常见动词的 V-ing 形式速查",
+          "content": "| 原形 | V-ing | 原形 | V-ing |\n|------|-------|------|-------|\n| be | being | have | having |\n| do | doing | go | going |\n| come | coming | take | taking |\n| make | making | write | writing |\n| read | reading | see | seeing |\n| say | saying | tell | telling |\n| give | giving | find | finding |\n| think | thinking | know | knowing |\n| want | wanting | need | needing |\n| like | liking | love | loving |\n| play | playing | watch | watching |\n| listen | listening | look | looking |\n| open | opening | close | closing |\n| run | running | swim | swimming |\n| sit | sitting | stand | standing |\n| jump | jumping | walk | walking |\n| talk | talking | sing | singing |\n| dance | dancing | draw | drawing |\n| cook | cooking | wash | washing |\n| study | studying | carry | carrying |\n| try | trying | fly | flying |\n| buy | buying | sell | selling |\n| eat | eating | drink | drinking |\n| sleep | sleeping | wake | waking |\n| begin | beginning | finish | finishing |\n| start | starting | stop | stopping |\n| leave | leaving | arrive | arriving |\n| live | living | die | dying |"
+        },
+        {
+          "type": "mistake",
+          "title": "常见错误",
+          "content": "### 易错辨析\nruning → running；makeing → making；lieing → lying。\ncry → crying 是正确拼写，y 前的 r 是辅音；不采用过去式中辅音+y变 i 的规则。\ndye → dyeing（染色）；die → dying（死亡）。不能把两词混为一谈。\n存在 V-ing 词形不代表每个词义在每个语境下都适宜用进行时，词形构成与句子用途分开判断。"
+        }
+      ],
+      "reason": "修复 cry 分类、dyeing/dying 及一般加 ing 列表混淆。"
+    },
+    {
+      "code": "present_simple_05",
+      "expected_sections": [
+        {
+          "type": "rule",
+          "title": "频率副词（最常考）",
+          "content": "按频率从高到低：\n\n| 副词 | 中文 | 频率 | 例句 |\n|------|------|------|------|\n| always | 总是 | 100% | He **always** gets up early. |\n| usually | 通常 | 90% | I **usually** walk to school. |\n| normally / generally | 通常 | 80% | She **normally** reads at night. |\n| often / frequently | 经常 | 60% | We **often** play together. |\n| sometimes | 有时 | 40% | He **sometimes** watches TV. |\n| occasionally | 偶尔 | 30% | They **occasionally** go out. |\n| seldom / rarely | 很少 | 10% | I **seldom** eat fast food. |\n| hardly ever | 几乎从不 | 5% | She **hardly ever** stays up late. |\n| never | 从不 | 0% | He **never** lies. |\n\n**位置：** 放在 be 动词/助动词后，实义动词前。\n- He is **always** late.\n- She has **never** been to Beijing.\n- I **often** read books."
+        },
+        {
+          "type": "rule",
+          "title": "时间状语短语",
+          "content": "| 时间状语 | 中文 | 例句 |\n|---------|------|------|\n| every day / week / month / year | 每… | I exercise **every day**. |\n| once a week | 一周一次 | He swims **once a week**. |\n| twice a day | 一天两次 | She brushes teeth **twice a day**. |\n| three times a week | 一周三次 | We meet **three times a week**. |\n| on Mondays | 每逢周一 | I play tennis **on Mondays**. |\n| in the morning | 在早上 | She reads **in the morning**. |\n| at night | 在晚上 | They watch TV **at night**. |\n| at weekends | 每逢周末 | He visits grandma **at weekends**. |"
+        },
+        {
+          "type": "rule",
+          "title": "用一般现在时的信号词",
+          "content": "看到以下词，基本要用一般现在时：\n- always、usually、often、sometimes、never、seldom\n- every day/week/month/year\n- on + 星期（on Sundays）\n- once / twice / three times + a day/week"
+        },
+        {
+          "type": "mistake",
+          "title": "常见错误",
+          "content": "❌ 错误：He always **is** late.（频率副词在 be 后）\n✅ 正确：He is **always** late.\n\n❌ 错误：I go to school **everyday**.（every day 分开写）\n✅ 正确：I go to school **every day**.（everyday 是形容词，如 everyday life）\n\n---"
+        }
+      ],
+      "revised_sections": [
+        {
+          "type": "rule",
+          "title": "频率副词（最常考）",
+          "content": "频率副词表示重复程度：always（总是）、usually（通常）、often（经常）、sometimes（有时）、seldom/rarely（很少）、hardly ever（几乎从不）、never（从不）。这些词没有固定、可换算的精确百分比。\n常见句中位置是实义动词前、be 或首个助动词后；强调等语境允许其他位置，不能把所有其他位置一律判错。"
+        },
+        {
+          "type": "rule",
+          "title": "时间状语短语",
+          "content": "| 时间状语 | 中文 | 例句 |\n|---------|------|------|\n| every day / week / month / year | 每… | I exercise **every day**. |\n| once a week | 一周一次 | He swims **once a week**. |\n| twice a day | 一天两次 | She brushes teeth **twice a day**. |\n| three times a week | 一周三次 | We meet **three times a week**. |\n| on Mondays | 每逢周一 | I play tennis **on Mondays**. |\n| in the morning | 在早上 | She reads **in the morning**. |\n| at night | 在晚上 | They watch TV **at night**. |\n| at weekends | 每逢周末 | He visits grandma **at weekends**. |"
+        },
+        {
+          "type": "rule",
+          "title": "用一般现在时的信号词",
+          "content": "every day、on Mondays、once a week 等常用于习惯叙述，可以帮助理解一般现在时。但频率表达不排斥其他时态：I went there every day last summer. / You are always losing your keys! 均可在各自语境中成立。"
+        },
+        {
+          "type": "mistake",
+          "title": "常见错误",
+          "content": "every day（每天）作时间状语，通常分写；everyday（日常的）是形容词，如 everyday life。\nHe is always late. 是常见顺序，但 He always is late. 在强调语境下也可成立，不能一概当语法错误。命题若考常规位置，应明确说明要求。"
+        }
+      ],
+      "reason": "取消频率百分比和排他时态标签，保留语境允许的副词位置。"
+    },
+    {
+      "code": "adverb_04",
+      "expected_sections": [
+        {
+          "type": "rule",
+          "title": "什么是频率副词？",
+          "content": "频率副词（Frequency Adverbs）用来表示**动作发生的频率**，回答\"how often\"的问题。"
+        },
+        {
+          "type": "rule",
+          "title": "常用频率副词清单",
+          "content": "**按频率从高到低排列：**\n\n| 频率 | 副词 | 中文 | 例句 |\n|------|------|------|------|\n| 100% | always | 总是 | I **always** get up early. |\n| 90% | usually | 通常 | I **usually** walk to school. |\n| 80% | normally | 正常地 | I **normally** go to bed at 9. |\n| 70% | generally | 通常 | I **generally** agree with you. |\n| 60% | often | 经常 | I **often** read books. |\n| 50% | frequently | 频繁地 | I **frequently** visit my grandparents. |\n| 40% | sometimes | 有时 | I **sometimes** play football. |\n| 30% | occasionally | 偶尔 | I **occasionally** go to the cinema. |\n| 20% | seldom | 很少 | I **seldom** eat fast food. |\n| 10% | rarely | 罕见地 | I **rarely** get angry. |\n| 5% | hardly ever | 几乎从不 | I **hardly ever** stay up late. |\n| 0% | never | 从不 | I **never** lie. |"
+        },
+        {
+          "type": "rule",
+          "title": "频率副词的位置",
+          "content": "**1. 放在 be 动词后面：**\n- He is **always** late.\n- She is **usually** happy.\n\n**2. 放在助动词后面：**\n- He has **never** been to Beijing.\n- She will **always** love you.\n\n**3. 放在实义动词前面：**\n- He **often** plays football.\n- She **usually** walks to school.\n\n**4. sometimes 可以放在句首或句末：**\n- **Sometimes** I play football.\n- I play football **sometimes**."
+        },
+        {
+          "type": "rule",
+          "title": "频率副词的提问",
+          "content": "**用 how often 提问：**\n- **How often** do you exercise?\n- I exercise **three times a week**.\n\n**用具体频率回答：**\n- every day（每天）\n- every week（每周）\n- three times a week（一周三次）\n- twice a month（一月两次）\n- once a year（一年一次）"
+        },
+        {
+          "type": "mistake",
+          "title": "常见错误",
+          "content": "❌ 错误：I **always am** happy.\n✅ 正确：I am **always** happy.\n\n❌ 错误：He **plays often** football.\n✅ 正确：He **often plays** football.\n\n❌ 错误：**How many** do you exercise?\n✅ 正确：**How often** do you exercise?"
+        }
+      ],
+      "revised_sections": [
+        {
+          "type": "rule",
+          "title": "什么是频率副词？",
+          "content": "频率副词（Frequency Adverbs）用来表示**动作发生的频率**，回答\"how often\"的问题。"
+        },
+        {
+          "type": "rule",
+          "title": "常用频率副词清单",
+          "content": "常见频率表达：always 总是，usually 通常，often 经常，sometimes 有时，occasionally 偶尔，seldom/rarely 很少，hardly ever 几乎从不，never 从不。\n这些词表达的频率依语境理解，不对应固定精确百分比，也不要求各近义词之间有严格不变的数值排名。"
+        },
+        {
+          "type": "rule",
+          "title": "频率副词的位置",
+          "content": "**1. 放在 be 动词后面：**\n- He is **always** late.\n- She is **usually** happy.\n\n**2. 放在助动词后面：**\n- He has **never** been to Beijing.\n- She will **always** love you.\n\n**3. 放在实义动词前面：**\n- He **often** plays football.\n- She **usually** walks to school.\n\n**4. sometimes 可以放在句首或句末：**\n- **Sometimes** I play football.\n- I play football **sometimes**."
+        },
+        {
+          "type": "rule",
+          "title": "频率副词的提问",
+          "content": "**用 how often 提问：**\n- **How often** do you exercise?\n- I exercise **three times a week**.\n\n**用具体频率回答：**\n- every day（每天）\n- every week（每周）\n- three times a week（一周三次）\n- twice a month（一月两次）\n- once a year（一年一次）"
+        },
+        {
+          "type": "mistake",
+          "title": "常见错误",
+          "content": "### 常见用法核对\nHow often do you exercise? 用于询问锻炼频率；How many 后通常要有可数对象，不能直接替代这里的 How often。\nI am always happy. 是常见顺序，I always am happy. 在强调情境中也可能成立。\n若题目考频率副词的常规句中位置，应在题干明确要求，不把强调变体一概判错。"
+        }
+      ],
+      "reason": "移除固定百分比及副词位置的绝对化判断。"
+    }
+  ]
+}

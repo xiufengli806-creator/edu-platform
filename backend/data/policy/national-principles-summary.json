@@ -1,0 +1,66 @@
+{
+  "summary_id": "national-principles-2026-11",
+  "layer": 1,
+  "status": "draft_for_citation",
+  "drafted_at": "2026-11-30",
+  "purpose": "供下层 ExamRuleProfile / 产品原则引用的国家层要点；不替代原文；呈现后议",
+  "source_doc_ids": [
+    "state-council-exam-reform-2014",
+    "moe-zhongkao-reform-2016",
+    "moe-zhongkao-proposition-2019",
+    "edu-eval-reform-2020",
+    "guobanfa-2019-29-senior-high",
+    "national-compulsory-curriculum-2022",
+    "national-senior-curriculum-2017-2020"
+  ],
+  "principles": [
+    {
+      "id": "two-exams-in-one",
+      "label_zh": "初中学业水平考试「两考合一」",
+      "summary": "初中毕业与高中招生考试统一为初中学业水平考试；成绩作为毕业与升学基本依据；全科纳入考试范围。",
+      "cites": ["moe-zhongkao-reform-2016"]
+    },
+    {
+      "id": "proposition-by-curriculum",
+      "label_zh": "依课标命题、取消中考大纲",
+      "summary": "严格依据义务教育课程标准命题，不得超标；减少单纯记忆机械训练，增强情境与综合运用考查。",
+      "cites": ["moe-zhongkao-proposition-2019"]
+    },
+    {
+      "id": "no-score-only-admission",
+      "label_zh": "扭转唯分数、规范综评",
+      "summary": "招生录取不得唯分数；综合素质评价客观记录成长突出表现，作为毕业与升学重要参考。",
+      "cites": ["state-council-exam-reform-2014", "moe-zhongkao-reform-2016", "edu-eval-reform-2020"]
+    },
+    {
+      "id": "no-hype-champion",
+      "label_zh": "禁止炒作状元与升学率",
+      "summary": "不得下达升学指标或以中高考升学率考核；严禁公布宣传炒作中高考「状元」和升学率。",
+      "cites": ["edu-eval-reform-2020"]
+    },
+    {
+      "id": "process-eval-and-literacy",
+      "label_zh": "过程性评价与素养导向",
+      "summary": "创新德智体美劳过程性评价；命题注重基础性、综合性与独立思考、分析解决问题能力。",
+      "cites": ["edu-eval-reform-2020", "state-council-exam-reform-2014"]
+    },
+    {
+      "id": "senior-pass-and-selection",
+      "label_zh": "高中学考与高考内容改革方向",
+      "summary": "完善普通高中学业水平考试；高考内容依据课标与高校选拔要求，增强基础性综合性。",
+      "cites": ["state-council-exam-reform-2014", "guobanfa-2019-29-senior-high"]
+    },
+    {
+      "id": "curriculum-2022-anchor",
+      "label_zh": "课标锚定学段目标",
+      "summary": "义务教育课程方案和课程标准（2022 年版）、普通高中课程方案和课程标准（2017 年版 2020 年修订）为学段与学科目标上层依据。",
+      "cites": ["national-compulsory-curriculum-2022", "national-senior-curriculum-2017-2020"]
+    }
+  ],
+  "product_constraints": [
+    "升学主路径必须落在国家与地方规则之下；超纲可学但不默认进本考区主推",
+    "平台不展示或炒作排名状元；成绩呈现遵守「不得公开排名」类要求",
+    "辅助当场表现不得直接写成已掌握；须区分后续独立/变式/隔时表现"
+  ],
+  "notes": "京沪改革方案沿革作风向标对照，不默认改辽源/南京主路径资源。全文快照见 docs/policy-snapshots/national/。"
+}

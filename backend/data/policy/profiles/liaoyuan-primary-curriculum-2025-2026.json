@@ -1,0 +1,87 @@
+{
+  "profile_id": "liaoyuan-primary-curriculum-2025-2026",
+  "region_id": "cn-jl-liaoyuan",
+  "year_id": "2025-2026",
+  "exam_type_id": "curriculum_mastery",
+  "status": "draft",
+  "inherits_from_profile_id": null,
+  "subject_scheme": {
+    "model": "compulsory_education_curriculum_2022",
+    "label_zh": "义务教育课标掌握（辽源小学路径；非升学统考）",
+    "scored_subjects": [
+      {
+        "id": "chinese",
+        "name_zh": "语文",
+        "role": "compulsory"
+      },
+      {
+        "id": "math",
+        "name_zh": "数学",
+        "role": "compulsory"
+      },
+      {
+        "id": "english",
+        "name_zh": "英语",
+        "role": "compulsory"
+      }
+    ],
+    "also_in_curriculum": [
+      {
+        "id": "morality_law",
+        "name_zh": "道德与法治",
+        "notes": "库内暂无独立 KP"
+      },
+      {
+        "id": "science",
+        "name_zh": "科学",
+        "notes": "库内暂无独立 KP"
+      },
+      {
+        "id": "pe",
+        "name_zh": "体育与健康"
+      },
+      {
+        "id": "art",
+        "name_zh": "艺术"
+      }
+    ],
+    "notes": "依据义务教育课程方案与课程标准（2022）组织主路径；地方考查/期末以校为本，本档强调课标掌握而非中考计分。"
+  },
+  "score_scheme": {
+    "total": null,
+    "unit": "mastery",
+    "notes": "非升学统考总分；用课标掌握度/形成性评价，不设录取总分。",
+    "subjects": [
+      {
+        "id": "chinese",
+        "max": null
+      },
+      {
+        "id": "math",
+        "max": null
+      },
+      {
+        "id": "english",
+        "max": null
+      }
+    ]
+  },
+  "schedule_notes": "随学期教学进度；无统一省级小学「升学考」日程。",
+  "textbook_editions": [],
+  "source_doc_ids": [
+    "curriculum-2022-compulsory-education"
+  ],
+  "source_files": [],
+  "change_summary": "W1.5 首版 draft：小学语数英课标掌握档 + Scope 全科能挂尽挂。",
+  "verification_status": "draft_unverified",
+  "verified_by": null,
+  "verified_at": null,
+  "published_at": null,
+  "published_by": null,
+  "drafted_at": "2026-11-30",
+  "cites_national_principles": [
+    "curriculum-2022-anchor",
+    "proposition-by-curriculum"
+  ],
+  "notes": "产品小学路径用；active 前可补地方小学质量监测口径。exam_type_id=curriculum_mastery（亦可用 grade_exam 做学段考对照）。"
+}

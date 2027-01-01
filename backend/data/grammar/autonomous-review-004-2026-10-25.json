@@ -1,0 +1,1165 @@
+{
+  "method": "assistant_semantic_self_review",
+  "reviewer_kind": "assistant",
+  "reviewer_name": "Codex",
+  "blind_attempt": false,
+  "same_author_and_reviewer": true,
+  "authorization": "用户2026-10-25授权长程推进，无需用户评审；由助手真实标注地自主语义复核验收，不冒充人类教师或独立盲审。",
+  "batches": [
+    "grammar-p2-sentence-20261025-v2"
+  ],
+  "scope": "P2题位193—256：句子成分36道、五种具体基本句型25道、句子类型概览3道；修正用途与结构分类，正误判断各半，11道按实际要求调低难度。",
+  "items": [
+    {
+      "id": "c573d1e9-010c-589b-8eef-fa550c8f37cb",
+      "batch_item_id": "P2-193",
+      "fingerprint": "b4d4108db937511cd1f64550043a03eca24e4393ebd60f00d05f278d4140aa86",
+      "checked_answer": "B",
+      "reason": "已逐题阅读、代入选项；核对句子成分、结构及用途、受益者与宾补关系；判断正误各半，限定make被动与help双形式，不将常见倾向误当绝对规则。①说明哪一群players，是定语；②说明挥手在哪里发生，是状语；③按本课程约定补充be后的主语位置，作表语。同样形式不能决定在每句里的岗位。",
+      "option_reviews": {
+        "A": "①修饰players，③补充be后的主语位置，不能只按介词短语形式一律归状语。",
+        "B": "①说明哪一群players，是定语；②说明挥手在哪里发生，是状语；③按本课程约定补充be后的主语位置，作表语。同样形式不能决定在每句里的岗位。",
+        "C": "三个短语均不是这些句子的主语，也不是独立谓语动词或waved的对象。",
+        "D": "介词park所在短语的整体作用不同，不等于整体都作动词宾语。"
+      },
+      "checks": {
+        "context_sufficient": true,
+        "unique_answer": true,
+        "explanation_consistent": true,
+        "answer_supported": true
+      }
+    },
+    {
+      "id": "f78029ef-71ff-546c-be25-f63051f43883",
+      "batch_item_id": "P2-194",
+      "fingerprint": "830d94257c2b136135e213407beb19c8f014a682d9f547feb5d9e544934b9973",
+      "checked_answer": "C",
+      "reason": "已逐题阅读、代入选项；核对句子成分、结构及用途、受益者与宾补关系；判断正误各半，限定make被动与help双形式，不将常见倾向误当绝对规则。被说明的是The old bridge，整组为主语。主语不必是一个正在主动行动的人，桥的状态也可成为陈述对象。",
+      "option_reviews": {
+        "A": "strong描述桥的性质，是表语，不是被说明的对象。",
+        "B": "这是说明桥状态的部分，不是完整主语。",
+        "C": "被说明的是The old bridge，整组为主语。主语不必是一个正在主动行动的人，桥的状态也可成为陈述对象。",
+        "D": "old修饰bridge，只是主语名词组内的一个修饰词。"
+      },
+      "checks": {
+        "context_sufficient": true,
+        "unique_answer": true,
+        "explanation_consistent": true,
+        "answer_supported": true
+      }
+    },
+    {
+      "id": "e4bd5e3c-f8da-54d1-a2b9-85ef940ea02e",
+      "batch_item_id": "P2-195",
+      "fingerprint": "cffa87d8ede06f2e0af9d19f15f04e408e88223a2c3f531c55c543e3dfb83e88",
+      "checked_answer": "D",
+      "reason": "已逐题阅读、代入选项；核对句子成分、结构及用途、受益者与宾补关系；判断正误各半，限定make被动与help双形式，不将常见倾向误当绝对规则。被说明重的是窗边那篮橙子，完整主语包括basket及其修饰内容。不能因oranges或window更靠近is就把它们当作主语。",
+      "option_reviews": {
+        "A": "oranges在修饰basket的of短语中，不是整个句子的主语核心。",
+        "B": "window在描述basket位置的短语里，不是被判定heavy的主体。",
+        "C": "这是说明状态的部分，不是完整主语。",
+        "D": "被说明重的是窗边那篮橙子，完整主语包括basket及其修饰内容。不能因oranges或window更靠近is就把它们当作主语。"
+      },
+      "checks": {
+        "context_sufficient": true,
+        "unique_answer": true,
+        "explanation_consistent": true,
+        "answer_supported": true
+      }
+    },
+    {
+      "id": "c5a7fbf8-8a6f-59c1-9447-868e01d04142",
+      "batch_item_id": "P2-196",
+      "fingerprint": "ed15db51391e7eda3140adcf8a18ddf3f60efc0d04322424e581de9dd8aba6fd",
+      "checked_answer": "正确",
+      "reason": "已逐题阅读、代入选项；核对句子成分、结构及用途、受益者与宾补关系；判断正误各半，限定make被动与help双形式，不将常见倾向误当绝对规则。Did是提前的疑问助动词，the visitors才是到达的人，即主语。句首位置不自动决定主语，疑问句要结合谓语关系识别。",
+      "option_reviews": {},
+      "checks": {
+        "context_sufficient": true,
+        "unique_answer": true,
+        "explanation_consistent": true,
+        "answer_supported": true
+      }
+    },
+    {
+      "id": "fbaf99dc-e737-59d2-8c76-7fc7f9e2738b",
+      "batch_item_id": "P2-197",
+      "fingerprint": "26539fe888c40603fa97da22b265636e2cc290c63783a1973d6187349e69a2ce",
+      "checked_answer": "A",
+      "reason": "已逐题阅读、代入选项；核对句子成分、结构及用途、受益者与宾补关系；判断正误各半，限定make被动与help双形式，不将常见倾向误当绝对规则。两个不同的人由and连接共同构成主语，完整范围是My aunt and her neighbour，vegetables为动作对象。",
+      "option_reviews": {
+        "A": "两个不同的人由and连接共同构成主语，完整范围是My aunt and her neighbour，vegetables为动作对象。",
+        "B": "只包含并列的第一部分，漏掉her neighbour。",
+        "C": "只包含第二部分，漏掉My aunt。",
+        "D": "vegetables是grow涉及的对象，不是并列主语。"
+      },
+      "checks": {
+        "context_sufficient": true,
+        "unique_answer": true,
+        "explanation_consistent": true,
+        "answer_supported": true
+      }
+    },
+    {
+      "id": "e4e8a862-c8ef-5c10-b448-a52af580c66e",
+      "batch_item_id": "P2-198",
+      "fingerprint": "fe9a1ab3276feed2badae9f6912685e78c2f53db61c966a73919ef1dcfb1dd02",
+      "checked_answer": "Learning",
+      "reason": "已逐题阅读、代入选项；核对句子成分、结构及用途、受益者与宾补关系；判断正误各半，限定make被动与help双形式，不将常见倾向误当绝对规则。动名词短语Learning a new skill作主语，表示学习一种技能这件事。题目明确只填动名词，不能填两词To learn，也不能把learn原形直接放入该结构。",
+      "option_reviews": {},
+      "checks": {
+        "context_sufficient": true,
+        "unique_answer": true,
+        "explanation_consistent": true,
+        "answer_supported": true
+      }
+    },
+    {
+      "id": "95ab64e4-a721-5e24-a618-d63579c76832",
+      "batch_item_id": "P2-199",
+      "fingerprint": "d5fdab6c4359fa122a5810dd2d0682607a89fa7a849345cdf186aa4adb717143",
+      "checked_answer": "B",
+      "reason": "已逐题阅读、代入选项；核对句子成分、结构及用途、受益者与宾补关系；判断正误各半，限定make被动与help双形式，不将常见倾向误当绝对规则。does、not、work共同组成否定谓语动词组；well补充工作得怎样，The plan是主语。这里不采用把主语后所有内容都称predicate的其他口径。",
+      "option_reviews": {
+        "A": "漏掉助动词和否定词，并把方式信息well并入动词组。",
+        "B": "does、not、work共同组成否定谓语动词组；well补充工作得怎样，The plan是主语。这里不采用把主语后所有内容都称predicate的其他口径。",
+        "C": "这是主语，不是谓语动词组。",
+        "D": "漏掉does，并把方式副词well当成动词组组成部分。"
+      },
+      "checks": {
+        "context_sufficient": true,
+        "unique_answer": true,
+        "explanation_consistent": true,
+        "answer_supported": true
+      }
+    },
+    {
+      "id": "bdc92e03-39f7-5164-b4aa-0b9dc9d73dc2",
+      "batch_item_id": "P2-200",
+      "fingerprint": "d120182ae1ac988a4862eae3b00619782317f4ab2967070923c31de70994d0b3",
+      "checked_answer": "C",
+      "reason": "已逐题阅读、代入选项；核对句子成分、结构及用途、受益者与宾补关系；判断正误各半，限定make被动与help双形式，不将常见倾向误当绝对规则。the guard同时执行开门和检票，opened与checked为并列谓语。判断时应看结构及连接，不机械限制整句只能有一个动作词。",
+      "option_reviews": {
+        "A": "tickets是检查的对象，不能因在后面就改作主语。",
+        "B": "and连接两组谓语内容，不是地点名词短语。",
+        "C": "the guard同时执行开门和检票，opened与checked为并列谓语。判断时应看结构及连接，不机械限制整句只能有一个动作词。",
+        "D": "同一主语可以有并列动作，不由过去式数量判错。"
+      },
+      "checks": {
+        "context_sufficient": true,
+        "unique_answer": true,
+        "explanation_consistent": true,
+        "answer_supported": true
+      }
+    },
+    {
+      "id": "1118672a-bc64-5ee2-81f3-1a0dd4e2b22c",
+      "batch_item_id": "P2-201",
+      "fingerprint": "2e7376d741dc67b85cb13aec5085617404bbb0a4fc5061d02c44ba87e52585c4",
+      "checked_answer": "错误",
+      "reason": "已逐题阅读、代入选项；核对句子成分、结构及用途、受益者与宾补关系；判断正误各半，限定make被动与help双形式，不将常见倾向误当绝对规则。两个分句分别有the alarm—rang、the pupils—stood up，由and连接可以构成并列句。不能把整句所有动词数量强行限定为一个。",
+      "option_reviews": {},
+      "checks": {
+        "context_sufficient": true,
+        "unique_answer": true,
+        "explanation_consistent": true,
+        "answer_supported": true
+      }
+    },
+    {
+      "id": "16b65e05-ae37-5559-b284-3e854639f26f",
+      "batch_item_id": "P2-202",
+      "fingerprint": "49a4ecf9f03a6886c0f8c3f563d0f883a69384a09794b0ef39fddb99415830d1",
+      "checked_answer": "D",
+      "reason": "已逐题阅读、代入选项；核对句子成分、结构及用途、受益者与宾补关系；判断正误各半，限定make被动与help双形式，不将常见倾向误当绝对规则。is把主语与quiet的状态联系起来，已构成完整陈述；不必再添一个run等动作词。短语或省略话语在别的语境可用，但不满足本题的完整句要求。",
+      "option_reviews": {
+        "A": "这是名词短语，按题目要求不是完整状态陈述句。",
+        "B": "主语与形容词之间缺少be等有限谓语。",
+        "C": "仅有名词组和副词，没有构成完整有限谓语。",
+        "D": "is把主语与quiet的状态联系起来，已构成完整陈述；不必再添一个run等动作词。短语或省略话语在别的语境可用，但不满足本题的完整句要求。"
+      },
+      "checks": {
+        "context_sufficient": true,
+        "unique_answer": true,
+        "explanation_consistent": true,
+        "answer_supported": true
+      }
+    },
+    {
+      "id": "43d4111e-33b8-5d69-bbb6-0312fc88cc0b",
+      "batch_item_id": "P2-203",
+      "fingerprint": "7813d7e059feab14a24bd036f2c8ddcc69a9edbff50dd911f84a8fce35845cad",
+      "checked_answer": "A",
+      "reason": "已逐题阅读、代入选项；核对句子成分、结构及用途、受益者与宾补关系；判断正误各半，限定make被动与help双形式，不将常见倾向误当绝对规则。was repaired共同构成过去被动的动词组；by the workers说明执行者，the gate是主语。不可按单词多少或动词后出现名词就划定谓语。",
+      "option_reviews": {
+        "A": "was repaired共同构成过去被动的动词组；by the workers说明执行者，the gate是主语。不可按单词多少或动词后出现名词就划定谓语。",
+        "B": "漏掉was，并把by短语这个执行者说明并入了动词组。",
+        "C": "这是by后的执行者说明，不是句子的谓语动词组。",
+        "D": "这是被说明的主语，不是修理这一谓语。"
+      },
+      "checks": {
+        "context_sufficient": true,
+        "unique_answer": true,
+        "explanation_consistent": true,
+        "answer_supported": true
+      }
+    },
+    {
+      "id": "6948e2fd-498e-5acd-b0d6-6364eaa16b97",
+      "batch_item_id": "P2-204",
+      "fingerprint": "e12a5f3106ccdc32032bf1637a1ad37510b7180272c6b96a6c1b2a71ca837f62",
+      "checked_answer": "B",
+      "reason": "已逐题阅读、代入选项；核对句子成分、结构及用途、受益者与宾补关系；判断正误各半，限定make被动与help双形式，不将常见倾向误当绝对规则。packed什么？是two clean towels，整组为直接宾语；before lunch是时间信息，不能仅因在动词后就当宾语。",
+      "option_reviews": {
+        "A": "Rosa是打包的人，即主语。",
+        "B": "packed什么？是two clean towels，整组为直接宾语；before lunch是时间信息，不能仅因在动词后就当宾语。",
+        "C": "这说明打包的时间，不是打包的物品。",
+        "D": "packed是动词，不是该动作的对象名词组。"
+      },
+      "checks": {
+        "context_sufficient": true,
+        "unique_answer": true,
+        "explanation_consistent": true,
+        "answer_supported": true
+      }
+    },
+    {
+      "id": "d4274512-27ef-5d91-aeba-6d36367be41b",
+      "batch_item_id": "P2-205",
+      "fingerprint": "63dd142504ea5ff6dd21e6e83baad34e616dd8a43092fb3c6d43eb64cba2fa00",
+      "checked_answer": "C",
+      "reason": "已逐题阅读、代入选项；核对句子成分、结构及用途、受益者与宾补关系；判断正误各半，限定make被动与help双形式，不将常见倾向误当绝对规则。the chair补足beside，整段地点短语说明在哪里睡。宾语分析要区分动词直接宾语和介词宾语。",
+      "option_reviews": {
+        "A": "slept在此不直接支配chair，chair前还有介词beside。",
+        "B": "执行睡觉动作的是puppy，不是chair。",
+        "C": "the chair补足beside，整段地点短语说明在哪里睡。宾语分析要区分动词直接宾语和介词宾语。",
+        "D": "chair为名词，既非助动词也不构成时态。"
+      },
+      "checks": {
+        "context_sufficient": true,
+        "unique_answer": true,
+        "explanation_consistent": true,
+        "answer_supported": true
+      }
+    },
+    {
+      "id": "00ebea0e-54ba-59db-9ac2-ac1641683ea4",
+      "batch_item_id": "P2-206",
+      "fingerprint": "99292b587c65f927b09a781fbd2135094c8304ec929fc2aee5cd0e8dfd6dea49",
+      "checked_answer": "正确",
+      "reason": "已逐题阅读、代入选项；核对句子成分、结构及用途、受益者与宾补关系；判断正误各半，限定make被动与help双形式，不将常见倾向误当绝对规则。read可在该语境中不明说读物，every evening补充习惯时间；原句可以成立。要按具体用法判断，不能把某词曾带宾语理解为每次都必须明示宾语。",
+      "option_reviews": {},
+      "checks": {
+        "context_sufficient": true,
+        "unique_answer": true,
+        "explanation_consistent": true,
+        "answer_supported": true
+      }
+    },
+    {
+      "id": "a904d4e3-428b-5fb4-82eb-7e26ef23b71d",
+      "batch_item_id": "P2-207",
+      "fingerprint": "2b4fbf20b7f83e406bcf09569ba2fd5d3ca5f83ba795c8f0a80b79976b48501e",
+      "checked_answer": "D",
+      "reason": "已逐题阅读、代入选项；核对句子成分、结构及用途、受益者与宾补关系；判断正误各半，限定make被动与help双形式，不将常见倾向误当绝对规则。building model boats作为一个活动整体是enjoy的宾语，不能只圈最后的boats，也不能见到ing就把它当现在进行时谓语。",
+      "option_reviews": {
+        "A": "They是enjoy的主语，不是动作对象。",
+        "B": "enjoy是谓语核心，不能把它算进自己的宾语。",
+        "C": "enjoy的是造模型船这项活动，动名词短语整体作宾语。",
+        "D": "building model boats作为一个活动整体是enjoy的宾语，不能只圈最后的boats，也不能见到ing就把它当现在进行时谓语。"
+      },
+      "checks": {
+        "context_sufficient": true,
+        "unique_answer": true,
+        "explanation_consistent": true,
+        "answer_supported": true
+      }
+    },
+    {
+      "id": "224e7684-69cf-5c47-af20-ebd08d2fe334",
+      "batch_item_id": "P2-208",
+      "fingerprint": "ca653ed9b0153650b17a25b17d2c02824eada506f510a7b38f60d79fb7a291b2",
+      "checked_answer": "A",
+      "reason": "已逐题阅读、代入选项；核对句子成分、结构及用途、受益者与宾补关系；判断正误各半，限定make被动与help双形式，不将常见倾向误当绝对规则。每位客人是接受者each guest，小卡片是递出的物品a small card。两个宾语代表不同内容，不能只按离动词远近猜语义。",
+      "option_reviews": {
+        "A": "每位客人是接受者each guest，小卡片是递出的物品a small card。两个宾语代表不同内容，不能只按离动词远近猜语义。",
+        "B": "把接受者和物品的角色颠倒了。",
+        "C": "host是递卡者，不是本句接收卡片的对象。",
+        "D": "handed是动词，small是修饰card的词，都不是所问对象。"
+      },
+      "checks": {
+        "context_sufficient": true,
+        "unique_answer": true,
+        "explanation_consistent": true,
+        "answer_supported": true
+      }
+    },
+    {
+      "id": "2a0569a7-65a5-595f-8f0c-41841f8f209d",
+      "batch_item_id": "P2-209",
+      "fingerprint": "e620748cfa5b30b57dd9b00f93fe9a5097693dd69fc93ea9b552a758b40e203e",
+      "checked_answer": "B",
+      "reason": "已逐题阅读、代入选项；核对句子成分、结构及用途、受益者与宾补关系；判断正误各半，限定make被动与help双形式，不将常见倾向误当绝对规则。became为系动词用法，a pilot说明主语成为飞行员，按本课程作表语。名词形式不能单独决定它是宾语。",
+      "option_reviews": {
+        "A": "a pilot在此说明邻居身份，不是递出的物品。",
+        "B": "became为系动词用法，a pilot说明主语成为飞行员，按本课程作表语。名词形式不能单独决定它是宾语。",
+        "C": "became已是过去式，a pilot是名词短语而非动词形式。",
+        "D": "a pilot给身份，不提供时间。"
+      },
+      "checks": {
+        "context_sufficient": true,
+        "unique_answer": true,
+        "explanation_consistent": true,
+        "answer_supported": true
+      }
+    },
+    {
+      "id": "200ce946-edcc-5b90-9c39-d3e8eb0e280c",
+      "batch_item_id": "P2-210",
+      "fingerprint": "22dd5e88cdef4a5857e154faabeb4c44c20ca0a494088abcffe042ec1553ce77",
+      "checked_answer": "C",
+      "reason": "已逐题阅读、代入选项；核对句子成分、结构及用途、受益者与宾补关系；判断正误各半，限定make被动与help双形式，不将常见倾向误当绝对规则。is后的a guide说明Nora是谁；met后的a guide是遇见谁。分析表语与宾语要看关系，而不是仅看名词后缀。",
+      "option_reviews": {
+        "A": "met a guide可以指另一个遇见的人，不能改成身份判断。",
+        "B": "a guide是人物名词组，不给出时间。",
+        "C": "is后的a guide说明Nora是谁；met后的a guide是遇见谁。分析表语与宾语要看关系，而不是仅看名词后缀。",
+        "D": "两句主语都是Nora，后面的名词组承担不同作用。"
+      },
+      "checks": {
+        "context_sufficient": true,
+        "unique_answer": true,
+        "explanation_consistent": true,
+        "answer_supported": true
+      }
+    },
+    {
+      "id": "c059663f-67ad-5060-bad1-9f3d940f897f",
+      "batch_item_id": "P2-211",
+      "fingerprint": "5b83e10ebe3d4befd4fdc90c3292735fb5bb281afb82b910e19e6c23f51fd9ca",
+      "checked_answer": "错误",
+      "reason": "已逐题阅读、代入选项；核对句子成分、结构及用途、受益者与宾补关系；判断正误各半，限定make被动与help双形式，不将常见倾向误当绝对规则。本课程把be后的这类位置短语也作为表语识读；表语还可为名词、代词等，不只形容词。这里不能跨用另一套分类口径来排除课内已经声明的用法。",
+      "option_reviews": {},
+      "checks": {
+        "context_sufficient": true,
+        "unique_answer": true,
+        "explanation_consistent": true,
+        "answer_supported": true
+      }
+    },
+    {
+      "id": "01ba49e8-ebeb-539c-bea6-ece051c5f1ad",
+      "batch_item_id": "P2-212",
+      "fingerprint": "83f1154b315dcba588a16f3b62a0560a4bf745be61941c97008ceee97b4fc5ae",
+      "checked_answer": "D",
+      "reason": "已逐题阅读、代入选项；核对句子成分、结构及用途、受益者与宾补关系；判断正误各半，限定make被动与help双形式，不将常见倾向误当绝对规则。stayed在这里表示保持，calm说明lake的状态。不能把识别表语的规则缩成只能跟在am/is/are后。",
+      "option_reviews": {
+        "A": "calm是状态形容词，不是购买的对象。",
+        "B": "calm不是动词的数变化标记。",
+        "C": "calm描述湖面状态，不提供日期。",
+        "D": "stayed在这里表示保持，calm说明lake的状态。不能把识别表语的规则缩成只能跟在am/is/are后。"
+      },
+      "checks": {
+        "context_sufficient": true,
+        "unique_answer": true,
+        "explanation_consistent": true,
+        "answer_supported": true
+      }
+    },
+    {
+      "id": "764c9224-b21e-5bbc-9618-79dcdf1dc274",
+      "batch_item_id": "P2-213",
+      "fingerprint": "a58b1e7a186a57995a4f4065a038f84beb42fb8c06b36b2b4a8333854e90410d",
+      "checked_answer": "A",
+      "reason": "已逐题阅读、代入选项；核对句子成分、结构及用途、受益者与宾补关系；判断正误各半，限定make被动与help双形式，不将常见倾向误当绝对规则。Asha与our new captain指同一人，系表改写应把身份赋给Asha，并保留新任与我们这两项信息，不能换成遇见或选择动作。",
+      "option_reviews": {
+        "A": "Asha与our new captain指同一人，系表改写应把身份赋给Asha，并保留新任与我们这两项信息，不能换成遇见或选择动作。",
+        "B": "改成遇见另一位队长，不再陈述Asha自己的身份。",
+        "C": "改成队长选择Asha，改变人物关系及表达任务。",
+        "D": "系表形式虽在，但把new改成old，改变给定身份信息。"
+      },
+      "checks": {
+        "context_sufficient": true,
+        "unique_answer": true,
+        "explanation_consistent": true,
+        "answer_supported": true
+      }
+    },
+    {
+      "id": "169ce015-d0da-5a01-a183-e4d7933162d2",
+      "batch_item_id": "P2-214",
+      "fingerprint": "74c7fc2946e2ea609194e6afaf039f4be17f4c625fc283f08686166b8d957edf",
+      "checked_answer": "B",
+      "reason": "已逐题阅读、代入选项；核对句子成分、结构及用途、受益者与宾补关系；判断正误各半，限定make被动与help双形式，不将常见倾向误当绝对规则。narrow修饰中心名词path，说明道路较窄，是定语作用，不能误认作动词时态或疑问标记。",
+      "option_reviews": {
+        "A": "narrow位于path前描述道路；说明动作方式通常需用相应副词或方式短语。",
+        "B": "narrow修饰中心名词path，说明道路较窄，是定语作用，不能误认作动词时态或疑问标记。",
+        "C": "narrow与path组成名词组，不跨越谓语去修饰farm。",
+        "D": "冠词限定path，narrow也描述path，并非修饰冠词。"
+      },
+      "checks": {
+        "context_sufficient": true,
+        "unique_answer": true,
+        "explanation_consistent": true,
+        "answer_supported": true
+      }
+    },
+    {
+      "id": "0aac24e2-9bb5-505c-8785-5bf575accc3a",
+      "batch_item_id": "P2-215",
+      "fingerprint": "b228d2013a23c052dd0e628407bdf80ea3a0297275468e532f01d33974a4f0d8",
+      "checked_answer": "C",
+      "reason": "已逐题阅读、代入选项；核对句子成分、结构及用途、受益者与宾补关系；判断正误各半，限定make被动与help双形式，不将常见倾向误当绝对规则。on the top shelf紧跟books，帮助确定哪一批书，是后置修饰语；不能只凭介词短语的形式就一律叫时间或地点状语。",
+      "option_reviews": {
+        "A": "这里短语在主语名词组内限定books；整句用are说明这些书是词典。",
+        "B": "该短语紧跟books，限定的是这些书，不应跨过are附着到后面的名词。",
+        "C": "on the top shelf紧跟books，帮助确定哪一批书，是后置修饰语；不能只凭介词短语的形式就一律叫时间或地点状语。",
+        "D": "on the top shelf没有与books并列，而是修饰它。"
+      },
+      "checks": {
+        "context_sufficient": true,
+        "unique_answer": true,
+        "explanation_consistent": true,
+        "answer_supported": true
+      }
+    },
+    {
+      "id": "53217848-12b8-5240-8e12-2953100e8cb2",
+      "batch_item_id": "P2-216",
+      "fingerprint": "d73a94c6c3318c6b72a31277fe396650889508ef29f6a3f985811f44bed06b6f",
+      "checked_answer": "正确",
+      "reason": "已逐题阅读、代入选项；核对句子成分、结构及用途、受益者与宾补关系；判断正误各半，限定make被动与help双形式，不将常见倾向误当绝对规则。with a yellow hat可在child后说明戴黄帽子的那个孩子，是后置修饰。普通单个形容词常前置，不代表所有短语或从句都必须前置。",
+      "option_reviews": {},
+      "checks": {
+        "context_sufficient": true,
+        "unique_answer": true,
+        "explanation_consistent": true,
+        "answer_supported": true
+      }
+    },
+    {
+      "id": "33e0e6ce-31e1-53d4-abf9-3901eb135a43",
+      "batch_item_id": "P2-217",
+      "fingerprint": "1e3eb9a8a82a1ce0537af6c63abd27e462e961c77a8337333241b9c11263dd4a",
+      "checked_answer": "D",
+      "reason": "已逐题阅读、代入选项；核对句子成分、结构及用途、受益者与宾补关系；判断正误各半，限定make被动与help双形式，不将常见倾向误当绝对规则。名词组the empty basket中的empty修饰basket，是定语；is empty中的empty通过系动词说明主语，是表语。",
+      "option_reviews": {
+        "A": "empty两处都是形容词，分别修饰名词或说明状态，不是两句所问的主宾语。",
+        "B": "empty在这些结构中不是有限动词。",
+        "C": "两处都描述篮子是否为空，区别在结构岗位。",
+        "D": "名词组the empty basket中的empty修饰basket，是定语；is empty中的empty通过系动词说明主语，是表语。"
+      },
+      "checks": {
+        "context_sufficient": true,
+        "unique_answer": true,
+        "explanation_consistent": true,
+        "answer_supported": true
+      }
+    },
+    {
+      "id": "7358bc63-4857-5bc9-94ad-652503e4a4f6",
+      "batch_item_id": "P2-218",
+      "fingerprint": "c6e0ad285048d666456dd84317e1ee5a29536c00b4df7d241ae634a2e7c64611",
+      "checked_answer": "A",
+      "reason": "已逐题阅读、代入选项；核对句子成分、结构及用途、受益者与宾补关系；判断正误各半，限定make被动与help双形式，不将常见倾向误当绝对规则。in a blue coat修饰the boy，整组作主语，再用is our monitor保留身份信息。改写要同时保持修饰对象、颜色和身份。",
+      "option_reviews": {
+        "A": "in a blue coat修饰the boy，整组作主语，再用is our monitor保留身份信息。改写要同时保持修饰对象、颜色和身份。",
+        "B": "把衣服变成主语并把位置关系倒转，不再说明男孩身份。",
+        "C": "把blue改成red，改变了用于识别男孩的特征。",
+        "D": "把monitor置于男孩内部，破坏原有身份与修饰关系。"
+      },
+      "checks": {
+        "context_sufficient": true,
+        "unique_answer": true,
+        "explanation_consistent": true,
+        "answer_supported": true
+      }
+    },
+    {
+      "id": "5b0dfad6-8758-5cdf-b007-565fc6c16063",
+      "batch_item_id": "P2-219",
+      "fingerprint": "f8855e6404aa14f37daa62685bc26d166a57712e737da3552441eae369a528c5",
+      "checked_answer": "B",
+      "reason": "已逐题阅读、代入选项；核对句子成分、结构及用途、受益者与宾补关系；判断正误各半，限定make被动与help双形式，不将常见倾向误当绝对规则。carefully修饰folded，说明仔细地折，是方式状语；它不是宾语、主语或所有关系。",
+      "option_reviews": {
+        "A": "carefully给动作方式，不识别某张纸。",
+        "B": "carefully修饰folded，说明仔细地折，是方式状语；它不是宾语、主语或所有关系。",
+        "C": "执行者是the children，carefully不命名人群。",
+        "D": "carefully不是所属表达，不给出主人。"
+      },
+      "checks": {
+        "context_sufficient": true,
+        "unique_answer": true,
+        "explanation_consistent": true,
+        "answer_supported": true
+      }
+    },
+    {
+      "id": "b54ff32c-a389-5826-bd5e-ab70619c705f",
+      "batch_item_id": "P2-220",
+      "fingerprint": "440482ae618166a2683b95cb2c9ac226a7c48a17e05ac81c955d896ac6b3760d",
+      "checked_answer": "C",
+      "reason": "已逐题阅读、代入选项；核对句子成分、结构及用途、受益者与宾补关系；判断正误各半，限定make被动与help双形式，不将常见倾向误当绝对规则。every afternoon回答何时练习，是时间状语；其形式为名词短语，没有介词。短语的构成形式与句中岗位须分别判断。",
+      "option_reviews": {
+        "A": "名词短语也可作状语，这里表达什么时候练习。",
+        "B": "every afternoon中没有介词，不能凭成分作用硬加词类。",
+        "C": "every afternoon回答何时练习，是时间状语；其形式为名词短语，没有介词。短语的构成形式与句中岗位须分别判断。",
+        "D": "主语是We，该短语补充活动时间。"
+      },
+      "checks": {
+        "context_sufficient": true,
+        "unique_answer": true,
+        "explanation_consistent": true,
+        "answer_supported": true
+      }
+    },
+    {
+      "id": "6e324e03-2622-51e3-bf72-741e4dca9f92",
+      "batch_item_id": "P2-221",
+      "fingerprint": "72ddb27f426dbc80567606c27e6df72c7cbfd565eb1e85d1d82a37d2207b8421",
+      "checked_answer": "错误",
+      "reason": "已逐题阅读、代入选项；核对句子成分、结构及用途、受益者与宾补关系；判断正误各半，限定make被动与help双形式，不将常见倾向误当绝对规则。状语可提供约会时间、比赛地点等关键信息。删除后有时核心语法仍完整，但实际交际信息可能不足；删除测试只是辅助，不等于语境中永远不重要。",
+      "option_reviews": {},
+      "checks": {
+        "context_sufficient": true,
+        "unique_answer": true,
+        "explanation_consistent": true,
+        "answer_supported": true
+      }
+    },
+    {
+      "id": "acceeab0-2196-5da9-8179-705cd08919a6",
+      "batch_item_id": "P2-222",
+      "fingerprint": "940b596eccfff26c9542b9a5ef705c86fdb6c4ff88fc67b255fe981e51888f2d",
+      "checked_answer": "D",
+      "reason": "已逐题阅读、代入选项；核对句子成分、结构及用途、受益者与宾补关系；判断正误各半，限定make被动与help双形式，不将常见倾向误当绝对规则。quiet描述房间，是名词组内修饰；quietly说明工作方式。判断定语和状语要先问它修饰谁。",
+      "option_reviews": {
+        "A": "给定结构中没有这两个被臆造的修饰对象。",
+        "B": "quiet/quietly不是复数标记，它们有修饰意义。",
+        "C": "quietly可作方式状语，此处说明怎样工作。",
+        "D": "quiet描述房间，是名词组内修饰；quietly说明工作方式。判断定语和状语要先问它修饰谁。"
+      },
+      "checks": {
+        "context_sufficient": true,
+        "unique_answer": true,
+        "explanation_consistent": true,
+        "answer_supported": true
+      }
+    },
+    {
+      "id": "1fc1e2ed-36f7-503e-ae7a-ac0de9011d10",
+      "batch_item_id": "P2-223",
+      "fingerprint": "a3f3084a5874788673ec6f48972dd0226e4b29bbd5a913d12751e1a95738526a",
+      "checked_answer": "A",
+      "reason": "已逐题阅读、代入选项；核对句子成分、结构及用途、受益者与宾补关系；判断正误各半，限定make被动与help双形式，不将常见倾向误当绝对规则。将Last night放句首后保留the team practised in the hall，即保留谁做了什么、在哪里和哪一次时间；前置不等于改变时态或事件频率。",
+      "option_reviews": {
+        "A": "将Last night放句首后保留the team practised in the hall，即保留谁做了什么、在哪里和哪一次时间；前置不等于改变时态或事件频率。",
+        "B": "把昨晚一次改为每晚重复，改变了给定时间。",
+        "C": "把时间前置不要求把谓语移到主语前，该顺序不符合目标普通陈述句。",
+        "D": "既没有前置last night，又把时间改成tomorrow。"
+      },
+      "checks": {
+        "context_sufficient": true,
+        "unique_answer": true,
+        "explanation_consistent": true,
+        "answer_supported": true
+      }
+    },
+    {
+      "id": "0d06e527-f1dd-53e3-a9ee-d1656781c160",
+      "batch_item_id": "P2-224",
+      "fingerprint": "c30dfefae892e21471155c8d0bb6ebeccc6f218d2afb922548deb5460ed4eec6",
+      "checked_answer": "B",
+      "reason": "已逐题阅读、代入选项；核对句子成分、结构及用途、受益者与宾补关系；判断正误各半，限定make被动与help双形式，不将常见倾向误当绝对规则。the passage是宾语，clear补充它需要保持的状态，是宾语补足语，不是时态或数量表达。",
+      "option_reviews": {
+        "A": "clear在本句补充passage状态，没有说明说话者情绪。",
+        "B": "the passage是宾语，clear补充它需要保持的状态，是宾语补足语，不是时态或数量表达。",
+        "C": "clear不表达时态，句子是当前请求。",
+        "D": "clear说明畅通而非数量。"
+      },
+      "checks": {
+        "context_sufficient": true,
+        "unique_answer": true,
+        "explanation_consistent": true,
+        "answer_supported": true
+      }
+    },
+    {
+      "id": "a16d45d1-aa62-57c7-893a-c15d931ee1fa",
+      "batch_item_id": "P2-225",
+      "fingerprint": "db51398a1437bab7d7b7793813a794ef92bab8ada47c2cbf9af15ec897f79332",
+      "checked_answer": "C",
+      "reason": "已逐题阅读、代入选项；核对句子成分、结构及用途、受益者与宾补关系；判断正误各半，限定make被动与help双形式，不将常见倾向误当绝对规则。named the puppy Pepper中的Pepper与puppy有身份对应，作宾补；gave the puppy a toy有接受者和物品两个宾语。",
+      "option_reviews": {
+        "A": "named结构里Pepper是名字，不是递给它的物品。",
+        "B": "gave在这里表示给予，a toy不是在命名puppy。",
+        "C": "named the puppy Pepper中的Pepper与puppy有身份对应，作宾补；gave the puppy a toy有接受者和物品两个宾语。",
+        "D": "主语相同不取消宾语，两句都涉及the puppy。"
+      },
+      "checks": {
+        "context_sufficient": true,
+        "unique_answer": true,
+        "explanation_consistent": true,
+        "answer_supported": true
+      }
+    },
+    {
+      "id": "5930e03a-a6ec-5aa8-a04d-11a013b01840",
+      "batch_item_id": "P2-226",
+      "fingerprint": "a21aa7ce44b7e78e6fc200ac46cea6ae34b92e843f14f3a64f67071af323bd68",
+      "checked_answer": "正确",
+      "reason": "已逐题阅读、代入选项；核对句子成分、结构及用途、受益者与宾补关系；判断正误各半，限定make被动与help双形式，不将常见倾向误当绝对规则。常见结构是tell somebody to do，应为The nurse told him to wait outside.。told已标过去，不能把宾补直接写成waited。",
+      "option_reviews": {},
+      "checks": {
+        "context_sufficient": true,
+        "unique_answer": true,
+        "explanation_consistent": true,
+        "answer_supported": true
+      }
+    },
+    {
+      "id": "291423a8-79d9-57d7-baa4-beeb4c90fa73",
+      "batch_item_id": "P2-227",
+      "fingerprint": "f4e1091438ff316aed9ae348939feadac4da769cc40642f5b80f368e5ab4bc52",
+      "checked_answer": "D",
+      "reason": "已逐题阅读、代入选项；核对句子成分、结构及用途、受益者与宾补关系；判断正误各半，限定make被动与help双形式，不将常见倾向误当绝对规则。became为系动词，warm说明water的状态，本课程称之为表语。不能把不同语法书对subject complement的称呼差异制造成课内多解。",
+      "option_reviews": {
+        "A": "本句没有那个被补充的宾语，warm说明主语water。",
+        "B": "warm不是人或接受者名词组。",
+        "C": "warm描述状态，不给出何时变暖。",
+        "D": "became为系动词，warm说明water的状态，本课程称之为表语。不能把不同语法书对subject complement的称呼差异制造成课内多解。"
+      },
+      "checks": {
+        "context_sufficient": true,
+        "unique_answer": true,
+        "explanation_consistent": true,
+        "answer_supported": true
+      }
+    },
+    {
+      "id": "59334933-21a8-53c8-a504-452f21343dbc",
+      "batch_item_id": "P2-228",
+      "fingerprint": "1974a265015965716185b3dadbf5cbebdb0df2962aef0f59927db70e5732185d",
+      "checked_answer": "to",
+      "reason": "已逐题阅读、代入选项；核对句子成分、结构及用途、受益者与宾补关系；判断正误各半，限定make被动与help双形式，不将常见倾向误当绝对规则。主动make somebody do对应常见被动be made to do，故填to。此规则针对本题make结构，不可扩成let等所有动词在任何被动中都必加to。",
+      "option_reviews": {},
+      "checks": {
+        "context_sufficient": true,
+        "unique_answer": true,
+        "explanation_consistent": true,
+        "answer_supported": true
+      }
+    },
+    {
+      "id": "542e61ee-46f1-54bd-bebc-bce2c11a26c7",
+      "batch_item_id": "P2-229",
+      "fingerprint": "73c0270ff588d0549f2136152eb4b9c42ccb7c0ad31f94529198c3610ce4b0cc",
+      "checked_answer": "A",
+      "reason": "已逐题阅读、代入选项；核对句子成分、结构及用途、受益者与宾补关系；判断正误各半，限定make被动与help双形式，不将常见倾向误当绝对规则。SV中的S、V是结构成分符号，名词组或动词组都可能不止一个词，后面也可以补充时间、地点等信息。",
+      "option_reviews": {
+        "A": "SV中的S、V是结构成分符号，名词组或动词组都可能不止一个词，后面也可以补充时间、地点等信息。",
+        "B": "S、V是成分标签，不是限定词数为二。",
+        "C": "SV不表示主语数量为二，而是主语和谓语两个核心岗位。",
+        "D": "动词后可有状语，不由后续词的存在自动增加宾语。"
+      },
+      "checks": {
+        "context_sufficient": true,
+        "unique_answer": true,
+        "explanation_consistent": true,
+        "answer_supported": true
+      }
+    },
+    {
+      "id": "57fe2ab8-2fa4-5669-8ba7-84bb8433112f",
+      "batch_item_id": "P2-230",
+      "fingerprint": "8de7805a546e288d73d0c25a95e1c1ebd8e436ba4d1061f87bbda50fb96520d5",
+      "checked_answer": "B",
+      "reason": "已逐题阅读、代入选项；核对句子成分、结构及用途、受益者与宾补关系；判断正误各半，限定make被动与help双形式，不将常见倾向误当绝对规则。rattled在本句不带直接宾语，loudly说明怎样响，throughout the night说明何时响。状语增加信息但不改变SV核心。",
+      "option_reviews": {
+        "A": "loudly是方式副词，不是动作涉及的物品宾语。",
+        "B": "rattled在本句不带直接宾语，loudly说明怎样响，throughout the night说明何时响。状语增加信息但不改变SV核心。",
+        "C": "night在throughout后的时间短语中，不直接受rattled支配。",
+        "D": "名词组长度不决定谓语，The old engine是主语。"
+      },
+      "checks": {
+        "context_sufficient": true,
+        "unique_answer": true,
+        "explanation_consistent": true,
+        "answer_supported": true
+      }
+    },
+    {
+      "id": "35578ae7-8442-5aa5-bb89-9f25bc517929",
+      "batch_item_id": "P2-231",
+      "fingerprint": "9d3a5830dcf463b616e1ea2ae3bb58f771ed9cb2c9aec91b4800be18899a9efc",
+      "checked_answer": "错误",
+      "reason": "已逐题阅读、代入选项；核对句子成分、结构及用途、受益者与宾补关系；判断正误各半，限定make被动与help双形式，不将常见倾向误当绝对规则。after lunch是时间介词短语，lunch补足after而非直接作arrived的宾语。按本课程去掉时间状语，主干The bus arrived为SV。",
+      "option_reviews": {},
+      "checks": {
+        "context_sufficient": true,
+        "unique_answer": true,
+        "explanation_consistent": true,
+        "answer_supported": true
+      }
+    },
+    {
+      "id": "6383382a-3c81-5953-8d2d-447f68706cf1",
+      "batch_item_id": "P2-232",
+      "fingerprint": "34a2f56d36ac8a3a8a6d63d337b631f24fb27c63d56389e805859ed1860a0856",
+      "checked_answer": "C",
+      "reason": "已逐题阅读、代入选项；核对句子成分、结构及用途、受益者与宾补关系；判断正误各半，限定make被动与help双形式，不将常见倾向误当绝对规则。rang和are ringing是不同动词形式，但本句都不带直接宾语。基本句型与具体时态、动词组词数不是同一个维度。",
+      "option_reviews": {
+        "A": "ringing是动词组的一部分，不是名词宾语。",
+        "B": "rang是ring的过去式，仍可作谓语。",
+        "C": "rang和are ringing是不同动词形式，但本句都不带直接宾语。基本句型与具体时态、动词组词数不是同一个维度。",
+        "D": "复数名词组也能作主语，不因复数而失去成分。"
+      },
+      "checks": {
+        "context_sufficient": true,
+        "unique_answer": true,
+        "explanation_consistent": true,
+        "answer_supported": true
+      }
+    },
+    {
+      "id": "1faf3204-1f70-5bca-8cd9-4054bd235d45",
+      "batch_item_id": "P2-233",
+      "fingerprint": "30eb7227db612cc497155e469524517cedafb462a0a2f2f4fabe835d9f7f5279",
+      "checked_answer": "D",
+      "reason": "已逐题阅读、代入选项；核对句子成分、结构及用途、受益者与宾补关系；判断正误各半，限定make被动与help双形式，不将常见倾向误当绝对规则。walk his dog是可成立的遛狗表达，在该句中带直接宾语。例词表只是展示特定用法，句型仍须按本句分析。",
+      "option_reviews": {
+        "A": "walk有遛狗等带宾语用法，不能把例词表当永久禁令。",
+        "B": "his后可以接单数名词，改数量也不解决错误分类。",
+        "C": "把时间信息与动作对象角色颠倒，忽略词义。",
+        "D": "walk his dog是可成立的遛狗表达，在该句中带直接宾语。例词表只是展示特定用法，句型仍须按本句分析。"
+      },
+      "checks": {
+        "context_sufficient": true,
+        "unique_answer": true,
+        "explanation_consistent": true,
+        "answer_supported": true
+      }
+    },
+    {
+      "id": "1abc1eef-9656-5424-af60-0cde77b08b14",
+      "batch_item_id": "P2-234",
+      "fingerprint": "db6ea852e0cd939ba5803e5c3a6d19cf2204005f00e9cac999df7450bea0c70b",
+      "checked_answer": "A",
+      "reason": "已逐题阅读、代入选项；核对句子成分、结构及用途、受益者与宾补关系；判断正误各半，限定make被动与help双形式，不将常见倾向误当绝对规则。O是object宾语，可能是一个词或整个短语。不能只按第三个词的位置推断它就是宾语。",
+      "option_reviews": {
+        "A": "O是object宾语，可能是一个词或整个短语。不能只按第三个词的位置推断它就是宾语。",
+        "B": "结构标签表示成分，不对应固定单词序号。",
+        "C": "O表示对象岗位，不是过去时词尾。",
+        "D": "说话者不一定出现在句中，SVO也不把O定义为句首说话者。"
+      },
+      "checks": {
+        "context_sufficient": true,
+        "unique_answer": true,
+        "explanation_consistent": true,
+        "answer_supported": true
+      }
+    },
+    {
+      "id": "4c99572c-1ff7-5f09-bf1b-197c666574f5",
+      "batch_item_id": "P2-235",
+      "fingerprint": "796ce636522880713c6cb0dcf396e3dd4466eb2ae8684a3121b5c48cb60728f6",
+      "checked_answer": "B",
+      "reason": "已逐题阅读、代入选项；核对句子成分、结构及用途、受益者与宾补关系；判断正误各半，限定make被动与help双形式，不将常见倾向误当绝对规则。Lydia是主语，lifted是动词，the heavy wooden lid是宾语。时间、方式和宾语修饰词不妨碍识别SVO核心。",
+      "option_reviews": {
+        "A": "把时间当主语并交换了动作主体与内容。",
+        "B": "Lydia是主语，lifted是动词，the heavy wooden lid是宾语。时间、方式和宾语修饰词不妨碍识别SVO核心。",
+        "C": "漏掉真正的谓语lifted，只剩名词和修饰内容。",
+        "D": "gently是方式副词，dawn在时间短语里，都不是该句主宾语。"
+      },
+      "checks": {
+        "context_sufficient": true,
+        "unique_answer": true,
+        "explanation_consistent": true,
+        "answer_supported": true
+      }
+    },
+    {
+      "id": "67942f88-62a5-5bdd-b068-df63c789974f",
+      "batch_item_id": "P2-236",
+      "fingerprint": "c3813b77bd1ee75f1bf8eac0869c724e870cba79ae341c6cb15bd70aee4eb42e",
+      "checked_answer": "正确",
+      "reason": "已逐题阅读、代入选项；核对句子成分、结构及用途、受益者与宾补关系；判断正误各半，限定make被动与help双形式，不将常见倾向误当绝对规则。in class可补充制作发生的地点或活动语境，主干They made paper flowers仍为SVO。基本句型不是要求整句只许三个词或三个不可扩展部分。",
+      "option_reviews": {},
+      "checks": {
+        "context_sufficient": true,
+        "unique_answer": true,
+        "explanation_consistent": true,
+        "answer_supported": true
+      }
+    },
+    {
+      "id": "c097d344-b81e-541d-867a-80af9fa9d402",
+      "batch_item_id": "P2-237",
+      "fingerprint": "f63143fd375274193fd0b5955e53df416f49e2041e0fbe2545ad841262dfd2e9",
+      "checked_answer": "C",
+      "reason": "已逐题阅读、代入选项；核对句子成分、结构及用途、受益者与宾补关系；判断正误各半，限定make被动与help双形式，不将常见倾向误当绝对规则。前句bell自己响，后句caretaker使铃响并以the bell作直接宾语。结构由本句作用决定，不是由rang这个词单独决定。",
+      "option_reviews": {
+        "A": "后句有直接宾语the bell，不能只按相同词形固定句型。",
+        "B": "前句bell是主语，不能同时把它当rang的直接宾语。",
+        "C": "前句bell自己响，后句caretaker使铃响并以the bell作直接宾语。结构由本句作用决定，不是由rang这个词单独决定。",
+        "D": "两句都含rang作谓语，后句也有明确主语。"
+      },
+      "checks": {
+        "context_sufficient": true,
+        "unique_answer": true,
+        "explanation_consistent": true,
+        "answer_supported": true
+      }
+    },
+    {
+      "id": "71dd492b-256d-589a-b73f-0e2c61088031",
+      "batch_item_id": "P2-238",
+      "fingerprint": "f55527abdcdb25b474cbda68db4c4065b878b7e56ca6840e2e4a0c181aed1bb8",
+      "checked_answer": "D",
+      "reason": "已逐题阅读、代入选项；核对句子成分、结构及用途、受益者与宾补关系；判断正误各半，限定make被动与help双形式，不将常见倾向误当绝对规则。SVO描述岗位顺序，具体谁占S、谁占O仍决定事件方向；不能只认句型而忽略主宾语的实际指称。",
+      "option_reviews": {
+        "A": "结构相同不等于角色相同，主语与宾语已互换。",
+        "B": "名词作句首主语不形成疑问，这里也没有疑问语序。",
+        "C": "这是动作对象关系，不是系表身份相等。",
+        "D": "SVO描述岗位顺序，具体谁占S、谁占O仍决定事件方向；不能只认句型而忽略主宾语的实际指称。"
+      },
+      "checks": {
+        "context_sufficient": true,
+        "unique_answer": true,
+        "explanation_consistent": true,
+        "answer_supported": true
+      }
+    },
+    {
+      "id": "a628597d-d4ee-5cb4-b65e-f094b3edbddb",
+      "batch_item_id": "P2-239",
+      "fingerprint": "3eee1b33e8de96035aafe2a8ed39dd2cb94c077a7e0eecef6174a251ea17e177",
+      "checked_answer": "A",
+      "reason": "已逐题阅读、代入选项；核对句子成分、结构及用途、受益者与宾补关系；判断正误各半，限定make被动与help双形式，不将常见倾向误当绝对规则。P是表语，通过系动词补充主语信息。它不能简单等同于收到物品的人、复数标记或固定时态。",
+      "option_reviews": {
+        "A": "P是表语，通过系动词补充主语信息。它不能简单等同于收到物品的人、复数标记或固定时态。",
+        "B": "接受者可能是双宾语结构的一部分，不是P的定义。",
+        "C": "P说明主语，方式状语修饰动作，两者的关联对象不同。",
+        "D": "系表结构不因此必须设隐藏宾语，P直接补充主语。"
+      },
+      "checks": {
+        "context_sufficient": true,
+        "unique_answer": true,
+        "explanation_consistent": true,
+        "answer_supported": true
+      }
+    },
+    {
+      "id": "604f5b91-e32b-5409-8ab0-3671702cc123",
+      "batch_item_id": "P2-240",
+      "fingerprint": "375388f9a9f054c413104f4457a028b865ea8d8e6a46aea936ecf2d968d304ed",
+      "checked_answer": "B",
+      "reason": "已逐题阅读、代入选项；核对句子成分、结构及用途、受益者与宾补关系；判断正误各半，限定make被动与help双形式，不将常见倾向误当绝对规则。taste在这里仍是系动词，但不是be。常规一般疑问用Does the tea taste ...?，不能因系表结构就把任意系动词直接提前。",
+      "option_reviews": {
+        "A": "does后要用原形taste，不再保留tastes的三单s。",
+        "B": "taste在这里仍是系动词，但不是be。常规一般疑问用Does the tea taste ...?，不能因系表结构就把任意系动词直接提前。",
+        "C": "此处用非be系动词taste，不能把is与原形taste这样叠放。",
+        "D": "按题目要求的常规现代疑问结构，普通系动词taste通常借助does，不直接这样倒装。"
+      },
+      "checks": {
+        "context_sufficient": true,
+        "unique_answer": true,
+        "explanation_consistent": true,
+        "answer_supported": true
+      }
+    },
+    {
+      "id": "6d5bc841-3f1f-5154-b61d-a577095260ae",
+      "batch_item_id": "P2-241",
+      "fingerprint": "75f7e3642e7c3a3611d7350f9c5cc82260a9e8b958b0c42345b0e9c5c581b4c2",
+      "checked_answer": "错误",
+      "reason": "已逐题阅读、代入选项；核对句子成分、结构及用途、受益者与宾补关系；判断正误各半，限定make被动与help双形式，不将常见倾向误当绝对规则。普通非be系动词的一般过去时疑问通常用Did the weather become cold?，动词恢复原形。be句才可直接把was/were等提前，不能一概套用。",
+      "option_reviews": {},
+      "checks": {
+        "context_sufficient": true,
+        "unique_answer": true,
+        "explanation_consistent": true,
+        "answer_supported": true
+      }
+    },
+    {
+      "id": "ad4529c4-0f2f-5355-9cb0-aec04708f755",
+      "batch_item_id": "P2-242",
+      "fingerprint": "1c066a65dc025bf0d1e6d2ed3c79dcd3c96ad87cc451a1c9cb00a752b1a16d45",
+      "checked_answer": "C",
+      "reason": "已逐题阅读、代入选项；核对句子成分、结构及用途、受益者与宾补关系；判断正误各半，限定make被动与help双形式，不将常见倾向误当绝对规则。mine作为名词性物主代词单独使用，通过is说明桌子属于谁，按课内口径作表语，而非把is误当传递动作。",
+      "option_reviews": {
+        "A": "is在这里连接主语与所属说明，没有给予动作。",
+        "B": "句子主语是This desk，mine是后面的所属说明。",
+        "C": "mine作为名词性物主代词单独使用，通过is说明桌子属于谁，按课内口径作表语，而非把is误当传递动作。",
+        "D": "mine不是助动词，也不改变名词时态。"
+      },
+      "checks": {
+        "context_sufficient": true,
+        "unique_answer": true,
+        "explanation_consistent": true,
+        "answer_supported": true
+      }
+    },
+    {
+      "id": "5a3adb43-65d4-539a-9bf8-7dab3f5856c6",
+      "batch_item_id": "P2-243",
+      "fingerprint": "77537a80ed917f03d9bba47f9d2694ee58ca31f9d71c1b59636d0de9cd39467e",
+      "checked_answer": "did",
+      "reason": "已逐题阅读、代入选项；核对句子成分、结构及用途、受益者与宾补关系；判断正误各半，限定make被动与help双形式，不将常见倾向误当绝对规则。一般过去时否定借助did not，后面become恢复原形。had会形成另一种时态，does对应现在时，均不满足本题保持一般过去时的要求。",
+      "option_reviews": {},
+      "checks": {
+        "context_sufficient": true,
+        "unique_answer": true,
+        "explanation_consistent": true,
+        "answer_supported": true
+      }
+    },
+    {
+      "id": "8de504f4-0731-5527-b2bb-2f61a591ab0b",
+      "batch_item_id": "P2-244",
+      "fingerprint": "77123dd3daa1058da5e0ae16e58cca400aa9ce0a68e84543d6edd04f9dfd5432",
+      "checked_answer": "D",
+      "reason": "已逐题阅读、代入选项；核对句子成分、结构及用途、受益者与宾补关系；判断正误各半，限定make被动与help双形式，不将常见倾向误当绝对规则。the dog是接受者，a bowl of water是直接宾语所表达的内容。人加物只是便记方式，动物也可作为接受者。",
+      "option_reviews": {
+        "A": "dog是接收者，a bowl of water才是给予内容。",
+        "B": "执行给予动作的是She，不是dog。",
+        "C": "the dog为名词组，不是描述水颜色的形容词。",
+        "D": "the dog是接受者，a bowl of water是直接宾语所表达的内容。人加物只是便记方式，动物也可作为接受者。"
+      },
+      "checks": {
+        "context_sufficient": true,
+        "unique_answer": true,
+        "explanation_consistent": true,
+        "answer_supported": true
+      }
+    },
+    {
+      "id": "6059a318-39b6-5267-ba9b-89dcd7c13bfa",
+      "batch_item_id": "P2-245",
+      "fingerprint": "9a2f06ad4f3dee22916c2fa2f8b0da20407482f6d0d425444f2cd9f932bcd13d",
+      "checked_answer": "A",
+      "reason": "已逐题阅读、代入选项；核对句子成分、结构及用途、受益者与宾补关系；判断正误各半，限定make被动与help双形式，不将常见倾向误当绝对规则。The coach为给予者，Mina为接收者，a note为事物，依次排列成直接双宾结构；结构正确还必须保留事件参与者关系。",
+      "option_reviews": {
+        "A": "The coach为给予者，Mina为接收者，a note为事物，依次排列成直接双宾结构；结构正确还必须保留事件参与者关系。",
+        "B": "颠倒给予者与接收者，改变了指定事件。",
+        "C": "直接双宾常规次序为接收者在前、事物在后，不能这样排列。",
+        "D": "把Mina本人送去某地，改变了便条交付事件。"
+      },
+      "checks": {
+        "context_sufficient": true,
+        "unique_answer": true,
+        "explanation_consistent": true,
+        "answer_supported": true
+      }
+    },
+    {
+      "id": "49ceae67-b3d5-5bb9-8461-136e7d34aa4f",
+      "batch_item_id": "P2-246",
+      "fingerprint": "2f3da95795739a9d232980398d85f65cf9e0bb6ae37af135ca8c6ba605bb25ac",
+      "checked_answer": "B",
+      "reason": "已逐题阅读、代入选项；核对句子成分、结构及用途、受益者与宾补关系；判断正误各半，限定make被动与help双形式，不将常见倾向误当绝对规则。explain通常接解释内容，再用to引出对象。不能把give等动词的构式无差别推广到所有中文表示给人说明的动词。",
+      "option_reviews": {
+        "A": "explain等动词的常见标准搭配有限制，不能按中文一概套用。",
+        "B": "explain通常接解释内容，再用to引出对象。不能把give等动词的构式无差别推广到所有中文表示给人说明的动词。",
+        "C": "rule正是被解释的内容，无须删除。",
+        "D": "mine表示我的某物，不是这里的接收解释者，改格也不解决构式限制。"
+      },
+      "checks": {
+        "context_sufficient": true,
+        "unique_answer": true,
+        "explanation_consistent": true,
+        "answer_supported": true
+      }
+    },
+    {
+      "id": "fedbfad9-2394-5d30-a483-b6ea7baa121e",
+      "batch_item_id": "P2-247",
+      "fingerprint": "99dcb860ef388484b39a84591e3dc95d7e25f5c00535e2ce92f85470d64ebec9",
+      "checked_answer": "C",
+      "reason": "已逐题阅读、代入选项；核对句子成分、结构及用途、受益者与宾补关系；判断正误各半，限定make被动与help双形式，不将常见倾向误当绝对规则。grandmother为接受教学的人，French为教学内容。双宾语里的事物可为抽象知识，不必都是书或礼物这样的实物。",
+      "option_reviews": {
+        "A": "grandmother是接受教学的人，不是本句所教的语言内容。",
+        "B": "She是主语，不是直接宾语。",
+        "C": "grandmother为接受教学的人，French为教学内容。双宾语里的事物可为抽象知识，不必都是书或礼物这样的实物。",
+        "D": "taught是谓语，不是被教的知识内容。"
+      },
+      "checks": {
+        "context_sufficient": true,
+        "unique_answer": true,
+        "explanation_consistent": true,
+        "answer_supported": true
+      }
+    },
+    {
+      "id": "fdcdcb63-7b40-5016-82b7-644a87d42513",
+      "batch_item_id": "P2-248",
+      "fingerprint": "4fc9482f546e8c7612367eb3de0379a26ce897612e91179f09085307d4a90322",
+      "checked_answer": "D",
+      "reason": "已逐题阅读、代入选项；核对句子成分、结构及用途、受益者与宾补关系；判断正误各半，限定make被动与help双形式，不将常见倾向误当绝对规则。原句for the guests指出受益者，直接双宾把the guests放在bought后，再接some bread。不能改成客人购买或把受益者变成卖方。",
+      "option_reviews": {
+        "A": "把购买者与受益者调换，改变原事件。",
+        "B": "没有按要求改为直接双宾，并把常见受益表达for换成了不合目标搭配的to。",
+        "C": "from把客人变成来源或卖方，不再表示受益者。",
+        "D": "原句for the guests指出受益者，直接双宾把the guests放在bought后，再接some bread。不能改成客人购买或把受益者变成卖方。"
+      },
+      "checks": {
+        "context_sufficient": true,
+        "unique_answer": true,
+        "explanation_consistent": true,
+        "answer_supported": true
+      }
+    },
+    {
+      "id": "12965082-905f-5964-ac8c-30eba2e4613e",
+      "batch_item_id": "P2-249",
+      "fingerprint": "08a77d5309a1e21d65c4349f03bbc351b6017fdc296dfa5b31096e93b485dd58",
+      "checked_answer": "A",
+      "reason": "已逐题阅读、代入选项；核对句子成分、结构及用途、受益者与宾补关系；判断正误各半，限定make被动与help双形式，不将常见倾向误当绝对规则。C是宾语补足语，与O之间有说明关系；可为身份、状态或动作，不能一律当成接受物品之外的第二件物品。",
+      "option_reviews": {
+        "A": "C是宾语补足语，与O之间有说明关系；可为身份、状态或动作，不能一律当成接受物品之外的第二件物品。",
+        "B": "SVOC中的C补充O；通过系动词说明S的成分才是本课程表语。",
+        "C": "C与O有身份、状态或动作关系，不是只给主句动作加背景。",
+        "D": "这混淆宾补和双宾语；C补充O，并非自动成为另一件物品。"
+      },
+      "checks": {
+        "context_sufficient": true,
+        "unique_answer": true,
+        "explanation_consistent": true,
+        "answer_supported": true
+      }
+    },
+    {
+      "id": "37dd7559-7a5e-53b3-a9e3-b10d29180c1f",
+      "batch_item_id": "P2-250",
+      "fingerprint": "fcd2280b4f73af686cd382167321108821c7bf74609497a626d4bd95c81b67be",
+      "checked_answer": "B",
+      "reason": "已逐题阅读、代入选项；核对句子成分、结构及用途、受益者与宾补关系；判断正误各半，限定make被动与help双形式，不将常见倾向误当绝对规则。Nadia是painting的执行者，painting呈现刷墙过程。观察了过程不等于已经证明从起点到终点的全部经过都被观察。",
+      "option_reviews": {
+        "A": "ing描述过程，不能单独推出全过程都被看到。",
+        "B": "Nadia是painting的执行者，painting呈现刷墙过程。观察了过程不等于已经证明从起点到终点的全部经过都被观察。",
+        "C": "painting与Nadia有动作关系，不是saw充当刷墙者。",
+        "D": "感官动词后可以有宾语加ing的结构。"
+      },
+      "checks": {
+        "context_sufficient": true,
+        "unique_answer": true,
+        "explanation_consistent": true,
+        "answer_supported": true
+      }
+    },
+    {
+      "id": "c62d7b81-8a90-5ca5-b453-0e0e8134bd25",
+      "batch_item_id": "P2-251",
+      "fingerprint": "bfe7760d8ec817a8d45633144fcd2954cb7fc84afec9ad338904db495b4a5f9b",
+      "checked_answer": "C",
+      "reason": "已逐题阅读、代入选项；核对句子成分、结构及用途、受益者与宾补关系；判断正误各半，限定make被动与help双形式，不将常见倾向误当绝对规则。help somebody do与help somebody to do均可。命题若未指定目标形式，不应把这两项同时放进单选题并只认一个。",
+      "option_reviews": {
+        "A": "help可接宾语加to do，不能用绝对禁令排除。",
+        "B": "help后也常用不带to的原形，不能反向绝对化。",
+        "C": "help somebody do与help somebody to do均可。命题若未指定目标形式，不应把这两项同时放进单选题并只认一个。",
+        "D": "me可作help的宾语，不能据此把两句都否定。"
+      },
+      "checks": {
+        "context_sufficient": true,
+        "unique_answer": true,
+        "explanation_consistent": true,
+        "answer_supported": true
+      }
+    },
+    {
+      "id": "dcf569be-f5ea-58f2-992f-6dbfddba296d",
+      "batch_item_id": "P2-252",
+      "fingerprint": "16351b61c12587a86ce7d945573fe76eb5ee26caaab30238ad4c9aa16e3bc68b",
+      "checked_answer": "D",
+      "reason": "已逐题阅读、代入选项；核对句子成分、结构及用途、受益者与宾补关系；判断正误各半，限定make被动与help双形式，不将常见倾向误当绝对规则。let the visitors enter中，visitors是被允许进入的人。需要区分主句许可者与宾补所说明动作的执行者。",
+      "option_reviews": {
+        "A": "manager是给许可的人，句子不据此保证他本人进入。",
+        "B": "动词不是可以进入房间的人，不能把词当动作参与者。",
+        "C": "地点不是enter的执行者，而且原句没有把它作为参与者名词。",
+        "D": "let the visitors enter中，visitors是被允许进入的人。需要区分主句许可者与宾补所说明动作的执行者。"
+      },
+      "checks": {
+        "context_sufficient": true,
+        "unique_answer": true,
+        "explanation_consistent": true,
+        "answer_supported": true
+      }
+    },
+    {
+      "id": "0146d2bf-2b39-5cf0-8648-19d00c737983",
+      "batch_item_id": "P2-253",
+      "fingerprint": "818e5bdbc972f1af3c863c7250c718d2c4146cd3699c92d142d61eb22e892025",
+      "checked_answer": "A",
+      "reason": "已逐题阅读、代入选项；核对句子成分、结构及用途、受益者与宾补关系；判断正误各半，限定make被动与help双形式，不将常见倾向误当绝对规则。the shutters是宾语，blue作宾补说明这次刷漆造成的结果。题目指定SVOC，不能只把blue变成名词前定语而丢掉所要求的结构表达。",
+      "option_reviews": {
+        "A": "the shutters是宾语，blue作宾补说明这次刷漆造成的结果。题目指定SVOC，不能只把blue变成名词前定语而丢掉所要求的结构表达。",
+        "B": "把刷漆者和对象倒转了，改变事件角色。",
+        "C": "这把blue放进名词组作定语，未采用题目指定的SVOC结果结构。",
+        "D": "改动blue为green，改变给定结果。"
+      },
+      "checks": {
+        "context_sufficient": true,
+        "unique_answer": true,
+        "explanation_consistent": true,
+        "answer_supported": true
+      }
+    },
+    {
+      "id": "37f84bfe-bb3f-54d7-ba8a-992a8df311a2",
+      "batch_item_id": "P2-254",
+      "fingerprint": "d78e223f3436c3c97e17c0b683f5781c0dd1b44e5ec4efe133cfad3042f2e3b2",
+      "checked_answer": "B",
+      "reason": "已逐题阅读、代入选项；核对句子成分、结构及用途、受益者与宾补关系；判断正误各半，限定make被动与help双形式，不将常见倾向误当绝对规则。陈述事实、提出问题、提出要求、表达感叹是用途维度。There be或倒装则描述结构，可能与某一用途同时成立。",
+      "option_reviews": {
+        "A": "混合了数量、词形与词类，不能作为同一用途分类。",
+        "B": "陈述事实、提出问题、提出要求、表达感叹是用途维度。There be或倒装则描述结构，可能与某一用途同时成立。",
+        "C": "词性、句子成分与用途混杂，不能当作同一维度。",
+        "D": "这些不是一组句子交际用途。"
+      },
+      "checks": {
+        "context_sufficient": true,
+        "unique_answer": true,
+        "explanation_consistent": true,
+        "answer_supported": true
+      }
+    },
+    {
+      "id": "958729fa-a6dd-5af1-a491-14fc2162360d",
+      "batch_item_id": "P2-255",
+      "fingerprint": "64f7ebd331755c7ee2c7b1b04e2849bad7bf106d54e563b999e19a289482353f",
+      "checked_answer": "C",
+      "reason": "已逐题阅读、代入选项；核对句子成分、结构及用途、受益者与宾补关系；判断正误各半，限定make被动与help双形式，不将常见倾向误当绝对规则。该句询问是否还有座位，属于疑问用途，同时采用存在结构的疑问形式。不能把存在句当成与疑问句互相排斥的同层类别。",
+      "option_reviews": {
+        "A": "Are there...?是常见存在疑问形式，there不排除提问用途。",
+        "B": "要求回答不等于命令结构，该句使用疑问语序。",
+        "C": "该句询问是否还有座位，属于疑问用途，同时采用存在结构的疑问形式。不能把存在句当成与疑问句互相排斥的同层类别。",
+        "D": "结构标签与用途标签不是互斥项，可同时描述同一句。"
+      },
+      "checks": {
+        "context_sufficient": true,
+        "unique_answer": true,
+        "explanation_consistent": true,
+        "answer_supported": true
+      }
+    },
+    {
+      "id": "dc70ec62-4ec5-5e59-bbb4-7e33ed4831e7",
+      "batch_item_id": "P2-256",
+      "fingerprint": "67d85d551ae3fec06334bb336dc563eab27f2e4d34c2328694afdd4c4242c0c7",
+      "checked_answer": "D",
+      "reason": "已逐题阅读、代入选项；核对句子成分、结构及用途、受益者与宾补关系；判断正误各半，限定make被动与help双形式，不将常见倾向误当绝对规则。存在对象仍为一只兔子，用There is a rabbit，并保留under the bench。转换不得改变对象数量、肯否定或位置。",
+      "option_reviews": {
+        "A": "存在对象为单数a rabbit，不能在这里使用are。",
+        "B": "把肯定存在改成没有兔子，与原信息相反。",
+        "C": "没有按要求改用There be，还把under改成on，改变位置。",
+        "D": "存在对象仍为一只兔子，用There is a rabbit，并保留under the bench。转换不得改变对象数量、肯否定或位置。"
+      },
+      "checks": {
+        "context_sufficient": true,
+        "unique_answer": true,
+        "explanation_consistent": true,
+        "answer_supported": true
+      }
+    }
+  ]
+}

@@ -1,0 +1,188 @@
+{
+  "batch": "grammar-p1-20261024-v2",
+  "status": "accepted_by_assistant_self_review",
+  "authored": 24,
+  "pending": 0,
+  "accepted_published": 24,
+  "current_active_grammar": 755,
+  "import_result": {
+    "batch": "grammar-p1-20261024-v2",
+    "validated": 24,
+    "applied": 24,
+    "quarantined": 0,
+    "primary_corrected": 2,
+    "backup": "/Users/01代码/code/edu/spec-edu5_1/backend/ai_learning.db.bak_grammar_20261024_214615_316126.gz"
+  },
+  "questions": [
+    {
+      "id": "4df4c73f-d58e-518e-8584-fcb2814fe3db",
+      "status": "active",
+      "micro_batch_id": "P1-1",
+      "primary": "preposition_03"
+    },
+    {
+      "id": "aa7b2ad1-bda3-5f57-822b-d98ba36ed7b2",
+      "status": "active",
+      "micro_batch_id": "P1-1",
+      "primary": "preposition_03"
+    },
+    {
+      "id": "d1e7ab8c-276f-5d82-9847-0ddda95e89dd",
+      "status": "active",
+      "micro_batch_id": "P1-1",
+      "primary": "preposition_03"
+    },
+    {
+      "id": "20014811-a80e-5af7-966c-18f494f6b8ec",
+      "status": "active",
+      "micro_batch_id": "P1-1",
+      "primary": "preposition_03"
+    },
+    {
+      "id": "93af1bab-5705-57dd-af0e-0441ca7ed851",
+      "status": "active",
+      "micro_batch_id": "P1-1",
+      "primary": "article_02"
+    },
+    {
+      "id": "d3ba9758-e89f-57fe-a030-689fae761c37",
+      "status": "active",
+      "micro_batch_id": "P1-1",
+      "primary": "article_02"
+    },
+    {
+      "id": "2e5a173a-f6ca-5d3c-ac96-3e92503cca7c",
+      "status": "active",
+      "micro_batch_id": "P1-1",
+      "primary": "article_02"
+    },
+    {
+      "id": "413105df-b976-519c-9576-65acaeaad1dd",
+      "status": "active",
+      "micro_batch_id": "P1-1",
+      "primary": "article_02"
+    },
+    {
+      "id": "a446f6e2-59b1-5312-8650-24008b6a4419",
+      "status": "active",
+      "micro_batch_id": "P1-2",
+      "primary": "complex_pattern_01"
+    },
+    {
+      "id": "b763f516-e5dc-5640-b1cf-ab8dd79576f3",
+      "status": "active",
+      "micro_batch_id": "P1-2",
+      "primary": "complex_pattern_01"
+    },
+    {
+      "id": "b72f75cc-e981-5359-b6b9-b4fec9f957fb",
+      "status": "active",
+      "micro_batch_id": "P1-2",
+      "primary": "complex_pattern_01"
+    },
+    {
+      "id": "acde411b-a90e-5341-8258-6c2148b95543",
+      "status": "active",
+      "micro_batch_id": "P1-2",
+      "primary": "complex_pattern_01"
+    },
+    {
+      "id": "10161dcd-8e22-5d8b-83e8-f459be2be6a5",
+      "status": "active",
+      "micro_batch_id": "P1-2",
+      "primary": "sent_type_01"
+    },
+    {
+      "id": "e911acac-c3fc-5b97-a6a8-6f998aa045b2",
+      "status": "active",
+      "micro_batch_id": "P1-2",
+      "primary": "sent_type_01"
+    },
+    {
+      "id": "1f3cd2f0-7bc2-57cb-ac2a-b1fbae90b30d",
+      "status": "active",
+      "micro_batch_id": "P1-2",
+      "primary": "sent_type_01"
+    },
+    {
+      "id": "3a1d9f5c-5c6f-5b9a-b4ca-9d4ada005fc6",
+      "status": "active",
+      "micro_batch_id": "P1-2",
+      "primary": "sent_type_01"
+    },
+    {
+      "id": "835d8e78-bf8f-53a9-b3b9-b0fe81bff762",
+      "status": "active",
+      "micro_batch_id": "P1-3",
+      "primary": "future_simple_04"
+    },
+    {
+      "id": "1b156552-cab9-5672-92dc-dda8feb9c499",
+      "status": "active",
+      "micro_batch_id": "P1-3",
+      "primary": "future_simple_04"
+    },
+    {
+      "id": "25b2d4d8-a71f-5cbd-8008-2ce2580af5dd",
+      "status": "active",
+      "micro_batch_id": "P1-3",
+      "primary": "future_simple_04"
+    },
+    {
+      "id": "4e89bf35-1404-5bf3-b47a-a33a66ac38d5",
+      "status": "active",
+      "micro_batch_id": "P1-3",
+      "primary": "future_simple_04"
+    },
+    {
+      "id": "c3a936d7-bc1c-5293-bb3e-f954656a593d",
+      "status": "active",
+      "micro_batch_id": "P1-3",
+      "primary": "future_simple_05"
+    },
+    {
+      "id": "b3167733-ebce-5502-998b-7afb2e81b166",
+      "status": "active",
+      "micro_batch_id": "P1-3",
+      "primary": "future_simple_05"
+    },
+    {
+      "id": "0a1a4446-fe00-5b5e-ad57-1bfcf0ff3e9f",
+      "status": "active",
+      "micro_batch_id": "P1-3",
+      "primary": "future_simple_05"
+    },
+    {
+      "id": "54d99fa3-705a-54ec-b5d0-e76c1d7bc6f7",
+      "status": "active",
+      "micro_batch_id": "P1-3",
+      "primary": "future_simple_05"
+    }
+  ],
+  "independent_teacher_review": "未执行人类或独立盲审；按用户授权改为助手语义自审。",
+  "first_pass_rate": null,
+  "review_minutes": null,
+  "verification": {
+    "related_tests_passed": 114,
+    "frontend_build": "passed",
+    "desktop_review_ui": "passed_with_mock_api",
+    "mobile_existing_guard": "passed",
+    "canvas_typescript": "passed",
+    "legacy_stems_answers_status_preserved": true,
+    "reimport_added": 0
+  },
+  "source_sha256": "8b58ffa53812d3864055847be0b9ac78386b4bb7fd50f82218f8602f864c3aa8",
+  "initial_current_active_grammar": 667,
+  "review_policy": {
+    "method": "assistant_semantic_self_review",
+    "reviewer_kind": "assistant",
+    "human_review_required": false,
+    "blind_attempt": false,
+    "same_author_and_reviewer": true,
+    "authorization": "用户于2026-10-25明确要求长程继续，不需要用户评审。助手自主复核并验收，不伪造教师或独立盲审。"
+  },
+  "review_manifest": "autonomous-review-001-2026-10-25.json",
+  "source_sha256_before_autonomous_revision": "516b84545cf3633e8f348860ffdaf8c1807447f8efb370adde5da67d704f0015",
+  "scope_note": "初次交付及首轮自审的批次快照；当前全阶段状态请读 current-expansion-progress.json。",
+  "current_progress_file": "current-expansion-progress.json"
+}

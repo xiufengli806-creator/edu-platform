@@ -1,0 +1,202 @@
+[
+  {
+    "id": "cb0465b1-473a-42ed-a715-fac57d0c6c17",
+    "kp_name": "U2·Phonics 语音 b",
+    "unit": "U02",
+    "old_title": "U2·Phonics 语音 b",
+    "old_summary": "U2·Phonics 语音 b",
+    "difficulty_level": "基础",
+    "estimated_time": 3,
+    "key_points": [
+      {
+        "title": "掌握字母发音规则",
+        "content": "掌握字母发音规则",
+        "importance": "高"
+      },
+      {
+        "title": "能根据发音拼读单词",
+        "content": "能根据发音拼读单词",
+        "importance": "高"
+      }
+    ],
+    "html_file": "html-source/phonics/cb0465b1-473a-42ed-a715-fac57d0c6c17.html",
+    "new_title": "U2·Phonics 语音 b",
+    "new_summary": "",
+    "new_content": ""
+  },
+  {
+    "id": "d2fe21b0-413e-40cf-8feb-f2943bfb3597",
+    "kp_name": "U3·Phonics 语音 c",
+    "unit": "U03",
+    "old_title": "U3·Phonics 语音 c",
+    "old_summary": "U3·Phonics 语音 c",
+    "difficulty_level": "基础",
+    "estimated_time": 3,
+    "key_points": [
+      {
+        "title": "掌握字母发音规则",
+        "content": "掌握字母发音规则",
+        "importance": "高"
+      },
+      {
+        "title": "能根据发音拼读单词",
+        "content": "能根据发音拼读单词",
+        "importance": "高"
+      }
+    ],
+    "html_file": "html-source/phonics/d2fe21b0-413e-40cf-8feb-f2943bfb3597.html",
+    "new_title": "U3·Phonics 语音 c",
+    "new_summary": "",
+    "new_content": ""
+  },
+  {
+    "id": "93ff22a3-ea30-455d-b3e7-e7464036de87",
+    "kp_name": "U4·Phonics 语音 c",
+    "unit": "U04",
+    "old_title": "U4·Phonics 语音 c",
+    "old_summary": "U4·Phonics 语音 c",
+    "difficulty_level": "基础",
+    "estimated_time": 3,
+    "key_points": [
+      {
+        "title": "掌握字母发音规则",
+        "content": "掌握字母发音规则",
+        "importance": "高"
+      },
+      {
+        "title": "能根据发音拼读单词",
+        "content": "能根据发音拼读单词",
+        "importance": "高"
+      }
+    ],
+    "html_file": "html-source/phonics/93ff22a3-ea30-455d-b3e7-e7464036de87.html",
+    "new_title": "U4·Phonics 语音 c",
+    "new_summary": "",
+    "new_content": ""
+  },
+  {
+    "id": "6ed0ce57-6496-4fdd-8819-19488364f27d",
+    "kp_name": "U5·Phonics 语音 l/c/b",
+    "unit": "U05",
+    "old_title": "U5·Phonics 语音 l/c/b",
+    "old_summary": "U5·Phonics 语音 l/c/b",
+    "difficulty_level": "基础",
+    "estimated_time": 6,
+    "key_points": [
+      {
+        "title": "掌握字母发音规则",
+        "content": "掌握字母发音规则",
+        "importance": "高"
+      },
+      {
+        "title": "能根据发音拼读单词",
+        "content": "能根据发音拼读单词",
+        "importance": "高"
+      }
+    ],
+    "html_file": "html-source/phonics/6ed0ce57-6496-4fdd-8819-19488364f27d.html",
+    "new_title": "U5·Phonics 语音 l/c/b",
+    "new_summary": "",
+    "new_content": ""
+  },
+  {
+    "id": "8bcf308c-f5a4-4829-83b3-6540eb00d592",
+    "kp_name": "U6·Phonics 语音 t",
+    "unit": "U06",
+    "old_title": "U6·Phonics 语音 t",
+    "old_summary": "U6·Phonics 语音 t",
+    "difficulty_level": "基础",
+    "estimated_time": 3,
+    "key_points": [
+      {
+        "title": "掌握字母发音规则",
+        "content": "掌握字母发音规则",
+        "importance": "高"
+      },
+      {
+        "title": "能根据发音拼读单词",
+        "content": "能根据发音拼读单词",
+        "importance": "高"
+      }
+    ],
+    "html_file": "html-source/phonics/8bcf308c-f5a4-4829-83b3-6540eb00d592.html",
+    "new_title": "U6·Phonics 语音 t",
+    "new_summary": "",
+    "new_content": ""
+  },
+  {
+    "id": "7b801634-1303-4215-b497-dbaaaa573fcd",
+    "kp_name": "U7·Phonics 语音 p/f",
+    "unit": "U07",
+    "old_title": "U7·Phonics 语音 p/f",
+    "old_summary": "U7·Phonics 语音 p/f",
+    "difficulty_level": "基础",
+    "estimated_time": 4,
+    "key_points": [
+      {
+        "title": "掌握字母发音规则",
+        "content": "掌握字母发音规则",
+        "importance": "高"
+      },
+      {
+        "title": "能根据发音拼读单词",
+        "content": "能根据发音拼读单词",
+        "importance": "高"
+      }
+    ],
+    "html_file": "html-source/phonics/7b801634-1303-4215-b497-dbaaaa573fcd.html",
+    "new_title": "U7·Phonics 语音 p/f",
+    "new_summary": "",
+    "new_content": ""
+  },
+  {
+    "id": "b791f268-63ea-4f8f-8574-2368c9fb7e3a",
+    "kp_name": "U8·Phonics 语音 t/s/b",
+    "unit": "U08",
+    "old_title": "U8·Phonics 语音 t/s/b",
+    "old_summary": "U8·Phonics 语音 t/s/b",
+    "difficulty_level": "基础",
+    "estimated_time": 6,
+    "key_points": [
+      {
+        "title": "掌握字母发音规则",
+        "content": "掌握字母发音规则",
+        "importance": "高"
+      },
+      {
+        "title": "能根据发音拼读单词",
+        "content": "能根据发音拼读单词",
+        "importance": "高"
+      }
+    ],
+    "html_file": "html-source/phonics/b791f268-63ea-4f8f-8574-2368c9fb7e3a.html",
+    "new_title": "U8·Phonics 语音 t/s/b",
+    "new_summary": "",
+    "new_content": ""
+  },
+  {
+    "id": "3a7b1e65-1623-4ef7-a3de-2fe492a6449a",
+    "kp_name": "U9·Phonics 语音",
+    "unit": "U09",
+    "old_title": "U9·Phonics 语音",
+    "old_summary": "U9·Phonics 语音",
+    "difficulty_level": "基础",
+    "estimated_time": 3,
+    "key_points": [
+      {
+        "title": "掌握字母发音规则",
+        "content": "掌握字母发音规则",
+        "importance": "高"
+      },
+      {
+        "title": "能根据发音拼读单词",
+        "content": "能根据发音拼读单词",
+        "importance": "高"
+      }
+    ],
+    "html_file": "html-source/phonics/3a7b1e65-1623-4ef7-a3de-2fe492a6449a.html",
+    "new_title": "U9·Phonics 语音",
+    "new_summary": "",
+    "new_content": ""
+  }
+]

@@ -1,0 +1,98 @@
+[
+  {
+    "kp_id": "82d2c15d-d62b-48b2-8bb8-6cfad8db367e",
+    "title": "be going to：出游与天气",
+    "summary": "语法：出门前说打算、看天说会不会下雨，都可以用 be going to + 动词原形。",
+    "file": "01-be-going-to-trip.md"
+  },
+  {
+    "kp_id": "becef383-5916-4c25-befe-a142b2f26a8c",
+    "title": "祈使句：指路怎么说",
+    "summary": "语法：指路、下指示用祈使句：动词原形开头，省略主语 you。",
+    "file": "02-imperatives-directions.md"
+  },
+  {
+    "kp_id": "b78ff6d2-a554-47a3-9459-5fdd9cf92b59",
+    "title": "过去时不规则动词再记 10 个",
+    "summary": "语法：这一课再记 10 个常用不规则动词的过去式，说昨天做了什么全靠它们。",
+    "file": "03-irregular-past-2.md"
+  },
+  {
+    "kp_id": "551e7a17-82b8-4981-9308-2a810f17dd1c",
+    "title": "方位介词：next to、opposite",
+    "summary": "语法：说一个地方在哪儿，要靠方位介词把两个地点连起来。",
+    "file": "04-place-prepositions.md"
+  },
+  {
+    "kp_id": "f1afaac9-3e9b-4eaf-93a6-944ba753b1ab",
+    "title": "过去时的疑问与否定",
+    "summary": "语法：说过去的事要提问或否定，用 did 帮忙，后面的动词回到原形。",
+    "file": "05-past-questions-negatives.md"
+  },
+  {
+    "kp_id": "83a3b75c-caac-4440-9362-91b4d29a8138",
+    "title": "过去进行时配 when 说打断",
+    "summary": "语法：过去进行时配 when，能讲清“正在做某事时，另一件事突然发生”。",
+    "file": "06-past-continuous-when.md"
+  },
+  {
+    "kp_id": "83080a53-dc97-47fd-a161-6b9989d6666a",
+    "title": "运动介词：into、across",
+    "summary": "语法：说“往哪儿动”，用运动介词：进入、出来、横穿、穿过、越过，各有分工。",
+    "file": "07-movement-prepositions.md"
+  },
+  {
+    "kp_id": "0129d2fd-f39c-4f37-8bdf-8c6aa9fbdf13",
+    "title": "will 说太空的未来",
+    "summary": "语法：预测将来会发生什么用 will，说不会发生用 won't，所有人称形式相同。",
+    "file": "08-will-space.md"
+  },
+  {
+    "kp_id": "2c7f1a89-6e17-4b47-8c0a-fb4cc40c01ea",
+    "title": "最高级：the most + 形容词",
+    "summary": "语法：多音节形容词的最高级不加 -est，而是在前面加 the most。",
+    "file": "09-superlative-most.md"
+  },
+  {
+    "kp_id": "2e4f3855-6ca0-49b6-81e6-1a381d90698e",
+    "title": "比较级与最高级一起记",
+    "summary": "语法：比较两个用比较级，比较三个以上用最高级，多音节词都靠 more / the mo",
+    "file": "10-comparative-superlative.md"
+  },
+  {
+    "kp_id": "023eea45-bc0d-4622-a3f4-5bda32f45ef1",
+    "title": "感官动词与它们的过去式",
+    "summary": "语法：五个感官动词 look、sound、smell、taste、feel 后面接 l",
+    "file": "11-sense-verbs.md"
+  },
+  {
+    "kp_id": "542e7ddf-2880-4fa5-b7a4-4d0909228577",
+    "title": "enjoy 后面也接 -ing",
+    "summary": "语法：like 和 enjoy 后面接动作时都用 -ing，enjoy 不接 to d",
+    "file": "12-enjoy-doing.md"
+  },
+  {
+    "kp_id": "8b7dc00c-d1e5-4fe6-8c6a-3d24b1cc5364",
+    "title": "祈使句：动词原形开头",
+    "summary": "语法：让人做某事用祈使句：动词原形开头，主语 you 省略；否定在动词前加 Don't",
+    "file": "13-imperatives.md"
+  },
+  {
+    "kp_id": "36630355-f13f-4ae9-9618-bdccadb17e34",
+    "title": "before、after、when 从句",
+    "summary": "语法：before、after、when 都能引导时间从句，说明两件事的先后或同时。",
+    "file": "14-before-after-when.md"
+  },
+  {
+    "kp_id": "6e551e46-5391-4623-93d0-27f7b44b94b5",
+    "title": "make 加人加形容词",
+    "summary": "语法：说“让某人觉得……”，用 make + 人 + 形容词，形容词描述人的感受。",
+    "file": "15-make-somebody-adj.md"
+  },
+  {
+    "kp_id": "eb282e71-aa95-4e4d-9ac0-45ebc8fbc61c",
+    "title": "多音节比较级：more + 形容词",
+    "summary": "语法：长形容词比较时前面加 more，再用 than 引出比较对象。",
+    "file": "16-comparative-more-2.md"
+  }
+]

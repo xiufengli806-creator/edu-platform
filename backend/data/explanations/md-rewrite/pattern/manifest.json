@@ -1,0 +1,98 @@
+[
+  {
+    "id": "ca615fe7-7bd8-4486-94c0-6de4d5feeada",
+    "title": "说东西在哪儿：in / on / under",
+    "summary": "用 in、on、under 三个方位词加 the 加物品，说清东西在盒子里、书包上、椅子下面。",
+    "file": "u02-place-phrases.md"
+  },
+  {
+    "id": "2210a40e-6850-494c-9a55-dee3ead624db",
+    "title": "问\"是什么\"和\"在哪儿\"",
+    "summary": "问是什么用 What are they?，问在哪儿用 Where's…?、Is it 加方位?，问是谁用 Who's…?，分别用 they're、it's、he's/she's 回答。",
+    "file": "u02-ask-where.md"
+  },
+  {
+    "id": "f0dce93d-6c24-4953-9c23-a849ae868be8",
+    "title": "颜色放在名词前面",
+    "summary": "颜色和数量都放在名词前面，顺序是数量、颜色、名词（six yellow bananas）；单数存在句用 There is a…。",
+    "file": "u03-color-nouns.md"
+  },
+  {
+    "id": "888f5ff2-9707-48d7-82e1-0a43805eb0ec",
+    "title": "问\"它们在哪儿\"",
+    "summary": "问复数东西在哪用 Where are they?，回答 They're 加方位短语，简答 Yes they are、No they aren't。",
+    "file": "u03-where-are.md"
+  },
+  {
+    "id": "4f7cc089-3d0a-4dc2-b1a0-dccbe8105506",
+    "title": "have got 的四种说法",
+    "summary": "have got 说“我有”，否定 haven’t got；肯定句用 some、否定句用 any。",
+    "file": "u04-have-got-phrases.md"
+  },
+  {
+    "id": "13b0f059-d92f-42ff-8114-cc10657d7503",
+    "title": "介绍房间，问有多少",
+    "summary": "介绍用 This is my room、Come and see…；问数量用 How many…are there? 或…have you got?，复数存在用 There are…。",
+    "file": "u04-room-have.md"
+  },
+  {
+    "id": "3efd0428-c96a-47ec-afeb-182e349b1564",
+    "title": "说他/她长什么样",
+    "summary": "描述长相用 has got：他/她 He's/She's got，自己 I've got；hair 一般不加 a，五官可数 two eyes、a mouth。",
+    "file": "u05-looks-phrases.md"
+  },
+  {
+    "id": "0f9522fe-e888-4710-b4cb-1d63a4c6b5ff",
+    "title": "这是谁，他长什么样",
+    "summary": "认人用 Who's this? 答 He's/She's；三单问句 Has he/she got…?、否定 hasn’t got；形容词放名词前 two small books。",
+    "file": "u05-body-who.md"
+  },
+  {
+    "id": "d4b6a629-cb16-4b0c-beba-3303b62c3358",
+    "title": "介绍我最爱的玩具",
+    "summary": "介绍玩具用 I've got a…、说特征 It's long…；favourite（英）等于 favorite（美），说位置 on the chair。",
+    "file": "u06-toy-phrases.md"
+  },
+  {
+    "id": "c0407802-3123-499e-9461-a4a61b23fd20",
+    "title": "问\"你喜欢……吗\"",
+    "summary": "问喜好用 Do you like…?，肯定 I like、否定 I don't like，问最爱用 What's your favourite…?。",
+    "file": "u06-like-sentence.md"
+  },
+  {
+    "id": "5a56794b-51fa-494c-a336-73fd1190fa4b",
+    "title": "运动场上的口令",
+    "summary": "运动课上的口令：Come on! 加油、Don't stop 别停、It's your turn 轮到你了、Very nice 真棒。",
+    "file": "u07-sport-phrases.md"
+  },
+  {
+    "id": "5dae57e3-e05e-4a6b-9714-b4a4d03f65e2",
+    "title": "会做什么 vs 正在做什么",
+    "summary": "说能力用 can 加动词原形（Can you…?），说正在进行用 be 加 ing（What are you doing?）；run、swim 变 ing 要双写尾字母。",
+    "file": "u07-can-doing.md"
+  },
+  {
+    "id": "8fff2464-6495-4ec6-9239-7a200c398ec1",
+    "title": "我正在做的这些事",
+    "summary": "说正在做用 I'm 加动词 ing，再加 in the 房间；给某人拍照用 take a photo of…。",
+    "file": "u08-ing-phrases.md"
+  },
+  {
+    "id": "6c51e1f8-ca48-457c-942a-9db2774b8d7f",
+    "title": "问\"谁正在做什么\"",
+    "summary": "问谁正在做用 What's…doing?（单数）、What are…doing?（复数），回答 be 加 ing，否定 isn't/aren't 加 ing；坐在花园是 sit in the garden。",
+    "file": "u08-what-doing.md"
+  },
+  {
+    "id": "c897e1f5-c1ff-4019-994a-e9a59163301b",
+    "title": "说\"我想要\"和\"我有\"",
+    "summary": "想用 want（Do you want…?、I want…），有用 have got（Have you got…?、I've got…），问数量 How many…have you got?。",
+    "file": "u09-want-have.md"
+  },
+  {
+    "id": "4667866d-ea1d-401c-9f80-58c69fbbb4f3",
+    "title": "提议一起做：Let's …",
+    "summary": "提议一起做用 Let's 加动词原形，放东西说 put…加 under/in/with…；同意 Great!/OK!，婉拒 No, thank you。",
+    "file": "u09-lets-farm.md"
+  }
+]

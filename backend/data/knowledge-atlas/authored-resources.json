@@ -1,0 +1,2171 @@
+{
+  "schema_version": 1,
+  "entries": [
+    {
+      "code": "MA-SJ2024-1A-N69",
+      "name": "6～9的认识与组成",
+      "subject": "MA",
+      "grade": 1,
+      "level": "一年上",
+      "term": "上",
+      "unit": "U02",
+      "curriculum": "苏教版配套自编",
+      "source_file": "docs/knowledge-atlas/authored/sujiao-1a/n69.md",
+      "body_sha256": "d84dded41973c074991807d69544660e6c64090bcaaef53e9aca9cfdaf72d98c",
+      "import_status": "local_imported",
+      "coverage": "仅覆盖标题所述基础概念，不代表单元完整覆盖",
+      "strand": "number",
+      "stage": "primary",
+      "unit_title": "6～9的认识和加减法",
+      "classification_status": "authored_scope_reviewed",
+      "content_review": "pending",
+      "source_status": "authored_supplement",
+      "source_refs": [
+        {
+          "content_id": "MA-SJ2024-1A-N69",
+          "source_file": "docs/knowledge-atlas/authored/sujiao-1a/n69.md",
+          "source_path": "苏教一年上自编补充",
+          "review": "partial_verified"
+        }
+      ]
+    },
+    {
+      "code": "MA-SJ2024-1A-A9",
+      "name": "9以内的加减法",
+      "subject": "MA",
+      "grade": 1,
+      "level": "一年上",
+      "term": "上",
+      "unit": "U02",
+      "curriculum": "苏教版配套自编",
+      "source_file": "docs/knowledge-atlas/authored/sujiao-1a/a9.md",
+      "body_sha256": "d4757059f3b403d5f7730862458cd4f61f39bd174bbaecf9ab9987e38cb9b04c",
+      "import_status": "local_imported",
+      "coverage": "仅覆盖标题所述基础概念，不代表单元完整覆盖",
+      "strand": "number",
+      "stage": "primary",
+      "unit_title": "6～9的认识和加减法",
+      "classification_status": "authored_scope_reviewed",
+      "content_review": "pending",
+      "source_status": "authored_supplement",
+      "source_refs": [
+        {
+          "content_id": "MA-SJ2024-1A-A9",
+          "source_file": "docs/knowledge-atlas/authored/sujiao-1a/a9.md",
+          "source_path": "苏教一年上自编补充",
+          "review": "partial_verified"
+        }
+      ]
+    },
+    {
+      "code": "MA-SJ2024-1A-N10",
+      "name": "10的认识与组成",
+      "subject": "MA",
+      "grade": 1,
+      "level": "一年上",
+      "term": "上",
+      "unit": "U04",
+      "curriculum": "苏教版配套自编",
+      "source_file": "docs/knowledge-atlas/authored/sujiao-1a/n10.md",
+      "body_sha256": "6c72e39c659416beb9168747f1d799ee071f62b61c74068c1957a51a49414153",
+      "import_status": "local_imported",
+      "coverage": "仅覆盖标题所述基础概念，不代表单元完整覆盖",
+      "strand": "number",
+      "stage": "primary",
+      "unit_title": "10的认识和加减法",
+      "classification_status": "authored_scope_reviewed",
+      "content_review": "pending",
+      "source_status": "authored_supplement",
+      "source_refs": [
+        {
+          "content_id": "MA-SJ2024-1A-N10",
+          "source_file": "docs/knowledge-atlas/authored/sujiao-1a/n10.md",
+          "source_path": "苏教一年上自编补充",
+          "review": "partial_verified"
+        }
+      ]
+    },
+    {
+      "code": "MA-SJ2024-1A-A10",
+      "name": "和是10的加法与10减几",
+      "subject": "MA",
+      "grade": 1,
+      "level": "一年上",
+      "term": "上",
+      "unit": "U04",
+      "curriculum": "苏教版配套自编",
+      "source_file": "docs/knowledge-atlas/authored/sujiao-1a/a10.md",
+      "body_sha256": "75d9628eada076eb20f33e8c8a4eb1b4f53e238fa1336c74136fbce645fceb95",
+      "import_status": "local_imported",
+      "coverage": "仅覆盖标题所述基础概念，不代表单元完整覆盖",
+      "strand": "number",
+      "stage": "primary",
+      "unit_title": "10的认识和加减法",
+      "classification_status": "authored_scope_reviewed",
+      "content_review": "pending",
+      "source_status": "authored_supplement",
+      "source_refs": [
+        {
+          "content_id": "MA-SJ2024-1A-A10",
+          "source_file": "docs/knowledge-atlas/authored/sujiao-1a/a10.md",
+          "source_path": "苏教一年上自编补充",
+          "review": "partial_verified"
+        }
+      ]
+    },
+    {
+      "code": "MA-SJ2024-1A-N1119",
+      "name": "11～19的十和一",
+      "subject": "MA",
+      "grade": 1,
+      "level": "一年上",
+      "term": "上",
+      "unit": "U05",
+      "curriculum": "苏教版配套自编",
+      "source_file": "docs/knowledge-atlas/authored/sujiao-1a/n1119.md",
+      "body_sha256": "3f89f5eff42cd1b1f57ae25c2078b23bdb633af658b4076163832c1bba85cfe2",
+      "import_status": "local_imported",
+      "coverage": "仅覆盖标题所述基础概念，不代表单元完整覆盖",
+      "strand": "number",
+      "stage": "primary",
+      "unit_title": "认识11～19",
+      "classification_status": "authored_scope_reviewed",
+      "content_review": "pending",
+      "source_status": "authored_supplement",
+      "source_refs": [
+        {
+          "content_id": "MA-SJ2024-1A-N1119",
+          "source_file": "docs/knowledge-atlas/authored/sujiao-1a/n1119.md",
+          "source_path": "苏教一年上自编补充",
+          "review": "partial_verified"
+        }
+      ]
+    },
+    {
+      "code": "MA-SJ2024-1A-C1119",
+      "name": "11～19的顺序与大小",
+      "subject": "MA",
+      "grade": 1,
+      "level": "一年上",
+      "term": "上",
+      "unit": "U05",
+      "curriculum": "苏教版配套自编",
+      "source_file": "docs/knowledge-atlas/authored/sujiao-1a/c1119.md",
+      "body_sha256": "b3c2bbddbeeb97016e11996a5c8748dcca2bd8ba09da37c3cfbf540e7d222816",
+      "import_status": "local_imported",
+      "coverage": "仅覆盖标题所述基础概念，不代表单元完整覆盖",
+      "strand": "number",
+      "stage": "primary",
+      "unit_title": "认识11～19",
+      "classification_status": "authored_scope_reviewed",
+      "content_review": "pending",
+      "source_status": "authored_supplement",
+      "source_refs": [
+        {
+          "content_id": "MA-SJ2024-1A-C1119",
+          "source_file": "docs/knowledge-atlas/authored/sujiao-1a/c1119.md",
+          "source_path": "苏教一年上自编补充",
+          "review": "partial_verified"
+        }
+      ]
+    },
+    {
+      "code": "ZH-ATLAS-2011-1B-L05",
+      "name": "识字5《动物儿歌》·虫字旁识字",
+      "subject": "ZH",
+      "grade": 1,
+      "level": "一年下",
+      "term": "下",
+      "unit": "U05",
+      "curriculum": "人教统编历史版配套自编",
+      "source_file": "docs/knowledge-explanations/02-content/zh/一年级/下/版次对照2011课标/zh-atlas-2011-1b-l05.md",
+      "body_sha256": "74174d87d91e7fb366ee1125a18f8f8f7b5e71420aa3da311555b8ac3279c799",
+      "coverage": "自编基础方法讲解；不替代对应版教材整课课文、完整字词表和听说操作实践的评价。",
+      "strand": "language",
+      "edition_entry_id": "pep-zh-2011-1b-u05-literacy-01",
+      "source_pages": "54—55",
+      "stage": "primary",
+      "unit_title": "历史版目录对照·U05",
+      "classification_status": "authored_scope_reviewed",
+      "content_review": "pending",
+      "source_status": "historical_textbook_and_authored_supplement",
+      "source_refs": [
+        {
+          "content_id": "atlas-zh-2011-1b-l05",
+          "source_file": "docs/knowledge-explanations/02-content/zh/一年级/下/版次对照2011课标/zh-atlas-2011-1b-l05.md",
+          "source_path": "动物儿歌：借助虫字旁识字",
+          "review": "method_scope_reviewed"
+        }
+      ]
+    },
+    {
+      "code": "ZH-ATLAS-2011-1B-L06",
+      "name": "识字6《古对今》·对读与词义辨析",
+      "subject": "ZH",
+      "grade": 1,
+      "level": "一年下",
+      "term": "下",
+      "unit": "U05",
+      "curriculum": "人教统编历史版配套自编",
+      "source_file": "docs/knowledge-explanations/02-content/zh/一年级/下/版次对照2011课标/zh-atlas-2011-1b-l06.md",
+      "body_sha256": "51e780512aad7b2481978961c1d115b551bf9c100f7db56237988e0174d674a6",
+      "coverage": "自编基础方法讲解；不替代对应版教材整课课文、完整字词表和听说操作实践的评价。",
+      "strand": "language",
+      "edition_entry_id": "pep-zh-2011-1b-u05-literacy-02",
+      "source_pages": "56—57",
+      "stage": "primary",
+      "unit_title": "历史版目录对照·U05",
+      "classification_status": "authored_scope_reviewed",
+      "content_review": "pending",
+      "source_status": "historical_textbook_and_authored_supplement",
+      "source_refs": [
+        {
+          "content_id": "atlas-zh-2011-1b-l06",
+          "source_file": "docs/knowledge-explanations/02-content/zh/一年级/下/版次对照2011课标/zh-atlas-2011-1b-l06.md",
+          "source_path": "古对今：成对读词语",
+          "review": "method_scope_reviewed"
+        }
+      ]
+    },
+    {
+      "code": "ZH-ATLAS-2011-1B-L07",
+      "name": "识字7《操场上》·动作与偏旁识字",
+      "subject": "ZH",
+      "grade": 1,
+      "level": "一年下",
+      "term": "下",
+      "unit": "U05",
+      "curriculum": "人教统编历史版配套自编",
+      "source_file": "docs/knowledge-explanations/02-content/zh/一年级/下/版次对照2011课标/zh-atlas-2011-1b-l07.md",
+      "body_sha256": "cf42bdcaa239b37f39ef5f20dc09d394ce2bcb6ea44240167b2028c09641ad51",
+      "coverage": "自编基础方法讲解；不替代对应版教材整课课文、完整字词表和听说操作实践的评价。",
+      "strand": "language",
+      "edition_entry_id": "pep-zh-2011-1b-u05-literacy-03",
+      "source_pages": "58—59",
+      "stage": "primary",
+      "unit_title": "历史版目录对照·U05",
+      "classification_status": "authored_scope_reviewed",
+      "content_review": "pending",
+      "source_status": "historical_textbook_and_authored_supplement",
+      "source_refs": [
+        {
+          "content_id": "atlas-zh-2011-1b-l07",
+          "source_file": "docs/knowledge-explanations/02-content/zh/一年级/下/版次对照2011课标/zh-atlas-2011-1b-l07.md",
+          "source_path": "操场上：用动作帮助识字",
+          "review": "method_scope_reviewed"
+        }
+      ]
+    },
+    {
+      "code": "ZH-ATLAS-2011-1B-L08",
+      "name": "识字8《人之初》·三字句诵读与学习习惯",
+      "subject": "ZH",
+      "grade": 1,
+      "level": "一年下",
+      "term": "下",
+      "unit": "U05",
+      "curriculum": "人教统编历史版配套自编",
+      "source_file": "docs/knowledge-explanations/02-content/zh/一年级/下/版次对照2011课标/zh-atlas-2011-1b-l08.md",
+      "body_sha256": "b01d2fd643f08ce67a14e6f3fa773f9d06cec514936ba8e5ccf2eec63fa679ab",
+      "coverage": "自编基础方法讲解；不替代对应版教材整课课文、完整字词表和听说操作实践的评价。",
+      "strand": "culture",
+      "edition_entry_id": "pep-zh-2011-1b-u05-literacy-04",
+      "source_pages": "60—61",
+      "stage": "primary",
+      "unit_title": "历史版目录对照·U05",
+      "classification_status": "authored_scope_reviewed",
+      "content_review": "pending",
+      "source_status": "historical_textbook_and_authored_supplement",
+      "source_refs": [
+        {
+          "content_id": "atlas-zh-2011-1b-l08",
+          "source_file": "docs/knowledge-explanations/02-content/zh/一年级/下/版次对照2011课标/zh-atlas-2011-1b-l08.md",
+          "source_path": "人之初：读好三字句",
+          "review": "method_scope_reviewed"
+        }
+      ]
+    },
+    {
+      "code": "ZH-ATLAS-2011-1B-O01",
+      "name": "口语交际·听故事讲故事",
+      "subject": "ZH",
+      "grade": 1,
+      "level": "一年下",
+      "term": "下",
+      "unit": "U01",
+      "curriculum": "人教统编历史版配套自编",
+      "source_file": "docs/knowledge-explanations/02-content/zh/一年级/下/版次对照2011课标/zh-atlas-2011-1b-o01.md",
+      "body_sha256": "4953093fceeedc93fc8421038c761106e21d73e0934460e618363af4724c6423",
+      "coverage": "自编基础方法讲解；不替代对应版教材整课课文、完整字词表和听说操作实践的评价。",
+      "strand": "expression",
+      "edition_entry_id": "pep-zh-2011-1b-u01-oral-05",
+      "source_pages": "10",
+      "stage": "primary",
+      "unit_title": "历史版目录对照·U01",
+      "classification_status": "authored_scope_reviewed",
+      "content_review": "pending",
+      "source_status": "historical_textbook_and_authored_supplement",
+      "source_refs": [
+        {
+          "content_id": "atlas-zh-2011-1b-o01",
+          "source_file": "docs/knowledge-explanations/02-content/zh/一年级/下/版次对照2011课标/zh-atlas-2011-1b-o01.md",
+          "source_path": "听故事，讲故事：听清再讲",
+          "review": "method_scope_reviewed"
+        }
+      ]
+    },
+    {
+      "code": "ZH-ATLAS-2011-1B-O02",
+      "name": "口语交际·请你帮个忙",
+      "subject": "ZH",
+      "grade": 1,
+      "level": "一年下",
+      "term": "下",
+      "unit": "U03",
+      "curriculum": "人教统编历史版配套自编",
+      "source_file": "docs/knowledge-explanations/02-content/zh/一年级/下/版次对照2011课标/zh-atlas-2011-1b-o02.md",
+      "body_sha256": "d2f7a7062e373f57b27aa0f576a6fc0bb92992cc7044caea3385d2dff176bbdd",
+      "coverage": "自编基础方法讲解；不替代对应版教材整课课文、完整字词表和听说操作实践的评价。",
+      "strand": "expression",
+      "edition_entry_id": "pep-zh-2011-1b-u03-oral-04",
+      "source_pages": "38",
+      "stage": "primary",
+      "unit_title": "历史版目录对照·U03",
+      "classification_status": "authored_scope_reviewed",
+      "content_review": "pending",
+      "source_status": "historical_textbook_and_authored_supplement",
+      "source_refs": [
+        {
+          "content_id": "atlas-zh-2011-1b-o02",
+          "source_file": "docs/knowledge-explanations/02-content/zh/一年级/下/版次对照2011课标/zh-atlas-2011-1b-o02.md",
+          "source_path": "请你帮个忙：把请求说清楚",
+          "review": "method_scope_reviewed"
+        }
+      ]
+    },
+    {
+      "code": "ZH-ATLAS-2011-1B-O03",
+      "name": "口语交际·打电话",
+      "subject": "ZH",
+      "grade": 1,
+      "level": "一年下",
+      "term": "下",
+      "unit": "U05",
+      "curriculum": "人教统编历史版配套自编",
+      "source_file": "docs/knowledge-explanations/02-content/zh/一年级/下/版次对照2011课标/zh-atlas-2011-1b-o03.md",
+      "body_sha256": "0632a490cc67577871260fb18cf70666d5fa379d3b5bc22bee3c4ecd259fe9be",
+      "coverage": "自编基础方法讲解；不替代对应版教材整课课文、完整字词表和听说操作实践的评价。",
+      "strand": "expression",
+      "edition_entry_id": "pep-zh-2011-1b-u05-oral-05",
+      "source_pages": "62",
+      "stage": "primary",
+      "unit_title": "历史版目录对照·U05",
+      "classification_status": "authored_scope_reviewed",
+      "content_review": "pending",
+      "source_status": "historical_textbook_and_authored_supplement",
+      "source_refs": [
+        {
+          "content_id": "atlas-zh-2011-1b-o03",
+          "source_file": "docs/knowledge-explanations/02-content/zh/一年级/下/版次对照2011课标/zh-atlas-2011-1b-o03.md",
+          "source_path": "打电话：让对方听明白",
+          "review": "method_scope_reviewed"
+        }
+      ]
+    },
+    {
+      "code": "ZH-ATLAS-2011-1B-O04",
+      "name": "口语交际·一起做游戏",
+      "subject": "ZH",
+      "grade": 1,
+      "level": "一年下",
+      "term": "下",
+      "unit": "U07",
+      "curriculum": "人教统编历史版配套自编",
+      "source_file": "docs/knowledge-explanations/02-content/zh/一年级/下/版次对照2011课标/zh-atlas-2011-1b-o04.md",
+      "body_sha256": "b185e1b0fc01dd49c873d561d2f8c5265e9439b6a8d8cbeee1359736503716f0",
+      "coverage": "自编基础方法讲解；不替代对应版教材整课课文、完整字词表和听说操作实践的评价。",
+      "strand": "expression",
+      "edition_entry_id": "pep-zh-2011-1b-u07-oral-05",
+      "source_pages": "97",
+      "stage": "primary",
+      "unit_title": "历史版目录对照·U07",
+      "classification_status": "authored_scope_reviewed",
+      "content_review": "pending",
+      "source_status": "historical_textbook_and_authored_supplement",
+      "source_refs": [
+        {
+          "content_id": "atlas-zh-2011-1b-o04",
+          "source_file": "docs/knowledge-explanations/02-content/zh/一年级/下/版次对照2011课标/zh-atlas-2011-1b-o04.md",
+          "source_path": "一起做游戏：把规则说清楚",
+          "review": "method_scope_reviewed"
+        }
+      ],
+      "summary": "想请别人一起玩，可以先说游戏名称，问对方是否愿意参加。愿意参加后，再说明玩法；别人不方便时，不强迫。"
+    },
+    {
+      "code": "ZH-ATLAS-2011-1B-R01",
+      "name": "快乐读书吧·童谣儿歌阅读方法",
+      "subject": "ZH",
+      "grade": 1,
+      "level": "一年下",
+      "term": "下",
+      "unit": "U01",
+      "curriculum": "人教统编历史版配套自编",
+      "source_file": "docs/knowledge-explanations/02-content/zh/一年级/下/版次对照2011课标/zh-atlas-2011-1b-r01.md",
+      "body_sha256": "4f2d6aeaf1273091e6e314b2171674cb3497dfb0ce4e8ea4a1f8804df0b1f179",
+      "coverage": "自编基础方法讲解；不替代对应版教材整课课文、完整字词表和听说操作实践的评价。",
+      "strand": "reading",
+      "edition_entry_id": "pep-zh-2011-1b-u01-reading-07",
+      "source_pages": "16",
+      "stage": "primary",
+      "unit_title": "历史版目录对照·U01",
+      "classification_status": "authored_scope_reviewed",
+      "content_review": "pending",
+      "source_status": "historical_textbook_and_authored_supplement",
+      "source_refs": [
+        {
+          "content_id": "atlas-zh-2011-1b-r01",
+          "source_file": "docs/knowledge-explanations/02-content/zh/一年级/下/版次对照2011课标/zh-atlas-2011-1b-r01.md",
+          "source_path": "快乐读书吧：读读童谣和儿歌",
+          "review": "method_scope_reviewed"
+        }
+      ]
+    },
+    {
+      "code": "MA-SJ2026-4A-P02",
+      "name": "两、三位数除以整十数",
+      "subject": "MA",
+      "grade": 4,
+      "level": "四年上",
+      "term": "上",
+      "unit": "U01",
+      "curriculum": "苏教版配套自编",
+      "source_file": "docs/knowledge-atlas/authored/sujiao-2026-preview/4a-p02.md",
+      "body_sha256": "3509c81f8a03c7e5dde06dd9fec6c7163d1108df8bb05ef958b9c1a1fb9f32d3",
+      "coverage": "根据出版社试读编写，覆盖所列课题的基础方法。",
+      "strand": "number",
+      "stage": "primary",
+      "unit_title": "两、三位数除以两位数",
+      "classification_status": "authored_scope_reviewed",
+      "content_review": "partial_verified",
+      "source_status": "authored_supplement",
+      "source_refs": [
+        {
+          "content_id": "MA-SJ2026-4A-P02",
+          "source_file": "docs/knowledge-atlas/authored/sujiao-2026-preview/4a-p02.md",
+          "source_path": "出版社试读第2页",
+          "review": "partial_verified"
+        }
+      ]
+    },
+    {
+      "code": "MA-SJ2026-4A-P04",
+      "name": "两、三位数除以两位数",
+      "subject": "MA",
+      "grade": 4,
+      "level": "四年上",
+      "term": "上",
+      "unit": "U01",
+      "curriculum": "苏教版配套自编",
+      "source_file": "docs/knowledge-atlas/authored/sujiao-2026-preview/4a-p04.md",
+      "body_sha256": "d91ec214fcc408e3a21096e94842bfdfc57bf608d886f7d980b60534cf5afe7b",
+      "coverage": "根据出版社试读编写，覆盖所列课题的基础方法。",
+      "strand": "number",
+      "stage": "primary",
+      "unit_title": "两、三位数除以两位数",
+      "classification_status": "authored_scope_reviewed",
+      "content_review": "partial_verified",
+      "source_status": "authored_supplement",
+      "source_refs": [
+        {
+          "content_id": "MA-SJ2026-4A-P04",
+          "source_file": "docs/knowledge-atlas/authored/sujiao-2026-preview/4a-p04.md",
+          "source_path": "出版社试读第4页",
+          "review": "partial_verified"
+        }
+      ]
+    },
+    {
+      "code": "MA-SJ2026-5A-P02",
+      "name": "图形的平移",
+      "subject": "MA",
+      "grade": 5,
+      "level": "五年上",
+      "term": "上",
+      "unit": "U01",
+      "curriculum": "苏教版配套自编",
+      "source_file": "docs/knowledge-atlas/authored/sujiao-2026-preview/5a-p02.md",
+      "body_sha256": "29516bdc1a75b0065d9c74bba592b21f4c4acbcbe075868e28f05f54f71765b7",
+      "coverage": "根据出版社试读编写，覆盖所列课题的基础方法。",
+      "strand": "geometry",
+      "stage": "primary",
+      "unit_title": "图形的运动",
+      "classification_status": "authored_scope_reviewed",
+      "content_review": "partial_verified",
+      "source_status": "authored_supplement",
+      "source_refs": [
+        {
+          "content_id": "MA-SJ2026-5A-P02",
+          "source_file": "docs/knowledge-atlas/authored/sujiao-2026-preview/5a-p02.md",
+          "source_path": "出版社试读第2页",
+          "review": "partial_verified"
+        }
+      ]
+    },
+    {
+      "code": "MA-SJ2026-5A-P04",
+      "name": "图形的旋转",
+      "subject": "MA",
+      "grade": 5,
+      "level": "五年上",
+      "term": "上",
+      "unit": "U01",
+      "curriculum": "苏教版配套自编",
+      "source_file": "docs/knowledge-atlas/authored/sujiao-2026-preview/5a-p04.md",
+      "body_sha256": "a6c8ede305ebed48f85dedbbf1f06c4b739c6176f6e63586036db70aa50ab651",
+      "coverage": "根据出版社试读编写，覆盖所列课题的基础方法。",
+      "strand": "geometry",
+      "stage": "primary",
+      "unit_title": "图形的运动",
+      "classification_status": "authored_scope_reviewed",
+      "content_review": "partial_verified",
+      "source_status": "authored_supplement",
+      "source_refs": [
+        {
+          "content_id": "MA-SJ2026-5A-P04",
+          "source_file": "docs/knowledge-atlas/authored/sujiao-2026-preview/5a-p04.md",
+          "source_path": "出版社试读第4页",
+          "review": "partial_verified"
+        }
+      ]
+    },
+    {
+      "code": "MA-SJ2026-6A-P02",
+      "name": "一个数乘小数",
+      "subject": "MA",
+      "grade": 6,
+      "level": "六年上",
+      "term": "上",
+      "unit": "U01",
+      "curriculum": "苏教版配套自编",
+      "source_file": "docs/knowledge-atlas/authored/sujiao-2026-preview/6a-p02.md",
+      "body_sha256": "e4bc74f7fc17ebf5e7ad8a0c3ff166d1cd1926daa1eb62c937578032eacc936f",
+      "coverage": "根据出版社试读编写，覆盖所列课题的基础方法。",
+      "strand": "number",
+      "stage": "primary",
+      "unit_title": "小数乘法和除法（二）",
+      "classification_status": "authored_scope_reviewed",
+      "content_review": "partial_verified",
+      "source_status": "authored_supplement",
+      "source_refs": [
+        {
+          "content_id": "MA-SJ2026-6A-P02",
+          "source_file": "docs/knowledge-atlas/authored/sujiao-2026-preview/6a-p02.md",
+          "source_path": "出版社试读第2页",
+          "review": "partial_verified"
+        }
+      ]
+    },
+    {
+      "code": "ZH-ATLAS-2024-2B-L01",
+      "name": "古诗二首",
+      "subject": "ZH",
+      "grade": 2,
+      "level": "二年下",
+      "unit": "U01",
+      "curriculum": "人教统编新版配套自编",
+      "source_file": "docs/knowledge-atlas/authored/pep-zh-2024-2b/l01.md",
+      "body_sha256": "f1948b4738cb40f8367073a7b167c1c6a65d3d4643432306b2fdcfa256e43078",
+      "coverage": "按本版正文和课后任务编写的阅读讲解。",
+      "stage": "primary",
+      "term": "下",
+      "strand": "culture",
+      "classification_status": "authored_scope_reviewed",
+      "content_review": "partial_verified",
+      "source_status": "authored_supplement",
+      "source_refs": [
+        {
+          "content_id": "ZH-ATLAS-2024-2B-L01",
+          "source_file": "docs/knowledge-atlas/authored/pep-zh-2024-2b/l01.md",
+          "source_path": "教材印刷第1至3页",
+          "review": "partial_verified"
+        }
+      ]
+    },
+    {
+      "code": "ZH-ATLAS-2024-2B-L22",
+      "name": "羿射九日",
+      "subject": "ZH",
+      "grade": 2,
+      "level": "二年下",
+      "unit": "U08",
+      "curriculum": "人教统编新版配套自编",
+      "source_file": "docs/knowledge-atlas/authored/pep-zh-2024-2b/l22.md",
+      "body_sha256": "c8120ae874cd515b55845047dc630b377e9987f6fd20cc09b24bdf99f52d8e1c",
+      "coverage": "按本版正文和课后任务编写的阅读讲解。",
+      "stage": "primary",
+      "term": "下",
+      "strand": "reading",
+      "classification_status": "authored_scope_reviewed",
+      "content_review": "partial_verified",
+      "source_status": "authored_supplement",
+      "source_refs": [
+        {
+          "content_id": "ZH-ATLAS-2024-2B-L22",
+          "source_file": "docs/knowledge-atlas/authored/pep-zh-2024-2b/l22.md",
+          "source_path": "教材印刷第100至102页",
+          "review": "partial_verified"
+        }
+      ]
+    },
+    {
+      "code": "MA-J-9A-L01",
+      "name": "一元二次方程的概念",
+      "subject": "MA",
+      "grade": 9,
+      "level": "九年上",
+      "term": "上",
+      "unit": "U01",
+      "curriculum": "苏科版配套自编",
+      "source_file": "docs/knowledge-atlas/authored/suke-9a/l01.md",
+      "body_sha256": "5ede18c42acc980451c6f03d1d3ddeb622e9d659e73ec72617fa7b0554bb5086",
+      "coverage": "按苏科版九上第 4–6 页核对。从情境列式、化为一般形式、代入验证根。",
+      "stage": "junior",
+      "unit_title": "一元二次方程",
+      "classification_status": "authored_scope_reviewed",
+      "content_review": "reviewed",
+      "source_status": "authored_supplement",
+      "strand": "algebra",
+      "source_refs": [
+        {
+          "content_id": "MA-J-9A-L01",
+          "source_file": "docs/knowledge-atlas/authored/suke-9a/l01.md",
+          "source_path": "苏科版数学九上 1.1，第4页",
+          "review": "partial_verified",
+          "url": "https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/bd633723-cfca-47c7-bea3-7496e1648a91.t/zh-CN/1788138639250/transcode/image/11.jpg"
+        }
+      ],
+      "summary": "按苏科版九上第 4–6 页核对。从情境列式、化为一般形式、代入验证根。"
+    },
+    {
+      "code": "MA-J-9A-L02",
+      "name": "一元二次方程的解法",
+      "subject": "MA",
+      "grade": 9,
+      "level": "九年上",
+      "term": "上",
+      "unit": "U01",
+      "curriculum": "苏科版配套自编",
+      "source_file": "docs/knowledge-atlas/authored/suke-9a/l02.md",
+      "body_sha256": "7ff54b4bc1b685dd53516d17af01ae64898a43cca48e39ec5450b35103ca4926",
+      "coverage": "按苏科版九上第 7–19 页核对。开平方、配方法、因式分解法、求根公式、判别式和方法选择。",
+      "stage": "junior",
+      "unit_title": "一元二次方程",
+      "classification_status": "authored_scope_reviewed",
+      "content_review": "reviewed",
+      "source_status": "authored_supplement",
+      "strand": "algebra",
+      "source_refs": [
+        {
+          "content_id": "MA-J-9A-L02",
+          "source_file": "docs/knowledge-atlas/authored/suke-9a/l02.md",
+          "source_path": "苏科版数学九上 1.2，第7页",
+          "review": "partial_verified",
+          "url": "https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/bd633723-cfca-47c7-bea3-7496e1648a91.t/zh-CN/1788138639250/transcode/image/14.jpg"
+        }
+      ],
+      "summary": "按苏科版九上第 7–19 页核对。开平方、配方法、因式分解法、求根公式、判别式和方法选择。"
+    },
+    {
+      "code": "MA-J-9A-L03",
+      "name": "一元二次方程的根与系数的关系",
+      "subject": "MA",
+      "grade": 9,
+      "level": "九年上",
+      "term": "上",
+      "unit": "U01",
+      "curriculum": "苏科版配套自编",
+      "source_file": "docs/knowledge-atlas/authored/suke-9a/l03.md",
+      "body_sha256": "40387ca65c422d260a1ed25fe4217f817ca8ea5d04816f5ab857f4091e6dd987",
+      "coverage": "按苏科版九上第 20–23 页核对。判断实根存在、用根和根积推另一根、由根重建方程。",
+      "stage": "junior",
+      "unit_title": "一元二次方程",
+      "classification_status": "authored_scope_reviewed",
+      "content_review": "reviewed",
+      "source_status": "authored_supplement",
+      "strand": "algebra",
+      "source_refs": [
+        {
+          "content_id": "MA-J-9A-L03",
+          "source_file": "docs/knowledge-atlas/authored/suke-9a/l03.md",
+          "source_path": "苏科版数学九上 1.3，第20页",
+          "review": "partial_verified",
+          "url": "https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/bd633723-cfca-47c7-bea3-7496e1648a91.t/zh-CN/1787023652408/transcode/image/27.jpg"
+        }
+      ],
+      "summary": "按苏科版九上第 20–23 页核对。判断实根存在、用根和根积推另一根、由根重建方程。"
+    },
+    {
+      "code": "MA-J-9A-L04",
+      "name": "用一元二次方程解决问题",
+      "subject": "MA",
+      "grade": 9,
+      "level": "九年上",
+      "term": "上",
+      "unit": "U01",
+      "curriculum": "苏科版配套自编",
+      "source_file": "docs/knowledge-atlas/authored/suke-9a/l04.md",
+      "body_sha256": "26302c3de4e0322e67ba769109eeb33a8a7d201856da4edeea4b0ab8090a6355",
+      "coverage": "按苏科版九上第 24–30 页核对。几何量、连续变化率、运动、利润和分段计费建模；检验参数范围。",
+      "stage": "junior",
+      "unit_title": "一元二次方程",
+      "classification_status": "authored_scope_reviewed",
+      "content_review": "reviewed",
+      "source_status": "authored_supplement",
+      "strand": "algebra",
+      "source_refs": [
+        {
+          "content_id": "MA-J-9A-L04",
+          "source_file": "docs/knowledge-atlas/authored/suke-9a/l04.md",
+          "source_path": "苏科版数学九上 1.4，第24页",
+          "review": "partial_verified",
+          "url": "https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/bd633723-cfca-47c7-bea3-7496e1648a91.t/zh-CN/1788138639250/transcode/image/31.jpg"
+        }
+      ],
+      "summary": "按苏科版九上第 24–30 页核对。几何量、连续变化率、运动、利润和分段计费建模；检验参数范围。"
+    },
+    {
+      "code": "MA-J-9A-L05",
+      "name": "反比例函数的概念",
+      "subject": "MA",
+      "grade": 9,
+      "level": "九年上",
+      "term": "上",
+      "unit": "U02",
+      "curriculum": "苏科版配套自编",
+      "source_file": "docs/knowledge-atlas/authored/suke-9a/l05.md",
+      "body_sha256": "6d9c91836d1d130dc46c45f707ccc643000038874f036db175e51e895d946d6a",
+      "coverage": "按苏科版九上第 40–42 页核对。固定乘积、函数表达式、定义域和平方倒数反例。",
+      "stage": "junior",
+      "unit_title": "反比例函数",
+      "classification_status": "authored_scope_reviewed",
+      "content_review": "reviewed",
+      "source_status": "authored_supplement",
+      "strand": "algebra",
+      "source_refs": [
+        {
+          "content_id": "MA-J-9A-L05",
+          "source_file": "docs/knowledge-atlas/authored/suke-9a/l05.md",
+          "source_path": "苏科版数学九上 2.1，第40页",
+          "review": "partial_verified",
+          "url": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/bd633723-cfca-47c7-bea3-7496e1648a91.t/zh-CN/1788138639250/transcode/image/47.jpg"
+        }
+      ],
+      "summary": "按苏科版九上第 40–42 页核对。固定乘积、函数表达式、定义域和平方倒数反例。"
+    },
+    {
+      "code": "ZH-J-9B-L02",
+      "name": "啊，我们踯躅于黑暗的丛林里！",
+      "subject": "ZH",
+      "grade": 9,
+      "level": "九年下",
+      "unit": "U01",
+      "curriculum": "人教统编新版配套自编",
+      "source_file": "docs/knowledge-atlas/authored/pep-zh-2024-9b/l02.md",
+      "body_sha256": "953811883dda6a02a131f9f33e83746a1e2629f2d96b241e2338b432ce12b0a4",
+      "coverage": "教材印刷第5–7页，意象对照、反复和集体情感变化。",
+      "stage": "junior",
+      "term": "下",
+      "strand": "reading",
+      "content_review": "reviewed",
+      "classification_status": "authored_scope_reviewed",
+      "source_refs": [
+        {
+          "content_id": "ZH-J-9B-L02",
+          "source_file": "docs/knowledge-atlas/authored/pep-zh-2024-9b/l02.md",
+          "source_path": "新版九下第5–7页",
+          "review": "partial_verified"
+        }
+      ]
+    },
+    {
+      "code": "MA-J-9A-L06",
+      "name": "反比例函数的图象与性质",
+      "subject": "MA",
+      "grade": 9,
+      "level": "九年上",
+      "term": "上",
+      "unit": "U02",
+      "curriculum": "苏科版配套自编",
+      "source_file": "docs/knowledge-atlas/authored/suke-9a/l06.md",
+      "body_sha256": "c0d4d67a9feff14721ec74c39e2a49d896a6c24abdb759fa8c5202208604d7a0",
+      "coverage": "依原书目录和同期课件核对节名及基础范围，自编例题。正文与课后题原页待核。",
+      "stage": "junior",
+      "unit_title": "反比例函数",
+      "classification_status": "authored_scope_reviewed",
+      "content_review": "reviewed",
+      "source_status": "authored_supplement",
+      "strand": "algebra",
+      "source_refs": [
+        {
+          "content_id": "MA-J-9A-L06",
+          "source_file": "docs/knowledge-atlas/authored/suke-9a/l06.md",
+          "source_path": "苏科版数学九上 2.2，第43页",
+          "review": "partial_verified",
+          "url": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/bd633723-cfca-47c7-bea3-7496e1648a91.t/zh-CN/1788138639250/transcode/image/6.jpg"
+        }
+      ]
+    },
+    {
+      "code": "MA-J-9A-L07",
+      "name": "用反比例函数解决问题",
+      "subject": "MA",
+      "grade": 9,
+      "level": "九年上",
+      "term": "上",
+      "unit": "U02",
+      "curriculum": "苏科版配套自编",
+      "source_file": "docs/knowledge-atlas/authored/suke-9a/l07.md",
+      "body_sha256": "41f84399d533d90896fe76968d29e69284bab3b7f11716518b6597b07aa68238",
+      "coverage": "依原书目录和同期课件核对节名及基础范围，自编例题。正文与课后题原页待核。",
+      "stage": "junior",
+      "unit_title": "反比例函数",
+      "classification_status": "authored_scope_reviewed",
+      "content_review": "reviewed",
+      "source_status": "authored_supplement",
+      "strand": "algebra",
+      "source_refs": [
+        {
+          "content_id": "MA-J-9A-L07",
+          "source_file": "docs/knowledge-atlas/authored/suke-9a/l07.md",
+          "source_path": "苏科版数学九上 2.3，第51页",
+          "review": "partial_verified",
+          "url": "https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/bd633723-cfca-47c7-bea3-7496e1648a91.t/zh-CN/1788138639250/transcode/image/6.jpg"
+        }
+      ]
+    },
+    {
+      "code": "MA-J-9A-L08",
+      "name": "圆的相关概念",
+      "subject": "MA",
+      "grade": 9,
+      "level": "九年上",
+      "term": "上",
+      "unit": "U03",
+      "curriculum": "苏科版配套自编",
+      "source_file": "docs/knowledge-atlas/authored/suke-9a/l08.md",
+      "body_sha256": "8aadc4b628dd4b851c0d090536cdf1dbb5d8b9313e7c6706d03cfb3e2ff9c125",
+      "coverage": "依原书目录和同期课件核对节名及基础范围，自编例题。正文与课后题原页待核。",
+      "stage": "junior",
+      "unit_title": "圆",
+      "classification_status": "authored_scope_reviewed",
+      "content_review": "reviewed",
+      "source_status": "authored_supplement",
+      "strand": "geometry",
+      "source_refs": [
+        {
+          "content_id": "MA-J-9A-L08",
+          "source_file": "docs/knowledge-atlas/authored/suke-9a/l08.md",
+          "source_path": "苏科版数学九上 3.1，第64页",
+          "review": "partial_verified",
+          "url": "https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/bd633723-cfca-47c7-bea3-7496e1648a91.t/zh-CN/1788138639250/transcode/image/7.jpg"
+        }
+      ]
+    },
+    {
+      "code": "MA-J-9A-L09",
+      "name": "确定圆的条件",
+      "subject": "MA",
+      "grade": 9,
+      "level": "九年上",
+      "term": "上",
+      "unit": "U03",
+      "curriculum": "苏科版配套自编",
+      "source_file": "docs/knowledge-atlas/authored/suke-9a/l09.md",
+      "body_sha256": "922ddcfc740e0f1454955a64fcef44a96cb059ff1429ed631e8b80b57f866df6",
+      "coverage": "依原书目录和同期课件核对节名及基础范围，自编例题。正文与课后题原页待核。",
+      "stage": "junior",
+      "unit_title": "圆",
+      "classification_status": "authored_scope_reviewed",
+      "content_review": "reviewed",
+      "source_status": "authored_supplement",
+      "strand": "geometry",
+      "source_refs": [
+        {
+          "content_id": "MA-J-9A-L09",
+          "source_file": "docs/knowledge-atlas/authored/suke-9a/l09.md",
+          "source_path": "苏科版数学九上 3.2，第69页",
+          "review": "partial_verified",
+          "url": "https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/bd633723-cfca-47c7-bea3-7496e1648a91.t/zh-CN/1788138639250/transcode/image/7.jpg"
+        }
+      ]
+    },
+    {
+      "code": "MA-J-9A-L10",
+      "name": "圆的对称性",
+      "subject": "MA",
+      "grade": 9,
+      "level": "九年上",
+      "term": "上",
+      "unit": "U03",
+      "curriculum": "苏科版配套自编",
+      "source_file": "docs/knowledge-atlas/authored/suke-9a/l10.md",
+      "body_sha256": "c032c8da5d5a03db881a0763e79d0f7db19ba34e3d50b015f833b2ec35a51418",
+      "coverage": "依原书目录和同期课件核对节名及基础范围，自编例题。正文与课后题原页待核。",
+      "stage": "junior",
+      "unit_title": "圆",
+      "classification_status": "authored_scope_reviewed",
+      "content_review": "reviewed",
+      "source_status": "authored_supplement",
+      "strand": "geometry",
+      "source_refs": [
+        {
+          "content_id": "MA-J-9A-L10",
+          "source_file": "docs/knowledge-atlas/authored/suke-9a/l10.md",
+          "source_path": "苏科版数学九上 3.3，第72页",
+          "review": "partial_verified",
+          "url": "https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/bd633723-cfca-47c7-bea3-7496e1648a91.t/zh-CN/1788138639250/transcode/image/7.jpg"
+        }
+      ]
+    },
+    {
+      "code": "MA-J-9A-L11",
+      "name": "圆周角",
+      "subject": "MA",
+      "grade": 9,
+      "level": "九年上",
+      "term": "上",
+      "unit": "U03",
+      "curriculum": "苏科版配套自编",
+      "source_file": "docs/knowledge-atlas/authored/suke-9a/l11.md",
+      "body_sha256": "d272a935eb7b3c6a3aead9e96c1dd271e5bfad8fce906ef425ead0808d1cd4cb",
+      "coverage": "依原书目录和同期课件核对节名及基础范围，自编例题。正文与课后题原页待核。",
+      "stage": "junior",
+      "unit_title": "圆",
+      "classification_status": "authored_scope_reviewed",
+      "content_review": "reviewed",
+      "source_status": "authored_supplement",
+      "strand": "geometry",
+      "source_refs": [
+        {
+          "content_id": "MA-J-9A-L11",
+          "source_file": "docs/knowledge-atlas/authored/suke-9a/l11.md",
+          "source_path": "苏科版数学九上 3.4，第80页",
+          "review": "partial_verified",
+          "url": "https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/bd633723-cfca-47c7-bea3-7496e1648a91.t/zh-CN/1788138639250/transcode/image/7.jpg"
+        }
+      ]
+    },
+    {
+      "code": "MA-J-9A-L12",
+      "name": "点与圆、直线与圆的位置关系",
+      "subject": "MA",
+      "grade": 9,
+      "level": "九年上",
+      "term": "上",
+      "unit": "U03",
+      "curriculum": "苏科版配套自编",
+      "source_file": "docs/knowledge-atlas/authored/suke-9a/l12.md",
+      "body_sha256": "6d67f424e4999ed2449015980ed6368d8cad44cc8ede2d761de788bd93edabcc",
+      "coverage": "依原书目录和同期课件核对节名及基础范围，自编例题。正文与课后题原页待核。",
+      "stage": "junior",
+      "unit_title": "圆",
+      "classification_status": "authored_scope_reviewed",
+      "content_review": "reviewed",
+      "source_status": "authored_supplement",
+      "strand": "geometry",
+      "source_refs": [
+        {
+          "content_id": "MA-J-9A-L12",
+          "source_file": "docs/knowledge-atlas/authored/suke-9a/l12.md",
+          "source_path": "苏科版数学九上 3.5，第87页",
+          "review": "partial_verified",
+          "url": "https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/bd633723-cfca-47c7-bea3-7496e1648a91.t/zh-CN/1788138639250/transcode/image/7.jpg"
+        }
+      ]
+    },
+    {
+      "code": "MA-J-9A-L13",
+      "name": "正多边形与圆",
+      "subject": "MA",
+      "grade": 9,
+      "level": "九年上",
+      "term": "上",
+      "unit": "U03",
+      "curriculum": "苏科版配套自编",
+      "source_file": "docs/knowledge-atlas/authored/suke-9a/l13.md",
+      "body_sha256": "c8a8b633de07217ef9db5b95e9a8207a2cf9ee89bfa7aa77873837859b74ee0b",
+      "coverage": "依原书目录和同期课件核对节名及基础范围，自编例题。正文与课后题原页待核。",
+      "stage": "junior",
+      "unit_title": "圆",
+      "classification_status": "authored_scope_reviewed",
+      "content_review": "reviewed",
+      "source_status": "authored_supplement",
+      "strand": "geometry",
+      "source_refs": [
+        {
+          "content_id": "MA-J-9A-L13",
+          "source_file": "docs/knowledge-atlas/authored/suke-9a/l13.md",
+          "source_path": "苏科版数学九上 3.6，第102页",
+          "review": "partial_verified",
+          "url": "https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/bd633723-cfca-47c7-bea3-7496e1648a91.t/zh-CN/1788138639250/transcode/image/7.jpg"
+        }
+      ]
+    },
+    {
+      "code": "MA-J-9A-L14",
+      "name": "扇形",
+      "subject": "MA",
+      "grade": 9,
+      "level": "九年上",
+      "term": "上",
+      "unit": "U03",
+      "curriculum": "苏科版配套自编",
+      "source_file": "docs/knowledge-atlas/authored/suke-9a/l14.md",
+      "body_sha256": "c45f398aa003e51d65cf993fc45a2247c69b576e36ea3bca985a914925319815",
+      "coverage": "依原书目录和同期课件核对节名及基础范围，自编例题。正文与课后题原页待核。",
+      "stage": "junior",
+      "unit_title": "圆",
+      "classification_status": "authored_scope_reviewed",
+      "content_review": "reviewed",
+      "source_status": "authored_supplement",
+      "strand": "geometry",
+      "source_refs": [
+        {
+          "content_id": "MA-J-9A-L14",
+          "source_file": "docs/knowledge-atlas/authored/suke-9a/l14.md",
+          "source_path": "苏科版数学九上 3.7，第106页",
+          "review": "partial_verified",
+          "url": "https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/bd633723-cfca-47c7-bea3-7496e1648a91.t/zh-CN/1788138639250/transcode/image/7.jpg"
+        }
+      ]
+    },
+    {
+      "code": "MA-J-9A-L15",
+      "name": "平均数",
+      "subject": "MA",
+      "grade": 9,
+      "level": "九年上",
+      "term": "上",
+      "unit": "U04",
+      "curriculum": "苏科版配套自编",
+      "source_file": "docs/knowledge-atlas/authored/suke-9a/l15.md",
+      "body_sha256": "0b22ba411e06a0ea3914b1f0f9f83bf8f9da508aa0a5ac438f60e7ef7e7e2d1c",
+      "coverage": "依原书目录和同期课件核对节名及基础范围，自编例题。正文与课后题原页待核。",
+      "stage": "junior",
+      "unit_title": "数据的集中趋势和离散程度",
+      "classification_status": "authored_scope_reviewed",
+      "content_review": "reviewed",
+      "source_status": "authored_supplement",
+      "strand": "statistics",
+      "source_refs": [
+        {
+          "content_id": "MA-J-9A-L15",
+          "source_file": "docs/knowledge-atlas/authored/suke-9a/l15.md",
+          "source_path": "苏科版数学九上 4.1，第120页",
+          "review": "partial_verified",
+          "url": "https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/bd633723-cfca-47c7-bea3-7496e1648a91.t/zh-CN/1788138639250/transcode/image/7.jpg"
+        }
+      ]
+    },
+    {
+      "code": "MA-J-9A-L16",
+      "name": "中位数与众数",
+      "subject": "MA",
+      "grade": 9,
+      "level": "九年上",
+      "term": "上",
+      "unit": "U04",
+      "curriculum": "苏科版配套自编",
+      "source_file": "docs/knowledge-atlas/authored/suke-9a/l16.md",
+      "body_sha256": "5757cb7335f5cd639bb74d85118179ca523dd10fbebf346f1cdea35b08061d7a",
+      "coverage": "依原书目录和同期课件核对节名及基础范围，自编例题。正文与课后题原页待核。",
+      "stage": "junior",
+      "unit_title": "数据的集中趋势和离散程度",
+      "classification_status": "authored_scope_reviewed",
+      "content_review": "reviewed",
+      "source_status": "authored_supplement",
+      "strand": "statistics",
+      "source_refs": [
+        {
+          "content_id": "MA-J-9A-L16",
+          "source_file": "docs/knowledge-atlas/authored/suke-9a/l16.md",
+          "source_path": "苏科版数学九上 4.2，第132页",
+          "review": "partial_verified",
+          "url": "https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/bd633723-cfca-47c7-bea3-7496e1648a91.t/zh-CN/1788138639250/transcode/image/7.jpg"
+        }
+      ]
+    },
+    {
+      "code": "MA-J-9A-L17",
+      "name": "四分位数和箱线图",
+      "subject": "MA",
+      "grade": 9,
+      "level": "九年上",
+      "term": "上",
+      "unit": "U04",
+      "curriculum": "苏科版配套自编",
+      "source_file": "docs/knowledge-atlas/authored/suke-9a/l17.md",
+      "body_sha256": "9b175d9310a4cbf5c88fbc4679fb361081c81fe2ada639613effece8017220b0",
+      "coverage": "依原书目录和同期课件核对节名及基础范围，自编例题。正文与课后题原页待核。",
+      "stage": "junior",
+      "unit_title": "数据的集中趋势和离散程度",
+      "classification_status": "authored_scope_reviewed",
+      "content_review": "reviewed",
+      "source_status": "authored_supplement",
+      "strand": "statistics",
+      "source_refs": [
+        {
+          "content_id": "MA-J-9A-L17",
+          "source_file": "docs/knowledge-atlas/authored/suke-9a/l17.md",
+          "source_path": "苏科版数学九上 4.3，第142页",
+          "review": "partial_verified",
+          "url": "https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/bd633723-cfca-47c7-bea3-7496e1648a91.t/zh-CN/1788138639250/transcode/image/7.jpg"
+        }
+      ]
+    },
+    {
+      "code": "MA-J-9A-L18",
+      "name": "数据的离散程度",
+      "subject": "MA",
+      "grade": 9,
+      "level": "九年上",
+      "term": "上",
+      "unit": "U04",
+      "curriculum": "苏科版配套自编",
+      "source_file": "docs/knowledge-atlas/authored/suke-9a/l18.md",
+      "body_sha256": "3a538a7a6c7e645cdec40bbd21064e00b3281b0100a9ccd0515c462565cb00ca",
+      "coverage": "依原书目录和同期课件核对节名及基础范围，自编例题。正文与课后题原页待核。",
+      "stage": "junior",
+      "unit_title": "数据的集中趋势和离散程度",
+      "classification_status": "authored_scope_reviewed",
+      "content_review": "reviewed",
+      "source_status": "authored_supplement",
+      "strand": "statistics",
+      "source_refs": [
+        {
+          "content_id": "MA-J-9A-L18",
+          "source_file": "docs/knowledge-atlas/authored/suke-9a/l18.md",
+          "source_path": "苏科版数学九上 4.4，第151页",
+          "review": "partial_verified",
+          "url": "https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/bd633723-cfca-47c7-bea3-7496e1648a91.t/zh-CN/1788138639250/transcode/image/7.jpg"
+        }
+      ]
+    },
+    {
+      "code": "MA-J-9A-L19",
+      "name": "等可能性",
+      "subject": "MA",
+      "grade": 9,
+      "level": "九年上",
+      "term": "上",
+      "unit": "U05",
+      "curriculum": "苏科版配套自编",
+      "source_file": "docs/knowledge-atlas/authored/suke-9a/l19.md",
+      "body_sha256": "8fddbd4058e481a021248a03812a7dd3851f2bb96678bd4581fbbdcdb77e73d0",
+      "coverage": "依原书目录和同期课件核对节名及基础范围，自编例题。正文与课后题原页待核。",
+      "stage": "junior",
+      "unit_title": "等可能条件下的概率",
+      "classification_status": "authored_scope_reviewed",
+      "content_review": "reviewed",
+      "source_status": "authored_supplement",
+      "strand": "statistics",
+      "source_refs": [
+        {
+          "content_id": "MA-J-9A-L19",
+          "source_file": "docs/knowledge-atlas/authored/suke-9a/l19.md",
+          "source_path": "苏科版数学九上 5.1，第170页",
+          "review": "partial_verified",
+          "url": "https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/bd633723-cfca-47c7-bea3-7496e1648a91.t/zh-CN/1788138639250/transcode/image/8.jpg"
+        }
+      ]
+    },
+    {
+      "code": "MA-J-9A-L20",
+      "name": "求等可能条件下的概率",
+      "subject": "MA",
+      "grade": 9,
+      "level": "九年上",
+      "term": "上",
+      "unit": "U05",
+      "curriculum": "苏科版配套自编",
+      "source_file": "docs/knowledge-atlas/authored/suke-9a/l20.md",
+      "body_sha256": "3281b4aeba5e1ebfe89721c6fe6a6db8b80767262b87f059ca0aab8af1416568",
+      "coverage": "依原书目录和同期课件核对节名及基础范围，自编例题。正文与课后题原页待核。",
+      "stage": "junior",
+      "unit_title": "等可能条件下的概率",
+      "classification_status": "authored_scope_reviewed",
+      "content_review": "reviewed",
+      "source_status": "authored_supplement",
+      "strand": "statistics",
+      "source_refs": [
+        {
+          "content_id": "MA-J-9A-L20",
+          "source_file": "docs/knowledge-atlas/authored/suke-9a/l20.md",
+          "source_path": "苏科版数学九上 5.2，第173页",
+          "review": "partial_verified",
+          "url": "https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/bd633723-cfca-47c7-bea3-7496e1648a91.t/zh-CN/1788138639250/transcode/image/8.jpg"
+        }
+      ]
+    },
+    {
+      "code": "MA-J-9A-L21",
+      "name": "概率的应用——抽签方法合理吗？",
+      "subject": "MA",
+      "grade": 9,
+      "level": "九年上",
+      "term": "上",
+      "unit": "U05",
+      "curriculum": "苏科版配套自编",
+      "source_file": "docs/knowledge-atlas/authored/suke-9a/l21.md",
+      "body_sha256": "0ef8469d920c1854e87e4f5f4fb9b1f473a7bd99167f5642f6053c8f6f64c19b",
+      "coverage": "依原书目录和同期课件核对节名及基础范围，自编例题。正文与课后题原页待核。",
+      "stage": "junior",
+      "unit_title": "等可能条件下的概率",
+      "classification_status": "authored_scope_reviewed",
+      "content_review": "reviewed",
+      "source_status": "authored_supplement",
+      "strand": "statistics",
+      "source_refs": [
+        {
+          "content_id": "MA-J-9A-L21",
+          "source_file": "docs/knowledge-atlas/authored/suke-9a/l21.md",
+          "source_path": "苏科版数学九上 5.3，第182页",
+          "review": "partial_verified",
+          "url": "https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/bd633723-cfca-47c7-bea3-7496e1648a91.t/zh-CN/1788138639250/transcode/image/8.jpg"
+        }
+      ]
+    },
+    {
+      "code": "MA-J-9A-L22",
+      "name": "概率的应用——概率帮你做估计",
+      "subject": "MA",
+      "grade": 9,
+      "level": "九年上",
+      "term": "上",
+      "unit": "U05",
+      "curriculum": "苏科版配套自编",
+      "source_file": "docs/knowledge-atlas/authored/suke-9a/l22.md",
+      "body_sha256": "bfe6592951c0c1b025e042a17b2b60c69b1d6a22e212acea33a9251e787c2d60",
+      "coverage": "依原书目录和同期课件核对节名及基础范围，自编例题。正文与课后题原页待核。",
+      "stage": "junior",
+      "unit_title": "等可能条件下的概率",
+      "classification_status": "authored_scope_reviewed",
+      "content_review": "reviewed",
+      "source_status": "authored_supplement",
+      "strand": "statistics",
+      "source_refs": [
+        {
+          "content_id": "MA-J-9A-L22",
+          "source_file": "docs/knowledge-atlas/authored/suke-9a/l22.md",
+          "source_path": "苏科版数学九上 5.4，第184页",
+          "review": "partial_verified",
+          "url": "https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets/bd633723-cfca-47c7-bea3-7496e1648a91.t/zh-CN/1788138639250/transcode/image/8.jpg"
+        }
+      ]
+    },
+    {
+      "code": "MA-J-9B-L01",
+      "name": "二次函数的概念",
+      "subject": "MA",
+      "grade": 9,
+      "level": "九年下",
+      "term": "下",
+      "unit": "U06",
+      "curriculum": "苏科版配套自编",
+      "source_file": "docs/knowledge-atlas/authored/suke-9b/l01.md",
+      "body_sha256": "4cf89ff72a8736be5518f499e01f14a3b3f968c0c1f909d314b9fc11218344a6",
+      "coverage": "按候选节名和同期教学资料自编。正式目录、正文和原书习题待核。",
+      "stage": "junior",
+      "unit_title": "二次函数",
+      "classification_status": "authored_scope_reviewed",
+      "content_review": "reviewed",
+      "source_status": "authored_supplement",
+      "strand": "algebra",
+      "source_refs": [
+        {
+          "content_id": "MA-J-9B-L01",
+          "source_file": "docs/knowledge-atlas/authored/suke-9b/l01.md",
+          "source_path": "苏科版数学九下候选 6.1",
+          "review": "partial_verified",
+          "url": "https://jx.panqjy.cn/album-158143.html"
+        }
+      ]
+    },
+    {
+      "code": "MA-J-9B-L02",
+      "name": "二次函数的图象与性质",
+      "subject": "MA",
+      "grade": 9,
+      "level": "九年下",
+      "term": "下",
+      "unit": "U06",
+      "curriculum": "苏科版配套自编",
+      "source_file": "docs/knowledge-atlas/authored/suke-9b/l02.md",
+      "body_sha256": "3ac87560086788e5b9e87328fc2cd8af9a40dec2dbfc1bfcc83ecd993638b453",
+      "coverage": "按候选节名和同期教学资料自编。正式目录、正文和原书习题待核。",
+      "stage": "junior",
+      "unit_title": "二次函数",
+      "classification_status": "authored_scope_reviewed",
+      "content_review": "reviewed",
+      "source_status": "authored_supplement",
+      "strand": "algebra",
+      "source_refs": [
+        {
+          "content_id": "MA-J-9B-L02",
+          "source_file": "docs/knowledge-atlas/authored/suke-9b/l02.md",
+          "source_path": "苏科版数学九下候选 6.2",
+          "review": "partial_verified",
+          "url": "https://jx.panqjy.cn/album-158143.html"
+        }
+      ]
+    },
+    {
+      "code": "MA-J-9B-L03",
+      "name": "确定二次函数的表达式",
+      "subject": "MA",
+      "grade": 9,
+      "level": "九年下",
+      "term": "下",
+      "unit": "U06",
+      "curriculum": "苏科版配套自编",
+      "source_file": "docs/knowledge-atlas/authored/suke-9b/l03.md",
+      "body_sha256": "7e97071be84620e25f6585e372323501548ecc094ca4adebeea886ecada589a8",
+      "coverage": "按候选节名和同期教学资料自编。正式目录、正文和原书习题待核。",
+      "stage": "junior",
+      "unit_title": "二次函数",
+      "classification_status": "authored_scope_reviewed",
+      "content_review": "reviewed",
+      "source_status": "authored_supplement",
+      "strand": "algebra",
+      "source_refs": [
+        {
+          "content_id": "MA-J-9B-L03",
+          "source_file": "docs/knowledge-atlas/authored/suke-9b/l03.md",
+          "source_path": "苏科版数学九下候选 6.3",
+          "review": "partial_verified",
+          "url": "https://jx.panqjy.cn/album-158143.html"
+        }
+      ]
+    },
+    {
+      "code": "MA-J-9B-L04",
+      "name": "用二次函数解决问题",
+      "subject": "MA",
+      "grade": 9,
+      "level": "九年下",
+      "term": "下",
+      "unit": "U06",
+      "curriculum": "苏科版配套自编",
+      "source_file": "docs/knowledge-atlas/authored/suke-9b/l04.md",
+      "body_sha256": "d51dd91c87cdc309960e071fa02819099d2479978088ac5166eb7c54a704e5cf",
+      "coverage": "按候选节名和同期教学资料自编。正式目录、正文和原书习题待核。",
+      "stage": "junior",
+      "unit_title": "二次函数",
+      "classification_status": "authored_scope_reviewed",
+      "content_review": "reviewed",
+      "source_status": "authored_supplement",
+      "strand": "algebra",
+      "source_refs": [
+        {
+          "content_id": "MA-J-9B-L04",
+          "source_file": "docs/knowledge-atlas/authored/suke-9b/l04.md",
+          "source_path": "苏科版数学九下候选 6.4",
+          "review": "partial_verified",
+          "url": "https://jx.panqjy.cn/album-158143.html"
+        }
+      ]
+    },
+    {
+      "code": "MA-J-9B-L05",
+      "name": "二次函数与一元二次方程",
+      "subject": "MA",
+      "grade": 9,
+      "level": "九年下",
+      "term": "下",
+      "unit": "U06",
+      "curriculum": "苏科版配套自编",
+      "source_file": "docs/knowledge-atlas/authored/suke-9b/l05.md",
+      "body_sha256": "e51b5f6e4a8e45ab63250488369eade381391f0ced8f640cdbad9e7c26fde817",
+      "coverage": "按候选节名和同期教学资料自编。正式目录、正文和原书习题待核。",
+      "stage": "junior",
+      "unit_title": "二次函数",
+      "classification_status": "authored_scope_reviewed",
+      "content_review": "reviewed",
+      "source_status": "authored_supplement",
+      "strand": "algebra",
+      "source_refs": [
+        {
+          "content_id": "MA-J-9B-L05",
+          "source_file": "docs/knowledge-atlas/authored/suke-9b/l05.md",
+          "source_path": "苏科版数学九下候选 6.5",
+          "review": "partial_verified",
+          "url": "https://jx.panqjy.cn/album-158143.html"
+        }
+      ]
+    },
+    {
+      "code": "MA-J-9B-L06",
+      "name": "相似多边形",
+      "subject": "MA",
+      "grade": 9,
+      "level": "九年下",
+      "term": "下",
+      "unit": "U07",
+      "curriculum": "苏科版配套自编",
+      "source_file": "docs/knowledge-atlas/authored/suke-9b/l06.md",
+      "body_sha256": "070398211426b7e68dbd3bac3f5e2d925e147a9f3ee44f1526a3a97af332e42f",
+      "coverage": "按候选节名和同期教学资料自编。正式目录、正文和原书习题待核。",
+      "stage": "junior",
+      "unit_title": "图形的相似",
+      "classification_status": "authored_scope_reviewed",
+      "content_review": "reviewed",
+      "source_status": "authored_supplement",
+      "strand": "geometry",
+      "source_refs": [
+        {
+          "content_id": "MA-J-9B-L06",
+          "source_file": "docs/knowledge-atlas/authored/suke-9b/l06.md",
+          "source_path": "苏科版数学九下候选 7.1",
+          "review": "partial_verified",
+          "url": "https://jx.panqjy.cn/album-158143.html"
+        }
+      ]
+    },
+    {
+      "code": "MA-J-9B-L07",
+      "name": "相似三角形的判定",
+      "subject": "MA",
+      "grade": 9,
+      "level": "九年下",
+      "term": "下",
+      "unit": "U07",
+      "curriculum": "苏科版配套自编",
+      "source_file": "docs/knowledge-atlas/authored/suke-9b/l07.md",
+      "body_sha256": "861bad493a60093580d6394ec22785315cb4394055718c88fc0ad079ddb5954a",
+      "coverage": "按候选节名和同期教学资料自编。正式目录、正文和原书习题待核。",
+      "stage": "junior",
+      "unit_title": "图形的相似",
+      "classification_status": "authored_scope_reviewed",
+      "content_review": "reviewed",
+      "source_status": "authored_supplement",
+      "strand": "geometry",
+      "source_refs": [
+        {
+          "content_id": "MA-J-9B-L07",
+          "source_file": "docs/knowledge-atlas/authored/suke-9b/l07.md",
+          "source_path": "苏科版数学九下候选 7.2",
+          "review": "partial_verified",
+          "url": "https://jx.panqjy.cn/album-158143.html"
+        }
+      ]
+    },
+    {
+      "code": "MA-J-9B-L08",
+      "name": "相似三角形的性质",
+      "subject": "MA",
+      "grade": 9,
+      "level": "九年下",
+      "term": "下",
+      "unit": "U07",
+      "curriculum": "苏科版配套自编",
+      "source_file": "docs/knowledge-atlas/authored/suke-9b/l08.md",
+      "body_sha256": "43d86ba464cfcf03b8a964285090883606a4481df642b5f0755431c738a6c5b1",
+      "coverage": "按候选节名和同期教学资料自编。正式目录、正文和原书习题待核。",
+      "stage": "junior",
+      "unit_title": "图形的相似",
+      "classification_status": "authored_scope_reviewed",
+      "content_review": "reviewed",
+      "source_status": "authored_supplement",
+      "strand": "geometry",
+      "source_refs": [
+        {
+          "content_id": "MA-J-9B-L08",
+          "source_file": "docs/knowledge-atlas/authored/suke-9b/l08.md",
+          "source_path": "苏科版数学九下候选 7.3",
+          "review": "partial_verified",
+          "url": "https://jx.panqjy.cn/album-158143.html"
+        }
+      ]
+    },
+    {
+      "code": "MA-J-9B-L09",
+      "name": "相似三角形的应用",
+      "subject": "MA",
+      "grade": 9,
+      "level": "九年下",
+      "term": "下",
+      "unit": "U07",
+      "curriculum": "苏科版配套自编",
+      "source_file": "docs/knowledge-atlas/authored/suke-9b/l09.md",
+      "body_sha256": "1501508b8adce73c662c86dbb2e9cd511d6d3a3369e043f46c2a386dade00bce",
+      "coverage": "按候选节名和同期教学资料自编。正式目录、正文和原书习题待核。",
+      "stage": "junior",
+      "unit_title": "图形的相似",
+      "classification_status": "authored_scope_reviewed",
+      "content_review": "reviewed",
+      "source_status": "authored_supplement",
+      "strand": "geometry",
+      "source_refs": [
+        {
+          "content_id": "MA-J-9B-L09",
+          "source_file": "docs/knowledge-atlas/authored/suke-9b/l09.md",
+          "source_path": "苏科版数学九下候选 7.4",
+          "review": "partial_verified",
+          "url": "https://jx.panqjy.cn/album-158143.html"
+        }
+      ]
+    },
+    {
+      "code": "MA-J-9B-L10",
+      "name": "锐角三角函数",
+      "subject": "MA",
+      "grade": 9,
+      "level": "九年下",
+      "term": "下",
+      "unit": "U08",
+      "curriculum": "苏科版配套自编",
+      "source_file": "docs/knowledge-atlas/authored/suke-9b/l10.md",
+      "body_sha256": "4115ec1aca2f6d1a1965f1329b5b2e93ef2ca6213a37efdcc8a58bded9628c9f",
+      "coverage": "按候选节名和同期教学资料自编。正式目录、正文和原书习题待核。",
+      "stage": "junior",
+      "unit_title": "锐角三角函数",
+      "classification_status": "authored_scope_reviewed",
+      "content_review": "reviewed",
+      "source_status": "authored_supplement",
+      "strand": "geometry",
+      "source_refs": [
+        {
+          "content_id": "MA-J-9B-L10",
+          "source_file": "docs/knowledge-atlas/authored/suke-9b/l10.md",
+          "source_path": "苏科版数学九下候选 8.1",
+          "review": "partial_verified",
+          "url": "https://jx.panqjy.cn/album-158143.html"
+        }
+      ]
+    },
+    {
+      "code": "MA-J-9B-L11",
+      "name": "锐角三角函数的计算",
+      "subject": "MA",
+      "grade": 9,
+      "level": "九年下",
+      "term": "下",
+      "unit": "U08",
+      "curriculum": "苏科版配套自编",
+      "source_file": "docs/knowledge-atlas/authored/suke-9b/l11.md",
+      "body_sha256": "febe744fbf81efc72f9880eba7517b6e102bd4e91537dde1ca1fe64437e0da44",
+      "coverage": "按候选节名和同期教学资料自编。正式目录、正文和原书习题待核。",
+      "stage": "junior",
+      "unit_title": "锐角三角函数",
+      "classification_status": "authored_scope_reviewed",
+      "content_review": "reviewed",
+      "source_status": "authored_supplement",
+      "strand": "geometry",
+      "source_refs": [
+        {
+          "content_id": "MA-J-9B-L11",
+          "source_file": "docs/knowledge-atlas/authored/suke-9b/l11.md",
+          "source_path": "苏科版数学九下候选 8.2",
+          "review": "partial_verified",
+          "url": "https://jx.panqjy.cn/album-158143.html"
+        }
+      ]
+    },
+    {
+      "code": "MA-J-9B-L12",
+      "name": "解直角三角形",
+      "subject": "MA",
+      "grade": 9,
+      "level": "九年下",
+      "term": "下",
+      "unit": "U08",
+      "curriculum": "苏科版配套自编",
+      "source_file": "docs/knowledge-atlas/authored/suke-9b/l12.md",
+      "body_sha256": "f67cbf5738c06ef4bfb497052c74fe6d557a0bf9950ba6f82e33229e5b872043",
+      "coverage": "按候选节名和同期教学资料自编。正式目录、正文和原书习题待核。",
+      "stage": "junior",
+      "unit_title": "锐角三角函数",
+      "classification_status": "authored_scope_reviewed",
+      "content_review": "reviewed",
+      "source_status": "authored_supplement",
+      "strand": "geometry",
+      "source_refs": [
+        {
+          "content_id": "MA-J-9B-L12",
+          "source_file": "docs/knowledge-atlas/authored/suke-9b/l12.md",
+          "source_path": "苏科版数学九下候选 8.3",
+          "review": "partial_verified",
+          "url": "https://jx.panqjy.cn/album-158143.html"
+        }
+      ]
+    },
+    {
+      "code": "MA-J-9B-L13",
+      "name": "投影",
+      "subject": "MA",
+      "grade": 9,
+      "level": "九年下",
+      "term": "下",
+      "unit": "U09",
+      "curriculum": "苏科版配套自编",
+      "source_file": "docs/knowledge-atlas/authored/suke-9b/l13.md",
+      "body_sha256": "8898e6dd0e2aba9210f1f685a55b0600dd1fa39507c13123e8ae9184105c3889",
+      "coverage": "按候选节名和同期教学资料自编。正式目录、正文和原书习题待核。",
+      "stage": "junior",
+      "unit_title": "投影与视图",
+      "classification_status": "authored_scope_reviewed",
+      "content_review": "reviewed",
+      "source_status": "authored_supplement",
+      "strand": "geometry",
+      "source_refs": [
+        {
+          "content_id": "MA-J-9B-L13",
+          "source_file": "docs/knowledge-atlas/authored/suke-9b/l13.md",
+          "source_path": "苏科版数学九下候选 9.1",
+          "review": "partial_verified",
+          "url": "https://jx.panqjy.cn/album-158143.html"
+        }
+      ]
+    },
+    {
+      "code": "MA-J-9B-L14",
+      "name": "三视图",
+      "subject": "MA",
+      "grade": 9,
+      "level": "九年下",
+      "term": "下",
+      "unit": "U09",
+      "curriculum": "苏科版配套自编",
+      "source_file": "docs/knowledge-atlas/authored/suke-9b/l14.md",
+      "body_sha256": "02bb6b8b90f031e78ba5162f462300818a480c9159cbe013baad27b24f79681b",
+      "coverage": "按候选节名和同期教学资料自编。正式目录、正文和原书习题待核。",
+      "stage": "junior",
+      "unit_title": "投影与视图",
+      "classification_status": "authored_scope_reviewed",
+      "content_review": "reviewed",
+      "source_status": "authored_supplement",
+      "strand": "geometry",
+      "source_refs": [
+        {
+          "content_id": "MA-J-9B-L14",
+          "source_file": "docs/knowledge-atlas/authored/suke-9b/l14.md",
+          "source_path": "苏科版数学九下候选 9.2",
+          "review": "partial_verified",
+          "url": "https://jx.panqjy.cn/album-158143.html"
+        }
+      ]
+    },
+    {
+      "code": "ZH-S-SL-U01-TASK",
+      "name": "单元研习任务：比较古典叙事诗",
+      "subject": "ZH",
+      "grade": null,
+      "level": "选择性必修下",
+      "unit": "U01",
+      "curriculum": "人教统编高中配套自编",
+      "source_file": "docs/knowledge-atlas/authored/pep-zh-senior-selective-lower/u01-task.md",
+      "body_sha256": "5695bda27c0a08c788d426063dec5e5bf9492e2670e37023a48bf8d2c8822518",
+      "coverage": "第20页两首叙事诗比较任务，自编方法与基础练习。",
+      "stage": "senior",
+      "strand": "reading",
+      "classification_status": "authored_scope_reviewed",
+      "content_review": "partial_verified",
+      "source_refs": [
+        {
+          "content_id": "ZH-S-SL-U01-TASK",
+          "source_file": "docs/knowledge-atlas/authored/pep-zh-senior-selective-lower/u01-task.md",
+          "source_path": "选必下第20页",
+          "review": "partial_verified",
+          "url": "https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets_document/2de54e6d-1f82-4fdc-9f26-c94dfed9c5af.pkg/pdf.pdf"
+        }
+      ]
+    },
+    {
+      "code": "MA-SJ2026-4A-P18",
+      "name": "周长和面积的认识",
+      "subject": "MA",
+      "grade": 4,
+      "level": "四年上",
+      "term": "上",
+      "unit": "U02",
+      "curriculum": "苏教版配套自编",
+      "source_file": "docs/knowledge-atlas/authored/sujiao-2026-body-headings/4a-p18.md",
+      "body_sha256": "535228a4a842b8157b204a6f0ed2670ed1a8ca41322427ca412cfa29dded55a4",
+      "coverage": "按新版公开正文编写，覆盖本课题的基础方法。",
+      "strand": "geometry",
+      "stage": "primary",
+      "unit_title": "周长与面积",
+      "classification_status": "authored_scope_reviewed",
+      "content_review": "partial_verified",
+      "source_status": "authored_supplement",
+      "source_refs": [
+        {
+          "content_id": "MA-SJ2026-4A-P18",
+          "source_file": "docs/knowledge-atlas/authored/sujiao-2026-body-headings/4a-p18.md",
+          "source_path": "国家中小学智慧教育平台教材印刷第18页课题起始处",
+          "review": "partial_verified"
+        }
+      ]
+    },
+    {
+      "code": "MA-SJ2026-4A-P20",
+      "name": "周长的测量",
+      "subject": "MA",
+      "grade": 4,
+      "level": "四年上",
+      "term": "上",
+      "unit": "U02",
+      "curriculum": "苏教版配套自编",
+      "source_file": "docs/knowledge-atlas/authored/sujiao-2026-body-headings/4a-p20.md",
+      "body_sha256": "a9c90232c51f24db805717047c72edbd7f499194263410f0e0dbd18748b99d7f",
+      "coverage": "按新版公开正文编写，覆盖本课题的基础方法。",
+      "strand": "geometry",
+      "stage": "primary",
+      "unit_title": "周长与面积",
+      "classification_status": "authored_scope_reviewed",
+      "content_review": "partial_verified",
+      "source_status": "authored_supplement",
+      "source_refs": [
+        {
+          "content_id": "MA-SJ2026-4A-P20",
+          "source_file": "docs/knowledge-atlas/authored/sujiao-2026-body-headings/4a-p20.md",
+          "source_path": "国家中小学智慧教育平台教材印刷第20页课题起始处",
+          "review": "partial_verified"
+        }
+      ]
+    },
+    {
+      "code": "MA-SJ2026-4A-P27",
+      "name": "面积的测量",
+      "subject": "MA",
+      "grade": 4,
+      "level": "四年上",
+      "term": "上",
+      "unit": "U02",
+      "curriculum": "苏教版配套自编",
+      "source_file": "docs/knowledge-atlas/authored/sujiao-2026-body-headings/4a-p27.md",
+      "body_sha256": "801cd81e2044e385a2748019eca1a0413cc637d9bd8d2e4060985f290fa61cb0",
+      "coverage": "按新版公开正文编写，覆盖本课题的基础方法。",
+      "strand": "geometry",
+      "stage": "primary",
+      "unit_title": "周长与面积",
+      "classification_status": "authored_scope_reviewed",
+      "content_review": "partial_verified",
+      "source_status": "authored_supplement",
+      "source_refs": [
+        {
+          "content_id": "MA-SJ2026-4A-P27",
+          "source_file": "docs/knowledge-atlas/authored/sujiao-2026-body-headings/4a-p27.md",
+          "source_path": "国家中小学智慧教育平台教材印刷第27页课题起始处",
+          "review": "partial_verified"
+        }
+      ]
+    },
+    {
+      "code": "MA-SJ2026-5A-P09",
+      "name": "轴对称图形",
+      "subject": "MA",
+      "grade": 5,
+      "level": "五年上",
+      "term": "上",
+      "unit": "U01",
+      "curriculum": "苏教版配套自编",
+      "source_file": "docs/knowledge-atlas/authored/sujiao-2026-body-headings/5a-p09.md",
+      "body_sha256": "731ba6d19c1eb33dd6cd3ca30b673bffea1e9b4758056371ceea671c5de9e208",
+      "coverage": "按新版公开正文编写，覆盖本课题的基础方法。",
+      "strand": "geometry",
+      "stage": "primary",
+      "unit_title": "图形的运动",
+      "classification_status": "authored_scope_reviewed",
+      "content_review": "partial_verified",
+      "source_status": "authored_supplement",
+      "source_refs": [
+        {
+          "content_id": "MA-SJ2026-5A-P09",
+          "source_file": "docs/knowledge-atlas/authored/sujiao-2026-body-headings/5a-p09.md",
+          "source_path": "国家中小学智慧教育平台教材印刷第9页课题起始处",
+          "review": "partial_verified"
+        }
+      ]
+    },
+    {
+      "code": "MA-SJ2026-5A-P31",
+      "name": "平行四边形、三角形和梯形的面积",
+      "subject": "MA",
+      "grade": 5,
+      "level": "五年上",
+      "term": "上",
+      "unit": "U03",
+      "curriculum": "苏教版配套自编",
+      "source_file": "docs/knowledge-atlas/authored/sujiao-2026-body-headings/5a-p31.md",
+      "body_sha256": "1a8bd8eb2c1c8c881d30b6bd274b884ab3f3efbeba5b14674e7bdf403ef28009",
+      "coverage": "按新版公开正文编写，覆盖本课题的基础方法。",
+      "strand": "geometry",
+      "stage": "primary",
+      "unit_title": "多边形的面积",
+      "classification_status": "authored_scope_reviewed",
+      "content_review": "partial_verified",
+      "source_status": "authored_supplement",
+      "source_refs": [
+        {
+          "content_id": "MA-SJ2026-5A-P31",
+          "source_file": "docs/knowledge-atlas/authored/sujiao-2026-body-headings/5a-p31.md",
+          "source_path": "国家中小学智慧教育平台教材印刷第31页课题起始处",
+          "review": "partial_verified"
+        }
+      ]
+    },
+    {
+      "code": "MA-SJ2026-5A-P40",
+      "name": "公顷和平方千米",
+      "subject": "MA",
+      "grade": 5,
+      "level": "五年上",
+      "term": "上",
+      "unit": "U03",
+      "curriculum": "苏教版配套自编",
+      "source_file": "docs/knowledge-atlas/authored/sujiao-2026-body-headings/5a-p40.md",
+      "body_sha256": "dad7c58512b190e2c10352b7dbe7c37ff46fe4b34349aab84a74219504dd0cb3",
+      "coverage": "按新版公开正文编写，覆盖本课题的基础方法。",
+      "strand": "geometry",
+      "stage": "primary",
+      "unit_title": "多边形的面积",
+      "classification_status": "authored_scope_reviewed",
+      "content_review": "partial_verified",
+      "source_status": "authored_supplement",
+      "source_refs": [
+        {
+          "content_id": "MA-SJ2026-5A-P40",
+          "source_file": "docs/knowledge-atlas/authored/sujiao-2026-body-headings/5a-p40.md",
+          "source_path": "国家中小学智慧教育平台教材印刷第40页课题起始处",
+          "review": "partial_verified"
+        }
+      ]
+    },
+    {
+      "code": "MA-SJ2026-6A-P07",
+      "name": "一个数除以小数",
+      "subject": "MA",
+      "grade": 6,
+      "level": "六年上",
+      "term": "上",
+      "unit": "U01",
+      "curriculum": "苏教版配套自编",
+      "source_file": "docs/knowledge-atlas/authored/sujiao-2026-body-headings/6a-p07.md",
+      "body_sha256": "f4f5a4f2b8c4f70e24e941ea4a194faa28a34ae444fc18539cfa9ee6a9c9a476",
+      "coverage": "按新版公开正文编写，覆盖本课题的基础方法。",
+      "strand": "number",
+      "stage": "primary",
+      "unit_title": "小数乘法和除法（二）",
+      "classification_status": "authored_scope_reviewed",
+      "content_review": "partial_verified",
+      "source_status": "authored_supplement",
+      "source_refs": [
+        {
+          "content_id": "MA-SJ2026-6A-P07",
+          "source_file": "docs/knowledge-atlas/authored/sujiao-2026-body-headings/6a-p07.md",
+          "source_path": "国家中小学智慧教育平台教材印刷第7页课题起始处",
+          "review": "partial_verified"
+        }
+      ]
+    },
+    {
+      "code": "MA-SJ2026-5A-U02-EX01",
+      "name": "复式统计表",
+      "subject": "MA",
+      "grade": 5,
+      "level": "五年上",
+      "term": "上",
+      "unit": "U02",
+      "curriculum": "苏教版配套自编",
+      "source_file": "docs/knowledge-atlas/authored/sujiao-2026-numbered-examples/5a-u02-ex01.md",
+      "body_sha256": "cce0253cbb7b2e6feef005766d1dc9561cbd384d9b47e13166d1b15849644b95",
+      "coverage": "对应教材第 18 页例 1，附方法讲解与同类练习。",
+      "strand": "statistics",
+      "stage": "primary",
+      "unit_title": "统计表和条形统计图（二）",
+      "classification_status": "authored_scope_reviewed",
+      "content_review": "partial_verified",
+      "source_status": "authored_supplement",
+      "source_refs": [
+        {
+          "content_id": "MA-SJ2026-5A-U02-EX01",
+          "source_file": "docs/knowledge-atlas/authored/sujiao-2026-numbered-examples/5a-u02-ex01.md",
+          "source_path": "国家中小学智慧教育平台教材第18页例1",
+          "review": "partial_verified"
+        }
+      ]
+    },
+    {
+      "code": "MA-SJ2026-5A-U02-EX02",
+      "name": "复式条形统计图",
+      "subject": "MA",
+      "grade": 5,
+      "level": "五年上",
+      "term": "上",
+      "unit": "U02",
+      "curriculum": "苏教版配套自编",
+      "source_file": "docs/knowledge-atlas/authored/sujiao-2026-numbered-examples/5a-u02-ex02.md",
+      "body_sha256": "09d9926942cfb85e0bada6738cf1c9f432d6a7659ea13b5f23777fd14ebc0fb2",
+      "coverage": "对应教材第 20 页例 2，附方法讲解与同类练习。",
+      "strand": "statistics",
+      "stage": "primary",
+      "unit_title": "统计表和条形统计图（二）",
+      "classification_status": "authored_scope_reviewed",
+      "content_review": "partial_verified",
+      "source_status": "authored_supplement",
+      "source_refs": [
+        {
+          "content_id": "MA-SJ2026-5A-U02-EX02",
+          "source_file": "docs/knowledge-atlas/authored/sujiao-2026-numbered-examples/5a-u02-ex02.md",
+          "source_path": "国家中小学智慧教育平台教材第20页例2",
+          "review": "partial_verified"
+        }
+      ]
+    },
+    {
+      "code": "MA-SJ2026-6A-U02-EX01",
+      "name": "分数混合运算与运算律",
+      "subject": "MA",
+      "grade": 6,
+      "level": "六年上",
+      "term": "上",
+      "unit": "U02",
+      "curriculum": "苏教版配套自编",
+      "source_file": "docs/knowledge-atlas/authored/sujiao-2026-numbered-examples/6a-u02-ex01.md",
+      "body_sha256": "b5f907f5c8014b357234c510632afdee2d52d50f7d14ad70f5a969501ff35c25",
+      "coverage": "对应教材第 15 页例 1，附方法讲解与同类练习。",
+      "strand": "number",
+      "stage": "primary",
+      "unit_title": "混合运算与数量关系（三）",
+      "classification_status": "authored_scope_reviewed",
+      "content_review": "partial_verified",
+      "source_status": "authored_supplement",
+      "source_refs": [
+        {
+          "content_id": "MA-SJ2026-6A-U02-EX01",
+          "source_file": "docs/knowledge-atlas/authored/sujiao-2026-numbered-examples/6a-u02-ex01.md",
+          "source_path": "国家中小学智慧教育平台教材第15页例1",
+          "review": "partial_verified"
+        }
+      ]
+    },
+    {
+      "code": "MA-SJ2026-6A-U02-EX02",
+      "name": "小数购物估算",
+      "subject": "MA",
+      "grade": 6,
+      "level": "六年上",
+      "term": "上",
+      "unit": "U02",
+      "curriculum": "苏教版配套自编",
+      "source_file": "docs/knowledge-atlas/authored/sujiao-2026-numbered-examples/6a-u02-ex02.md",
+      "body_sha256": "458642e9b18c7f8d78f4d35561dde29d4c950f48fe38a3ba9dc85b9740125700",
+      "coverage": "对应教材第 16 页例 2，附方法讲解与同类练习。",
+      "strand": "number",
+      "stage": "primary",
+      "unit_title": "混合运算与数量关系（三）",
+      "classification_status": "authored_scope_reviewed",
+      "content_review": "partial_verified",
+      "source_status": "authored_supplement",
+      "source_refs": [
+        {
+          "content_id": "MA-SJ2026-6A-U02-EX02",
+          "source_file": "docs/knowledge-atlas/authored/sujiao-2026-numbered-examples/6a-u02-ex02.md",
+          "source_path": "国家中小学智慧教育平台教材第16页例2",
+          "review": "partial_verified"
+        }
+      ]
+    },
+    {
+      "code": "MA-SJ2026-6A-U02-EX03",
+      "name": "已知整体和一部分的分率",
+      "subject": "MA",
+      "grade": 6,
+      "level": "六年上",
+      "term": "上",
+      "unit": "U02",
+      "curriculum": "苏教版配套自编",
+      "source_file": "docs/knowledge-atlas/authored/sujiao-2026-numbered-examples/6a-u02-ex03.md",
+      "body_sha256": "10eedc4cf69e83ef619fc1b5843c8419d1d02733998e2bc908266f56a6d0ac1d",
+      "coverage": "对应教材第 19 页例 3，附方法讲解与同类练习。",
+      "strand": "number",
+      "stage": "primary",
+      "unit_title": "混合运算与数量关系（三）",
+      "classification_status": "authored_scope_reviewed",
+      "content_review": "partial_verified",
+      "source_status": "authored_supplement",
+      "source_refs": [
+        {
+          "content_id": "MA-SJ2026-6A-U02-EX03",
+          "source_file": "docs/knowledge-atlas/authored/sujiao-2026-numbered-examples/6a-u02-ex03.md",
+          "source_path": "国家中小学智慧教育平台教材第19页例3",
+          "review": "partial_verified"
+        }
+      ]
+    },
+    {
+      "code": "MA-SJ2026-6A-U02-EX04",
+      "name": "求比一个量多几分之几的量",
+      "subject": "MA",
+      "grade": 6,
+      "level": "六年上",
+      "term": "上",
+      "unit": "U02",
+      "curriculum": "苏教版配套自编",
+      "source_file": "docs/knowledge-atlas/authored/sujiao-2026-numbered-examples/6a-u02-ex04.md",
+      "body_sha256": "285b5b1a6c3f50fec514f1e8193e4aed6185f64f1e1a9b543054f7edd766ce27",
+      "coverage": "对应教材第 20 页例 4，附方法讲解与同类练习。",
+      "strand": "number",
+      "stage": "primary",
+      "unit_title": "混合运算与数量关系（三）",
+      "classification_status": "authored_scope_reviewed",
+      "content_review": "partial_verified",
+      "source_status": "authored_supplement",
+      "source_refs": [
+        {
+          "content_id": "MA-SJ2026-6A-U02-EX04",
+          "source_file": "docs/knowledge-atlas/authored/sujiao-2026-numbered-examples/6a-u02-ex04.md",
+          "source_path": "国家中小学智慧教育平台教材第20页例4",
+          "review": "partial_verified"
+        }
+      ]
+    },
+    {
+      "code": "MA-SJ2026-6A-U02-EX05",
+      "name": "合作完成的工程问题",
+      "subject": "MA",
+      "grade": 6,
+      "level": "六年上",
+      "term": "上",
+      "unit": "U02",
+      "curriculum": "苏教版配套自编",
+      "source_file": "docs/knowledge-atlas/authored/sujiao-2026-numbered-examples/6a-u02-ex05.md",
+      "body_sha256": "ee03db60dd1c8b9d59e02e976051fd04cb4c69beeb3f1527f97b1d6e6b027c1b",
+      "coverage": "对应教材第 23 页例 5，附方法讲解与同类练习。",
+      "strand": "number",
+      "stage": "primary",
+      "unit_title": "混合运算与数量关系（三）",
+      "classification_status": "authored_scope_reviewed",
+      "content_review": "partial_verified",
+      "source_status": "authored_supplement",
+      "source_refs": [
+        {
+          "content_id": "MA-SJ2026-6A-U02-EX05",
+          "source_file": "docs/knowledge-atlas/authored/sujiao-2026-numbered-examples/6a-u02-ex05.md",
+          "source_path": "国家中小学智慧教育平台教材第23页例5",
+          "review": "partial_verified"
+        }
+      ]
+    },
+    {
+      "code": "MA-SJ2026-6A-U03-EX01",
+      "name": "整数、分数和小数的组成",
+      "subject": "MA",
+      "grade": 6,
+      "level": "六年上",
+      "term": "上",
+      "unit": "U03",
+      "curriculum": "苏教版配套自编",
+      "source_file": "docs/knowledge-atlas/authored/sujiao-2026-numbered-examples/6a-u03-ex01.md",
+      "body_sha256": "1f27f4b17f26a787034fd8319bb06ab58609d8b592e7c5b75da75a962984e554",
+      "coverage": "对应教材第 31 页例 1，附方法讲解与同类练习。",
+      "strand": "number",
+      "stage": "primary",
+      "unit_title": "数与运算的再认识",
+      "classification_status": "authored_scope_reviewed",
+      "content_review": "partial_verified",
+      "source_status": "authored_supplement",
+      "source_refs": [
+        {
+          "content_id": "MA-SJ2026-6A-U03-EX01",
+          "source_file": "docs/knowledge-atlas/authored/sujiao-2026-numbered-examples/6a-u03-ex01.md",
+          "source_path": "国家中小学智慧教育平台教材第31页例1",
+          "review": "partial_verified"
+        }
+      ]
+    },
+    {
+      "code": "MA-SJ2026-6A-U03-EX02",
+      "name": "整数、分数和小数的大小比较",
+      "subject": "MA",
+      "grade": 6,
+      "level": "六年上",
+      "term": "上",
+      "unit": "U03",
+      "curriculum": "苏教版配套自编",
+      "source_file": "docs/knowledge-atlas/authored/sujiao-2026-numbered-examples/6a-u03-ex02.md",
+      "body_sha256": "05c40c9a38563e2d719bda3d1c8313bfc81942bab5e58495ec1a8a79744f821c",
+      "coverage": "对应教材第 32 页例 2，附方法讲解与同类练习。",
+      "strand": "number",
+      "stage": "primary",
+      "unit_title": "数与运算的再认识",
+      "classification_status": "authored_scope_reviewed",
+      "content_review": "partial_verified",
+      "source_status": "authored_supplement",
+      "source_refs": [
+        {
+          "content_id": "MA-SJ2026-6A-U03-EX02",
+          "source_file": "docs/knowledge-atlas/authored/sujiao-2026-numbered-examples/6a-u03-ex02.md",
+          "source_path": "国家中小学智慧教育平台教材第32页例2",
+          "review": "partial_verified"
+        }
+      ]
+    },
+    {
+      "code": "MA-SJ2026-6A-U03-EX03",
+      "name": "用计数单位解释加法",
+      "subject": "MA",
+      "grade": 6,
+      "level": "六年上",
+      "term": "上",
+      "unit": "U03",
+      "curriculum": "苏教版配套自编",
+      "source_file": "docs/knowledge-atlas/authored/sujiao-2026-numbered-examples/6a-u03-ex03.md",
+      "body_sha256": "ae33eb13ee39f0cd6955b9a0b31a00b89278be6c2896dece4da766a692fa0ced",
+      "coverage": "对应教材第 33 页例 3，附方法讲解与同类练习。",
+      "strand": "number",
+      "stage": "primary",
+      "unit_title": "数与运算的再认识",
+      "classification_status": "authored_scope_reviewed",
+      "content_review": "partial_verified",
+      "source_status": "authored_supplement",
+      "source_refs": [
+        {
+          "content_id": "MA-SJ2026-6A-U03-EX03",
+          "source_file": "docs/knowledge-atlas/authored/sujiao-2026-numbered-examples/6a-u03-ex03.md",
+          "source_path": "国家中小学智慧教育平台教材第33页例3",
+          "review": "partial_verified"
+        }
+      ]
+    },
+    {
+      "code": "MA-SJ2026-6A-U03-EX04",
+      "name": "用计数单位解释乘法",
+      "subject": "MA",
+      "grade": 6,
+      "level": "六年上",
+      "term": "上",
+      "unit": "U03",
+      "curriculum": "苏教版配套自编",
+      "source_file": "docs/knowledge-atlas/authored/sujiao-2026-numbered-examples/6a-u03-ex04.md",
+      "body_sha256": "7d65a11e8c871d2ac79ad66479ffdcfd4394b566e1d7b51649603ce853bde073",
+      "coverage": "对应教材第 35 页例 4，附方法讲解与同类练习。",
+      "strand": "number",
+      "stage": "primary",
+      "unit_title": "数与运算的再认识",
+      "classification_status": "authored_scope_reviewed",
+      "content_review": "partial_verified",
+      "source_status": "authored_supplement",
+      "source_refs": [
+        {
+          "content_id": "MA-SJ2026-6A-U03-EX04",
+          "source_file": "docs/knowledge-atlas/authored/sujiao-2026-numbered-examples/6a-u03-ex04.md",
+          "source_path": "国家中小学智慧教育平台教材第35页例4",
+          "review": "partial_verified"
+        }
+      ]
+    }
+  ]
+}

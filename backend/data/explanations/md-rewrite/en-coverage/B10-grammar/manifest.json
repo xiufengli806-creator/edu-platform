@@ -1,0 +1,110 @@
+[
+  {
+    "kp_id": "326f52db-6a85-493b-8b50-777850ad3a2f",
+    "title": "some 和 any 怎么选",
+    "summary": "语法：说“一些”，肯定句一般用 some，否定句和疑问句一般用 any，但请求时例外。",
+    "file": "01-some-any.md"
+  },
+  {
+    "kp_id": "5423ee8f-82a0-4e26-927e-69632b098006",
+    "title": "like 后面接动词要加 -ing",
+    "summary": "语法：说“喜欢做某事”，like 后面的动词要变成 -ing 形式。",
+    "file": "02-like-doing.md"
+  },
+  {
+    "kp_id": "7b8eac82-919b-488d-9881-4185c581dea4",
+    "title": "How 和 How long 问出行",
+    "summary": "语法：问“怎么去”用 How，问“要多久”用 How long，回答各有固定句式。",
+    "file": "03-how-questions.md"
+  },
+  {
+    "kp_id": "ae31dcaf-c833-4903-97d5-9459360467f8",
+    "title": "be good at 擅长什么",
+    "summary": "语法：说“擅长”用 be good at，at 是介词，后面接名词或动词-ing。",
+    "file": "04-be-good-at.md"
+  },
+  {
+    "kp_id": "c8394199-0126-4c10-8160-2fb1e9808151",
+    "title": "be going to 说打算做的事",
+    "summary": "语法：已经打算好的将来动作，用 be going to + 动词原形，主语不同 be ",
+    "file": "05-be-going-to-plan.md"
+  },
+  {
+    "kp_id": "5b859a06-e4e0-4d24-ba21-8ebf2c36488c",
+    "title": "should 与 shouldn't 提建议",
+    "summary": "语法：给出建议、说该做什么不该做什么，用 should / shouldn't，后面一",
+    "file": "06-should-shouldnt.md"
+  },
+  {
+    "kp_id": "edbdafba-5659-459a-ba3b-04c761b2f337",
+    "title": "现在进行时说安排好的事",
+    "summary": "语法：已经安排、约好的将来事情，也可以用现在进行时（be + doing）来说。",
+    "file": "07-present-continuous-arrangement.md"
+  },
+  {
+    "kp_id": "918a107e-582c-45cf-99e2-205e6d8d81f9",
+    "title": "who、which 引导的定语从句",
+    "summary": "语法：修饰名词时可以用定语从句：人用 who，物用 which 或 that，从句紧跟",
+    "file": "08-relative-clauses.md"
+  },
+  {
+    "kp_id": "4b35845f-7108-4bf8-a46b-58e783f4e8ac",
+    "title": "时间介词 at、in、on",
+    "summary": "语法：时间前的介词按“点多长”来分：at 接钟点，in 接时段，on 接具体某天。",
+    "file": "09-time-prepositions.md"
+  },
+  {
+    "kp_id": "f580b724-3401-4214-a091-51fce038361c",
+    "title": "反意疑问句：前肯后否",
+    "summary": "语法：反意疑问句用来确认信息：前半句肯定，后面用否定；前半句否定，后面用肯定。",
+    "file": "10-tag-questions.md"
+  },
+  {
+    "kp_id": "a6360d42-9ef2-4acf-91a1-b44da0ed55ba",
+    "title": "be going to 的计划与预测",
+    "summary": "语法：be going to 既能说计划（打算做），也能说根据迹象的预测（要下雨了）。",
+    "file": "11-be-going-to-prediction.md"
+  },
+  {
+    "kp_id": "46a59df9-b42b-4f30-b068-0794d460483c",
+    "title": "描述天气：It's sunny",
+    "summary": "语法：说天气用 It's + 形容词，天气的主语永远是 it。",
+    "file": "12-describe-weather.md"
+  },
+  {
+    "kp_id": "aec1cd7d-7320-4e73-915d-45d59733bf61",
+    "title": "形容词描述动物外形",
+    "summary": "语法：描述动物的外形，形容词可以放在名词前，也可以放在 be 动词后。",
+    "file": "13-adjectives-animals.md"
+  },
+  {
+    "kp_id": "06ae487f-f423-433f-a25e-fc7f9ff1415a",
+    "title": "have 和 has 表示拥有",
+    "summary": "语法：说“有”用 have / has：I、you、we、they 用 have，he",
+    "file": "14-have-has.md"
+  },
+  {
+    "kp_id": "8ce59aee-84ba-42b5-b540-66c3e67e1053",
+    "title": "ever 和 never 谈经历",
+    "summary": "语法：问“有没有经历过”用 ever，说“从没经历过”用 never，两者都配现在完成",
+    "file": "15-ever-never.md"
+  },
+  {
+    "kp_id": "4efd2b76-3d2f-473f-beca-cd75488a754e",
+    "title": "问天气的两种问法",
+    "summary": "语法：问天气有两种常见问法，回答都用 It's + 形容词。",
+    "file": "16-ask-weather.md"
+  },
+  {
+    "kp_id": "4885b557-e8c0-4ba2-ab25-e6ed824037f1",
+    "title": "零条件句：if + 一般现在时",
+    "summary": "语法：说“如果……就……”的普遍规律，if 从句和主句都用一般现在时，这叫零条件句。",
+    "file": "17-zero-conditional.md"
+  },
+  {
+    "kp_id": "16ab9a5a-a4b6-4a04-b4b0-2a1d4cb05cf2",
+    "title": "when 引导的时间状语从句",
+    "summary": "语法：when 说“当……时”，常和过去进行时搭配：长动作在进行，短动作突然发生。",
+    "file": "18-when-clause.md"
+  }
+]

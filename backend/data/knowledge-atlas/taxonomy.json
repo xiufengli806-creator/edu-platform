@@ -1,0 +1,141 @@
+{
+  "version": 1,
+  "subjects": {
+    "MA": {
+      "name": "数学",
+      "strands": [
+        {
+          "id": "number",
+          "name": "数与运算",
+          "description": "数的意义、表示、大小关系和运算方法"
+        },
+        {
+          "id": "algebra",
+          "name": "数量关系与代数",
+          "description": "数量关系、规律、方程与函数"
+        },
+        {
+          "id": "geometry",
+          "name": "图形与几何",
+          "description": "形状、位置、测量与几何推理"
+        },
+        {
+          "id": "statistics",
+          "name": "统计与概率",
+          "description": "数据分类、收集、表示、分析及随机现象"
+        },
+        {
+          "id": "application",
+          "name": "综合应用",
+          "description": "情境问题、实践活动与综合解决问题"
+        }
+      ]
+    },
+    "ZH": {
+      "name": "语文",
+      "strands": [
+        {
+          "id": "language",
+          "name": "语言基础与积累",
+          "description": "拼音、识字写字、字词句运用和积累"
+        },
+        {
+          "id": "reading",
+          "name": "阅读与理解",
+          "description": "理解、概括、梳理、分析与评价"
+        },
+        {
+          "id": "expression",
+          "name": "表达与交流",
+          "description": "口语交际、写话、习作与论述"
+        },
+        {
+          "id": "culture",
+          "name": "古诗文与文化积累",
+          "description": "古诗文诵读、理解及文化语境"
+        },
+        {
+          "id": "integrated",
+          "name": "综合学习",
+          "description": "跨主题实践、园地整合和学习方法"
+        }
+      ]
+    },
+    "EN": {
+      "name": "英语",
+      "strands": [
+        {
+          "id": "语音",
+          "name": "语音",
+          "description": "辨音、重读、停顿和语调"
+        },
+        {
+          "id": "词汇",
+          "name": "词汇",
+          "description": "构词、语义和搭配"
+        },
+        {
+          "id": "语法",
+          "name": "语法",
+          "description": "句式、从句和时态"
+        },
+        {
+          "id": "听说",
+          "name": "听说",
+          "description": "听辨信息、转述与交流"
+        },
+        {
+          "id": "读看",
+          "name": "读看",
+          "description": "从文字、图表和视听材料提取证据"
+        },
+        {
+          "id": "写作",
+          "name": "写作",
+          "description": "按目的和受众组织表达"
+        },
+        {
+          "id": "文化与策略",
+          "name": "文化与策略",
+          "description": "比较表达习惯并检查语言使用效果"
+        }
+      ]
+    }
+  },
+  "relations": [
+    {
+      "type": "contains",
+      "name": "包含",
+      "direction": "目录到条目"
+    },
+    {
+      "type": "progression",
+      "name": "学习要求递进",
+      "direction": "前阶段到后阶段，不等于严格先修"
+    },
+    {
+      "type": "prerequisite",
+      "name": "必要基础",
+      "direction": "先修知识到目标知识，需校审且无环"
+    },
+    {
+      "type": "supports",
+      "name": "支撑",
+      "direction": "支撑能力到目标能力"
+    },
+    {
+      "type": "contrast",
+      "name": "辨析",
+      "direction": "双向"
+    }
+  ],
+  "classification_status": "rules_applied_pending_spot_audit",
+  "note": "主线是知识导航分类，不是课程标准原文；已对 catalog 全量写入 rule_assigned，taxonomy 进入 rules_applied_pending_spot_audit；仍需按册抽检与逐点校审。",
+  "classification_applied_on": "2026-11-05",
+  "spot_audit": {
+    "status": "sample_recorded",
+    "samples": 24,
+    "method": "per subject/volume first stable code node name↔strand rule plausibility",
+    "qa_note": "docs/knowledge-atlas/qa/2026-11-05-映射与主线收口.md"
+  }
+}

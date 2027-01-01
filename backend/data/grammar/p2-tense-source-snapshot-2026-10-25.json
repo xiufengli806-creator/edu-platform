@@ -1,0 +1,414 @@
+{
+  "future_simple_01": [
+    {
+      "type": "rule",
+      "title": "什么是一般将来时？",
+      "content": "一般将来时（Simple Future Tense）表示**将来某个时间要发生的动作或存在的状态**。"
+    },
+    {
+      "type": "rule",
+      "title": "两种主要结构",
+      "content": "| 结构 | 含义 | 例句 |\n|------|------|------|\n| **will + 动词原形** | 意愿、决定、预测 | I **will go** tomorrow. |\n| **be going to + 动词原形** | 计划、打算、有迹象要发生 | I **am going to visit** my grandma. |"
+    },
+    {
+      "type": "rule",
+      "title": "一眼判断",
+      "content": "一般将来时表示现在之后将要发生的动作或状态。先判断是“临时决定/预测”还是“已有计划/明显迹象”。\n\n- 临时决定：The phone is ringing. I **will answer** it.\n- 预先计划：We **are going to visit** the museum on Saturday.\n- 明显迹象：Look at the clouds. It **is going to rain**.\n\n以上为常见表达倾向；will与be going to范围有交集，不根据计划或迹象就把另一形式判为语法错误。"
+    },
+    {
+      "type": "rule",
+      "title": "判断四步法",
+      "content": "1. 确认动作发生在将来。\n2. 看是临时决定、普通预测，还是已有计划或迹象。\n3. 按交际意图选择合适表达；两者可重叠，唯一答案题需明确目标结构或设置真正结构错误。\n4. 检查 will 后用动词原形，be going to 中的 be 要随主语变化。"
+    },
+    {
+      "type": "rule",
+      "title": "时间标志词不是唯一答案",
+      "content": "tomorrow、next week、soon 常常提示将来，但做题时还要理解句意和结构。不能只看到 tomorrow 就忽略主语与 be 动词的搭配。"
+    },
+    {
+      "type": "rule",
+      "title": "入门自测",
+      "content": "1. I think our team ___ win. (will / is)\n2. We ___ have a picnic this Sunday; everything is ready. (are going to / going to)\n3. She will ___ you later. (calls / call)\n\n**答案：**1. will；2. are going to；3. call。\n\n---"
+    }
+  ],
+  "future_simple_04": [
+    {
+      "type": "rule",
+      "title": "三点核心区别",
+      "content": "will 与 be going to 都可以谈将来，两者的意义和使用范围有交集，不能仅凭已买票、I think、Look! 就断言另一种形式有语法错误。常见倾向：will 可表达当场决定、意愿和承诺；be going to 可突出事先计划或依据眼前迹象的预测。结合交际意图理解，不把倾向当排他规则。"
+    },
+    {
+      "type": "rule",
+      "title": "详细对比",
+      "content": "### 常见用途\n- 当场决定：The phone is ringing. I will answer it.\n- 事先计划：I am going to visit my grandma this weekend.\n- 预测：I think it will rain tomorrow. / Look at those clouds. It is going to rain.\n这些句子示范常见表达，并不证明换成另一形式就一定不合语法。will 也可陈述已确定的将来事件；be going to 也不只用于口语。"
+    },
+    {
+      "type": "rule",
+      "title": "何时用哪个",
+      "content": "### 命题时如何区分\n1. 可以询问给定句子表达的是当场决定、既定计划还是预测。\n2. 可以明确要求按 be going to 或 will 改写，检查结构。\n3. 不出仅靠“已安排”就将 will 判错的二选一题。若两项都能在语境中成立，应改写题干或选项。"
+    },
+    {
+      "type": "mistake",
+      "title": "常见错误",
+      "content": "### 常见误判\n“I will visit my grandma tomorrow. I have already told her.” 并不因已有约定而自动变成语法错句。\n“Look at him! He will fall!” 也不能仅凭 Look 就断言句法错误。\n需要区分表达偏好、交际意图和真正的结构错误：will goes、is going visit 才有本节可明确判定的结构问题。"
+    }
+  ],
+  "future_simple_05": [
+    {
+      "type": "rule",
+      "title": "常用时间状语",
+      "content": "### 常见将来时间表达\n- tomorrow / tomorrow morning / the day after tomorrow\n- next week / next month / next Monday\n- in two days / in a few weeks：从现在算起若干时间之后\n- soon / later / tonight / this weekend / someday\n具体日期是否在将来取决于说话日期，不把某个写死的年份永远列为将来。"
+    },
+    {
+      "type": "rule",
+      "title": "时间标志词的时态搭配",
+      "content": "### 时间表达是线索，不是自动时态开关\n- I will call tomorrow.：will 表将来。\n- The train leaves tomorrow morning.：时刻表安排可用一般现在时。\n- We are leaving tomorrow.：已安排的将来活动可用现在进行时。\n- I will go now.：now 也可与即刻决定的 will 连用。\n判断要同时看语境、用途和句子结构。"
+    },
+    {
+      "type": "mistake",
+      "title": "常见错误",
+      "content": "### 真正需要核对的时间冲突\n若说话者明确安排未来某次旅行，不能同时把同一次旅行用 went 叙述为已发生，除非语境另有说明。\nago 指距现在多久以前，in two days 在未来安排中指两天后。\n不能仅因为 now 就断言 will 错误，也不能仅因为 tomorrow 就排除所有一般现在时或现在进行时。"
+    }
+  ],
+  "past_continuous_01": [
+    {
+      "type": "rule",
+      "title": "什么是过去进行时？",
+      "content": "过去进行时（Past Continuous Tense）表示**过去某个时间正在进行的动作**。可以理解为\"过去的现在进行时\"。"
+    },
+    {
+      "type": "rule",
+      "title": "结构",
+      "content": "**主语 + was/were + V-ing**\n\n| 主语 | be 过去式 |\n|------|----------|\n| I / He / She / It | **was** |\n| You / We / They | **were** |\n\n**例句：**\n- I **was reading** at 8 last night.（昨晚 8 点我在看书。）\n- She **was cooking** when I came in.（我进来时她正在做饭。）\n- They **were playing** football all afternoon.（整个下午他们在踢足球。）"
+    },
+    {
+      "type": "rule",
+      "title": "一眼判断",
+      "content": "过去进行时常回答“过去某个时刻正在做什么”。\n\n- 过去时刻：at eight last night、at that time。\n- 背景动作：I **was reading** when Mom came home.\n- 两个同时进行的动作：While Dad **was cooking**, I **was setting** the table."
+    },
+    {
+      "type": "rule",
+      "title": "判断四步法",
+      "content": "1. 确认时间在过去。\n2. 确认动作在那个时刻正在进行。\n3. 根据主语选 was 或 were。\n4. 把实义动词变成 V-ing。"
+    },
+    {
+      "type": "rule",
+      "title": "与一般过去时快速对比",
+      "content": "I did my homework last night. 把做作业作为过去事件陈述，具体是否完成要结合动词、宾语及语境，不能把一般过去时直接等同完成时。\nI was doing my homework at eight last night. 强调过去八点时动作在进行；仅此句不说明何时开始或是否后来完成。"
+    },
+    {
+      "type": "tip",
+      "title": "记忆口诀",
+      "content": "**过去某刻正在做，was/were 后跟 ing；单数多用 was，复数和 you 要用 were。**"
+    },
+    {
+      "type": "rule",
+      "title": "入门自测",
+      "content": "1. 明确要求突出昨晚九点正在进行：I ___ TV at nine last night. (was watching / was watch)\n2. They ___ football when it began to rain. (were playing / was playing)\n3. 按was/were + ing表达同时进行的两个背景：While Mom was cooking, I ___ the table. (was setting / was set)\n答案：1. was watching；2. were playing；3. was setting。单凭at nine或while不强制排除所有一般过去时。"
+    }
+  ],
+  "past_continuous_02": [
+    {
+      "type": "rule",
+      "title": "四种主要用法",
+      "content": "### 一、过去某个时间点正在进行的动作\n\n常与 at + 具体时间、at that time、at this time yesterday 等连用：\n\n- I **was doing** my homework at 8 last night.（昨晚 8 点我在做作业。）\n- At noon, they **were having** lunch.（中午时，他们在吃午饭。）\n- What **were** you **doing** at 10 yesterday morning?（昨天上午 10 点你在做什么？）\n\n### 二、过去某段时间一直在做的事\n\n- During that summer, he **was working** in a factory.（那个夏天，他暂时在工厂工作。）\n- She **was studying** abroad last year.（她去年在国外留学。）\n- All day long, the rain **was falling**.（雨下了一整天。）\n\n### 三、两个过去动作：一个正在进行，另一个突然插入\n\n**背景用过去进行时，插进来的动作用一般过去时：**\n\n- I **was watching** TV when the phone **rang**.（我在看电视时，电话响了。）\n- She **was cooking** when Dad **came** home.（她正在做饭，爸爸回来了。）\n- They **were playing** outside when it **began** to rain.（他们在外面玩时开始下雨了。）\n\n### 四、讲述故事时的背景描写\n\n- The sun **was shining**. The birds **were singing**. A young man **was walking** down the street...（阳光明媚，鸟儿歌唱，一个年轻人走在街上……）\n\n进行体呈现过去某时段的过程或背景，不自动说明动作中止、未完成或现在仍在继续。"
+    },
+    {
+      "type": "rule",
+      "title": "三种句式",
+      "content": "### 肯定句：主语 + was/were + V-ing\n- I **was sleeping**.\n- They **were playing**.\n\n### 否定句：主语 + was/were + not + V-ing\n- I **wasn't sleeping**.\n- They **weren't playing**.\n\n### 一般疑问：Was/Were + 主语 + V-ing?\n- **Were** you **sleeping**? — Yes, I was. / No, I wasn't.\n- **Was** she **cooking**? — Yes, she was. / No, she wasn't.\n\n### 特殊疑问：疑问词 + was/were + 主语 + V-ing?\n- **What were** you **doing**?（你在做什么？）\n- **Where was** he **going**?（他要去哪？）\n- **Why were** they **laughing**?（他们在笑什么？）"
+    },
+    {
+      "type": "rule",
+      "title": "现在进行时 vs 过去进行时",
+      "content": "| 对比 | 现在进行时 | 过去进行时 |\n|------|-----------|-----------|\n| 时间 | 现在正在 | 过去某时正在 |\n| 结构 | am/is/are + V-ing | was/were + V-ing |\n| 例句 | I **am reading** now. | I **was reading** at 8 last night. |"
+    },
+    {
+      "type": "mistake",
+      "title": "常见错误",
+      "content": "❌ 错误：She **was cook** dinner when Dad came.（漏了 -ing）\n✅ 正确：She **was cooking** dinner when Dad came.\n\n❌ 错误：I **were** sleeping.（I 用 was）\n✅ 正确：I **was** sleeping.\n\n❌ 错误：They **was playing** football.（They 用 were）\n✅ 正确：They **were playing** football.\n\n---"
+    }
+  ],
+  "past_continuous_03": [
+    {
+      "type": "rule",
+      "title": "when 和 while 的区别",
+      "content": "when和while都可引出时间背景，不能与某一时态机械一一对应。\nwhen既可引出到达等时点，也可引出持续阶段：When I was living near the river, I often walked there.。\nwhile作时间连词通常强调持续状态或活动，可与进行式连用，也可用简单时态：While she lived here, she walked to work.。\nI was reading when the bell rang.中reading是背景过程，rang是发生的事件；不是由when本身强制所有后续动词用过去式。"
+    },
+    {
+      "type": "rule",
+      "title": "when vs while 对比",
+      "content": "when可涉及时间点或时间段；while作时间连接时通常给持续背景。两者有交集，不能无语境以when/while二选一来制造唯一答案。\n本课题目可指定要表达的时点或持续背景，或考was/were、ing与事件顺序。"
+    },
+    {
+      "type": "rule",
+      "title": "三种经典搭配模式",
+      "content": "### 模式 1：长时间动作 + when + 突然动作\n- I **was taking** a bath **when** someone **knocked** at the door.（我在洗澡时有人敲门。）\n\n### 模式 2：while + 长动作 1, 长动作 2（两个动作同时进行）\n- **While** Mom **was cooking**, Dad **was reading** the newspaper.（妈妈做饭时，爸爸看报。）\n\n### 模式 3：while + 长动作, 短动作（背景中突然发生）\n- **While** we **were walking** in the park, we **met** an old friend.（我们在公园散步时遇到一位老朋友。）"
+    },
+    {
+      "type": "rule",
+      "title": "综合运用示例",
+      "content": "**场景描述（小学高年级作文常用）：**\n\nYesterday evening, the family was at home. \n- Dad **was reading** a newspaper in the living room.\n- Mom **was cooking** dinner in the kitchen.\n- I **was doing** my homework at my desk.\n- My sister **was playing** with her toys on the floor.\n\n**Suddenly, the lights went out.** \n- Dad **stood** up and **checked** the switch.\n- Mom **stopped** cooking and **looked** worried.\n- I **put down** my pen and **listened** to the silence.\n- My sister **started** to cry.\n\n**While we were wondering what to do, the lights came back on.** Everyone laughed with relief."
+    },
+    {
+      "type": "mistake",
+      "title": "常见错误",
+      "content": "I was reading when he came.可说他到达时我在读书。I was reading when he was coming down the stairs.也可说他下楼过程中我在读书，不能把come的任何进行式都禁掉。\n若表达某个到达时点打断背景，常说When he arrived, I was cooking.；若强调停留期间，则用相应持续状态。"
+    }
+  ],
+  "past_simple_01": [
+    {
+      "type": "rule",
+      "title": "什么是一般过去时？",
+      "content": "一般过去时（Simple Past Tense）表示**过去某个时间发生的动作或存在的状态**。它把注意力放在过去的时间和事件上，不强调对现在的影响。"
+    },
+    {
+      "type": "rule",
+      "title": "结构",
+      "content": "**主语 + 动词过去式**\n\n- I **watched** TV yesterday.（我昨天看了电视。）\n- She **went** home early.（她早回家了。）\n- They **played** football last Sunday.（他们上周天踢足球。）\n- He **was** a student ten years ago.（他十年前是学生。）"
+    },
+    {
+      "type": "rule",
+      "title": "一眼判断",
+      "content": "一般过去时常回答“过去什么时候发生了什么”。\n\n- 明确的过去时间：yesterday、last week、two days ago、in 2020。\n- 已经结束的过去场景：When I was five, I lived in Shanghai.\n- 过去连续发生的动作：He opened the door, walked in and sat down."
+    },
+    {
+      "type": "rule",
+      "title": "学习路线",
+      "content": "1. 先判断动作是否发生在已经结束的过去时间。\n2. 区分 be 动词句和实义动词句。\n3. 肯定句选 was/were 或动词过去式。\n4. 否定和疑问句使用 didn't / Did 时，实义动词恢复原形。\n5. 最后检查规则和不规则过去式拼写。"
+    },
+    {
+      "type": "rule",
+      "title": "与现在完成时快速对比",
+      "content": "- I **saw** the film yesterday. —— 有明确的过去时间，用一般过去时。\n- I **have seen** the film. —— 强调“看过”这个经历，不说明确过去时间。"
+    },
+    {
+      "type": "rule",
+      "title": "入门自测",
+      "content": "1. We ___ the zoo last Sunday. (visit / visited)\n2. Did Amy ___ her homework? (finished / finish)\n3. They ___ at home yesterday. (was / were)\n\n**答案：**1. visited；2. finish；3. were。\n\n---"
+    }
+  ],
+  "past_simple_02": [
+    {
+      "type": "rule",
+      "title": "四种主要用法",
+      "content": "### 一、过去某个时间发生的动作（常与明确的过去时间连用）\n\n- I **visited** my grandma last weekend.（我上周末看了奶奶。）\n- He **bought** a bike yesterday.（他昨天买了辆自行车。）\n- We **had** a party two days ago.（我们两天前开了个派对。）\n- She **was** born in 2010.（她出生于 2010 年。）\n\n### 二、回顾过去某段时间的状态（是否持续到现在须看语境）\n\n- I **lived** in Beijing for ten years.（我曾在北京住了十年。）—— 单凭过去式不必断言现在已不住；若明确说后来搬走，才有该信息\n- She **worked** at that company from 2010 to 2015.（她 2010 到 2015 在那家公司工作。）\n- They **were** good friends at primary school.（他们上小学时是好朋友。）\n\n### 三、过去习惯性、反复性的动作\n\n- He **played** the piano every day when he was young.（他小时候每天弹钢琴。）\n- I **walked** to school when I was little.（我小时候走路上学。）\n- She often **helped** her mother with housework.（她常帮妈妈做家务。）\n\n### 四、讲述故事、笑话、新闻等（叙述语境）\n\n- One day, a fox **met** a crow.（一天，一只狐狸遇到一只乌鸦。）\n- The crow **flew** to a tree and **sat** on a branch.（乌鸦飞到一棵树上，停在枝头上。）"
+    },
+    {
+      "type": "mistake",
+      "title": "常见错误",
+      "content": "在明确结束的过去场景中，用相应过去式：We visited the park yesterday.。\nShe was born in 2010 and moved to Shanghai in 2015.两项事件都给过去时间，按过去叙述。\n不能仅因同一句前面出现过去式就强制后面所有分句都过去；谈现在习惯或将来安排时可以变换时间。"
+    }
+  ],
+  "past_simple_04": [
+    {
+      "type": "rule",
+      "title": "为什么单独讲？",
+      "content": "不规则动词不按普通-ed规则统一变化，但可按实际三态形式分组帮助记忆。每组标签必须与所列词形一致；具体教学词表以课程范围为准，不给未经依据的固定数量要求。"
+    },
+    {
+      "type": "rule",
+      "title": "一、AAA 型（三态同形）",
+      "content": "**过去式和过去分词都和原形相同**：\n\n| 原形 | 过去式 | 过去分词 | 中文 |\n|------|--------|---------|------|\n| put | put | put | 放 |\n| cut | cut | cut | 切 |\n| let | let | let | 让 |\n| set | set | set | 设置 |\n| shut | shut | shut | 关 |\n| hit | hit | hit | 打 |\n| hurt | hurt | hurt | 伤害 |\n| cost | cost | cost | 花费 |\n| read | read | read | 读（原形/riːd/，过去式和过去分词/red/） |\n| spread | spread | spread | 传播 |"
+    },
+    {
+      "type": "rule",
+      "title": "二、ABB 型（过去式和过去分词同形）",
+      "content": "| 原形 | 过去式 | 过去分词 | 中文 |\n|------|--------|---------|------|\n| bring | brought | brought | 带来 |\n| buy | bought | bought | 买 |\n| think | thought | thought | 想 |\n| catch | caught | caught | 抓 |\n| teach | taught | taught | 教 |\n| feel | felt | felt | 感觉 |\n| keep | kept | kept | 保持 |\n| sleep | slept | slept | 睡觉 |\n| smell | smelt | smelt | 闻 |\n| spell | spelt | spelt | 拼写 |\n| spend | spent | spent | 花费 |\n| tell | told | told | 告诉 |\n| kneel | knelt | knelt | 跪 |\n| meet | met | met | 遇见 |\n| pay | paid | paid | 支付 |\n| say | said | said | 说 |\n| sell | sold | sold | 卖 |\n| send | sent | sent | 送 |\n| shoot | shot | shot | 射击 |\n| sit | sat | sat | 坐 |\n| find | found | found | 找到 |\n| have | had | had | 有 |\n| hold | held | held | 拿 |\n| hear | heard | heard | 听见 |\n| make | made | made | 做 |\n\nsmelled、spelled、kneeled等规则变体也可成立；不能只因为本表列smelt/spelt/knelt就把其他标准变体判错。"
+    },
+    {
+      "type": "rule",
+      "title": "三、ABC 型（三态各不相同）",
+      "content": "| 原形 | 过去式 | 过去分词 | 中文 |\n|------|--------|---------|------|\n| be | was/were | been | 是 |\n| begin | began | begun | 开始 |\n| blow | blew | blown | 吹 |\n| break | broke | broken | 打破 |\n| choose | chose | chosen | 选择 |\n| do/does | did | done | 做 |\n| draw | drew | drawn | 画 |\n| drink | drank | drunk | 喝 |\n| drive | drove | driven | 开车 |\n| eat | ate | eaten | 吃 |\n| fall | fell | fallen | 落下 |\n| fly | flew | flown | 飞 |\n| forget | forgot | forgotten | 忘记 |\n| give | gave | given | 给 |\n| go | went | gone | 去 |\n| grow | grew | grown | 成长 |\n| know | knew | known | 知道 |\n| ride | rode | ridden | 骑 |\n| ring | rang | rung | 打电话 |\n| see | saw | seen | 看见 |\n| speak | spoke | spoken | 说话 |\n| steal | stole | stolen | 偷 |\n| swim | swam | swum | 游泳 |\n| take | took | taken | 拿 |\n| throw | threw | thrown | 扔 |\n| wear | wore | worn | 穿 |\n| write | wrote | written | 写 |"
+    },
+    {
+      "type": "rule",
+      "title": "四、AAB与ABA型（按实际同形位置分类）",
+      "content": "AAB表示原形与过去式同形，过去分词不同：beat—beat—beaten。\nABA表示原形与过去分词同形，过去式不同：come—came—come；run—ran—run；become—became—become。\n不可把come/run列为三态各异，也不可把become与beat放进同一个AAB规则。"
+    },
+    {
+      "type": "rule",
+      "title": "五、常用不规则动词按首字母排序速查表",
+      "content": "| 原形 | 过去式 | 过去分词 | 中文 |\n|------|--------|---------|------|\n| am/is/are | was/were | been | be |\n| arise | arose | arisen | 出现 |\n| awake | awoke | awoken | 唤醒 |\n| be | was/were | been | 是 |\n| bear | bore | borne | 忍受 |\n| beat | beat | beaten | 打 |\n| become | became | become | 变成 |\n| begin | began | begun | 开始 |\n| bend | bent | bent | 弯曲 |\n| bet | bet | bet | 打赌 |\n| bind | bound | bound | 绑 |\n| bite | bit | bitten | 咬 |\n| blow | blew | blown | 吹 |\n| break | broke | broken | 打破 |\n| bring | brought | brought | 带来 |\n| build | built | built | 建造 |\n| burn | burnt | burnt | 燃烧 |\n| buy | bought | bought | 买 |\n| catch | caught | caught | 抓 |\n| choose | chose | chosen | 选择 |\n| come | came | come | 来 |\n| cost | cost | cost | 花费 |\n| cut | cut | cut | 切 |\n| deal | dealt | dealt | 处理 |\n| dig | dug | dug | 挖 |\n| do | did | done | 做 |\n| draw | drew | drawn | 画 |\n| dream | dreamt | dreamt | 做梦 |\n| drink | drank | drunk | 喝 |\n| drive | drove | driven | 开车 |\n| eat | ate | eaten | 吃 |\n| fall | fell | fallen | 落下 |\n| feed | fed | fed | 喂养 |\n| feel | felt | felt | 感觉 |\n| fight | fought | fought | 打架 |\n| find | found | found | 找到 |\n| fly | flew | flown | 飞 |\n| forbid | forbade | forbidden | 禁止 |\n| forget | forgot | forgotten | 忘记 |\n| forgive | forgave | forgiven | 原谅 |\n| freeze | froze | frozen | 结冰 |\n| get | got | got(ten) | 得到 |\n| give | gave | given | 给 |\n| go | went | gone | 去 |\n| grind | ground | ground | 磨碎 |\n| grow | grew | grown | 成长 |\n| hang | hung | hung | 挂 |\n| have | had | had | 有 |\n| hear | heard | heard | 听见 |\n| hide | hid | hidden | 躲藏 |\n| hit | hit | hit | 打 |\n| hold | held | held | 握住 |\n| hurt | hurt | hurt | 伤害 |\n| keep | kept | kept | 保持 |\n| kneel | knelt | knelt | 跪 |\n| know | knew | known | 知道 |\n| lay | laid | laid | 放置 |\n| lead | led | led | 领导 |\n| learn | learnt | learnt | 学习 |\n| leave | left | left | 离开 |\n| lend | lent | lent | 借出 |\n| let | let | let | 让 |\n| lie | lay | lain | 躺 |\n| light | lit | lit | 点燃 |\n| lose | lost | lost | 丢失 |\n| make | made | made | 做 |\n| mean | meant | meant | 意味着 |\n| meet | met | met | 遇见 |\n| pay | paid | paid | 支付 |\n| put | put | put | 放 |\n| quit | quit | quit | 放弃 |\n| read | read | read | 读 |\n| ride | rode | ridden | 骑 |\n| ring | rang | rung | 打铃 |\n| rise | rose | risen | 升起 |\n| run | ran | run | 跑 |\n| say | said | said | 说 |\n| see | saw | seen | 看见 |\n| sell | sold | sold | 卖 |\n| send | sent | sent | 送 |\n| set | set | set | 设置 |\n| shine | shone | shone | 发光 |\n| shoot | shot | shot | 射击 |\n| show | showed | shown | 展示 |\n| shut | shut | shut | 关 |\n| sing | sang | sung | 唱 |\n| sink | sank | sunk | 下沉 |\n| sit | sat | sat | 坐 |\n| sleep | slept | slept | 睡觉 |\n| speak | spoke | spoken | 说话 |\n| spend | spent | spent | 花费 |\n| stand | stood | stood | 站 |\n| steal | stole | stolen | 偷 |\n| stick | stuck | stuck | 粘 |\n| swim | swam | swum | 游泳 |\n| take | took | taken | 拿 |\n| teach | taught | taught | 教 |\n| tear | tore | torn | 撕 |\n| tell | told | told | 告诉 |\n| think | thought | thought | 想 |\n| throw | threw | thrown | 扔 |\n| understand | understood | understood | 理解 |\n| wake | woke | woken | 醒 |\n| wear | wore | worn | 穿 |\n| win | won | won | 赢 |\n| write | wrote | written | 写 |\n\n本表列常见形式，不穷尽地域或词义变体。learned/learnt、burned/burnt、dreamed/dreamt等可按相应用法成立；lie表示说谎为lied，不与躺的lie—lay—lain混用。"
+    },
+    {
+      "type": "tip",
+      "title": "分组记忆法",
+      "content": "按实际形式分组，而不是把所有词硬归某条元音口诀：\nAAA：put—put—put；cut—cut—cut。\nABB：buy—bought—bought；make—made—made。\nABC：sing—sang—sung；take—took—taken；write—wrote—written。\nABA：run—ran—run；come—came—come。\nAAB：beat—beat—beaten。\nread三态拼写相同但原形/riːd/与过去/red/不同。"
+    },
+    {
+      "type": "tip",
+      "title": "记忆口诀",
+      "content": "AAA三态同形；ABB后两同形；ABC三态各异；ABA首尾同形；AAB前两同形。先核对实际形式，再用分类助记，不把分类字母当时态。"
+    },
+    {
+      "type": "mistake",
+      "title": "常见错误",
+      "content": "❌ 错误：I **eated** breakfast.（eat 是不规则，过去式 ate）\n✅ 正确：I **ate** breakfast.\n\n❌ 错误：She **goed** home.（go 是不规则，过去式 went）\n✅ 正确：She **went** home.\n\n❌ 错误：He **buyed** a book.（buy 是不规则，过去式 bought）\n✅ 正确：He **bought** a book.\n\n❌ 错误：I **writed** a letter.（write 是不规则，过去式 wrote）\n✅ 正确：I **wrote** a letter.\n\n---"
+    }
+  ],
+  "past_simple_05": [
+    {
+      "type": "rule",
+      "title": "be 动词的过去式：was / were",
+      "content": "| 主语 | 现在 | 过去 |\n|------|------|------|\n| I / He / She / It | am/is | **was** |\n| You / We / They | are | **were** |\n\n**例句：**\n- I **was** at home last night.（昨晚我在家。）\n- She **was** happy yesterday.（她昨天很开心。）\n- They **were** students ten years ago.（十年前他们是学生。）\n\n**否定和疑问：**\n- I **was not (wasn't)** at home.\n- **Were** you happy? — Yes, I was. / No, I wasn't."
+    },
+    {
+      "type": "rule",
+      "title": "实义动词的过去时",
+      "content": "### 肯定句\n\n**结构：主语 + 动词过去式**\n\n- I **watched** TV.（我看了电视。）\n- She **went** home.（她回家了。）\n- They **played** football.（他们踢了足球。）\n\n### 否定句\n\n**结构：主语 + did not (didn't) + 动词原形**\n\n**⚠️ 关键：加了 didn't，后面的动词要用原形！**\n\n- I **didn't watch** TV.（我没看电视。）\n- She **didn't go** home.（她没回家。）\n- They **didn't play** football.（他们没踢足球。）\n\n### 一般疑问句\n\n**结构：Did + 主语 + 动词原形 + 其他?**\n\n**⚠️ 关键：Did 后动词用原形！**\n\n- **Did** you **watch** TV? — Yes, I did. / No, I didn't.\n- **Did** she **go** home? — Yes, she did. / No, she didn't.\n- **Did** they **play** football? — Yes, they did. / No, they didn't.\n\n### 特殊疑问句\n\n**结构：疑问词 + did + 主语 + 动词原形**\n\n- **What did** you **do** yesterday?（你昨天做了什么？）\n- **Where did** he **go**?（他去了哪里？）\n- **When did** she **arrive**?（她什么时候到的？）\n- **Why did** they **leave**?（他们为什么离开？）\n- **How did** you **get** there?（你怎么去那儿的？）\n\n以上wh+did公式适合问宾语、地点等；who本身作主语时可直接用Who called?，不在无强调时强制添加did。"
+    },
+    {
+      "type": "rule",
+      "title": "时态一致：when 从句",
+      "content": "描述过去时间框架，可依据事件用途使用一般过去时或过去进行时等，不必两边时态形式完全相同。\nWhen I was young, I liked puzzles.讲过去状态和习惯。\nWhen the bell rang, I was drawing.讲过去事件与当时进行的背景。\n不同分句谈不同时段时，也可出现不同时间形式。"
+    },
+    {
+      "type": "mistake",
+      "title": "常见错误",
+      "content": "❌ 错误：He **didn't went** home.（didn't 后用原形）\n✅ 正确：He **didn't go** home.\n\n❌ 错误：**Did** she **liked** it?（Did 后用原形）\n✅ 正确：**Did** she **like** it?\n\n❌ 错误：What **did** you **did**?（重复 did）\n✅ 正确：What **did** you **do**?\n\n---"
+    }
+  ],
+  "past_simple_06": [
+    {
+      "type": "rule",
+      "title": "核心：表示\"过去\"的时间状语",
+      "content": "这些词组帮助定位过去；若强调那时正在进行也可用过去进行时等，不能把时间词当自动时态开关。\n\n### 一、yesterday 系列\n\n| 时间状语 | 中文 | 例句 |\n|---------|------|------|\n| yesterday | 昨天 | I **met** him **yesterday**. |\n| yesterday morning | 昨天早上 | She **left** **yesterday morning**. |\n| yesterday afternoon | 昨天下午 | We **had** a meeting **yesterday afternoon**. |\n| the day before yesterday | 前天 | He **arrived** **the day before yesterday**. |\n| last night | 昨晚 | I **slept** well **last night**. |\n\n### 二、last 系列\n\n| 时间状语 | 中文 | 例句 |\n|---------|------|------|\n| last week | 上周 | We **visited** grandma **last week**. |\n| last month | 上月 | He **moved** here **last month**. |\n| last year | 去年 | I **studied** English **last year**. |\n| last Sunday | 上周日 | They **played** football **last Sunday**. |\n| last summer | 去年夏天 | She **went** to Paris **last summer**. |\n\n### 三、... ago 系列\n\n| 时间状语 | 中文 | 例句 |\n|---------|------|------|\n| a moment ago | 刚才 | He **left** **a moment ago**. |\n| two days ago | 两天前 | I **arrived** **two days ago**. |\n| a week ago | 一周前 | She **called** me **a week ago**. |\n| three years ago | 三年前 | They **moved** here **three years ago**. |\n| long long ago | 很久以前 | Once upon a time, **long long ago**... |\n\n### 四、in + 过去年份\n\n| 时间状语 | 中文 | 例句 |\n|---------|------|------|\n| in 1990 | 在 1990 年 | He **was** born **in 1990**. |\n| in 2008 | 在 2008 年 | We **moved** here **in 2008**. |\n| in those days | 那些日子 | People **lived** simply **in those days**. |\n\n### 五、just now / at that time / once\n\n- I saw him **just now**.（我刚才见到他了。）\n- He was busy **at that time**.（那时他忙。）\n- She **once** lived in Shanghai.（她曾住在上海。）"
+    },
+    {
+      "type": "mistake",
+      "title": "常见错误",
+      "content": "The class visited the garden yesterday.用于明确过去事件的普通叙述。\nThe class was visiting the garden at ten yesterday.强调昨天十点的过程。两者都可含yesterday。\nShe had a party last night.中had是have的一般过去式；不能把She has a party...中的has单独误称为现在完成时。完成结构还需have/has + 过去分词。"
+    }
+  ],
+  "present_continuous_04": [
+    {
+      "type": "rule",
+      "title": "肯定句",
+      "content": "**结构：主语 + am/is/are + V-ing**\n\n| 主语 | be 动词 | 例句 |\n|------|---------|------|\n| I | am | I **am reading**. |\n| You / We / They | are | They **are playing**. |\n| He / She / It | is | She **is singing**. |\n\n**缩写：**\n- I'm reading.\n- He's playing.\n- They're singing."
+    },
+    {
+      "type": "rule",
+      "title": "否定句",
+      "content": "**在 be 动词后加 not**\n\n- I **am not reading**.（我没在看书。）\n- She **isn't singing**.（她没在唱歌。）\n- They **aren't playing** football.（他们没在踢足球。）"
+    },
+    {
+      "type": "rule",
+      "title": "疑问句",
+      "content": "### 一、一般疑问句：把 be 提前\n\n**结构：Be + 主语 + V-ing?**\n\n- **Are** you **reading**? — Yes, I am. / No, I'm not.\n- **Is** she **singing**? — Yes, she is. / No, she isn't.\n- **Are** they **playing**? — Yes, they are. / No, they aren't.\n\n### 二、特殊疑问句：疑问词 + be + 主语 + V-ing?\n\n- **What are** you **doing**?（你在做什么？）\n- **Where is** he **going**?（他要去哪里？）\n- **Who is** she **talking to**?（她在和谁说话？）\n- **Why are** they **laughing**?（他们在笑什么？）\n\n若who本身问主语，则Who is talking?中who占主语位置，不额外再添一个主语。外层疑问与嵌入疑问语序也要区分。"
+    },
+    {
+      "type": "rule",
+      "title": "现在进行时 vs 一般现在时 对比",
+      "content": "| 对比 | 一般现在时 | 现在进行时 |\n|------|-----------|-----------|\n| 含义 | 经常、习惯 | 现在正在做 |\n| 结构 | 动词原形/三单 | am/is/are + V-ing |\n| 例句 | He **reads** books every day. | He **is reading** a book now. |\n| 时间标志 | always、often、every day | now、Look!、Listen! |\n| 中文提示 | 常常、每天 | 正在、现在 |\n\n**对比例句：**\n- I **cook** dinner every day.（我每天做晚饭。）—— 习惯\n- I **am cooking** dinner now.（我正在做晚饭。）—— 现在进行\n\n表中时间词仅为常见线索，不是排他开关。现在进行时也可表临时阶段或未来安排；一般现在时可描述当前状态。"
+    },
+    {
+      "type": "mistake",
+      "title": "常见错误",
+      "content": "❌ 错误：He **is play** football now.（漏了 -ing）\n✅ 正确：He **is playing** football now.\n\n❌ 错误：She **reading** a book.（漏了 be 动词）\n✅ 正确：She **is reading** a book.\n\n❌ 错误：**Do** you **reading** a book?（进行时的一般疑问用 Are）\n✅ 正确：**Are** you **reading** a book?\n\n---"
+    }
+  ],
+  "present_continuous_05": [
+    {
+      "type": "rule",
+      "title": "什么是状态动词？",
+      "content": "状态动词描述拥有、认知、感受等时，普通中性表达通常用非进行式。按本句意义判断，不把一个词条固定为永远禁止进行；部分强调临时体验的进行用法也可成立。"
+    },
+    {
+      "type": "rule",
+      "title": "六类常见状态用法（通常不用进行式）",
+      "content": "### 一、感官动词\n\n- **see**（看见）—— I **see** a bird. ✅ / I ~~am seeing~~ a bird. ❌\n- **hear**（听见）—— I **hear** music. ✅\n- **smell**（闻起来）—— The food **smells** good. ✅\n- **taste**（尝起来）—— It **tastes** sweet. ✅\n\n**⚠️ 例外：** look 既表\"看起来\"（状态）也表\"看\"（动作）：\n- She **looks** beautiful.（看起来——状态，不用进行时）\n- She **is looking** at the picture.（正在看——动作，可用进行时）\n\n### 二、情感动词\n\n- **like**（喜欢）—— I **like** music. ✅ / I ~~am liking~~ ❌\n- **love**（爱）—— She **loves** him. ✅\n- **hate**（讨厌）—— He **hates** rain. ✅\n- **prefer**（更喜欢）—— I **prefer** tea. ✅\n- **want**（想要）—— I **want** a book. ✅\n- **wish**（祝愿）—— I **wish** you luck. ✅\n- **need**（需要）—— She **needs** help. ✅\n\n### 三、思维/认知动词\n\n- **know**（知道）—— I **know** him. ✅ / I ~~am knowing~~ ❌\n- **understand**（理解）—— I **understand** you. ✅\n- **remember**（记得）—— I **remember** it. ✅\n- **forget**（忘记）—— I **forget** his name. ✅\n- **believe**（相信）—— I **believe** you. ✅\n- **think**（认为）—— I **think** he is right. ✅（表\"认为\"）\n- **realize**（意识到）—— I **realize** my mistake. ✅\n\n**⚠️ 例外：** think 表\"思考\"（动作）时可用进行时：\n- I **am thinking** about the problem.（我正在思考这个问题。）\n\n### 四、拥有动词\n\n- **have**（有）—— I **have** a book. ✅ / I ~~am having~~ ❌\n- **own**（拥有）—— She **owns** a car. ✅\n- **belong to**（属于）—— This **belongs to** me. ✅\n- **possess**（拥有）—— He **possesses** talent. ✅\n\n**⚠️ 例外：** have 表\"吃/进行\"（动作）时可用进行时：\n- I **am having** breakfast.（我在吃早餐。）\n- She **is having** a party.（她在办派对。）\n\n### 五、度量与\"是\"类动词\n\n- **be**（是）—— He **is** tall. ✅ / He ~~is being~~ tall. ❌（除非表\"故意表现\"）\n- **cost**（花费）—— It **costs** 10 yuan. ✅\n- **measure**（量起来）—— The room **measures** 5 m. ✅\n- **weigh**（重）—— It **weighs** 2 kg. ✅\n- **contain**（包含）—— The box **contains** books. ✅\n- **include**（包括）—— The list **includes** his name. ✅\n\n**⚠️ 例外：** be 表\"暂时行为\"时可用进行时：\n- He **is being** silly.（他正在犯傻。—— 暂时的行为）\n- You **are being** kind.（你现在真好。—— 暂时表现）\n\n### 六、其他常用状态动词\n\n- **seem**（似乎）—— He **seems** happy. ✅\n- **appear**（显得）—— She **appears** tired. ✅\n- **mean**（意味着）—— What does this **mean**? ✅\n- **matter**（要紧）—— It doesn't **matter**. ✅\n\n以上按典型状态意义展示，不是六类词条在任何用法都禁止进行。The chef is tasting the soup.表主动品尝；She is weighing the parcel.表正在称重；I am seeing the dentist tomorrow.表安排就诊。这些与tastes sweet、weighs two kilos、see a bird的意义不同。"
+    },
+    {
+      "type": "mistake",
+      "title": "常见错误",
+      "content": "❌ 错误：I **am knowing** him well.（know 是状态动词）\n✅ 正确：I **know** him well.\n\n❌ 错误：She **is wanting** some water.（want 是状态动词）\n✅ 正确：She **wants** some water.\n\n❌ 错误：This book **is belonging** to me.（belong 是状态动词）\n✅ 正确：This book **belongs** to me.\n\n❌ 错误：He **is having** two brothers.（have 表\"拥有\"）\n✅ 正确：He **has** two brothers.\n\n✅ 正确（对照）：He **is having** lunch.（have 表\"吃\"是动作）\n\n这些例子针对本课普通中性状态表达；不能由此宣布want、like等在任何特殊语境都绝不能出现进行式。命题优先选know/belong的明确状态或题干指定的通常标准表达。"
+    }
+  ],
+  "present_simple_01": [
+    {
+      "type": "rule",
+      "title": "什么是一般现在时？",
+      "content": "一般现在时（Simple Present Tense）表示**经常发生的动作、习惯、客观真理或现在的状态**。它不强调动作正在进行，而是说明\"通常是这样\"。"
+    },
+    {
+      "type": "rule",
+      "title": "六大时态总览中的位置",
+      "content": "| 时态 | 结构 |\n|------|------|\n| **一般现在时** ⭐ | 主语 + 动词原形（三单 +s） |"
+    },
+    {
+      "type": "rule",
+      "title": "一眼判断",
+      "content": "一般现在时常回答“平时怎么样”，而不是“此刻正在做什么”。\n\n- 习惯：I **get up** at seven every day.\n- 事实：The sun **rises** in the east.\n- 状态：Amy **likes** music."
+    },
+    {
+      "type": "rule",
+      "title": "学习路线",
+      "content": "1. 先判断句子表示习惯、事实还是状态。\n2. 看主语是否为 he、she、it 或单数名词。\n3. 肯定句注意第三人称单数动词变化。\n4. 否定和疑问句正确使用 do / does。\n5. 最后检查频率副词和时间状语的位置。\n\nbe和情态动词另按相应结构处理；实义动词使用does后回原形，并非每个三单主语后的所有词都加s。"
+    },
+    {
+      "type": "rule",
+      "title": "与现在进行时快速对比",
+      "content": "- He **plays** football every Sunday. —— 经常发生，用一般现在时。\n- He **is playing** football now. —— 此刻正在发生，用现在进行时。"
+    },
+    {
+      "type": "rule",
+      "title": "入门自测",
+      "content": "1. 描述日常习惯：My father ___ to work every day. (walk / walks)\n2. 明确按每周固定课表的习惯，用一般现在时：We ___ English on Mondays. (have / has)\n3. Does she ___ milk? (likes / like)\n答案：1. walks；2. have；3. like。"
+    }
+  ],
+  "present_simple_03": [
+    {
+      "type": "rule",
+      "title": "什么是第三人称单数？",
+      "content": "**第三人称单数（简称\"三单\"）**：he、she、it、单个名词或人名。\n\n**规则：主语是三单时，普通实义动词的一般现在时肯定式常加-s/-es；be有is、have有has，使用does或情态动词后动词用原形。**\n\n| 主语类型 | 举例 | 动词形式 |\n|---------|------|---------|\n| 第一人称 I | I **play** football. | 原形 |\n| 第二人称 you | You **play** football. | 原形 |\n| 第三人称单数 | He/She/Tom **plays** football. | 加 -s |\n| 复数 | We/They **play** football. | 原形 |"
+    },
+    {
+      "type": "rule",
+      "title": "三单变化规则（详细）",
+      "content": "### 一、一般情况：直接加 -s\n\n- play → **plays**\n- run → **runs**\n- eat → **eats**\n- read → **reads**\n- like → **likes**\n- want → **wants**\n- know → **knows**\n- say → **says**\n- come → **comes**\n- take → **takes**\n\n### 二、常见s / x / ch / sh结尾加-es；go/do也用-es\n\n- wash → **washes**\n- watch → **watches**\n- teach → **teaches**\n- go → **goes**\n- do → **does**\n- fix → **fixes**\n- pass → **passes**\n- miss → **misses**\n- finish → **finishes**\n\n### 三、辅音字母 + y 结尾：变 y 为 i 加 -es\n\n- study → **studies**\n- fly → **flies**\n- carry → **carries**\n- try → **tries**\n- worry → **worries**\n- cry → **cries**\n- hurry → **hurries**\n\n### 四、元音字母 + y 结尾：直接加 -s\n\n- play → **plays**\n- stay → **stays**\n- buy → **buys**\n- say → **says**\n- enjoy → **enjoys**\n\n### 五、特殊变化\n\n- be → **am / is / are**（三单是 is）\n- have → **has**"
+    },
+    {
+      "type": "rule",
+      "title": "三单标志：常考的动词清单",
+      "content": "| 原形 | 三单 | 原形 | 三单 |\n|------|------|------|------|\n| be | is/am/are | have | has |\n| go | goes | do | does |\n| say | says | get | gets |\n| make | makes | know | knows |\n| think | thinks | take | takes |\n| see | sees | come | comes |\n| want | wants | look | looks |\n| use | uses | find | finds |\n| give | gives | tell | tells |\n| work | works | call | calls |\n| try | tries | ask | asks |\n| need | needs | feel | feels |\n| become | becomes | leave | leaves |\n| put | puts | mean | means |\n| keep | keeps | let | lets |\n| begin | begins | help | helps |\n| talk | talks | turn | turns |\n| start | starts | show | shows |\n| hear | hears | play | plays |\n| run | runs | move | moves |\n| like | likes | live | lives |\n| believe | believes | hold | holds |\n| bring | brings | happen | happens |\n| write | writes | provide | provides |\n| sit | sits | stand | stands |\n| lose | loses | pay | pays |\n| meet | meets | include | includes |\n| read | reads | continue | continues |\n| set | sets | learn | learns |\n| change | changes | lead | leads |\n| understand | understands | watch | watches |\n| follow | follows | imply | implies |"
+    },
+    {
+      "type": "tip",
+      "title": "口诀",
+      "content": "普通动词常加s；常见s/x/ch/sh结尾加es；辅音字母+y变ies，元音+y常直接加s。go→goes，do→does，have→has单独记。be的三单用is；does或情态动词后的实义动词回原形。"
+    },
+    {
+      "type": "mistake",
+      "title": "常见错误",
+      "content": "❌ 错误：He **go** to school every day.\n✅ 正确：He **goes** to school every day.\n\n❌ 错误：She **study** English hard.\n✅ 正确：She **studies** English hard.\n\n❌ 错误：Tom **haves** a book.\n✅ 正确：Tom **has** a book.\n\n---"
+    }
+  ],
+  "present_simple_04": [
+    {
+      "type": "rule",
+      "title": "肯定句",
+      "content": "**结构：主语 + 动词（原形或三单）+ 其他**\n\n- I **like** music.（我喜欢音乐。）\n- She **likes** music.（她喜欢音乐。）\n- They **play** football.（他们踢足球。）\n- He **plays** football.（他踢足球。）"
+    },
+    {
+      "type": "rule",
+      "title": "否定句",
+      "content": "### 一、be 动词的否定：直接加 not\n\n- I **am not** a teacher.\n- She **is not (isn't)** happy.\n- They **are not (aren't)** here.\n\n### 二、实义动词的否定：借助 do/does\n\n**结构：主语 + do/does + not + 动词原形**\n\n- I **don't like** fish.（我不喜欢鱼。）\n- She **doesn't like** fish.（她不喜欢鱼。）—— doesn't 后动词用原形！\n- They **don't play** here.\n- He **doesn't play** here.\n\n**⚠️ 关键：加了 doesn't，后面的动词不能再加 -s！**"
+    },
+    {
+      "type": "rule",
+      "title": "疑问句",
+      "content": "### 一、be 动词的疑问：把 be 提前\n\n**结构：Be + 主语 + 其他?**\n\n- **Are** you happy? — Yes, I am. / No, I'm not.\n- **Is** she a teacher? — Yes, she is. / No, she isn't.\n\n### 二、实义动词的疑问：借助 Do/Does\n\n**结构：Do/Does + 主语 + 动词原形 + 其他?**\n\n- **Do** you **like** music? — Yes, I do. / No, I don't.\n- **Does** she **like** music? — Yes, she does. / No, she doesn't.\n- **Do** they **play** football? \n- **Does** he **play** football?\n\n**⚠️ 关键：加了 Does，后面的动词用原形！**\n\n### 三、特殊疑问句\n\n**结构：疑问词 + do/does + 主语 + 动词原形**\n\n- **Where do** you **live**?（你住在哪里？）\n- **What does** he **do**?（他做什么工作？）\n- **How often do** you **exercise**?（你多久锻炼一次？）\n- **Why does** she **cry**?（她为什么哭？）\n\n当疑问词自身作主语，普通主语问句可用Who lives here?，不套用另加do/does加第二主语的公式。"
+    },
+    {
+      "type": "rule",
+      "title": "短回答模式",
+      "content": "| 问句 | 肯定回答 | 否定回答 |\n|------|---------|---------|\n| Do you like...? | Yes, I do. | No, I don't. |\n| Does he like...? | Yes, he does. | No, he doesn't. |\n| Are you...? | Yes, I am. | No, I'm not. |\n| Is she...? | Yes, she is. | No, she isn't. |"
+    },
+    {
+      "type": "mistake",
+      "title": "常见错误",
+      "content": "❌ 错误：She **doesn't likes** music.（doesn't 后用动词原形）\n✅ 正确：She **doesn't like** music.\n\n❌ 错误：**Does** he **goes** to school?（Does 后用动词原形）\n✅ 正确：**Does** he **go** to school?\n\n❌ 错误：He **not like** fish.（实义动词否定要加 doesn't）\n✅ 正确：He **doesn't like** fish.\n\n---"
+    }
+  ]
+}

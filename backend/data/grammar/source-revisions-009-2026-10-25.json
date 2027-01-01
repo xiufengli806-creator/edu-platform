@@ -1,0 +1,1173 @@
+{
+  "review_method": "assistant_content_revision",
+  "changes": [
+    {
+      "code": "passive_mood_02",
+      "expected_sections": [
+        {
+          "type": "rule",
+          "title": "什么是语态？",
+          "content": "**语态（Voice）** 表示主语和动词之间的关系：\n- **主动语态**：主语是动作的**执行者** → Tom **kicked** the ball.\n- **被动语态**：主语是动作的**承受者** → The ball **was kicked** by Tom."
+        },
+        {
+          "type": "rule",
+          "title": "什么时候用被动语态？",
+          "content": "1. **不知道动作的执行者**：My bike **was stolen**.（我的自行车被偷了。）\n2. **没必要指出执行者**：The window **was broken**.（窗户被打碎了。）\n3. **强调动作的承受者**：**English is spoken** all over the world.（英语在世界各地被使用。）\n4. **客观陈述、科技文章、新闻**：The bridge **was built** in 1990.（这座桥建于 1990 年。）"
+        },
+        {
+          "type": "rule",
+          "title": "被动语态的结构",
+          "content": "**核心公式：主语 + be + 过去分词 (+ by + 执行者)**\n\n**⚠️ be 动词随**时态**和**主语**变化，过去分词不变。**"
+        },
+        {
+          "type": "rule",
+          "title": "不同时态的被动语态",
+          "content": "| 时态 | 主动语态 | 被动语态 |\n|------|---------|---------|\n| 一般现在时 | Tom **kicks** the ball. | The ball **is kicked** by Tom. |\n| 一般过去时 | Tom **kicked** the ball. | The ball **was kicked** by Tom. |\n| 一般将来时 | Tom **will kick** the ball. | The ball **will be kicked** by Tom. |\n| 现在进行时 | Tom **is kicking** the ball. | The ball **is being kicked** by Tom. |\n| 现在完成时 | Tom **has kicked** the ball. | The ball **has been kicked** by Tom. |\n| 情态动词 | Tom **can kick** the ball. | The ball **can be kicked** by Tom. |\n\n**小学重点掌握：** \n1. 一般现在时被动（is/am/are + V-ed）\n2. 一般过去时被动（was/were + V-ed）\n3. 情态动词被动（can/must + be + V-ed）"
+        },
+        {
+          "type": "rule",
+          "title": "主动变被动的步骤",
+          "content": "**例：Tom kicks the ball.**\n\n**步骤 1：** 把宾语 the ball 变成主语 → **The ball** ...\n**步骤 2：** 动词变为 be + 过去分词（保持时态一致）→ The ball **is kicked** ...\n**步骤 3：** 原主语用 by 引出 → The ball is kicked **by Tom**.\n\n**再看一个：**\n- 主动：My mother **made** a cake yesterday.\n- 被动：A cake **was made** by my mother yesterday.\n\n**注意时态一致**：made 是过去时 → 被动也要用 was made（过去时的被动）。"
+        },
+        {
+          "type": "rule",
+          "title": "小学常见被动句",
+          "content": "### 一般现在时的被动\n\n- English **is spoken** all over the world.（英语在世界各地被使用。）\n- Rice **is grown** in the south.（大米在南方种植。）\n- These pictures **are drawn** by a young artist.（这些画是一位年轻画家画的。）\n- The classroom **is cleaned** every day.（教室每天都打扫。）\n- Paper **is made** from wood.（纸是由木头制成的。）\n\n### 一般过去时的被动\n\n- The Great Wall **was built** long ago.（长城是很久以前建造的。）\n- This house **was built** in 1920.（这栋房子建于 1920 年。）\n- The book **was written** by Lu Xun.（这本书是鲁迅写的。）\n- Tom **was taught** by Mr. Wang.（汤姆是王老师教的。）\n- The window **was broken** by a baseball.（窗户被棒球打碎了。）\n\n### 含情态动词的被动\n\n- The work **must be finished** today.（这项工作今天必须完成。）\n- This book **can be borrowed** from the library.（这本书可以从图书馆借。）\n- Children **should be taken care of**.（孩子应该被照顾。）\n- The task **may be completed** tomorrow.（任务可能明天完成。）"
+        },
+        {
+          "type": "rule",
+          "title": "by 短语的使用",
+          "content": "**⚠️ 什么时候省略 by？**\n\n- **执行者不明确或不言自明时省略：**\n  - My watch **was stolen** (by someone). （说话人不知道是谁偷的）\n  - The tree **was planted** (by people) long ago.\n\n- **执行者是泛指的\"人们\"时省略：**\n  - English **is spoken** (by people) in many countries.\n\n- **强调执行者时保留 by：**\n  - This novel **was written by Lu Xun**.（强调作者是鲁迅）\n  - The ball **was kicked by Tom**, not by me."
+        },
+        {
+          "type": "rule",
+          "title": "被动语态的疑问句和否定句",
+          "content": "### 否定句：在 be 动词后加 not\n\n- The window **wasn't broken** by him.（窗户不是他打破的。）\n- English **isn't spoken** in every country.（英语不是每个国家都说。）\n\n### 一般疑问：把 be 提前\n\n- **Was** the letter **written** by you? — Yes, it was. / No, it wasn't.\n- **Is** rice **grown** in the north? — No, it isn't.\n\n### 特殊疑问：疑问词 + be/is + 主语 + V-ed?\n\n- **When was** this bridge **built**?（这座桥什么时候建的？）\n- **Who was** this song **written by**?（这首歌是谁写的？）\n- **Where is** this kind of bird **found**?（这种鸟在哪里能找到？）"
+        },
+        {
+          "type": "rule",
+          "title": "小学课本常见被动表达",
+          "content": "| 英文 | 中文 |\n|------|------|\n| be made of | 由……制成（看得出原材料） |\n| be made from | 由……制成（看不出原材料） |\n| be made in | 在某地制造 |\n| be made by | 由某人制造 |\n| be used for | 用于…… |\n| be used to do | 用来做…… |\n| be famous for | 因……而著名 |\n| be known as | 作为……而闻名 |\n| be interested in | 对……感兴趣 |\n| be born in | 出生于（某地/某年） |\n\n**例句：**\n- This table **is made of** wood.（这张桌子是木头做的。—— 看得出）\n- Wine **is made from** grapes.（葡萄酒是葡萄酿的。—— 已看不出）\n- These cars **are made in** China.（这些车是中国制造的。）\n- This tool **is used for** cutting.（这个工具用于切割。）\n- We **are interested in** English.（我们对英语感兴趣。）\n- He **was born in** 2010.（他出生于 2010 年。）"
+        },
+        {
+          "type": "mistake",
+          "title": "常见错误",
+          "content": "❌ 错误：The book **was wrote** by Mo Yan.（was 后用过去分词）\n✅ 正确：The book **was written** by Mo Yan.\n\n❌ 错误：The room **clean** every day.（缺少 be）\n✅ 正确：The room **is cleaned** every day.\n\n❌ 错误：English **is speaks** all over the world.（应该用过去分词）\n✅ 正确：English **is spoken** all over the world.\n\n❌ 错误：The window was broken **by myself**.（by 后跟宾格 me）\n✅ 正确：The window was broken **by me**.\n\n---"
+        }
+      ],
+      "revised_sections": [
+        {
+          "type": "rule",
+          "title": "什么是语态？",
+          "content": "**语态（Voice）** 表示主语和动词之间的关系：\n- **主动语态**：主语是动作的**执行者** → Tom **kicked** the ball.\n- **被动语态**：主语是动作的**承受者** → The ball **was kicked** by Tom."
+        },
+        {
+          "type": "rule",
+          "title": "什么时候用被动语态？",
+          "content": "1. **不知道动作的执行者**：My bike **was stolen**.（我的自行车被偷了。）\n2. **没必要指出执行者**：The window **was broken**.（窗户被打碎了。）\n3. **强调动作的承受者**：**English is spoken** all over the world.（英语在世界各地被使用。）\n4. **客观陈述、科技文章、新闻**：The bridge **was built** in 1990.（这座桥建于 1990 年。）"
+        },
+        {
+          "type": "rule",
+          "title": "被动语态的结构",
+          "content": "**核心公式：主语 + be + 过去分词 (+ by + 执行者)**\n\n**⚠️ be 动词随**时态**和**主语**变化，过去分词不变。**"
+        },
+        {
+          "type": "rule",
+          "title": "不同时态的被动语态",
+          "content": "| 时态 | 主动语态 | 被动语态 |\n|------|---------|---------|\n| 一般现在时 | Tom **kicks** the ball. | The ball **is kicked** by Tom. |\n| 一般过去时 | Tom **kicked** the ball. | The ball **was kicked** by Tom. |\n| 一般将来时 | Tom **will kick** the ball. | The ball **will be kicked** by Tom. |\n| 现在进行时 | Tom **is kicking** the ball. | The ball **is being kicked** by Tom. |\n| 现在完成时 | Tom **has kicked** the ball. | The ball **has been kicked** by Tom. |\n| 情态动词 | Tom **can kick** the ball. | The ball **can be kicked** by Tom. |\n\n**小学重点掌握：** \n1. 一般现在时被动（is/am/are + 过去分词（含不规则形式））\n2. 一般过去时被动（was/were + 过去分词（含不规则形式））\n3. 情态动词被动（can/must + be + 过去分词（含不规则形式））"
+        },
+        {
+          "type": "rule",
+          "title": "主动变被动的步骤",
+          "content": "**例：Tom kicks the ball.**\n\n**步骤 1：** 把宾语 the ball 变成主语 → **The ball** ...\n**步骤 2：** 动词变为 be + 过去分词（保持时态一致）→ The ball **is kicked** ...\n**步骤 3：** 原主语用 by 引出 → The ball is kicked **by Tom**.\n\n**再看一个：**\n- 主动：My mother **made** a cake yesterday.\n- 被动：A cake **was made** by my mother yesterday.\n\n**注意时态一致**：made 是过去时 → 被动也要用 was made（过去时的被动）。"
+        },
+        {
+          "type": "rule",
+          "title": "小学常见被动句",
+          "content": "### 一般现在时的被动\n\n- English **is spoken** all over the world.（英语在世界各地被使用。）\n- Rice **is grown** in the south.（大米在南方种植。）\n- These pictures **are drawn** by a young artist.（这些画是一位年轻画家画的。）\n- The classroom **is cleaned** every day.（教室每天都打扫。）\n- Paper **is made** from wood.（纸是由木头制成的。）\n\n### 一般过去时的被动\n\n- The Great Wall **was built** long ago.（长城是很久以前建造的。）\n- This house **was built** in 1920.（这栋房子建于 1920 年。）\n- The book **was written** by Lu Xun.（这本书是鲁迅写的。）\n- Tom **was taught** by Mr. Wang.（汤姆是王老师教的。）\n- The window **was broken** by a baseball.（窗户被棒球打碎了。）\n\n### 含情态动词的被动\n\n- The work **must be finished** today.（这项工作今天必须完成。）\n- This book **can be borrowed** from the library.（这本书可以从图书馆借。）\n- Children **should be taken care of**.（孩子应该被照顾。）\n- The task **may be completed** tomorrow.（任务可能明天完成。）"
+        },
+        {
+          "type": "rule",
+          "title": "by 短语的使用",
+          "content": "**⚠️ 什么时候省略 by？**\n\n- **执行者不明确或不言自明时省略：**\n  - My watch **was stolen** (by someone). （说话人不知道是谁偷的）\n  - The tree **was planted** (by people) long ago.\n\n- **执行者是泛指的\"人们\"时省略：**\n  - English **is spoken** (by people) in many countries.\n\n- **强调执行者时保留 by：**\n  - This novel **was written by Lu Xun**.（强调作者是鲁迅）\n  - The ball **was kicked by Tom**, not by me."
+        },
+        {
+          "type": "rule",
+          "title": "被动语态的疑问句和否定句",
+          "content": "### 否定句：在 be 动词后加 not\n\n- The window **wasn't broken** by him.（窗户不是他打破的。）\n- English **isn't spoken** in every country.（英语不是每个国家都说。）\n\n### 一般疑问：把 be 提前\n\n- **Was** the letter **written** by you? — Yes, it was. / No, it wasn't.\n- **Is** rice **grown** in the north? — No, it isn't.\n\n### 特殊疑问：疑问词 + be/is + 主语 + V-ed?\n\n- **When was** this bridge **built**?（这座桥什么时候建的？）\n- **Who was** this song **written by**?（这首歌是谁写的？）\n- **Where is** this kind of bird **found**?（这种鸟在哪里能找到？）\n\n以上先看简单be被动。含情态或完成助动词时，否定/疑问操作第一个有限助动词：Will it be sent? / It has not been sent.，不把末尾be/been随意提前。"
+        },
+        {
+          "type": "rule",
+          "title": "小学课本常见被动表达",
+          "content": "| 英文 | 中文 |\n|------|------|\n| be made of | 由……制成（看得出原材料） |\n| be made from | 由……制成（看不出原材料） |\n| be made in | 在某地制造 |\n| be made by | 由某人制造 |\n| be used for | 用于…… |\n| be used to do | 用来做…… |\n| be famous for | 因……而著名 |\n| be known as | 作为……而闻名 |\n| be interested in | 对……感兴趣 |\n| be born in | 出生于（某地/某年） |\n\n**例句：**\n- This table **is made of** wood.（这张桌子是木头做的。—— 看得出）\n- Wine **is made from** grapes.（葡萄酒是葡萄酿的。—— 已看不出）\n- These cars **are made in** China.（这些车是中国制造的。）\n- This tool **is used for** cutting.（这个工具用于切割。）\n- We **are interested in** English.（我们对英语感兴趣。）\n- He **was born in** 2010.（他出生于 2010 年。）\n\n这里混合了被动结构与常见be加形容词的搭配。be famous for中的famous为形容词，不能因为be开头就判作被动。interested也可按状态形容词使用，需结合语境。"
+        },
+        {
+          "type": "mistake",
+          "title": "常见错误",
+          "content": "❌ 错误：The book **was wrote** by Mo Yan.（was 后用过去分词）\n✅ 正确：The book **was written** by Mo Yan.\n\n❌ 错误：The room **clean** every day.（缺少 be）\n✅ 正确：The room **is cleaned** every day.\n\n❌ 错误：English **is speaks** all over the world.（应该用过去分词）\n✅ 正确：English **is spoken** all over the world.\n\n若仅说明动作执行者是我，通常用by me；by myself还可表示独自或带强调等，需看语境，不能宣布by后任何时候都禁止反身代词。\n\n---"
+        }
+      ],
+      "reason": "区分不规则分词、复合助动词疑问、形容词状态与被动及反身代词语境。"
+    },
+    {
+      "code": "passive_mood_03",
+      "expected_sections": [
+        {
+          "type": "rule",
+          "title": "什么是委婉语气？",
+          "content": "在英语中，用 **would** 和 **could** 可以让请求、邀请、提问更**礼貌**、更**委婉**。"
+        },
+        {
+          "type": "rule",
+          "title": "would 的常见用法",
+          "content": "### 一、Would you like...?（你愿意……吗？/ 你想要……吗？）\n\n**用于礼貌地提供或邀请：**\n\n- **Would you like** some tea?（你想喝点茶吗？）\n- **Would you like** to come to my party?（你愿意来参加我的派对吗？）\n- **Would you like** a hand?（要我帮忙吗？）\n\n**回答：**\n- Yes, I'd like to. / Yes, please.（愿意，谢谢。）\n- I'd love to, but...（我很想去，但是……）\n- No, thanks.（不了，谢谢。）\n\n### 二、Would you please...?（请你……好吗？）\n\n**用于礼貌地请求：**\n\n- **Would you please** open the window?（请你打开窗户好吗？）\n- **Would you please** help me?（你愿意帮我吗？）\n- **Would you please not** smoke here?（请你不要在这里吸烟好吗？）\n\n### 三、I would like...（我想要……）\n\n**比 I want 更礼貌：**\n\n- **I'd like** a glass of water, please.（请给我一杯水。）\n- **I would like to** visit Beijing.（我想参观北京。）\n- **I'd like** to introduce my friend.（我想介绍我的朋友。）\n\n### 四、would 的时态含义\n\n**would 是 will 的过去式：**\n- He said he **would** come.（他说他会来。）—— 过去将来\n- I **would help** you if I could.（如果能帮，我会帮。）—— 委婉虚拟（小学了解）"
+        },
+        {
+          "type": "rule",
+          "title": "could 的常见用法",
+          "content": "### 一、Could you...?（您能……吗？）\n\n**比 Can you...? 更礼貌：**\n\n- **Could you** help me, please?（您能帮我吗？）\n- **Could you** tell me the way to the station?（您能告诉我去车站的路吗？）\n- **Could I** use your pen?（我能用您的钢笔吗？）—— 请求许可\n\n**回答：**\n- Yes, of course. / Sure. / No problem.（可以。）\n- Sorry, I can't. / I'm afraid not.（恐怕不行。）\n\n### 二、can 的过去式 could\n\n**表示过去的能力：**\n- When I was young, I **could** run fast.（我小时候能跑得快。）\n- He **could** swim at the age of 3.（他 3 岁就会游泳。）\n- She **couldn't** speak English then.（她那时不会说英语。）\n\n### 三、Could I have...?（能给我……吗？）\n\n- **Could I have** some water, please?（能给我一些水吗？）\n- **Could I** come in?（我可以进来吗？）"
+        },
+        {
+          "type": "rule",
+          "title": "can vs could 对比",
+          "content": "| 对比 | can | could |\n|------|-----|-------|\n| 时态 | 现在 | 过去 / 委婉 |\n| 语气 | 直接 | 更礼貌 |\n| 例（能力）| I **can** swim. | I **could** swim when I was 5. |\n| 例（请求）| **Can** you help me?（较随意）| **Could** you help me?（更客气）|"
+        },
+        {
+          "type": "rule",
+          "title": "will vs would 对比",
+          "content": "| 对比 | will | would |\n|------|------|-------|\n| 时态 | 现在/将来 | 过去 will / 委婉 |\n| 语气 | 直接 | 更客气 |\n| 例（将来）| I **will** come. | He said he **would** come. |\n| 例（邀请）| **Will** you marry me?（郑重）| **Would** you like some tea?（客气）|"
+        },
+        {
+          "type": "rule",
+          "title": "小学常用的委婉句型清单",
+          "content": "| 委婉表达 | 用途 |\n|---------|------|\n| Would you like some...? | 提供食物/饮料 |\n| Would you like to do...? | 邀请做某事 |\n| Would you please...? | 请求帮助 |\n| I'd like some... | 礼貌点餐 |\n| I'd like to do... | 表达礼貌意愿 |\n| Could you help me? | 请人帮忙 |\n| Could I...? | 请求许可 |\n| Could you tell me...? | 客气询问 |"
+        },
+        {
+          "type": "example",
+          "title": "例句对话",
+          "content": "### 场景 1：在餐厅\n\n- Waiter: **Would you like** something to drink?（您想喝点什么？）\n- You: **I'd like** a glass of orange juice, please.（请给我一杯橙汁。）\n- Waiter: Sure. Anything else?\n- You: **Could** I **have** the menu, please?（能给我看下菜单吗？）\n\n### 场景 2：请人帮忙\n\n- You: **Excuse me, could you** tell me the way to the bank?（打扰了，您能告诉我去银行的路吗？）\n- Passer-by: Sure. Go straight and turn left.\n- You: Thank you very much!\n- Passer-by: You're welcome.\n\n### 场景 3：邀请朋友\n\n- You: **Would you like to** come to my birthday party?（你愿意来我的生日派对吗？）\n- Friend: **I'd love to!** What time?\n- You: At 6 in the evening.\n- Friend: Great! I'll be there.\n\n### 场景 4：请求许可\n\n- Student: **Could I** borrow your dictionary?（我能借用您的词典吗？）\n- Teacher: Of course. Here you are.\n- Student: Thank you.\n- Teacher: Not at all."
+        },
+        {
+          "type": "mistake",
+          "title": "常见错误",
+          "content": "❌ 错误：**Would** you **likes** some tea?（would 后用动词原形）\n✅ 正确：**Would** you **like** some tea?\n\n❌ 错误：Could you **to help** me?（could 后不加 to）\n✅ 正确：Could you **help** me?\n\n❌ 错误：I **would likes** a cup of coffee.\n✅ 正确：I **would like** a cup of coffee.\n\n❌ 错误：**Could** he **went** to the park?（could 后用原形）\n✅ 正确：**Could** he **go** to the park?\n\n---"
+        },
+        {
+          "type": "rule",
+          "title": "本章小结",
+          "content": "**被动语态和委婉语气是小学阶段的进阶内容：**\n\n1. **被动语态**：理解 \"be + 过去分词\" 的结构，能识别简单句的被动形式，会把主动句改成被动句\n2. **would like**：礼貌邀请和点餐，小学高频句型\n3. **could**：礼貌请求，比 can 更客气\n\n**不要求会熟练运用，但要在听力、阅读中认得。**"
+        }
+      ],
+      "revised_sections": [
+        {
+          "type": "rule",
+          "title": "什么是委婉语气？",
+          "content": "在英语中，用 **would** 和 **could** 可以让请求、邀请、提问更**礼貌**、更**委婉**。\n\n礼貌还取决于语调、语境与措辞，could/would并不自动保证每句话更得体；礼貌请求中的could也不必指过去。"
+        },
+        {
+          "type": "rule",
+          "title": "would 的常见用法",
+          "content": "### 一、Would you like...?（你愿意……吗？/ 你想要……吗？）\n\n**用于礼貌地提供或邀请：**\n\n- **Would you like** some tea?（你想喝点茶吗？）\n- **Would you like** to come to my party?（你愿意来参加我的派对吗？）\n- **Would you like** a hand?（要我帮忙吗？）\n\n**回答：**\n- 邀请做事可答Yes, I'd like to.；接受饮食可答Yes, please.（愿意，谢谢。）\n- I'd love to, but...（我很想去，但是……）\n- No, thanks.（不了，谢谢。）\n\n### 二、Would you please...?（请你……好吗？）\n\n**用于礼貌地请求：**\n\n- **Would you please** open the window?（请你打开窗户好吗？）\n- **Would you please** help me?（你愿意帮我吗？）\n- **Would you please not** smoke here?（请你不要在这里吸烟好吗？）\n\n### 三、I would like...（我想要……）\n\n**比 I want 更礼貌：**\n\n- **I'd like** a glass of water, please.（请给我一杯水。）\n- **I would like to** visit Beijing.（我想参观北京。）\n- **I'd like** to introduce my friend.（我想介绍我的朋友。）\n\n### 四、would 的时态含义\n\n**would 是 will 的过去式：**\n- He said he **would** come.（他说他会来。）—— 过去将来\n- I **would help** you if I could.（如果能帮，我会帮。）—— 委婉虚拟（小学了解）"
+        },
+        {
+          "type": "rule",
+          "title": "could 的常见用法",
+          "content": "### 一、Could you...?（您能……吗？）\n\n**比 Can you...? 更礼貌：**\n\n- **Could you** help me, please?（您能帮我吗？）\n- **Could you** tell me the way to the station?（您能告诉我去车站的路吗？）\n- **Could I** use your pen?（我能用您的钢笔吗？）—— 请求许可\n\n**回答：**\n- Yes, of course. / Sure. / No problem.（可以。）\n- Sorry, I can't. / I'm afraid not.（恐怕不行。）\n\n### 二、can 的过去式 could\n\n**表示过去的能力：**\n- When I was young, I **could** run fast.（我小时候能跑得快。）\n- He **could** swim at the age of 3.（他 3 岁就会游泳。）\n- She **couldn't** speak English then.（她那时不会说英语。）\n\n### 三、Could I have...?（能给我……吗？）\n\n- **Could I have** some water, please?（能给我一些水吗？）\n- **Could I** come in?（我可以进来吗？）"
+        },
+        {
+          "type": "rule",
+          "title": "can vs could 对比",
+          "content": "| 对比 | can | could |\n|------|-----|-------|\n| 时态 | 现在 | 过去 / 委婉 |\n| 语气 | 直接 | 更礼貌 |\n| 例（能力）| I **can** swim. | I **could** swim when I was 5. |\n| 例（请求）| **Can** you help me?（较随意）| **Could** you help me?（更客气）|\n\n表格为常见倾向，不把Can you...?一概认作不礼貌，也不把Could you...?的每次出现都读成过去能力。"
+        },
+        {
+          "type": "rule",
+          "title": "will vs would 对比",
+          "content": "| 对比 | will | would |\n|------|------|-------|\n| 时态 | 现在/将来 | 过去 will / 委婉 |\n| 语气 | 直接 | 更客气 |\n| 例（将来）| I **will** come. | He said he **would** come. |\n| 例（邀请）| **Will** you marry me?（郑重）| **Would** you like some tea?（客气）|"
+        },
+        {
+          "type": "rule",
+          "title": "小学常用的委婉句型清单",
+          "content": "| 委婉表达 | 用途 |\n|---------|------|\n| Would you like some...? | 提供食物/饮料 |\n| Would you like to do...? | 邀请做某事 |\n| Would you please...? | 请求帮助 |\n| I'd like some... | 礼貌点餐 |\n| I'd like to do... | 表达礼貌意愿 |\n| Could you help me? | 请人帮忙 |\n| Could I...? | 请求许可 |\n| Could you tell me...? | 客气询问 |"
+        },
+        {
+          "type": "example",
+          "title": "例句对话",
+          "content": "### 场景 1：在餐厅\n\n- Waiter: **Would you like** something to drink?（您想喝点什么？）\n- You: **I'd like** a glass of orange juice, please.（请给我一杯橙汁。）\n- Waiter: Sure. Anything else?\n- You: **Could** I **have** the menu, please?（能给我看下菜单吗？）\n\n### 场景 2：请人帮忙\n\n- You: **Excuse me, could you** tell me the way to the bank?（打扰了，您能告诉我去银行的路吗？）\n- Passer-by: Sure. Go straight and turn left.\n- You: Thank you very much!\n- Passer-by: You're welcome.\n\n### 场景 3：邀请朋友\n\n- You: **Would you like to** come to my birthday party?（你愿意来我的生日派对吗？）\n- Friend: **I'd love to!** What time?\n- You: At 6 in the evening.\n- Friend: Great! I'll be there.\n\n### 场景 4：请求许可\n\n- Student: **Could I** borrow your dictionary?（我能借用您的词典吗？）\n- Teacher: Of course. Here you are.\n- Student: Thank you.\n- Teacher: Not at all."
+        },
+        {
+          "type": "mistake",
+          "title": "常见错误",
+          "content": "❌ 错误：**Would** you **likes** some tea?（would 后用动词原形）\n✅ 正确：**Would** you **like** some tea?\n\n❌ 错误：Could you **to help** me?（could 后不加 to）\n✅ 正确：Could you **help** me?\n\n❌ 错误：I **would likes** a cup of coffee.\n✅ 正确：I **would like** a cup of coffee.\n\n❌ 错误：**Could** he **went** to the park?（could 后用原形）\n✅ 正确：**Could** he **go** to the park?\n\n---"
+        },
+        {
+          "type": "rule",
+          "title": "本章小结",
+          "content": "**被动语态和委婉语气是小学阶段的进阶内容：**\n\n1. **被动语态**：理解 \"be + 过去分词\" 的结构，能识别简单句的被动形式，会把主动句改成被动句\n2. **would like**：礼貌邀请和点餐，小学高频句型\n3. **could**：礼貌请求，比 can 更客气\n\n**不要求会熟练运用，但要在听力、阅读中认得。**"
+        }
+      ],
+      "reason": "限定礼貌倾向，并区分饮食与活动邀请的回应。"
+    },
+    {
+      "code": "present_perfect_01",
+      "expected_sections": [
+        {
+          "type": "rule",
+          "title": "什么是现在完成时？",
+          "content": "现在完成时（Present Perfect Tense）表示**过去发生的动作对现在的影响**，或**从过去持续到现在的动作/状态**。它是\"过去\"和\"现在\"的桥梁。"
+        },
+        {
+          "type": "rule",
+          "title": "结构",
+          "content": "**主语 + have / has + 过去分词**\n\n| 主语 | 助动词 |\n|------|--------|\n| I / You / We / They | **have** |\n| He / She / It | **has** |\n\n**例句：**\n- I **have finished** my homework.（我已经完成了作业。）\n- She **has gone** to Beijing.（她去北京了。）\n- They **have lived** here for 10 years.（他们在这里住了 10 年。）"
+        },
+        {
+          "type": "rule",
+          "title": "一眼判断",
+          "content": "现在完成时像一座桥，一头连着过去，一头连着现在。\n\n- 过去做完，现在有结果：I **have lost** my key. （现在还找不到钥匙。）\n- 过去开始，持续到现在：We **have lived** here for five years.\n- 截止现在的经历：She **has visited** Shanghai twice."
+        },
+        {
+          "type": "rule",
+          "title": "判断五步法",
+          "content": "1. 看动作是否与现在有联系。\n2. 看是结果、持续还是经历。\n3. 看有没有 already、yet、ever、never、for、since 等线索，但不只靠标志词。\n4. 根据主语选 have 或 has。\n5. 检查后面是否使用过去分词。"
+        },
+        {
+          "type": "rule",
+          "title": "与一般过去时快速对比",
+          "content": "- I **finished** my homework at seven. —— 说明确过去时间，用一般过去时。\n- I **have finished** my homework. —— 强调现在已经完成，可以做别的事了。"
+        },
+        {
+          "type": "mistake",
+          "title": "常见错误预警",
+          "content": "- have/has 后用过去分词，不是一般过去式。\n- 不和 yesterday、last week、two days ago 等明确过去时间直接搭配。\n- for 后接时间段，since 后接时间点或过去时从句。"
+        },
+        {
+          "type": "rule",
+          "title": "入门自测",
+          "content": "1. She ___ finished her lunch. (has / have)\n2. I have ___ that film. (saw / seen)\n3. We have lived here ___ 2020. (for / since)\n\n**答案：**1. has；2. seen；3. since。\n\n---"
+        }
+      ],
+      "revised_sections": [
+        {
+          "type": "rule",
+          "title": "什么是现在完成时？",
+          "content": "现在完成时（Present Perfect Tense）表示**过去发生的动作对现在的影响**，或**从过去持续到现在的动作/状态**。它是\"过去\"和\"现在\"的桥梁。"
+        },
+        {
+          "type": "rule",
+          "title": "结构",
+          "content": "**主语 + have / has + 过去分词**\n\n| 主语 | 助动词 |\n|------|--------|\n| I / You / We / They | **have** |\n| He / She / It | **has** |\n\n**例句：**\n- I **have finished** my homework.（我已经完成了作业。）\n- She **has gone** to Beijing.（她去北京了。）\n- They **have lived** here for 10 years.（他们在这里住了 10 年。）"
+        },
+        {
+          "type": "rule",
+          "title": "一眼判断",
+          "content": "现在完成时像一座桥，一头连着过去，一头连着现在。\n\n- 过去做完，现在有结果：I **have lost** my key. （现在还找不到钥匙。）\n- 过去开始，持续到现在：We **have lived** here for five years.\n- 截止现在的经历：She **has visited** Shanghai twice.\n\n这些是典型语境的解读，具体结果须结合上下文；看过不保证记得所有情节。完成时也可用于截止现在的经历或持续状态，不都表示已经结束。"
+        },
+        {
+          "type": "rule",
+          "title": "判断五步法",
+          "content": "1. 看动作是否与现在有联系。\n2. 看是结果、持续还是经历。\n3. 看有没有 already、yet、ever、never、for、since 等线索，但不只靠标志词。\n4. 根据主语选 have 或 has。\n5. 检查后面是否使用过去分词。"
+        },
+        {
+          "type": "rule",
+          "title": "与一般过去时快速对比",
+          "content": "- I **finished** my homework at seven. —— 说明确过去时间，用一般过去时。\n- I **have finished** my homework. —— 强调现在已经完成，可以做别的事了。"
+        },
+        {
+          "type": "mistake",
+          "title": "常见错误预警",
+          "content": "- have/has 后用过去分词，不是一般过去式。\n- 不和 yesterday、last week、two days ago 等明确过去时间直接搭配。\n- for 后接时间段，since 后接时间点或过去时从句。"
+        },
+        {
+          "type": "rule",
+          "title": "入门自测",
+          "content": "1. She ___ finished her lunch. (has / have)\n2. I have ___ that film. (saw / seen)\n3. We have lived here ___ 2020. (for / since)\n\n**答案：**1. has；2. seen；3. since。\n\n---"
+        }
+      ],
+      "reason": "避免把完成时结果示例读成脱离语境的必然事实。"
+    },
+    {
+      "code": "present_perfect_02",
+      "expected_sections": [
+        {
+          "type": "rule",
+          "title": "两种核心用法",
+          "content": "### 一、过去发生的动作对现在造成影响\n\n**动作发生在过去，但结果/影响持续到现在。**\n\n- I **have lost** my key.（我丢了钥匙。—— 结果：现在没有钥匙）\n- She **has finished** her homework.（她完成了作业。—— 结果：现在可以玩了）\n- We **have bought** a new car.（我们买了新车。—— 结果：现在有新车）\n- He **has broken** his leg.（他摔断了腿。—— 结果：现在腿还伤着）\n- I **have seen** this movie.（我看过这部电影。—— 结果：现在知道剧情了）\n\n### 二、从过去开始持续到现在的动作或状态\n\n**常和 for / since 连用，表示\"至今\"。**\n\n- I **have known** him for 10 years.（我认识他 10 年了。—— 现在还认识）\n- She **has lived** here since 2010.（她从 2010 年起住在这里。—— 现在还住）\n- They **have been** married for 20 years.（他们结婚 20 年了。—— 还在一起）\n- We **have studied** English since primary school.（我们从小学开始学英语。—— 还在学）\n- He **has worked** here for three years.（他在这里工作三年了。—— 还在工作）"
+        },
+        {
+          "type": "rule",
+          "title": "现在完成时的三种常见句型",
+          "content": "### 一、已完成：\"Have you done it yet?\"\n\n- I **have already had** breakfast.（我已经吃过早餐了。）\n- She **has finished** her book.（她看完了那本书。）\n- We **have just arrived**.（我们刚到。）\n\n### 二、经历：\"Have you ever been to...?\"\n\n- **Have** you **ever eaten** sushi?（你吃过寿司吗？）\n- He **has never seen** snow.（他从没见过雪。）\n- I **have been** to Beijing twice.（我去过北京两次。）\n\n### 三、持续：\"have/has + 延续性动词 + for/since\"\n\n- I **have had** this bike for two years.（这辆自行车我买了两年了。）\n- She **has taught** here since 2005.（她从 2005 年起在这里教书。）\n- We **have known** each other for ages.（我们认识很久了。）"
+        },
+        {
+          "type": "rule",
+          "title": "现在完成时 vs 一般过去时 区别",
+          "content": "**核心区别：是否和现在有关联**\n\n| 对比 | 一般过去时 | 现在完成时 |\n|------|-----------|-----------|\n| 时间 | 明确的过去时间 | 不指定时间，与现在相关 |\n| 强调 | 什么时候发生 | 对现在的影响 |\n| 例句 | I **lost** my key **yesterday**. | I **have lost** my key. |\n| 含义 | 昨天丢了（也许找到了） | 丢了（现在还没有） |\n\n**对比例句：**\n- She **lived** in Beijing for 3 years.（她曾住在北京三年。—— 现在不住了）\n- She **has lived** in Beijing for 3 years.（她住在北京三年了。—— 现在还在）\n\n- I **read** that book last month.（我上个月读了那本书。—— 时间明确）\n- I **have read** that book.（我读过那本书。—— 强调现在的状态：知道内容）"
+        },
+        {
+          "type": "mistake",
+          "title": "常见错误",
+          "content": "❌ 错误：I **have saw** that movie.（have 后用过去分词，不是过去式）\n✅ 正确：I **have seen** that movie.\n\n❌ 错误：I **have lost** my key yesterday.（有明确过去时间用一般过去时）\n✅ 正确：I **lost** my key yesterday. / I **have lost** my key.\n\n---"
+        }
+      ],
+      "revised_sections": [
+        {
+          "type": "rule",
+          "title": "两种核心用法",
+          "content": "### 一、过去发生的动作对现在造成影响\n\n**动作发生在过去，但结果/影响持续到现在。**\n\n- I **have lost** my key.（我丢了钥匙。—— 结果：现在没有钥匙）\n- She **has finished** her homework.（她完成了作业。—— 结果：现在可以玩了）\n- We **have bought** a new car.（我们买了新车。—— 结果：现在有新车）\n- He **has broken** his leg.（他摔断了腿。—— 结果：现在腿还伤着）\n- I **have seen** this movie.（我看过这部电影。—— 结果：有看过的经历，不保证仍记得全部剧情）\n\n### 二、从过去开始持续到现在的动作或状态\n\n**常和 for / since 连用，表示\"至今\"。**\n\n- I **have known** him for 10 years.（我认识他 10 年了。—— 现在还认识）\n- She **has lived** here since 2010.（她从 2010 年起住在这里。—— 现在还住）\n- They **have been** married for 20 years.（他们结婚 20 年了。—— 还在一起）\n- We **have studied** English since primary school.（我们从小学开始学英语。—— 还在学）\n- He **has worked** here for three years.（他在这里工作三年了。—— 还在工作）\n\n结果例子结合给定语境理解，不把形式本身当作所有现实后果的保证。"
+        },
+        {
+          "type": "rule",
+          "title": "现在完成时的三种常见句型",
+          "content": "### 一、已完成：\"Have you done it yet?\"\n\n- I **have already had** breakfast.（我已经吃过早餐了。）\n- She **has finished** her book.（她看完了那本书。）\n- We **have just arrived**.（我们刚到。）\n\n### 二、经历：\"Have you ever been to...?\"\n\n- **Have** you **ever eaten** sushi?（你吃过寿司吗？）\n- He **has never seen** snow.（他从没见过雪。）\n- I **have been** to Beijing twice.（我去过北京两次。）\n\n### 三、持续：\"have/has + 延续性动词 + for/since\"\n\n- I **have had** this bike for two years.（这辆自行车我买了两年了。）\n- She **has taught** here since 2005.（她从 2005 年起在这里教书。）\n- We **have known** each other for ages.（我们认识很久了。）"
+        },
+        {
+          "type": "rule",
+          "title": "现在完成时 vs 一般过去时 区别",
+          "content": "一般过去时把事件放在过去框架；现在完成时从现在回看经历、结果或持续。是否有现实影响不是简单的唯一分界：昨天弄坏的门也可现在仍坏。\nShe lived here when she was a child.只回顾童年，不能仅凭过去式断言现在已不住。\nShe has lived here for three years.在明确持续至今的语境表示至今居住三年。若上下文说刚刚结束，也须按实际语境解读。\nI have read that book.说明读过，不保证永远记住内容。"
+        },
+        {
+          "type": "mistake",
+          "title": "常见错误",
+          "content": "❌ 错误：I **have saw** that movie.（have 后用过去分词，不是过去式）\n✅ 正确：I **have seen** that movie.\n\n❌ 错误：I **have lost** my key yesterday.（有明确过去时间用一般过去时）\n✅ 正确：I **lost** my key yesterday. / I **have lost** my key.\n\n---"
+        }
+      ],
+      "reason": "纠正过去式一定不再居住及看过必知剧情的绝对推断。"
+    },
+    {
+      "code": "present_perfect_03",
+      "expected_sections": [
+        {
+          "type": "rule",
+          "title": "助动词 have / has",
+          "content": "**have / has 是助动词，本身没有意义，只起帮助构成时态的作用。**\n\n| 主语 | have/has |\n|------|---------|\n| I / You / We / They | have |\n| He / She / It | has |\n| 单数第三人称 | has |\n| 复数 | have |"
+        },
+        {
+          "type": "rule",
+          "title": "过去分词",
+          "content": "### 规则动词的过去分词 = 过去式（加 -ed）\n\n| 原形 | 过去式 | 过去分词 |\n|------|--------|---------|\n| play | played | played |\n| watch | watched | watched |\n| study | studied | studied |\n| stop | stopped | stopped |\n| live | lived | lived |\n\n### 不规则动词的过去分词（必须记忆）\n\n| 原形 | 过去式 | 过去分词 |\n|------|--------|---------|\n| be | was/were | been |\n| do | did | done |\n| go | went | gone |\n| come | came | come |\n| see | saw | seen |\n| eat | ate | eaten |\n| take | took | taken |\n| give | gave | given |\n| write | wrote | written |\n| speak | spoke | spoken |\n| know | knew | known |\n| have | had | had |\n| say | said | said |\n| tell | told | told |\n| make | made | made |\n| read | read | read |\n| find | found | found |\n| buy | bought | bought |\n| think | thought | thought |\n| drink | drank | drunk |\n| swim | swam | swum |\n| run | ran | run |\n| sing | sang | sung |\n| begin | began | begun |\n\n**⚠️ 注意：** \n- gone vs been：**has gone to** = 去了没回来；**has been to** = 去过已回来\n- 例：He **has gone to** Beijing.（他去北京了，还没回来。）\n- 例：He **has been to** Beijing twice.（他去过北京两次。）"
+        },
+        {
+          "type": "rule",
+          "title": "三种句式",
+          "content": "### 一、肯定句：主语 + have/has + 过去分词\n- I **have finished** my work.\n- She **has visited** Paris.\n\n### 二、否定句：主语 + have/has + not + 过去分词\n- I **haven't finished** my work.\n- She **hasn't visited** Paris.\n\n### 三、一般疑问：Have/Has + 主语 + 过去分词?\n- **Have** you **finished**? — Yes, I have. / No, I haven't.\n- **Has** she **visited** Paris? — Yes, she has. / No, she hasn't.\n\n### 四、特殊疑问：疑问词 + have/has + 主语 + 过去分词?\n- **Where have** you **been**?（你去哪儿了？）\n- **What have** you **done**?（你做了什么？）\n- **How long have** you **lived** here?（你在这里住了多久？）\n- **How many books have** you **read**?（你读了多少本书？）"
+        },
+        {
+          "type": "rule",
+          "title": "缩写形式",
+          "content": "- I've finished = I have finished\n- He's gone = He has gone\n- She's seen = She has seen\n- I haven't = I have not\n- She hasn't = She has not\n\n**⚠️ 注意：** \n- He's gone 中的 's = has（不是 is）—— 根据后面单词判断\n- He's happy 中的 's = is（Happy 是形容词）\n- He's gone 中的 's = has（Gone 是过去分词）"
+        },
+        {
+          "type": "mistake",
+          "title": "常见错误",
+          "content": "❌ 错误：He **have** finished.（第三人称单数用 has）\n✅ 正确：He **has** finished.\n\n❌ 错误：I **have wrote** the letter.（have 后用过去分词 written）\n✅ 正确：I **have written** the letter.\n\n❌ 错误：**Have** she **finished**?（she 用 Has）\n✅ 正确：**Has** she **finished**?\n\n---"
+        }
+      ],
+      "revised_sections": [
+        {
+          "type": "rule",
+          "title": "助动词 have / has",
+          "content": "**have / has 是助动词，此处不表示拥有，而帮助构成从现在回看过去的完成结构。**\n\n| 主语 | have/has |\n|------|---------|\n| I / You / We / They | have |\n| He / She / It | has |\n| 单数第三人称 | has |\n| 复数 | have |"
+        },
+        {
+          "type": "rule",
+          "title": "过去分词",
+          "content": "### 规则动词的过去分词 = 过去式（加 -ed）\n\n| 原形 | 过去式 | 过去分词 |\n|------|--------|---------|\n| play | played | played |\n| watch | watched | watched |\n| study | studied | studied |\n| stop | stopped | stopped |\n| live | lived | lived |\n\n### 不规则动词的过去分词（必须记忆）\n\n| 原形 | 过去式 | 过去分词 |\n|------|--------|---------|\n| be | was/were | been |\n| do | did | done |\n| go | went | gone |\n| come | came | come |\n| see | saw | seen |\n| eat | ate | eaten |\n| take | took | taken |\n| give | gave | given |\n| write | wrote | written |\n| speak | spoke | spoken |\n| know | knew | known |\n| have | had | had |\n| say | said | said |\n| tell | told | told |\n| make | made | made |\n| read | read | read |\n| find | found | found |\n| buy | bought | bought |\n| think | thought | thought |\n| drink | drank | drunk |\n| swim | swam | swum |\n| run | ran | run |\n| sing | sang | sung |\n| begin | began | begun |\n\n**⚠️ 注意：** \n- gone vs been：**has gone to** = 去了没回来；**has been to** = 去过已回来\n- 例：He **has gone to** Beijing.（他去北京了，还没回来。）\n- 例：He **has been to** Beijing twice.（他去过北京两次。）\n\nhas gone to与has been to在本课典型语境分别突出去了尚未返回、去过的经历；题目会给出此刻是否在场等线索，不只背中文来猜实际位置。"
+        },
+        {
+          "type": "rule",
+          "title": "三种句式",
+          "content": "### 一、肯定句：主语 + have/has + 过去分词\n- I **have finished** my work.\n- She **has visited** Paris.\n\n### 二、否定句：主语 + have/has + not + 过去分词\n- I **haven't finished** my work.\n- She **hasn't visited** Paris.\n\n### 三、一般疑问：Have/Has + 主语 + 过去分词?\n- **Have** you **finished**? — Yes, I have. / No, I haven't.\n- **Has** she **visited** Paris? — Yes, she has. / No, she hasn't.\n\n### 四、特殊疑问：疑问词 + have/has + 主语 + 过去分词?\n- **Where have** you **been**?（你去哪儿了？）\n- **What have** you **done**?（你做了什么？）\n- **How long have** you **lived** here?（你在这里住了多久？）\n- **How many books have** you **read**?（你读了多少本书？）"
+        },
+        {
+          "type": "rule",
+          "title": "缩写形式",
+          "content": "缩写要结合整个结构识别：She has written the note.可缩为She's written the note.；She is happy.可缩为She's happy.。\n不能只看过去分词就把所有's都自动展开has：The note is written in ink.是被动/状态结构。\n需要展开缩写的题目应明确正在谈完成动作、被动或状态，避免He's gone等在特殊语境中的两种展开混成唯一答案。"
+        },
+        {
+          "type": "mistake",
+          "title": "常见错误",
+          "content": "❌ 错误：He **have** finished.（第三人称单数用 has）\n✅ 正确：He **has** finished.\n\n❌ 错误：I **have wrote** the letter.（have 后用过去分词 written）\n✅ 正确：I **have written** the letter.\n\n❌ 错误：**Have** she **finished**?（she 用 Has）\n✅ 正确：**Has** she **finished**?\n\n---"
+        }
+      ],
+      "reason": "限定have助动含义，避免只凭后接分词误判缩写is/has。"
+    },
+    {
+      "code": "present_perfect_04",
+      "expected_sections": [
+        {
+          "type": "rule",
+          "title": "四个副词的区别与用法",
+          "content": "| 副词 | 中文 | 用于 | 位置 | 例句 |\n|------|------|------|------|------|\n| **already** | 已经 | 肯定句 | 助动词后 | I have **already** eaten. |\n| **yet** | 还（没）；已经……了吗 | 否定句/疑问句 | 句末 | I haven't eaten **yet**. / Have you eaten **yet**? |\n| **ever** | 曾经 | 疑问句 | 助动词后 | Have you **ever** been to Paris? |\n| **never** | 从不 | 肯定句（意义否定） | 助动词后 | I have **never** seen snow. |"
+        },
+        {
+          "type": "rule",
+          "title": "already 详解",
+          "content": "**already = 已经，用于肯定句，表示动作比预期完成更早。**\n\n- I **have already finished** my homework.（我已经完成作业了。）\n- She **has already left**.（她已经离开了。）\n- We **have already seen** that movie.（我们已经看过那部电影。）\n\n**⚠️ already 也可用于一般过去时和一般将来时：**\n- He **already knew** about it.（他早就知道了。）\n- By next month, I **will have already graduated**.（到下月我就毕业了。）"
+        },
+        {
+          "type": "rule",
+          "title": "yet 详解",
+          "content": "**yet = 还没有；已经……了吗？用于否定句和疑问句，放句末。**\n\n**否定句：yet = 还（没）**\n- I haven't finished **yet**.（我还没完成。）\n- She hasn't arrived **yet**.（她还没到。）\n- They haven't eaten **yet**.（他们还没吃饭。）\n\n**疑问句：yet = ……了吗？**\n- Have you finished **yet**?（你完成了吗？）\n- Has she called **yet**?（她打电话来了吗？）\n- Have they arrived **yet**?（他们到了吗？）"
+        },
+        {
+          "type": "rule",
+          "title": "ever 详解",
+          "content": "**ever = 曾经，主要用于疑问句，谈论经历。**\n\n- Have you **ever** been to Japan?（你去过日本吗？）\n- Have you **ever** eaten sushi?（你吃过寿司吗？）\n- Have you **ever** met a celebrity?（你见过名人吗？）\n- What is the best film you have **ever** seen?（你看过的最好的电影是什么？）\n\n**⚠️ ever 也可用于最高级和比较级后：**\n- It's the most interesting book I have **ever** read.（这是我最有趣的一本书。）"
+        },
+        {
+          "type": "rule",
+          "title": "never 详解",
+          "content": "**never = 从不；从未。本身有否定意义，所以句子用肯定形式。**\n\n- I have **never** seen such a beautiful place.（我从没见过这么美的地方。）\n- She has **never** lied to me.（她从不对我撒谎。）\n- We have **never** been to Shanghai.（我们从没去过上海。）\n\n**⚠️ never 已经含否定，不能再加 not：**\n- ❌ I have not never seen him.\n- ✅ I have never seen him."
+        },
+        {
+          "type": "rule",
+          "title": "四个词的对比",
+          "content": "**同一种意思的不同表达：**\n\n| 中文 | 英文表达 |\n|------|---------|\n| 我已经吃过了。 | I have **already** eaten. |\n| 你吃过了吗？ | Have you eaten **yet**? |\n| 我还没吃。 | I haven't eaten **yet**. |\n| 你去过北京吗？ | Have you **ever** been to Beijing? |\n| 我没去过北京。 | I have **never** been to Beijing. |"
+        },
+        {
+          "type": "mistake",
+          "title": "常见错误",
+          "content": "❌ 错误：I have **yet** finished.（yet 用于否定/疑问，放句末）\n✅ 正确：I have **already** finished. / I haven't finished **yet**.\n\n❌ 错误：Have you **never** been to Paris?（一般疑问用 ever）\n✅ 正确：Have you **ever** been to Paris?\n\n❌ 错误：I **never** have been to Paris.（never 位置在助动词后）\n✅ 正确：I have **never** been to Paris.\n\n---"
+        }
+      ],
+      "revised_sections": [
+        {
+          "type": "rule",
+          "title": "四个副词的区别与用法",
+          "content": "| 副词 | 中文 | 用于 | 位置 | 例句 |\n|------|------|------|------|------|\n| **already** | 已经 | 肯定句 | 助动词后 | I have **already** eaten. |\n| **yet** | 还（没）；已经……了吗 | 否定句/疑问句 | 句末 | I haven't eaten **yet**. / Have you eaten **yet**? |\n| **ever** | 曾经 | 疑问句 | 助动词后 | Have you **ever** been to Paris? |\n| **never** | 从不 | 肯定句（意义否定） | 助动词后 | I have **never** seen snow. |\n\n表中用于和位置都是常见分布，不是绝对限制；already可用于惊讶疑问，never也可在否定预设问句中。"
+        },
+        {
+          "type": "rule",
+          "title": "already 详解",
+          "content": "**already = 已经，用于肯定句，表示动作比预期完成更早。**\n\n- I **have already finished** my homework.（我已经完成作业了。）\n- She **has already left**.（她已经离开了。）\n- We **have already seen** that movie.（我们已经看过那部电影。）\n\n**⚠️ already 也可用于一般过去时和一般将来时：**\n- He **already knew** about it.（他早就知道了。）\n- By next month, I **will have already graduated**.（到下月我就毕业了。）\n\nHave you already finished?可以表示比预期早的惊讶或确认，不因疑问形式就改成yet。"
+        },
+        {
+          "type": "rule",
+          "title": "yet 详解",
+          "content": "**yet = 还没有；已经……了吗？用于否定句和疑问句，放句末。**\n\n**否定句：yet = 还（没）**\n- I haven't finished **yet**.（我还没完成。）\n- She hasn't arrived **yet**.（她还没到。）\n- They haven't eaten **yet**.（他们还没吃饭。）\n\n**疑问句：yet = ……了吗？**\n- Have you finished **yet**?（你完成了吗？）\n- Has she called **yet**?（她打电话来了吗？）\n- Have they arrived **yet**?（他们到了吗？）"
+        },
+        {
+          "type": "rule",
+          "title": "ever 详解",
+          "content": "**ever = 曾经，主要用于疑问句，谈论经历。**\n\n- Have you **ever** been to Japan?（你去过日本吗？）\n- Have you **ever** eaten sushi?（你吃过寿司吗？）\n- Have you **ever** met a celebrity?（你见过名人吗？）\n- What is the best film you have **ever** seen?（你看过的最好的电影是什么？）\n\n**⚠️ ever 也可用于最高级和比较级后：**\n- It's the most interesting book I have **ever** read.（这是我最有趣的一本书。）"
+        },
+        {
+          "type": "rule",
+          "title": "never 详解",
+          "content": "**never = 从不；从未。本身有否定意义，所以句子用肯定形式。**\n\n- I have **never** seen such a beautiful place.（我从没见过这么美的地方。）\n- She has **never** lied to me.（她从不对我撒谎。）\n- We have **never** been to Shanghai.（我们从没去过上海。）\n\n**⚠️ 若普通意思是从未，通常只用never，不再叠加not。特殊的否定never本身可另有逻辑含义，不用于本课无语境判错：**\n- ❌ I have not never seen him.\n- ✅ I have never seen him."
+        },
+        {
+          "type": "rule",
+          "title": "四个词的对比",
+          "content": "**同一种意思的不同表达：**\n\n| 中文 | 英文表达 |\n|------|---------|\n| 我已经吃过了。 | I have **already** eaten. |\n| 你吃过了吗？ | Have you eaten **yet**? |\n| 我还没吃。 | I haven't eaten **yet**. |\n| 你去过北京吗？ | Have you **ever** been to Beijing? |\n| 我没去过北京。 | I have **never** been to Beijing. |"
+        },
+        {
+          "type": "mistake",
+          "title": "常见错误",
+          "content": "Have you never been there?可表示对从未去过的惊讶或确认，不是一般疑问中never一概错误。\nI never have been there.也可作强调表达；have后放never较常见，但位置倾向不等于其他位置永远非法。\n本课填空需说明想表达已经、还没有或曾经，并限定备选范围，避免already/yet/ever/never仅凭肯否定机械二选一。"
+        }
+      ],
+      "reason": "修正already/never疑问及位置的绝对限制。"
+    },
+    {
+      "code": "present_perfect_05",
+      "expected_sections": [
+        {
+          "type": "rule",
+          "title": "核心区别",
+          "content": "| 介词 | 后面接 | 表示 | 例句 |\n|------|--------|------|------|\n| **for** | 一段时间 | 动作持续了多久 | I've waited **for 30 minutes**. |\n| **since** | 时间点 | 动作从何时开始 | I've waited **since 8 o'clock**. |"
+        },
+        {
+          "type": "rule",
+          "title": "for + 时间段",
+          "content": "**for 后跟一段长度：**\n\n| 常见 for 短语 | 中文 |\n|--------------|------|\n| for a moment | 一会儿 |\n| for a while | 一阵子 |\n| for two hours | 两小时 |\n| for a day / a week / a month / a year | 一天/周/月/年 |\n| for two days / weeks / years | 两天/周/年 |\n| for a long time | 很久 |\n| for ages | 好长时间 |\n| for the past three years | 过去三年 |\n| for the last few days | 最近几天 |\n\n**例句：**\n- I **have lived** here **for** ten years.（我住在这里十年了。）\n- She **has studied** English **for** five years.（她学英语五年了。）\n- We **have known** each other **for** a long time.（我们认识很久了。）"
+        },
+        {
+          "type": "rule",
+          "title": "since + 时间点",
+          "content": "**since 后跟一个过去的时点：**\n\n| 常见 since 短语 | 中文 |\n|----------------|------|\n| since 8 o'clock | 从 8 点起 |\n| since Monday | 从周一起 |\n| since last week | 从上周起 |\n| since 1990 | 从 1990 年 |\n| since childhood | 从童年 |\n| since he was young | 从他小时候 |\n| since I arrived | 从我到 |\n| since then | 从那时起 |\n| since last year | 从去年 |\n\n**例句：**\n- I **have lived** here **since** 2010.（我从 2010 年起住在这里。）\n- She **has worked** here **since** she graduated.（她毕业后就在这里工作。）\n- We **have been** friends **since** childhood.（我们是儿时的朋友。）"
+        },
+        {
+          "type": "rule",
+          "title": "for 和 since 一起用",
+          "content": "**for 表\"多久\"，since 表\"从何时\"，两者可以互补：**\n\n- I **have lived** here **for** 10 years. = I **have lived** here **since** 2014.\n- She **has taught** here **for** 20 years. = She **has taught** here **since** 2004.\n- We **have known** each other **for** a long time. = We **have known** each other **since** school."
+        },
+        {
+          "type": "rule",
+          "title": "since 从句",
+          "content": "**since 后可以跟时间状语从句（从句用一般过去时）：**\n- I **have loved** music **since I was** a child.（我从小就爱音乐。）\n- She **has worked** here **since she graduated** from college.（她大学毕业后就在这里工作。）\n- He **has changed** a lot **since we last met**.（自我们上次见面，他变了很多。）"
+        },
+        {
+          "type": "rule",
+          "title": "时态搭配",
+          "content": "**for / since 常用于现在完成时：**\n- I **have been** here for two hours. ✅\n- I ~~was~~ here for two hours.（表示\"刚才待了两小时，现在不在了\"）\n- I ~~have been going~~ here since 2010.（延续性用完成时）"
+        },
+        {
+          "type": "mistake",
+          "title": "常见错误",
+          "content": "❌ 错误：I have lived here **since** 10 years.（since 后跟时间点）\n✅ 正确：I have lived here **for** 10 years. / I have lived here **since** 2014.\n\n❌ 错误：I have lived here **for** 2014.（for 后跟时间段）\n✅ 正确：I have lived here **since** 2014.\n\n---"
+        }
+      ],
+      "revised_sections": [
+        {
+          "type": "rule",
+          "title": "核心区别",
+          "content": "| 介词 | 后面接 | 表示 | 例句 |\n|------|--------|------|------|\n| **for** | 一段时间 | 动作持续了多久 | I've waited **for 30 minutes**. |\n| **since** | 时间点 | 动作从何时开始 | I've waited **since 8 o'clock**. |"
+        },
+        {
+          "type": "rule",
+          "title": "for + 时间段",
+          "content": "**for 后跟一段长度：**\n\n| 常见 for 短语 | 中文 |\n|--------------|------|\n| for a moment | 一会儿 |\n| for a while | 一阵子 |\n| for two hours | 两小时 |\n| for a day / a week / a month / a year | 一天/周/月/年 |\n| for two days / weeks / years | 两天/周/年 |\n| for a long time | 很久 |\n| for ages | 好长时间 |\n| for the past three years | 过去三年 |\n| for the last few days | 最近几天 |\n\n**例句：**\n- I **have lived** here **for** ten years.（我住在这里十年了。）\n- She **has studied** English **for** five years.（她学英语五年了。）\n- We **have known** each other **for** a long time.（我们认识很久了。）"
+        },
+        {
+          "type": "rule",
+          "title": "since + 时间点",
+          "content": "**since 后跟一个过去的时点：**\n\n| 常见 since 短语 | 中文 |\n|----------------|------|\n| since 8 o'clock | 从 8 点起 |\n| since Monday | 从周一起 |\n| since last week | 从上周起 |\n| since 1990 | 从 1990 年 |\n| since childhood | 从童年 |\n| since he was young | 从他小时候 |\n| since I arrived | 从我到 |\n| since then | 从那时起 |\n| since last year | 从去年 |\n\n**例句：**\n- I **have lived** here **since** 2010.（我从 2010 年起住在这里。）\n- She **has worked** here **since** she graduated.（她毕业后就在这里工作。）\n- We **have been** friends **since** childhood.（我们是儿时的朋友。）"
+        },
+        {
+          "type": "rule",
+          "title": "for 和 since 一起用",
+          "content": "for给时长，since给起点；要把两者精确改写，必须知道说话日期和起点周年关系。\n若说话日为2026年10月25日，且从2023年10月25日起一直住在这里，可说for three years或since 25 October 2023。\n不能把for ten years永久等同since某个写死年份。"
+        },
+        {
+          "type": "rule",
+          "title": "since 从句",
+          "content": "**since 后可以跟时间状语从句（从句用一般过去时）：**\n- I **have loved** music **since I was** a child.（我从小就爱音乐。）\n- She **has worked** here **since she graduated** from college.（她大学毕业后就在这里工作。）\n- He **has changed** a lot **since we last met**.（自我们上次见面，他变了很多。）"
+        },
+        {
+          "type": "rule",
+          "title": "时态搭配",
+          "content": "for可用于不同时间框架：I stayed there for two hours yesterday.谈过去已结束停留；I will stay for two hours.谈将来时长。\nsince作时间起点常与完成结构连用，但不是任何句中见到for/since就只能现在完成。\nI have been going there since 2020.可表示从那时以来反复去那里；不能仅因go被列为到达类词就禁止这种反复过程。"
+        },
+        {
+          "type": "mistake",
+          "title": "常见错误",
+          "content": "表达持续长度用for three years；表达起点用since 2023或since she arrived。\n若需在for时长和since起点之间改写，应给明确当前日期；不把10年前固定成某一年。"
+        }
+      ],
+      "reason": "修正时间换算过期与for只能完成、go绝不能持续等错误。"
+    },
+    {
+      "code": "present_perfect_06",
+      "expected_sections": [
+        {
+          "type": "rule",
+          "title": "什么是瞬间动词？",
+          "content": "**瞬间动词（Non-continuous Verbs / Punctual Verbs）**：动作**一刹那完成**，不能持续。\n**延续性动词（Continuous Verbs / Durative Verbs）**：动作**可以持续一段时间**。"
+        },
+        {
+          "type": "rule",
+          "title": "为什么这个区分重要？",
+          "content": "**现在完成时 + for/since 时，只能用延续性动词。**\n\n**❌ 错误：**\n- I **have bought** this bike **for 2 years**.（buy 是瞬间动词）\n- He **has joined** the army **for 3 years**.(join 是瞬间动词)\n- She **has died** **for 10 years**.(die 是瞬间动词)"
+        },
+        {
+          "type": "rule",
+          "title": "常用瞬间动词清单",
+          "content": "| 瞬间动词 | 中文 | 转换的延续性表达 |\n|---------|------|-----------------|\n| buy | 买 | have（有） |\n| borrow | 借 | keep（保存） |\n| lend | 借出 | keep |\n| join | 加入 | be in / be a member of |\n| leave | 离开 | be away (from) |\n| arrive | 到达 | be here / be in（某地） |\n| come | 来 | be here |\n| go | 去 | be away / be in（某地） |\n| begin | 开始 | be on |\n| finish | 结束 | be over |\n| start | 开始 | be on |\n| die | 死 | be dead |\n| marry | 结婚 | be married |\n| end | 结束 | be over |\n| open | 打开（瞬间动作） | be open（开着） |\n| close | 关上（瞬间动作） | be closed（关着） |\n| fall asleep | 入睡 | sleep / be asleep |\n| wake up | 醒来 | be awake |\n| get up | 起床 | be up |\n| sit down | 坐下 | be seated / sit |\n| stand up | 站起来 | be standing / stand |"
+        },
+        {
+          "type": "rule",
+          "title": "转换方法",
+          "content": "**核心思路：把瞬间动词改成可延续的状态。**\n\n### 例 1：buy → have\n\n- ❌ I **have bought** this bike for 2 years.\n- ✅ I **bought** this bike 2 years ago.（我用一般过去时）\n- ✅ I **have had** this bike for 2 years.（用延续性动词 have）\n- ✅ It is 2 years since I bought this bike.\n\n### 例 2：join → be in / be a member of\n\n- ❌ He **has joined** the League for 3 years.\n- ✅ He **joined** the League 3 years ago.\n- ✅ He **has been in** the League for 3 years.\n- ✅ He **has been a League member** for 3 years.\n\n### 例 3：die → be dead\n\n- ❌ She **has died** for 10 years.\n- ✅ She **died** 10 years ago.\n- ✅ She **has been dead** for 10 years.\n- ✅ It is 10 years since she died.\n\n### 例 4：arrive / come → be here\n\n- ❌ He **has come** here for 3 days.\n- ✅ He **came** here 3 days ago.\n- ✅ He **has been here** for 3 days.\n\n### 例 5：leave → be away\n\n- ❌ My father **has left** for 2 weeks.\n- ✅ My father **left** 2 weeks ago.\n- ✅ My father **has been away** for 2 weeks.\n\n### 例 6：begin → be on\n\n- ❌ The film **has begun** for 10 minutes.\n- ✅ The film **began** 10 minutes ago.\n- ✅ The film **has been on** for 10 minutes.\n\n### 例 7：borrow → keep\n\n- ❌ I **have borrowed** the book for a week.\n- ✅ I **borrowed** the book a week ago.\n- ✅ I **have kept** the book for a week."
+        },
+        {
+          "type": "rule",
+          "title": "瞬间动词的正确用法",
+          "content": "**瞬间动词可以用于现在完成时，但不能和 for / since 连用：**\n\n- I **have lost** my key. ✅（不指定时间）\n- I **have lost** my key for 3 days. ❌\n- I **lost** my key 3 days ago. ✅（用一般过去时）\n- It is 3 days since I lost my key. ✅\n\n**其他副词可以搭配：**\n- He **has already left**.（他已经走了。）✅\n- She **has just come** back.（她刚回来。）✅\n- **Have** you **ever met** him?（你见过他吗？）✅\n- They **have never traveled** abroad.（他们从未出国。）✅"
+        },
+        {
+          "type": "rule",
+          "title": "转换的常见句型",
+          "content": "**从\"瞬间动词 + 一段时间 ago\"转换为\"延续性状态 + for 一段时间\"：**\n\n| 一般过去时（瞬间 + ago） | 现在完成时（延续 + for） |\n|-------------------------|------------------------|\n| I **bought** the book 2 years ago. | I **have had** the book for 2 years. |\n| He **joined** the club 3 months ago. | He **has been in** the club for 3 months. |\n| She **became** a teacher 5 years ago. | She **has been** a teacher for 5 years. |\n| They **started** the project 2 weeks ago. | The project **has been on** for 2 weeks. |\n| It **began** to rain 30 minutes ago. | It **has rained** for 30 minutes. / It **has been raining** for 30 minutes. |"
+        },
+        {
+          "type": "mistake",
+          "title": "常见错误",
+          "content": "❌ 错误：He **has joined** the army for 2 years.\n✅ 正确：He **joined** the army 2 years ago. / He **has been in** the army for 2 years.\n\n❌ 错误：My grandfather **has died** for 10 years.\n✅ 正确：My grandfather **died** 10 years ago. / My grandfather **has been dead** for 10 years.\n\n❌ 错误：I **have borrowed** this book for a week.\n✅ 正确：I **borrowed** this book a week ago. / I **have kept** this book for a week.\n\n---"
+        }
+      ],
+      "revised_sections": [
+        {
+          "type": "rule",
+          "title": "什么是瞬间动词？",
+          "content": "本课将买到、加入、到达等单次事件与拥有、属于、在场等持续状态对比。所谓瞬间/延续针对本句意义，不是某词条所有用法永久只有一种。"
+        },
+        {
+          "type": "rule",
+          "title": "为什么这个区分重要？",
+          "content": "若要表达买下之后一直拥有某辆车两年，通常用have had the bike for two years，不用have bought this bike for two years硬表示同一所有状态。\n但否定未发生、反复发生等语境另有结构：I have not bought a newspaper for a week.可说这一周未买；She has visited us several times since May.可说五月以来多次访问。"
+        },
+        {
+          "type": "rule",
+          "title": "常用瞬间动词清单",
+          "content": "| 瞬间动词 | 中文 | 转换的延续性表达 |\n|---------|------|-----------------|\n| buy | 买 | have（有） |\n| borrow | 借 | keep（保存） |\n| lend | 借出 | be on loan（物品借出状态；注意谁持有谁） |\n| join | 加入 | be in / be a member of |\n| leave | 离开 | be away (from) |\n| arrive | 到达 | be here / be in（某地） |\n| come | 来 | be here |\n| go | 去 | be away / be in（某地） |\n| begin | 开始 | be on |\n| finish | 结束 | be over |\n| start | 开始 | be on |\n| die | 死 | be dead |\n| marry | 结婚 | be married |\n| end | 结束 | be over |\n| open | 打开（瞬间动作） | be open（开着） |\n| close | 关上（瞬间动作） | be closed（关着） |\n| fall asleep | 入睡 | sleep / be asleep |\n| wake up | 醒来 | be awake |\n| get up | 起床 | be up |\n| sit down | 坐下 | be seated / sit |\n| stand up | 站起来 | be standing / stand |\n\n这是意义对照，不是可无条件替换的同义词表。过去加入不保证现在仍是成员，过去购买不保证现在仍持有；改写需给持续至今的事实。"
+        },
+        {
+          "type": "rule",
+          "title": "转换方法",
+          "content": "**核心思路：把瞬间动词改成可延续的状态。**\n\n### 例 1：buy → have\n\n- ❌ I **have bought** this bike for 2 years.\n- ✅ I **bought** this bike 2 years ago.（我用一般过去时）\n- ✅ I **have had** this bike for 2 years.（用延续性动词 have）\n- ✅ It is 2 years since I bought this bike.\n\n### 例 2：join → be in / be a member of\n\n- ❌ He **has joined** the League for 3 years.\n- ✅ He **joined** the League 3 years ago.\n- ✅ He **has been in** the League for 3 years.\n- ✅ He **has been a League member** for 3 years.\n\n### 例 3：die → be dead\n\n- ❌ She **has died** for 10 years.\n- ✅ She **died** 10 years ago.\n- ✅ She **has been dead** for 10 years.\n- ✅ It is 10 years since she died.\n\n### 例 4：arrive / come → be here\n\n- ❌ He **has come** here for 3 days.\n- ✅ He **came** here 3 days ago.\n- ✅ He **has been here** for 3 days.\n\n### 例 5：leave → be away\n\n- ❌ My father **has left** for 2 weeks.\n- ✅ My father **left** 2 weeks ago.\n- ✅ My father **has been away** for 2 weeks.\n\n### 例 6：begin → be on\n\n- ❌ The film **has begun** for 10 minutes.\n- ✅ The film **began** 10 minutes ago.\n- ✅ The film **has been on** for 10 minutes.\n\n### 例 7：borrow → keep\n\n- ❌ I **have borrowed** the book for a week.\n- ✅ I **borrowed** the book a week ago.\n- ✅ I **have kept** the book for a week."
+        },
+        {
+          "type": "rule",
+          "title": "瞬间动词的正确用法",
+          "content": "单次到达、离开等不能直接硬改为其动作本身一直持续，但可表达截至现在已发生、未发生或反复发生。\nHe has already left.可报告已离开。\nHe has not called for a week.可报告一周未打来电话。\nShe has visited twice since May.可报告从五月以来两次访问。\n不能把动作词与for/since的任何共现都判为错误。"
+        },
+        {
+          "type": "rule",
+          "title": "转换的常见句型",
+          "content": "从ago事件改为for持续状态，必须明确状态从当时起一直未变。\n已知三年前买下这辆自行车且一直持有：I bought this bike three years ago.可按持续状态改为I have had it for three years.。\n已知入会后一直未退会：He joined two years ago.可改He has been a member for two years.。\n若已卖车或退会，就不能保持同一持续到现在的改写。"
+        },
+        {
+          "type": "mistake",
+          "title": "常见错误",
+          "content": "❌ 错误：He **has joined** the army for 2 years.\n✅ 正确：He **joined** the army 2 years ago. / He **has been in** the army for 2 years.\n\n❌ 错误：My grandfather **has died** for 10 years.\n✅ 正确：My grandfather **died** 10 years ago. / My grandfather **has been dead** for 10 years.\n\n❌ 错误：I **have borrowed** this book for a week.\n✅ 正确：I **borrowed** this book a week ago. / I **have kept** this book for a week.\n\n---"
+        }
+      ],
+      "reason": "补否定、反复语境及事件转状态的必要事实，纠正lend=keep角色倒置。"
+    },
+    {
+      "code": "tense_contrast_01",
+      "expected_sections": [
+        {
+          "type": "rule",
+          "title": "为什么要单独讲？",
+          "content": "学生学完 6 个时态后，最容易混淆的是**几对相似的时态**。对比记忆比孤立记忆更有效。"
+        },
+        {
+          "type": "rule",
+          "title": "统一判断流程",
+          "content": "1. **看时间**：现在、过去还是将来？\n2. **看状态**：一般、正在进行，还是已完成并与现在有联系？\n3. **看主语**：决定 be、have/has 或三单变化。\n4. **变动词**：选原形、三单、过去式、V-ing 或过去分词。\n5. **查句式**：肯定、否定还是疑问？助动词是否正确？"
+        },
+        {
+          "type": "rule",
+          "title": "六大时态的核心问题",
+          "content": "| 时态 | 先问自己 |\n|------|------------|\n| 一般现在时 | 这是习惯、事实或当前状态吗？ |\n| 现在进行时 | 这件事现在正在发生吗？ |\n| 一般过去时 | 它发生在已经结束的过去时间吗？ |\n| 过去进行时 | 过去某个时刻它正在进行吗？ |\n| 一般将来时 | 它是以后的决定、计划或预测吗？ |\n| 现在完成时 | 过去的事和现在仍有联系吗？ |"
+        },
+        {
+          "type": "rule",
+          "title": "一个场景对比六种时态",
+          "content": "以 read 为例：\n\n- I **read** every evening. —— 习惯\n- I **am reading** now. —— 现在正在进行\n- I **read** the book yesterday. —— 过去完成（read 读 /red/）\n- I **was reading** at eight last night. —— 过去某刻正在进行\n- I **will read** it tomorrow. —— 将来\n- I **have read** it twice. —— 截止现在的经历"
+        },
+        {
+          "type": "rule",
+          "title": "标志词使用提醒",
+          "content": "标志词是线索，不是按一个词就必然得到某种时态的“按钮”。做题时先理解句意，再结合时间词、动词结构和上下文判断。"
+        },
+        {
+          "type": "rule",
+          "title": "综合自测",
+          "content": "1. Look! Amy ___ a picture. (draws / is drawing)\n2. We ___ the museum last week. (visit / visited)\n3. Tom ___ his homework already. (finished / has finished)\n4. I think it ___ tomorrow. (will rain / rained)\n\n**答案：**1. is drawing；2. visited；3. has finished；4. will rain。\n\n---"
+        }
+      ],
+      "revised_sections": [
+        {
+          "type": "rule",
+          "title": "为什么要单独讲？",
+          "content": "学生学完 6 个时态后，最容易混淆的是**几对相似的时态**。对比记忆比孤立记忆更有效。"
+        },
+        {
+          "type": "rule",
+          "title": "统一判断流程",
+          "content": "1. **看时间**：现在、过去还是将来？\n2. **看状态**：一般、正在进行，还是已完成并与现在有联系？\n3. **看主语**：决定 be、have/has 或三单变化。\n4. **变动词**：选原形、三单、过去式、V-ing 或过去分词。\n5. **查句式**：肯定、否定还是疑问？助动词是否正确？"
+        },
+        {
+          "type": "rule",
+          "title": "六大时态的核心问题",
+          "content": "| 时态 | 先问自己 |\n|------|------------|\n| 一般现在时 | 这是习惯、事实或当前状态吗？ |\n| 现在进行时 | 这件事现在正在发生吗？ |\n| 一般过去时 | 它发生在已经结束的过去时间吗？ |\n| 过去进行时 | 过去某个时刻它正在进行吗？ |\n| 一般将来时 | 它是以后的决定、计划或预测吗？ |\n| 现在完成时 | 过去的事和现在仍有联系吗？ |"
+        },
+        {
+          "type": "rule",
+          "title": "一个场景对比六种时态",
+          "content": "以 read 为例：\n\n- I **read** every evening. —— 习惯\n- I **am reading** now. —— 现在正在进行\n- I **read** the book yesterday. —— 一般过去的事件叙述（read读/red/），不是过去完成时had read\n- I **was reading** at eight last night. —— 过去某刻正在进行\n- I **will read** it tomorrow. —— 将来\n- I **have read** it twice. —— 截止现在的经历"
+        },
+        {
+          "type": "rule",
+          "title": "标志词使用提醒",
+          "content": "标志词是线索，不是按一个词就必然得到某种时态的“按钮”。做题时先理解句意，再结合时间词、动词结构和上下文判断。"
+        },
+        {
+          "type": "rule",
+          "title": "综合自测",
+          "content": "1. 明确要求描述眼前正在画图的过程：Amy ___ a picture. (is drawing / is draw)\n2. We ___ the museum last week. (visit / visited)\n3. 按现在完成结构填写过去分词：Tom has ___ his work. (finished / finish)\n4. 按will将来结构：I think it will ___ tomorrow. (rain / rained)\n答案：1. is drawing；2. visited；3. finished；4. rain。不能只靠already把其他标准时态用法一律判错。"
+        }
+      ],
+      "reason": "纠正一般过去误称过去完成及综合自测只靠关键词双解。"
+    },
+    {
+      "code": "tense_contrast_02",
+      "expected_sections": [
+        {
+          "type": "rule",
+          "title": "核心区别",
+          "content": "**一般过去时**：叙述过去的事，重点在过去的时间和动作本身。  \n**现在完成时**：强调过去的事与**现在**的联系，或者动作/状态持续到现在。\n\n| 对比维度 | 一般过去时 | 现在完成时 |\n|---------|-----------|-----------|\n| **时间** | 明确的过去时间 | 不明确，或未指明 |\n| **重点** | 什么时候发生的 | 对现在的影响 |\n| **能否与现在时间连用** | 不能 | 能 |\n| **常见标志词** | yesterday、last week、ago、in 1990 | already、yet、ever、never、for、since |"
+        },
+        {
+          "type": "rule",
+          "title": "对比示例",
+          "content": "### 例 1：丢钥匙\n\n- I **lost** my key yesterday.（昨天我丢了钥匙。—— 只陈述过去的事实，可能找到了）\n- I **have lost** my key.（我丢了钥匙。—— 现在还没有，进不了门）\n\n### 例 2：住北京\n\n- She **lived** in Beijing for 3 years.（她曾在北京住过 3 年。—— 现在不住了）\n- She **has lived** in Beijing for 3 years.（她住在北京 3 年了。—— 现在还在）\n\n### 例 3：读大学\n\n- I **studied** at Peking University.（我曾在北大学习。—— 已毕业）\n- I **have studied** at Peking University for 3 years.（我在北大学习 3 年了。—— 还在读）\n\n### 例 4：爷爷\n\n- My grandpa **died** in 2010.（我爷爷 2010 年去世。—— 客观事实）\n- My grandpa **has been dead** for 10 years.（我爷爷去世 10 年了。—— 持续至今）"
+        },
+        {
+          "type": "rule",
+          "title": "时间标志词的判断",
+          "content": "**看到明确的过去时间，用一般过去时；否则可能用现在完成时。**\n\n| 标志词 | 时态 |\n|--------|------|\n| yesterday、last week、in 2000、three days ago、when I was young | 一般过去时 |\n| already、yet、ever、never、just、recently、lately、so far、up to now | 现在完成时 |\n| for + 时间段、since + 时间点 | 现在完成时 |\n| these days、this week、this year、today（未结束） | 现在完成时 |"
+        },
+        {
+          "type": "example",
+          "title": "综合例句",
+          "content": "**对话示例：**\n- A: Have you ever **eaten** sushi?（你吃过寿司吗？）—— 问经历\n- B: Yes, I **ate** some last month.（吃过，上个月吃的。）—— 说具体时间\n- A: Where did you **have** it?（在哪里吃的？）\n- B: At that new Japanese restaurant near the station. I **have been** there three times now.（车站旁那家新的日料店，我已经去过三次了。）"
+        },
+        {
+          "type": "mistake",
+          "title": "常见错误",
+          "content": "❌ 错误：I **have seen** that movie **yesterday**.（yesterday 用一般过去时）\n✅ 正确：I **saw** that movie yesterday.\n\n❌ 错误：He **died** 3 years ago, and his family **still grieves** for him.（三年过去，家人仍在哀悼，用完成时更贴切）\n✅ 正确：He **died** 3 years ago, and his family **has grieved** for him ever since.\n\n❌ 错误：**Have** you **went** home?（助动词后用过去分词）\n✅ 正确：**Have** you **gone** home? / **Did** you **go** home?\n\n---"
+        }
+      ],
+      "revised_sections": [
+        {
+          "type": "rule",
+          "title": "核心区别",
+          "content": "一般过去时从过去时间框架叙述事件；现在完成时从当前视点回看经历、结果或持续。\n过去事件也可影响现在，所以是否还有现实影响不是唯一开关。今天或本周未结束时，也可谈其中已结束的过去事件：I saw her this morning.。\n普通现在完成结构不直接用yesterday等为同一次事件定位的已结束过去状语；嵌入从句或另一事件的时间须分别分析。"
+        },
+        {
+          "type": "rule",
+          "title": "对比示例",
+          "content": "### 例 1：丢钥匙\n\n- I **lost** my key yesterday.（昨天我丢了钥匙。—— 只陈述过去的事实，可能找到了）\n- I **have lost** my key.（我丢了钥匙。—— 现在还没有，进不了门）\n\n### 例 2：住北京\n\n- She **lived** in Beijing for 3 years.（她曾在北京住过 3 年。—— 回顾过去居住，不单凭此句判定当前住址）\n- She **has lived** in Beijing for 3 years.（她住在北京 3 年了。—— 现在还在）\n\n### 例 3：读大学\n\n- I **studied** at Peking University.（我曾在北大学习。—— 回顾学习经历，不单凭此句断定已毕业）\n- I **have studied** at Peking University for 3 years.（我在北大学习 3 年了。—— 若题目明确持续到现在，可作持续理解）\n\n### 例 4：爷爷\n\n- My grandpa **died** in 2010.（我爷爷 2010 年去世。—— 客观事实）\n- My grandpa **has been dead** for 10 years.（我爷爷去世 10 年了。—— 持续至今）"
+        },
+        {
+          "type": "rule",
+          "title": "时间标志词的判断",
+          "content": "yesterday/ago等提供过去定位，但仍需看事件还是过去过程。already/yet/never/for/since等不专属现在完成。\n今天尚未结束，也可讲已结束的一次事件：I had breakfast at seven today.。\n任务若指定用现在完成表达截至目前的经历，再选择have/has加过去分词；不能仅据today排除一般过去。"
+        },
+        {
+          "type": "example",
+          "title": "综合例句",
+          "content": "**对话示例：**\n- A: Have you ever **eaten** sushi?（你吃过寿司吗？）—— 问经历\n- B: Yes, I **ate** some last month.（吃过，上个月吃的。）—— 说具体时间\n- A: Where did you **have** it?（在哪里吃的？）\n- B: At that new Japanese restaurant near the station. I **have been** there three times now.（车站旁那家新的日料店，我已经去过三次了。）"
+        },
+        {
+          "type": "mistake",
+          "title": "常见错误",
+          "content": "He died three years ago, and his family still grieves for him.可以同时叙述过去事件与现在状态，不能把后半句强改完成式。\nI saw that film yesterday.是过去事件；I have seen that film.是截至现在的经历。\nhave后用过去分词，不能写have went；按明确目标可用have gone或一般过去did go，意义视点不完全相同。"
+        }
+      ],
+      "reason": "移除still grieves合法句误判、过去经历必毕业及today唯一完成的规则。"
+    },
+    {
+      "code": "tense_contrast_03",
+      "expected_sections": [
+        {
+          "type": "rule",
+          "title": "核心区别",
+          "content": "**一般现在时**：习惯、经常、真理。\n**现在进行时**：正在做、暂时、这个阶段。\n\n| 对比 | 一般现在时 | 现在进行时 |\n|------|-----------|-----------|\n| 含义 | 经常性、习惯性 | 说话时正在进行 |\n| 时间 | 长期、经常 | 短暂、暂时 |\n| 标志词 | always、every day、usually | now、Look!、Listen!、at the moment |\n| 例句 | I **read** books every day. | I **am reading** a book now. |"
+        },
+        {
+          "type": "rule",
+          "title": "对比示例",
+          "content": "### 例 1：读书\n\n- He **reads** English every morning.（他每天早上读英语。—— 习惯）\n- He **is reading** English now.（他现在在读英语。—— 正在）\n\n### 例 2：住哪\n\n- I **live** in Shanghai.（我住在上海。—— 长期）\n- I **am living** with my uncle.（我暂时和叔叔住一起。—— 短期）\n\n### 例 3：学习\n\n- She **studies** medicine at university.（她在大学学医。—— 长期身份）\n- She **is studying** in the library.（她在图书馆学习。—— 现在进行）\n\n### 例 4：开车\n\n- He **drives** to work every day.（他每天开车上班。）\n- Careful! You **are driving** too fast!（小心！你开太快了！）"
+        },
+        {
+          "type": "rule",
+          "title": "状态动词的特殊处理",
+          "content": "**状态动词（know、want、like、need 等）即表\"现在\"，也用一般现在时，不用进行时：**\n\n- I **know** him.（√） / I ~~am knowing~~ him.（×）\n- She **wants** some water.（√） / She ~~is wanting~~ some water.（×）"
+        },
+        {
+          "type": "rule",
+          "title": "一般现在时表将来",
+          "content": "**时刻表、日程：**\n- The train **leaves** at 8 tomorrow.（火车明天 8 点开。）\n- School **starts** next Monday.（学校下周一开学。）"
+        },
+        {
+          "type": "rule",
+          "title": "现在进行时表将来",
+          "content": "**位移动词（go、come、leave、arrive 等）的进行时常表计划：**\n- I **am leaving** tomorrow.（我明天离开。）\n- She **is coming** to see us next week.（她下周来看我们。）"
+        },
+        {
+          "type": "mistake",
+          "title": "常见错误",
+          "content": "❌ 错误：Look! He **goes** so fast.（\"看\"意味着正在进行）\n✅ 正确：Look! He **is going** so fast.\n\n❌ 错误：I **am wanting** some water.（want 是状态动词）\n✅ 正确：I **want** some water.\n\n❌ 错误：The train **is leaving** at 8 tomorrow morning.（时刻表用一般现在时）\n✅ 正确：The train **leaves** at 8 tomorrow morning.\n\n---"
+        }
+      ],
+      "revised_sections": [
+        {
+          "type": "rule",
+          "title": "核心区别",
+          "content": "**一般现在时**：习惯、经常、真理。\n**现在进行时**：正在做、暂时、这个阶段。\n\n| 对比 | 一般现在时 | 现在进行时 |\n|------|-----------|-----------|\n| 含义 | 经常性、习惯性 | 说话时正在进行 |\n| 时间 | 长期、经常 | 短暂、暂时 |\n| 标志词 | always、every day、usually | now、Look!、Listen!、at the moment |\n| 例句 | I **read** books every day. | I **am reading** a book now. |"
+        },
+        {
+          "type": "rule",
+          "title": "对比示例",
+          "content": "### 例 1：读书\n\n- He **reads** English every morning.（他每天早上读英语。—— 习惯）\n- He **is reading** English now.（他现在在读英语。—— 正在）\n\n### 例 2：住哪\n\n- I **live** in Shanghai.（我住在上海。—— 长期）\n- I **am living** with my uncle.（我暂时和叔叔住一起。—— 短期）\n\n### 例 3：学习\n\n- She **studies** medicine at university.（她在大学学医。—— 长期身份）\n- She **is studying** in the library.（她在图书馆学习。—— 现在进行）\n\n### 例 4：开车\n\n- He **drives** to work every day.（他每天开车上班。）\n- Careful! You **are driving** too fast!（小心！你开太快了！）"
+        },
+        {
+          "type": "rule",
+          "title": "状态动词的特殊处理",
+          "content": "know、belong等在通常状态意义中一般不用进行式；think、taste、weigh等有相应动作义时可进行。不能只按词条名单判所有语境。"
+        },
+        {
+          "type": "rule",
+          "title": "一般现在时表将来",
+          "content": "**时刻表、日程：**\n- The train **leaves** at 8 tomorrow.（火车明天 8 点开。）\n- School **starts** next Monday.（学校下周一开学。）"
+        },
+        {
+          "type": "rule",
+          "title": "现在进行时表将来",
+          "content": "**位移动词（go、come、leave、arrive 等）的进行时常表计划：**\n- I **am leaving** tomorrow.（我明天离开。）\n- She **is coming** to see us next week.（她下周来看我们。）\n\n安排型进行式不只限位移动词：We are meeting the coach tomorrow.也可成立。"
+        },
+        {
+          "type": "mistake",
+          "title": "常见错误",
+          "content": "The train is leaving at eight tomorrow.在未来安排语境可以成立，不能说只要是列车就只能用leaves。\nLook是引起注意，不自动规定后面只能进行式；Look, she knows the answer.也可表达当前状态。\n选择时先识别具体想表达的习惯、当前状态、过程或安排，再看结构。"
+        }
+      ],
+      "reason": "纠正列车安排进行式和Look一概判错。"
+    },
+    {
+      "code": "tense_contrast_04",
+      "expected_sections": [
+        {
+          "type": "rule",
+          "title": "用同一动词 eat 演示六大时态",
+          "content": "| 时态 | 肯定 | 否定 | 疑问 | 中文 |\n|------|------|------|------|------|\n| 一般现在 | I **eat** breakfast every day. | I **don't eat** meat. | **Do** you **eat** meat? | 我天天吃早餐 / 我不吃肉 |\n| 现在进行 | I **am eating** breakfast now. | I **am not eating**. | **Are** you **eating**? | 我现在正在吃早餐 |\n| 一般过去 | I **ate** breakfast at 7. | I **didn't eat** breakfast. | **Did** you **eat** breakfast? | 我 7 点吃了早餐 |\n| 过去进行 | I **was eating** at 7 yesterday. | I **wasn't eating**. | **Were** you **eating** at 7? | 昨天 7 点我在吃饭 |\n| 一般将来 | I **will eat** lunch at 12. | I **won't eat** alone. | **Will** you **eat** with us? | 我 12 点吃午饭 |\n| 现在完成 | I **have eaten** breakfast already. | I **haven't eaten yet**. | **Have** you **eaten**? | 我已经吃过早餐了 |"
+        },
+        {
+          "type": "rule",
+          "title": "时间轴对比",
+          "content": "```\n─────────────────────────────────────────────────────\n过去                                       现在          将来\n─────────────────────────────────────────────────────\n\n        │              │              │       │         │\n    过去进行        一般过去        现在完成  一般现在    一般将来\n    (was eating)   (ate)          (have)   (eat)      (will eat)\n                     │           现在进行\n                     │           (am eating)\n                     │              │\n                     └──────────────┘\n                     过去到现在\n                     的关联\n```"
+        },
+        {
+          "type": "rule",
+          "title": "标志词速查表",
+          "content": "| 时间标志词 | 应用时态 | 例句 |\n|-----------|---------|------|\n| always、usually、often、every day | 一般现在时 | I get up early every day. |\n| now、Look!、Listen!、at the moment | 现在进行时 | Look! He is running. |\n| yesterday、last week、ago、in 1990 | 一般过去时 | I met him yesterday. |\n| at that time、at 8 last night | 过去进行时 | I was reading at 8 last night. |\n| tomorrow、next week、soon、in the future | 一般将来时 | I will go tomorrow. |\n| already、yet、ever、never、for、since | 现在完成时 | I have already eaten. |"
+        },
+        {
+          "type": "rule",
+          "title": "综合运用：短文时态分析",
+          "content": "**短文：**\n\nYesterday was Sunday. In the morning, I **got up** at 8. （一般过去时）\nMy mother **was cooking** breakfast when I **came** out. （过去进行 + 一般过去）\nI **have helped** her many times before. （现在完成时）\nAfter breakfast, we **went** to the park. （一般过去时）\nWe **often go** to the park on Sundays. （一般现在时——习惯）\nOn our way home, Dad **was reading** the newspaper and Mom **was listening** to music. （过去进行时）\nTomorrow, we **are going to visit** grandma. （一般将来时）\nI **have never visited** her new home. （现在完成时——从未）"
+        },
+        {
+          "type": "mistake",
+          "title": "常见错误",
+          "content": "❌ 错误：I **have saw** that movie yesterday.（yesterday 用过去时）\n✅ 正确：I **saw** that movie yesterday.\n\n❌ 错误：She **is knowing** the answer.（know 是状态动词）\n✅ 正确：She **knows** the answer.\n\n❌ 错误：Look! He **plays** basketball.（\"看\"是现在进行）\n✅ 正确：Look! He **is playing** basketball.\n\n❌ 错误：I **will go** to Beijing last year.（矛盾）\n✅ 正确：I **went** to Beijing last year."
+        },
+        {
+          "type": "rule",
+          "title": "时态学习的建议",
+          "content": "1. **先掌握 3 个基本时态**：一般现在时、一般过去时、一般将来时\n2. **再学进行和完成**：现在进行时、现在完成时\n3. **最后学过去进行**：过去进行时\n4. **多用时间标志词判断**：见到 yesterday 就想过去，见到 now 就想进行\n5. **对比记忆**：相似的时态放在一起学，找差异"
+        }
+      ],
+      "revised_sections": [
+        {
+          "type": "rule",
+          "title": "用同一动词 eat 演示六大时态",
+          "content": "| 时态 | 肯定 | 否定 | 疑问 | 中文 |\n|------|------|------|------|------|\n| 一般现在 | I **eat** breakfast every day. | I **don't eat** meat. | **Do** you **eat** meat? | 我天天吃早餐 / 我不吃肉 |\n| 现在进行 | I **am eating** breakfast now. | I **am not eating**. | **Are** you **eating**? | 我现在正在吃早餐 |\n| 一般过去 | I **ate** breakfast at 7. | I **didn't eat** breakfast. | **Did** you **eat** breakfast? | 我 7 点吃了早餐 |\n| 过去进行 | I **was eating** at 7 yesterday. | I **wasn't eating**. | **Were** you **eating** at 7? | 昨天 7 点我在吃饭 |\n| 一般将来 | I **will eat** lunch at 12. | I **won't eat** alone. | **Will** you **eat** with us? | 我 12 点吃午饭 |\n| 现在完成 | I **have eaten** breakfast already. | I **haven't eaten yet**. | **Have** you **eaten**? | 我已经吃过早餐了 |"
+        },
+        {
+          "type": "rule",
+          "title": "时间轴对比",
+          "content": "```\n─────────────────────────────────────────────────────\n过去                                       现在          将来\n─────────────────────────────────────────────────────\n\n        │              │              │       │         │\n    过去进行        一般过去        现在完成  一般现在    一般将来\n    (was eating)   (ate)          (have)   (eat)      (will eat)\n                     │           现在进行\n                     │           (am eating)\n                     │              │\n                     └──────────────┘\n                     过去到现在\n                     的关联\n```"
+        },
+        {
+          "type": "rule",
+          "title": "标志词速查表",
+          "content": "| 时间标志词 | 应用时态 | 例句 |\n|-----------|---------|------|\n| always、usually、often、every day | 一般现在时 | I get up early every day. |\n| now、Look!、Listen!、at the moment | 现在进行时 | Look! He is running. |\n| yesterday、last week、ago、in 1990 | 一般过去时 | I met him yesterday. |\n| at that time、at 8 last night | 过去进行时 | I was reading at 8 last night. |\n| tomorrow、next week、soon、in the future | 一般将来时 | I will go tomorrow. |\n| already、yet、ever、never、for、since | 现在完成时 | I have already eaten. |\n\n表格只是典型线索：every day可用于过去习惯，tomorrow可用于时刻表或安排，for可用于过去/未来时长；不能把对应关系当排他公式。"
+        },
+        {
+          "type": "rule",
+          "title": "综合运用：短文时态分析",
+          "content": "**短文：**\n\nYesterday was Sunday. In the morning, I **got up** at 8. （一般过去时）\nMy mother **was cooking** breakfast when I **came** out. （过去进行 + 一般过去）\nI **have helped** her many times before. （现在完成时）\nAfter breakfast, we **went** to the park. （一般过去时）\nWe **often go** to the park on Sundays. （一般现在时——习惯）\nOn our way home, Dad **was reading** the newspaper and Mom **was listening** to music. （过去进行时）\nTomorrow, we **are going to visit** grandma. （一般将来时）\nI **have never visited** her new home. （现在完成时——从未）"
+        },
+        {
+          "type": "mistake",
+          "title": "常见错误",
+          "content": "❌ 错误：I **have saw** that movie yesterday.（yesterday 用过去时）\n✅ 正确：I **saw** that movie yesterday.\n\n❌ 错误：She **is knowing** the answer.（know 是状态动词）\n✅ 正确：She **knows** the answer.\n\n若明确要描述眼前正在打球，常用He is playing basketball.；但Look作为话语提示不强制排除所有习惯或状态表达。\n\n❌ 错误：I **will go** to Beijing last year.（矛盾）\n✅ 正确：I **went** to Beijing last year."
+        },
+        {
+          "type": "rule",
+          "title": "时态学习的建议",
+          "content": "1. **先掌握 3 个基本时态**：一般现在时、一般过去时、一般将来时\n2. **再学进行和完成**：现在进行时、现在完成时\n3. **最后学过去进行**：过去进行时\n4. **综合时间线与用途判断**：时间词作线索，再检查习惯、状态、过程、结果及完整结构\n5. **对比记忆**：相似的时态放在一起学，找差异"
+        }
+      ],
+      "reason": "统一跨章节时间词非排他原则。"
+    },
+    {
+      "code": "tense_overview_01",
+      "expected_sections": [
+        {
+          "type": "rule",
+          "title": "时态是什么？",
+          "content": "时态（Tense）是英语动词的**形式变化**，用来表示动作发生的**时间**和**状态**。\n\n中文靠\"了、过、正在、将\"这些词表示时间：\n- 我**吃饭**。（不明时间）\n- 我**吃了**饭。（过去）\n- 我**正在吃**饭。（进行）\n- 我**将吃**饭。（将来）\n\n英语靠**动词本身的变化**表示：\n- I **eat**. （一般现在）\n- I **ate**. （一般过去）\n- I **am eating**. （现在进行）\n- I **will eat**. （一般将来）\n\n**结论：英语主要通过动词形式或“助动词 + 动词”的结构表达时间和状态。**\n\n> 提醒：有时动词看起来仍是原形，句子也有时态。例如 I **play** football every day. 中的 play 是一般现在时。"
+        },
+        {
+          "type": "rule",
+          "title": "时态是“时间 + 状态”",
+          "content": "判断时态时，不要只找 yesterday、now、tomorrow 这些时间词，还要看动作处在什么状态。\n\n| 时间 | 一般状态 | 进行状态 | 完成状态 |\n|------|----------|----------|----------|\n| 现在 | 习惯、事实、当前状态 | 现在正在发生 | 过去与现在有联系 |\n| 过去 | 过去发生或存在 | 过去某刻正在发生 | 小学阶段不作为重点 |\n| 将来 | 将要发生 | 小学阶段不作为重点 | 小学阶段不作为重点 |"
+        },
+        {
+          "type": "rule",
+          "title": "判断时态的五步法",
+          "content": "1. **读句意**：先弄清句子想说什么。\n2. **看时间**：现在、过去还是将来？\n3. **看状态**：习惯/事实、正在进行，还是完成并与现在有联系？\n4. **选结构**：选对 be、do、have、will 等助动词和动词形式。\n5. **查主语和句式**：检查三单、am/is/are、was/were、have/has，以及肯定/否定/疑问结构。"
+        },
+        {
+          "type": "rule",
+          "title": "时间轴理解",
+          "content": "```text\n过去 ---------------- 现在 ---------------- 将来\nplayed / was playing   play / am playing    will play\n          \\________ have played ________/\n             过去与现在的联系\n```"
+        },
+        {
+          "type": "rule",
+          "title": "标志词只是线索",
+          "content": "- every day 常提示一般现在时。\n- now 常提示现在进行时。\n- yesterday 常提示一般过去时。\n- tomorrow 常提示一般将来时。\n\n但是，最终仍要结合句意、动词结构和上下文判断。"
+        },
+        {
+          "type": "rule",
+          "title": "时态入门自测",
+          "content": "1. Tom ___ to school every day. (walks / is walking)\n2. Look! Tom ___ to school. (walks / is walking)\n3. Tom ___ to school yesterday. (walked / walks)\n4. Tom ___ to school tomorrow. (will walk / walked)\n\n**答案：**1. walks；2. is walking；3. walked；4. will walk。\n\n---"
+        }
+      ],
+      "revised_sections": [
+        {
+          "type": "rule",
+          "title": "时态是什么？",
+          "content": "时态（Tense）是英语动词的**形式变化**，用来表示动作发生的**时间**和**状态**。\n\n中文可通过时间状语、语境及\"了、过、正在、将\"等表达时间或体；了不总等于过去：\n- 我**吃饭**。（不明时间）\n- 我**吃了**饭。（过去）\n- 我**正在吃**饭。（进行）\n- 我**将吃**饭。（将来）\n\n英语靠**动词本身的变化**表示：\n- I **eat**. （一般现在）\n- I **ate**. （一般过去）\n- I **am eating**. （现在进行）\n- I **will eat**. （一般将来）\n\n**结论：英语主要通过动词形式或“助动词 + 动词”的结构表达时间和状态。**\n\n> 提醒：有时动词看起来仍是原形，句子也有时态。例如 I **play** football every day. 中的 play 是一般现在时。"
+        },
+        {
+          "type": "rule",
+          "title": "时态是“时间 + 状态”",
+          "content": "判断时态时，不要只找 yesterday、now、tomorrow 这些时间词，还要看动作处在什么状态。\n\n| 时间 | 一般状态 | 进行状态 | 完成状态 |\n|------|----------|----------|----------|\n| 现在 | 习惯、事实、当前状态 | 现在正在发生 | 过去与现在有联系 |\n| 过去 | 过去发生或存在 | 过去某刻正在发生 | 小学阶段不作为重点 |\n| 将来 | 将要发生 | 小学阶段不作为重点 | 小学阶段不作为重点 |"
+        },
+        {
+          "type": "rule",
+          "title": "判断时态的五步法",
+          "content": "1. **读句意**：先弄清句子想说什么。\n2. **看时间**：现在、过去还是将来？\n3. **看状态**：习惯/事实、正在进行，还是完成并与现在有联系？\n4. **选结构**：选对 be、do、have、will 等助动词和动词形式。\n5. **查主语和句式**：检查三单、am/is/are、was/were、have/has，以及肯定/否定/疑问结构。"
+        },
+        {
+          "type": "rule",
+          "title": "时间轴理解",
+          "content": "```text\n过去 ---------------- 现在 ---------------- 将来\nplayed / was playing   play / am playing    will play\n          \\________ have played ________/\n             过去与现在的联系\n```"
+        },
+        {
+          "type": "rule",
+          "title": "标志词只是线索",
+          "content": "- every day 常提示一般现在时。\n- now 常提示现在进行时。\n- yesterday 常提示一般过去时。\n- tomorrow 常提示一般将来时。\n\n但是，最终仍要结合句意、动词结构和上下文判断。"
+        },
+        {
+          "type": "rule",
+          "title": "时态入门自测",
+          "content": "1. 指定普通现在习惯：Tom ___ to school every day. (walks / walk)\n2. 指定眼前过程：Tom ___ to school. (is walking / is walk)\n3. 按昨天天的普通事件叙述：Tom ___ to school yesterday. (walked / walks)\n4. 指定will表达明天：Tom will ___ to school tomorrow. (walk / walked)\n答案：1. walks；2. is walking；3. walked；4. walk。"
+        }
+      ],
+      "reason": "限制中文了=过去及Look唯一进行的自测。"
+    },
+    {
+      "code": "tense_overview_02",
+      "expected_sections": [
+        {
+          "type": "rule",
+          "title": "时态的两个维度",
+          "content": "时态由**两个维度**共同决定：\n\n**1. 时间（Time）—— 动作发生在什么时候？**\n- 现在（Present）\n- 过去（Past）\n- 将来（Future）\n\n**2. 状态（Aspect）—— 动作处于什么状态？**\n- 一般（Simple）：动作的一般情况，不强调是否进行或完成\n- 进行（Continuous）：动作正在进行\n- 完成（Perfect）：动作已完成或有结果"
+        },
+        {
+          "type": "rule",
+          "title": "3 × 3 = 9 种组合，小学学 6 种",
+          "content": "|  | 一般 | 进行 | 完成 |\n|--|------|------|------|\n| **现在** | ✅ 一般现在时 | ✅ 现在进行时 | ✅ 现在完成时 |\n| **过去** | ✅ 一般过去时 | ✅ 过去进行时 | ⚠️ 过去完成时（初中学） |\n| **将来** | ✅ 一般将来时 | ❌ 将来进行时（不学） | ❌ 将来完成时（不学） |\n\n**小学要学 6 种时态**，其余的初中或高年级接触。"
+        },
+        {
+          "type": "rule",
+          "title": "时态的核心：动词形式",
+          "content": "每个时态都通过**动词的特定形式**来体现：\n\n| 时态 | 动词形式 | 例句 |\n|------|---------|------|\n| 一般现在时 | 动词原形 / 第三人称单数 -s | I **eat**. / He **eats**. |\n| 现在进行时 | am/is/are + V-ing | I **am eating**. |\n| 一般过去时 | 动词过去式 | I **ate**. |\n| 过去进行时 | was/were + V-ing | I **was eating**. |\n| 一般将来时 | will + 动词原形 | I **will eat**. |\n| 现在完成时 | have/has + 过去分词 | I **have eaten**. |"
+        },
+        {
+          "type": "rule",
+          "title": "学习时态的顺序建议",
+          "content": "按难度和使用频率：\n\n1. **一般现在时**（最简单，天天用）\n2. **现在进行时**（形象直观）\n3. **一般过去时**（要背不规则动词，稍难）\n4. **一般将来时**（will/be going to）\n5. **现在完成时**（最难，小学高年级才学）\n6. **过去进行时**（补充性）"
+        },
+        {
+          "type": "mistake",
+          "title": "常见错误",
+          "content": "❌ 错误：I **eat** breakfast yesterday.（昨天用过去时）\n✅ 正确：I **ate** breakfast yesterday.\n\n❌ 错误：Look! He **runs**.（\"看！\"是当下进行）\n✅ 正确：Look! He **is running**.\n\n---"
+        }
+      ],
+      "revised_sections": [
+        {
+          "type": "rule",
+          "title": "时态的两个维度",
+          "content": "时态由**两个维度**共同决定：\n\n**1. 时间（Time）—— 动作发生在什么时候？**\n- 现在（Present）\n- 过去（Past）\n- 将来（Future）\n\n**2. 状态（Aspect）—— 动作处于什么状态？**\n- 一般（Simple）：动作的一般情况，不强调是否进行或完成\n- 进行（Continuous）：动作正在进行\n- 完成（Perfect）：从参照视点回看经历、结果或持续，未必已经结束"
+        },
+        {
+          "type": "rule",
+          "title": "3 × 3 = 9 种组合，小学学 6 种",
+          "content": "|  | 一般 | 进行 | 完成 |\n|--|------|------|------|\n| **现在** | ✅ 一般现在时 | ✅ 现在进行时 | ✅ 现在完成时 |\n| **过去** | ✅ 一般过去时 | ✅ 过去进行时 | ⚠️ 过去完成时（初中学） |\n| **将来** | ✅ 一般将来时 | ❌ 将来进行时（不学） | ❌ 将来完成时（不学） |\n\n**小学要学 6 种时态**，其余的初中或高年级接触。\n\n这是本课程选取的简化学习框架，不宣称英语只有9种表达，也不规定所有小学教材必须同时教学这6类。"
+        },
+        {
+          "type": "rule",
+          "title": "时态的核心：动词形式",
+          "content": "每个时态都通过**动词的特定形式**来体现：\n\n| 时态 | 动词形式 | 例句 |\n|------|---------|------|\n| 一般现在时 | 动词原形 / 第三人称单数 -s | I **eat**. / He **eats**. |\n| 现在进行时 | am/is/are + V-ing | I **am eating**. |\n| 一般过去时 | 动词过去式 | I **ate**. |\n| 过去进行时 | was/were + V-ing | I **was eating**. |\n| 一般将来时 | will + 动词原形 | I **will eat**. |\n| 现在完成时 | have/has + 过去分词 | I **have eaten**. |"
+        },
+        {
+          "type": "rule",
+          "title": "学习时态的顺序建议",
+          "content": "按难度和使用频率：\n\n1. **一般现在时**（最简单，天天用）\n2. **现在进行时**（形象直观）\n3. **一般过去时**（要背不规则动词，稍难）\n4. **一般将来时**（will/be going to）\n5. **现在完成时**（最难，小学高年级才学）\n6. **过去进行时**（补充性）"
+        },
+        {
+          "type": "mistake",
+          "title": "常见错误",
+          "content": "在明确普通过去叙事中：I ate breakfast yesterday.。若明确描述当时过程，也可用was eating。\nLook!后不只可能有进行式：Look, she knows the answer.可谈状态。若题目明确要求报告眼前跑步过程，才按is running检查。"
+        }
+      ],
+      "reason": "限定课程六类框架和完成概念，修正Look自动判时态。"
+    },
+    {
+      "code": "tense_overview_03",
+      "expected_sections": [
+        {
+          "type": "rule",
+          "title": "一张表看懂小学六大时态",
+          "content": "| 时态 | 结构公式 | 用法 | 时间标志词 | 例句 |\n|------|---------|------|-----------|------|\n| **一般现在时** | 主语 + 动词原形（三单 +s） | 经常发生、客观真理 | always、often、usually、every day | He **goes** to school every day. |\n| **现在进行时** | 主语 + am/is/are + V-ing | 说话时正在进行 | now、Look!、Listen!、at the moment | He **is doing** homework now. |\n| **一般过去时** | 主语 + 动词过去式 | 过去发生的动作 | yesterday、last week、ago、in 1990 | He **went** home yesterday. |\n| **过去进行时** | 主语 + was/were + V-ing | 过去某时正在进行 | at that time、at 8 last night、when... | He **was reading** at 9 last night. |\n| **一般将来时** | 主语 + will/be going to + 原形 | 将要发生的动作 | tomorrow、next week、soon、in the future | He **will come** tomorrow. |\n| **现在完成时** | 主语 + have/has + 过去分词 | 已完成 / 持续到现在 | already、yet、ever、never、since、for | He **has finished** his homework. |"
+        },
+        {
+          "type": "rule",
+          "title": "六大时态的对比：以动词 eat 为例",
+          "content": "| 时态 | 肯定 | 否定 | 疑问 |\n|------|------|------|------|\n| 一般现在 | I **eat** an apple. | I **don't eat** an apple. | **Do** you **eat** an apple? |\n| 现在进行 | I **am eating** an apple. | I **am not eating**. | **Are** you **eating**? |\n| 一般过去 | I **ate** an apple. | I **didn't eat**. | **Did** you **eat**? |\n| 过去进行 | I **was eating**. | I **wasn't eating**. | **Were** you **eating**? |\n| 一般将来 | I **will eat**. | I **won't eat**. | **Will** you **eat**? |\n| 现在完成 | I **have eaten**. | I **haven't eaten**. | **Have** you **eaten**? |"
+        },
+        {
+          "type": "rule",
+          "title": "时态在时间轴上的分布",
+          "content": "```\n过去 ─────────── 现在 ─────────── 将来\n  │                │                │\n  ├─ 一般过去时    │                ├─ 一般将来时\n  ├─ 过去进行时    │                │\n  │                ├─ 一般现在时    │\n  │                ├─ 现在进行时    │\n  │                └─ 现在完成时 ────┘（从过去持续到现在）\n```"
+        },
+        {
+          "type": "rule",
+          "title": "快速判断时态的方法",
+          "content": "**看时间标志词：**\n- 有 yesterday / last / ago → 一般过去时\n- 有 tomorrow / next / soon → 一般将来时\n- 有 now / Look! / Listen! → 现在进行时\n- 有 always / often / every day → 一般现在时\n- 有 already / yet / since / for → 现在完成时\n\n**没有标志词时看语境：** 讲的是习惯？正在做？还是过去发生？\n\n---"
+        }
+      ],
+      "revised_sections": [
+        {
+          "type": "rule",
+          "title": "一张表看懂小学六大时态",
+          "content": "| 时态 | 结构公式 | 用法 | 时间标志词 | 例句 |\n|------|---------|------|-----------|------|\n| **一般现在时** | 主语 + 动词原形（三单 +s） | 经常发生、客观真理 | always、often、usually、every day | He **goes** to school every day. |\n| **现在进行时** | 主语 + am/is/are + V-ing | 说话时正在进行 | now、Look!、Listen!、at the moment | He **is doing** homework now. |\n| **一般过去时** | 主语 + 动词过去式 | 过去发生的动作 | yesterday、last week、ago、in 1990 | He **went** home yesterday. |\n| **过去进行时** | 主语 + was/were + V-ing | 过去某时正在进行 | at that time、at 8 last night、when... | He **was reading** at 9 last night. |\n| **一般将来时** | 主语 + will/be going to + 原形 | 将要发生的动作 | tomorrow、next week、soon、in the future | He **will come** tomorrow. |\n| **现在完成时** | 主语 + have/has + 过去分词 | 已完成 / 持续到现在 | already、yet、ever、never、since、for | He **has finished** his homework. |"
+        },
+        {
+          "type": "rule",
+          "title": "六大时态的对比：以动词 eat 为例",
+          "content": "| 时态 | 肯定 | 否定 | 疑问 |\n|------|------|------|------|\n| 一般现在 | I **eat** an apple. | I **don't eat** an apple. | **Do** you **eat** an apple? |\n| 现在进行 | I **am eating** an apple. | I **am not eating**. | **Are** you **eating**? |\n| 一般过去 | I **ate** an apple. | I **didn't eat**. | **Did** you **eat**? |\n| 过去进行 | I **was eating**. | I **wasn't eating**. | **Were** you **eating**? |\n| 一般将来 | I **will eat**. | I **won't eat**. | **Will** you **eat**? |\n| 现在完成 | I **have eaten**. | I **haven't eaten**. | **Have** you **eaten**? |"
+        },
+        {
+          "type": "rule",
+          "title": "时态在时间轴上的分布",
+          "content": "过去事件和过去过程可分别用ate、was eating；当前习惯/状态与过程可用eat、am eating；will eat谈将来。have eaten从当前回看过去的经历或结果，不是把动作必然放在现在以后。"
+        },
+        {
+          "type": "rule",
+          "title": "快速判断时态的方法",
+          "content": "时间词是线索，不是唯一时态按钮。先确认说话时间和事件时间，再区分习惯/状态、正在过程、未来安排或截至现在的经历/持续。\nHe cycled every day when he was ten.谈过去习惯；The ferry leaves tomorrow.谈时刻表；I know now.谈当前认知状态；I waited for an hour yesterday.谈过去时长。\n最后检查整个动词组，不能仅凭某个词的出现决定答案。"
+        }
+      ],
+      "reason": "移除速查表唯一开关及完成时轴指向将来的误导。"
+    },
+    {
+      "code": "tense_overview_04",
+      "expected_sections": [
+        {
+          "type": "rule",
+          "title": "为什么单独讲？",
+          "content": "英语的时态全靠动词形式变化。掌握动词的 5 种基本形式，就能构造出所有时态。**这是学好时态的基础。**"
+        },
+        {
+          "type": "rule",
+          "title": "动词的五种形式",
+          "content": "每个英语动词都有 5 种基本形式（小学重点掌握前 4 种）：\n\n| 形式 | 名称 | 例（动词 eat） | 用在哪里 |\n|------|------|--------------|---------|\n| ① 原形 | base form | eat | 一般现在时（除三单）、will 后、don't 后 |\n| ② 第三人称单数 | 3rd person singular | eats | 一般现在时（主语是三单） |\n| ③ 现在分词 | present participle (-ing) | eating | 进行时（be + V-ing） |\n| ④ 过去式 | past tense | ate | 一般过去时 |\n| ⑤ 过去分词 | past participle | eaten | 完成时（have/has + V-ed）、被动语态（be + V-ed） |"
+        },
+        {
+          "type": "rule",
+          "title": "规则动词的四种形式",
+          "content": "规则动词的 4 种形式变化是有规律的：\n\n**例：play**\n\n| 原形 | 三单 | V-ing | 过去式 | 过去分词 |\n|------|------|-------|--------|---------|\n| play | plays | playing | played | played |\n\n**规则变化：三单加 -s、V-ing 加 -ing、过去式和过去分词加 -ed**"
+        },
+        {
+          "type": "rule",
+          "title": "不规则动词的四种形式",
+          "content": "不规则动词必须**逐个记忆**：\n\n| 原形 | 三单 | V-ing | 过去式 | 过去分词 |\n|------|------|-------|--------|---------|\n| be | is/am/are | being | was/were | been |\n| have | has | having | had | had |\n| do | does | doing | did | done |\n| go | goes | going | went | gone |\n| eat | eats | eating | ate | eaten |\n| see | sees | seeing | saw | seen |\n| take | takes | taking | took | taken |\n| write | writes | writing | wrote | written |\n| give | gives | giving | gave | given |\n| speak | speaks | speaking | spoke | spoken |\n\n**⚠️ 关键：不规则动词的过去式和过去分词往往不同**（如 eat → ate → eaten）。\n**\"一般过去时\"用 ate，\"现在完成时/被动语态\"用 eaten。**"
+        },
+        {
+          "type": "rule",
+          "title": "三单变化规则（简要）",
+          "content": "| 情况 | 规则 | 例子 |\n|------|------|------|\n| 一般情况 | 直接加 -s | play → plays，run → runs |\n| 以 s/x/ch/sh/o 结尾 | 加 -es | wash → washes，go → goes |\n| 辅音 + y 结尾 | 变 y 为 i 加 -es | study → studies，fly → flies |\n| 元音 + y 结尾 | 直接加 -s | play → plays，stay → stays |\n| 特殊 | have → has | be → is/am/are |\n\n**详细规则见\"一般现在时\"章节。**"
+        },
+        {
+          "type": "rule",
+          "title": "V-ing 变化规则（简要）",
+          "content": "| 情况 | 规则 | 例子 |\n|------|------|------|\n| 一般情况 | 直接加 -ing | play → playing，read → reading |\n| 以不发音的 e 结尾 | 去 e 加 -ing | make → making，write → writing |\n| 以 ie 结尾 | 变 ie 为 y 加 -ing | die → dying，lie → lying |\n| 重读闭音节且末尾只有一个辅音 | 双写末尾辅音加 -ing | run → running，sit → sitting |\n| 以 l 结尾（英式） | 双写 l 加 -ing | travel → travelling |\n\n**详细规则见\"现在进行时\"章节。**"
+        },
+        {
+          "type": "rule",
+          "title": "过去式变化规则（简要）",
+          "content": "**规则动词：加 -ed**\n| 情况 | 规则 | 例子 |\n|------|------|------|\n| 一般情况 | 加 -ed | played，watched |\n| 以 e 结尾 | 加 -d | liked，moved |\n| 辅音 + y 结尾 | 变 y 为 i 加 -ed | studied，carried |\n| 重读闭音节 | 双写末尾辅音加 -ed | stopped，planned |\n\n**不规则动词：需记忆**（详见\"一般过去时\"章节）"
+        },
+        {
+          "type": "rule",
+          "title": "过去分词",
+          "content": "- **规则动词**：过去分词 = 过去式（played → played，studied → studied）\n- **不规则动词**：过去分词可能与过去式**不同**：\n  - eat → ate（过去式）→ eaten（过去分词）\n  - go → went → gone\n  - see → saw → seen\n  - do → did → done\n  - 也有相同的：come → came → come，put → put → put"
+        },
+        {
+          "type": "rule",
+          "title": "什么时候用哪个形式",
+          "content": "| 场景 | 用哪个形式 | 例句 |\n|------|-----------|------|\n| will / can / must 后 | 原形 | I will **go**. |\n| don't / doesn't / didn't 后 | 原形 | He doesn't **go**. |\n| 主语是第三人称单数（现在时） | 三单 | He **goes**. |\n| be + ? | V-ing（进行时） | He is **going**. |\n| 表示过去 | 过去式 | He **went**. |\n| have/has + ? | 过去分词（完成时） | He has **gone**. |\n| be + ? | 过去分词（被动语态） | He was **beaten**. |"
+        },
+        {
+          "type": "mistake",
+          "title": "常见错误",
+          "content": "❌ 错误：He **go** to school.（第三人称单数要用 goes）\n✅ 正确：He **goes** to school.\n\n❌ 错误：He **didn't went** home.（didn't 后要用原形）\n✅ 正确：He **didn't go** home.\n\n❌ 错误：I have **ate** breakfast.（have 后要用过去分词 eaten）\n✅ 正确：I have **eaten** breakfast.\n\n❌ 错误：She is **swim**.（进行时用 V-ing）\n✅ 正确：She is **swimming**."
+        }
+      ],
+      "revised_sections": [
+        {
+          "type": "rule",
+          "title": "为什么单独讲？",
+          "content": "普通实义动词可用原形、三单、ing、过去式和过去分词五个常见标签学习结构。be有额外变体，情态动词等不能硬套每项。靠完整动词组与语境判断，单个分词本身不保证已构成某一时态。"
+        },
+        {
+          "type": "rule",
+          "title": "动词的五种形式",
+          "content": "普通实义动词常按5种形式学习，不将情态动词等硬套所有形式：\n\n| 形式 | 名称 | 例（动词 eat） | 用在哪里 |\n|------|------|--------------|---------|\n| ① 原形 | base form | eat | 一般现在时（除三单）、will 后、don't 后 |\n| ② 第三人称单数 | 3rd person singular | eats | 一般现在时（主语是三单） |\n| ③ 现在分词 | present participle (-ing) | eating | 进行时（be + V-ing） |\n| ④ 过去式 | past tense | ate | 一般过去时 |\n| ⑤ 过去分词 | past participle | eaten | 完成时（have/has + V-ed）、被动语态（be + V-ed） |"
+        },
+        {
+          "type": "rule",
+          "title": "规则动词的五种形式",
+          "content": "规则动词按这5个形式标签展示变化是有规律的：\n\n**例：play**\n\n| 原形 | 三单 | V-ing | 过去式 | 过去分词 |\n|------|------|-------|--------|---------|\n| play | plays | playing | played | played |\n\n**规则变化：三单加 -s、V-ing 加 -ing、过去式和过去分词加 -ed**"
+        },
+        {
+          "type": "rule",
+          "title": "不规则动词的五种形式",
+          "content": "不规则动词必须**逐个记忆**：\n\n| 原形 | 三单 | V-ing | 过去式 | 过去分词 |\n|------|------|-------|--------|---------|\n| be | is（三单；另有am/are） | being | was/were | been |\n| have | has | having | had | had |\n| do | does | doing | did | done |\n| go | goes | going | went | gone |\n| eat | eats | eating | ate | eaten |\n| see | sees | seeing | saw | seen |\n| take | takes | taking | took | taken |\n| write | writes | writing | wrote | written |\n| give | gives | giving | gave | given |\n| speak | speaks | speaking | spoke | spoken |\n\n**⚠️ 关键：不规则动词的过去式和过去分词往往不同**（如 eat → ate → eaten）。\n**\"一般过去时\"用 ate，\"现在完成时/被动语态\"用 eaten。**"
+        },
+        {
+          "type": "rule",
+          "title": "三单变化规则（简要）",
+          "content": "| 情况 | 规则 | 例子 |\n|------|------|------|\n| 一般情况 | 直接加 -s | play → plays，run → runs |\n| 常见s/x/ch/sh结尾；go/do另记 | 加 -es | wash → washes，go → goes |\n| 辅音 + y 结尾 | 变 y 为 i 加 -es | study → studies，fly → flies |\n| 元音 + y 结尾 | 直接加 -s | play → plays，stay → stays |\n| 特殊 | have → has | be三单 → is |\n\n**详细规则见\"一般现在时\"章节。**"
+        },
+        {
+          "type": "rule",
+          "title": "V-ing 变化规则（简要）",
+          "content": "| 情况 | 规则 | 例子 |\n|------|------|------|\n| 一般情况 | 直接加 -ing | play → playing，read → reading |\n| 以不发音的 e 结尾 | 去 e 加 -ing | make → making，write → writing |\n| 以 ie 结尾 | 变 ie 为 y 加 -ing | die → dying，lie → lying |\n| 重读闭音节且末尾只有一个辅音 | 双写末尾辅音加 -ing | run → running，sit → sitting |\n| travel类非重读元音+l（英式常见） | 双写 l 加 -ing | travel → travelling |\n\n**详细规则见\"现在进行时\"章节。**\n\n并非任何l结尾都双写，例如fail→failing；不发音e也有seeing等保留e的结构，需按实际拼写与课程例词。"
+        },
+        {
+          "type": "rule",
+          "title": "过去式变化规则（简要）",
+          "content": "**规则动词：加 -ed**\n| 情况 | 规则 | 例子 |\n|------|------|------|\n| 一般情况 | 加 -ed | played，watched |\n| 以 e 结尾 | 加 -d | liked，moved |\n| 辅音 + y 结尾 | 变 y 为 i 加 -ed | studied，carried |\n| 常见重读末音节短元音+单辅音 | 依具体拼写双写末辅音加-ed | stopped，planned |\n\n**不规则动词：需记忆**（详见\"一般过去时\"章节）"
+        },
+        {
+          "type": "rule",
+          "title": "过去分词",
+          "content": "- **规则动词**：过去分词 = 过去式（played → played，studied → studied）\n- **不规则动词**：过去分词可能与过去式**不同**：\n  - eat → ate（过去式）→ eaten（过去分词）\n  - go → went → gone\n  - see → saw → seen\n  - do → did → done\n  - 也有过去式与过去分词相同的：put → put → put；come → came → come是原形与过去分词相同，不是过去式和过去分词相同"
+        },
+        {
+          "type": "rule",
+          "title": "什么时候用哪个形式",
+          "content": "| 场景 | 用哪个形式 | 例句 |\n|------|-----------|------|\n| will / can / must 后 | 原形 | I will **go**. |\n| don't / doesn't / didn't 后 | 原形 | He doesn't **go**. |\n| 普通现在肯定式三单（does或情态后另论） | 三单 | He **goes**. |\n| be + ? | V-ing（进行时） | He is **going**. |\n| 表示过去 | 过去式 | He **went**. |\n| have/has + ? | 过去分词（完成时） | He has **gone**. |\n| be + ? | 过去分词（被动语态） | He was **beaten**. |"
+        },
+        {
+          "type": "mistake",
+          "title": "常见错误",
+          "content": "❌ 错误：He **go** to school.（第三人称单数要用 goes）\n✅ 正确：He **goes** to school.\n\n❌ 错误：He **didn't went** home.（didn't 后要用原形）\n✅ 正确：He **didn't go** home.\n\n❌ 错误：I have **ate** breakfast.（have 后要用过去分词 eaten）\n✅ 正确：I have **eaten** breakfast.\n\n❌ 错误：She is **swim**.（进行时用 V-ing）\n✅ 正确：She is **swimming**."
+        }
+      ],
+      "reason": "修复四种标题五列表、come同形位置及be三单、拼写泛化。"
+    }
+  ]
+}

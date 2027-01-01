@@ -1,0 +1,64 @@
+{
+  "schema_version": 1,
+  "default_region_id": "cn-jl-liaoyuan",
+  "regions": [
+    {
+      "region_id": "cn-jl-liaoyuan",
+      "name_zh": "吉林省辽源市",
+      "admin_level": "city",
+      "province_code": "JL",
+      "city_code": "ly",
+      "priority": "primary",
+      "status": "active",
+      "atlas_region_id": "jilin-liaoyuan",
+      "notes": "产品主服务；中考跟市/省统考口径，高考继承吉林省级规则"
+    },
+    {
+      "region_id": "cn-js-nanjing",
+      "name_zh": "江苏省南京市",
+      "admin_level": "city",
+      "province_code": "JS",
+      "city_code": "nj",
+      "priority": "secondary",
+      "status": "active",
+      "atlas_region_id": "jiangsu-nanjing",
+      "notes": "产品辅服务"
+    },
+    {
+      "region_id": "cn-bj-beijing",
+      "name_zh": "北京市",
+      "admin_level": "city",
+      "province_code": "BJ",
+      "city_code": "bj",
+      "priority": "benchmark",
+      "status": "active",
+      "atlas_region_id": "beijing",
+      "notes": "教育改革风向标对照"
+    },
+    {
+      "region_id": "cn-sh-shanghai",
+      "name_zh": "上海市",
+      "admin_level": "city",
+      "province_code": "SH",
+      "city_code": "sh",
+      "priority": "benchmark",
+      "status": "active",
+      "atlas_region_id": "shanghai",
+      "notes": "教育改革风向标对照"
+    }
+  ],
+  "academic_years": [
+    {
+      "year_id": "2025-2026",
+      "label_zh": "2025–2026 学年",
+      "start_date": "2025-09-01",
+      "end_date": "2026-08-31"
+    }
+  ],
+  "exam_types": [
+    { "exam_type_id": "zhongkao", "label_zh": "中考" },
+    { "exam_type_id": "gaokao", "label_zh": "高考" },
+    { "exam_type_id": "curriculum_mastery", "label_zh": "课标掌握（小学主路径）" },
+    { "exam_type_id": "grade_exam", "label_zh": "学考/合格考" }
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "knowledge_point_code": "ZH-ATLAS-2011-1B-O03",
+  "title": "口语交际·打电话",
+  "scope": "人教历史一年级下册，课堂听评任务",
+  "student_task": "和同学模拟通电话，约定明天带一件共同活动需要的物品。",
+  "criteria": [
+    {
+      "id": "delivery",
+      "look_for": "介绍自己，说清来意和物品。",
+      "label": "表达是否清楚"
+    },
+    {
+      "id": "meaning_or_response",
+      "look_for": "听完对方回应后确认谁带什么，并礼貌结束。",
+      "label": "是否表现出理解或回应"
+    },
+    {
+      "id": "retry",
+      "label": "再次表现",
+      "look_for": "重做时能指出上次反馈涉及的停顿、用语或回应，并实际尝试调整。"
+    }
+  ]
+}

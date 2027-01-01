@@ -1,0 +1,63 @@
+/* 登录与注册共享视觉契约。 */
+.auth-page {
+  min-height: 100dvh;
+  background: var(--bg-page);
+  --el-color-primary: var(--color-primary);
+  --el-color-primary-light-3: color-mix(in srgb, var(--color-primary) 75%, white);
+  --el-color-primary-dark-2: var(--color-primary-dark);
+}
+:root .auth-page :is(.login-panel, .register-panel) {
+  background: transparent;
+}
+:root .auth-page :is(.login-card, .register-card) {
+  border-radius: 22px;
+  box-shadow: 0 22px 60px -44px rgb(21 32 43 / 0.45);
+}
+.auth-page :is(.login-form, .register-form) .el-form-item__label {
+  color: var(--text-secondary);
+  font-size: 13px;
+  line-height: 22px;
+  padding-bottom: 6px;
+}
+:root .auth-page :is(.login-form, .register-form) .el-input__inner {
+  height: 42px;
+}
+.auth-page .el-form-item.is-error :is(.el-input__wrapper, .el-select__wrapper) {
+  border-color: var(--color-danger);
+}
+@media (max-width: 900px) {
+  .auth-page:is(.login-page, .register-page) {
+    grid-template-rows: calc(110px + env(safe-area-inset-top)) 1fr;
+  }
+  :root .auth-page :is(.login-brand, .register-brand) {
+    display: grid;
+    grid-template-columns: 44px minmax(0, 1fr);
+    align-content: center;
+    align-items: center;
+    column-gap: 12px;
+    padding: calc(24px + env(safe-area-inset-top)) 24px 24px;
+    min-height: 110px;
+  }
+  :root .auth-page .brand-mark {
+    grid-row: 1 / 3;
+    width: 44px;
+    height: 44px;
+    margin: 0;
+    border-radius: 13px 13px 13px 4px;
+  }
+  :root .auth-page .brand-kicker { margin: 0 0 4px; font-size: 9px; }
+  :root .auth-page .brand-title { margin: 0; font-size: 24px; line-height: 30px; }
+  :root .auth-page .brand-copy { display: none; }
+  :root .auth-page :is(.login-panel, .register-panel) {
+    padding: 20px 16px calc(28px + env(safe-area-inset-bottom));
+    align-items: flex-start;
+  }
+  :root .auth-page :is(.login-card, .register-card) { max-width: 480px; padding: 24px 20px; border-radius: 18px; }
+  :root .auth-page :is(.login-header, .register-header) { margin-bottom: 22px; }
+  :root .auth-page :is(.login-header, .register-header) h2 { font-size: 22px; margin-bottom: 6px; }
+  :root .auth-page .subtitle { font-size: 12px; line-height: 1.7; }
+  :root .auth-page :is(.login-form, .register-form) .el-form-item { margin-bottom: 20px; }
+}
+@media (max-width: 480px) {
+  :root .auth-page .register-form .el-col { max-width: 100%; flex: 0 0 100%; }
+}

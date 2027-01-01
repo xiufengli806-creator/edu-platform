@@ -1,0 +1,103 @@
+{
+  "review_method": "assistant_content_revision",
+  "changes": [
+    {
+      "code": "basic_pattern_01",
+      "expected_sections": [
+        {
+          "type": "rule",
+          "title": "什么是基本句型？",
+          "content": "英语中所有的简单句，都可以归纳为 **5 种基本结构**。这 5 种句型是句子的\"骨架\"，所有复杂句都是在它们的基础上扩展而来。"
+        },
+        {
+          "type": "rule",
+          "title": "五大基本句型一览",
+          "content": "| # | 句型 | 结构 | 例句 |\n|---|------|------|------|\n| 1 | SV | 主语 + 不及物动词 | Birds **fly**. |\n| 2 | SVO | 主语 + 及物动词 + 宾语 | I **like** apples. |\n| 3 | SVP | 主语 + 系动词 + 表语 | She **is** happy. |\n| 4 | SVOO | 主语 + 动词 + 间接宾语 + 直接宾语 | He **gave** me a book. |\n| 5 | SVOC | 主语 + 动词 + 宾语 + 宾补 | We **call** him Tom. |"
+        },
+        {
+          "type": "rule",
+          "title": "如何判断句型",
+          "content": "**看动词：**\n- 不及物动词（后面不能加宾语）→ SV\n- 及物动词 + 一个宾语 → SVO\n- 系动词 → SVP\n- 双宾动词（give/tell/buy/show）→ SVOO\n- 宾补动词（call/make/let/see/want）→ SVOC"
+        },
+        {
+          "type": "rule",
+          "title": "五种句型的关系",
+          "content": "五种句型都从 **S + V** 开始，区别在于动词后面还需要什么。\n\n```text\nS + V\n  ├─ 不需要宾语 → SV\n  ├─ 需要一个宾语 → SVO\n  ├─ 是系动词，后接表语 → SVP\n  ├─ 需要“人 + 物”两个宾语 → SVOO\n  └─ 宾语后还要补充说明 → SVOC\n```"
+        },
+        {
+          "type": "rule",
+          "title": "判断句型的四步法",
+          "content": "1. 先去掉时间、地点、方式等状语，看句子骨架。\n2. 找主语和完整谓语。\n3. 看动词后是宾语、表语，还是两个宾语。\n4. 如果宾语后还有内容，检查它是第二个宾语还是宾语补足语。"
+        },
+        {
+          "type": "rule",
+          "title": "骨架与修饰语",
+          "content": "- The little bird **sings** beautifully in the tree every morning.\n- 去掉定语和状语，核心是 Bird sings. → SV。\n\n- My good friend **gave** me a lovely book yesterday.\n- 去掉修饰语，核心是 Friend gave me a book. → SVOO。\n\n> 句子可以很长，但基本骨架仍可能很简单。"
+        },
+        {
+          "type": "mistake",
+          "title": "易混对比",
+          "content": "- He gave **me a book**. —— me ≠ a book，是双宾语，SVOO。\n- We call **him Tom**. —— him = Tom，Tom 说明 him 是谁，SVOC。\n- She is **happy**. —— is 是系动词，happy 是表语，SVP。"
+        },
+        {
+          "type": "tip",
+          "title": "记忆口诀",
+          "content": "**先找主谓看动词，不及物后不带宾；系动词后跟表语，一宾两宾要分清；宾后说明人或物，那是宾补来补充。**"
+        },
+        {
+          "type": "rule",
+          "title": "句型入门自测",
+          "content": "1. Birds fly. 属于哪种句型？\n2. Amy likes music. 属于哪种句型？\n3. The soup tastes good. 属于哪种句型？\n4. Dad bought me a bike. 属于哪种句型？\n5. We keep the room clean. 属于哪种句型？\n\n**答案：**1. SV；2. SVO；3. SVP；4. SVOO；5. SVOC。\n\n---"
+        }
+      ],
+      "revised_sections": [
+        {
+          "type": "rule",
+          "title": "什么是基本句型？",
+          "content": "本课程用五种常见基本结构帮助分析简单陈述句：SV、SVO、SVP、SVOO、SVOC。它们是本阶段的分析工具，不声称所有英语句式或所有语法体系只能分成这五类。判断时要看本句结构与动词的具体用法。"
+        },
+        {
+          "type": "rule",
+          "title": "五大基本句型一览",
+          "content": "| # | 句型 | 结构 | 例句 |\n|---|------|------|------|\n| 1 | SV | 主语 + 不及物动词 | Birds **fly**. |\n| 2 | SVO | 主语 + 及物动词 + 宾语 | I **like** apples. |\n| 3 | SVP | 主语 + 系动词 + 表语 | She **is** happy. |\n| 4 | SVOO | 主语 + 动词 + 间接宾语 + 直接宾语 | He **gave** me a book. |\n| 5 | SVOC | 主语 + 动词 + 宾语 + 宾补 | We **call** him Tom. |"
+        },
+        {
+          "type": "rule",
+          "title": "如何判断句型",
+          "content": "### 先看本句实际结构，不只看动词名单\n- 某用法不带宾语，如 Birds fly.，可按SV分析。\n- 及物用法带一个宾语，如 She made a paper boat.，按SVO分析。\n- 系动词接表语，如 She looks happy.，按SVP分析。\n- 动词带接受者与物品两个宾语，如 He gave me a book.，按SVOO分析。\n- 宾语后有补充其状态或身份的内容，如 They made me happy.，按SVOC分析。\n同一动词可以有多种用法，不能看到make、give等拼写就把所有句子归为一种。"
+        },
+        {
+          "type": "rule",
+          "title": "五种句型的关系",
+          "content": "五种基础陈述句骨架可以从主语S与谓语V理解，区别在动词后面是否有宾语、表语或宾补。句子表面语序还可能因疑问、祈使等调整，不把S+V的骨架图误解为任何句子的第一个词一定是主语。"
+        },
+        {
+          "type": "rule",
+          "title": "判断句型的四步法",
+          "content": "1. 先去掉时间、地点、方式等状语，看句子骨架。\n2. 找主语和完整谓语。\n3. 看动词后是宾语、表语，还是两个宾语。\n4. 如果宾语后还有内容，检查它是第二个宾语还是宾语补足语。"
+        },
+        {
+          "type": "rule",
+          "title": "骨架与修饰语",
+          "content": "- The little bird **sings** beautifully in the tree every morning.\n- 去掉定语和状语，核心是 Bird sings. → SV。\n\n- My good friend **gave** me a lovely book yesterday.\n- 去掉修饰语，核心是 Friend gave me a book. → SVOO。\n\n> 句子可以很长，但基本骨架仍可能很简单。"
+        },
+        {
+          "type": "mistake",
+          "title": "易混对比",
+          "content": "- He gave **me a book**. —— me ≠ a book，是双宾语，SVOO。\n- We call **him Tom**. —— him = Tom，Tom 说明 him 是谁，SVOC。\n- She is **happy**. —— is 是系动词，happy 是表语，SVP。"
+        },
+        {
+          "type": "tip",
+          "title": "记忆口诀",
+          "content": "**先找主谓看动词，不及物后不带宾；系动词后跟表语，一宾两宾要分清；宾后说明人或物，那是宾补来补充。**"
+        },
+        {
+          "type": "rule",
+          "title": "句型入门自测",
+          "content": "1. Birds fly. 属于哪种句型？\n2. Amy likes music. 属于哪种句型？\n3. The soup tastes good. 属于哪种句型？\n4. Dad bought me a bike. 属于哪种句型？\n5. We keep the room clean. 属于哪种句型？\n\n**答案：**1. SV；2. SVO；3. SVP；4. SVOO；5. SVOC。\n\n---"
+        }
+      ],
+      "reason": "将五种结构限定为教学模型，去除只按动词词条判断句型的错误规则。"
+    }
+  ]
+}

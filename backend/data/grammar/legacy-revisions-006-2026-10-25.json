@@ -1,0 +1,63 @@
+{
+  "plan_id": "grammar-double-20261024",
+  "authorization": "用户授权长程自主修复及查重，保留旧题ID和历史，不需用户评审。",
+  "items": [
+    {
+      "id": "69268b95-cc8b-44b7-902d-91dcae6b8da1",
+      "expected_fingerprint": "7758c75d9ef902f58f9f157f73481f30a44e1c4b4baf89d9e35e2495068f433b",
+      "post_fingerprint": "a7465cf2781844043f06f2b1e902a9e6c6b97316533d371d82318f19e36abdd8",
+      "patch": {
+        "text": "Asha likes puzzles more than I do. 后半句I do在比较什么？",
+        "options": {
+          "A": "Asha喜欢拼图与拼图喜欢我的程度。",
+          "B": "Asha和我谁更高。",
+          "C": "Asha喜欢拼图的程度与我喜欢拼图的程度。",
+          "D": "两个拼图各有多少数字。"
+        },
+        "explanation": "than I do中的do代替like puzzles，比较两个人对拼图的喜爱程度。A改变参与者关系，B/D改比较维度；与另一道much taller填空区分为比较从句省略理解。"
+      },
+      "reason": "最终全库去重发现跨知识点重复，改为不同认知角度，或修复相关保留题解析；原ID与主考点保持。than I do中的do代替like puzzles，比较两个人对拼图的喜爱程度。A改变参与者关系，B/D改比较维度；与另一道much taller填空区分为比较从句省略理解。"
+    },
+    {
+      "id": "eb3eab79-ed2d-40a2-8e2f-bc29973779d6",
+      "expected_fingerprint": "fddb0ec259dfd3accc288d87bd6a4261499ec9209f55f5f61a0682ef63dc7a54",
+      "post_fingerprint": "27c72cb10ae5334a44a124bcb8e54600804657c3a4ebe7d0c8dee5ba5444d007",
+      "patch": {
+        "text": "Please sit down. 是对听话者提出的普通祈使请求。按本课主语识别，哪项正确？",
+        "options": {
+          "A": "Please是执行动作的人名，所以是主语。",
+          "B": "sit是动词，因而在这里作主语。",
+          "C": "没有写出主语，所以句子必定错误。",
+          "D": "通常省略了指听话者的主语you。"
+        },
+        "explanation": "普通祈使通常省略you，sit为谓语动词，please是礼貌标记。未写出主语不等于句子必错；与代词I配am的重复填空区分为省略主语识别。"
+      },
+      "reason": "最终全库去重发现跨知识点重复，改为不同认知角度，或修复相关保留题解析；原ID与主考点保持。普通祈使通常省略you，sit为谓语动词，please是礼貌标记。未写出主语不等于句子必错；与代词I配am的重复填空区分为省略主语识别。"
+    },
+    {
+      "id": "f3c576bc-882d-4aef-a7f1-06f0a8202eaa",
+      "expected_fingerprint": "ce3f38d96164fad70a36a13a88424ca857d5f002474ebbd64ac59493c8be4197",
+      "post_fingerprint": "d18305c8decef0ab0e16bbd81efaa0ea6ee71e5b11daa5984afae3be73d90d00",
+      "patch": {
+        "text": "Mum saw Ben and me. 用一个人称宾格代词替换Ben and me，保持原来这两人作对象，应选哪项？",
+        "options": {
+          "A": "we",
+          "B": "our",
+          "C": "us",
+          "D": "ours"
+        },
+        "explanation": "Ben和说话者me合在一起是我们，作saw的对象用宾格us。we为主格，our需名词，ours表示我们的东西而非我们本人；与I like him填空区分为对象名词组转换。"
+      },
+      "reason": "最终全库去重发现跨知识点重复，改为不同认知角度，或修复相关保留题解析；原ID与主考点保持。Ben和说话者me合在一起是我们，作saw的对象用宾格us。we为主格，our需名词，ours表示我们的东西而非我们本人；与I like him填空区分为对象名词组转换。"
+    },
+    {
+      "id": "17639e8c-7352-464d-b0c0-1412401edc76",
+      "expected_fingerprint": "3df3fbe8e6fc07c61de1addb94482f221d0b9159fc955edc6c8aa4a2629fa6cd",
+      "post_fingerprint": "52ff8d569fc6c23033ff54de0272698e58a26018e7d8594f94fd62ebb6170f32",
+      "patch": {
+        "explanation": "本题表达我本人并与am配合，I正确。Me为宾格，My在该用法需名词，Mine表示我的某物，可在别处作主语但不与am表达我本人；不能笼统说名词性物主代词永远不作主语。"
+      },
+      "reason": "最终全库去重发现跨知识点重复，改为不同认知角度，或修复相关保留题解析；原ID与主考点保持。本题表达我本人并与am配合，I正确。Me为宾格，My在该用法需名词，Mine表示我的某物，可在别处作主语但不与am表达我本人；不能笼统说名词性物主代词永远不作主语。"
+    }
+  ]
+}

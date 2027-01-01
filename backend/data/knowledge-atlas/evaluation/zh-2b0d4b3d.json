@@ -1,0 +1,23 @@
+{
+  "knowledge_point_code": "ZH-2B0D4B3D",
+  "title": "课文第8课《静夜思》",
+  "scope": "人教历史一年级下册，课堂听评任务",
+  "student_task": "朗读《静夜思》，先试读，再按诗句意思调整停顿后重读。",
+  "criteria": [
+    {
+      "id": "delivery",
+      "look_for": "字音清楚，未漏读或增读。",
+      "label": "表达是否清楚"
+    },
+    {
+      "id": "meaning_or_response",
+      "look_for": "停顿保留完整词语，前两句与后两句的语气能听出区别。",
+      "label": "是否表现出理解或回应"
+    },
+    {
+      "id": "retry",
+      "label": "再次表现",
+      "look_for": "重做时能指出上次反馈涉及的停顿、用语或回应，并实际尝试调整。"
+    }
+  ]
+}

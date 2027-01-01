@@ -1,0 +1,1614 @@
+{
+  "phase": "P2",
+  "execution_date": "2026-10-25",
+  "batch": "grammar-p2-start-20261025-v2",
+  "status": "accepted_by_assistant_self_review",
+  "phase_target": 469,
+  "authored_candidate": 64,
+  "pending": 0,
+  "accepted_published": 64,
+  "remaining_to_author": 405,
+  "remaining_to_accept": 405,
+  "micro_batches_authored": 8,
+  "micro_batches_remaining": 51,
+  "p1_status": {
+    "pending": 0,
+    "accepted_published": 24,
+    "method": "assistant_semantic_self_review"
+  },
+  "current_active_grammar": 755,
+  "total_new_pending_p1_p2": 0,
+  "import_result": {
+    "batch": "grammar-p2-start-20261025-v2",
+    "validated": 64,
+    "applied": 64,
+    "quarantined": 0,
+    "primary_corrected": 0,
+    "backup": "/Users/01代码/code/edu/spec-edu5_1/backend/ai_learning.db.bak_grammar_20261025_085231_643257.gz"
+  },
+  "reimport_result": {
+    "batch": "grammar-p2-start-20261025-v2",
+    "validated": 64,
+    "new": 0,
+    "applied": 0,
+    "pending_quarantines": 0,
+    "pending_primary_corrections": 0
+  },
+  "source_sha256": "3e52ac8296eaed24eb9a9f567956f846c7eee24d24370dd92fa85c61fce97822",
+  "existing_questions_unchanged": true,
+  "independent_teacher_review": "未执行人类或独立盲审；按用户授权改为助手语义自审。",
+  "first_pass_rate": null,
+  "review_minutes": null,
+  "questions": [
+    {
+      "id": "1a93f674-579b-54a6-9011-574007143eea",
+      "batch_item_id": "P2-001",
+      "micro_batch_id": "P2-01",
+      "primary": "present_continuous_01",
+      "status": "active"
+    },
+    {
+      "id": "e934d917-233e-5e87-ae17-f688906240df",
+      "batch_item_id": "P2-002",
+      "micro_batch_id": "P2-01",
+      "primary": "present_continuous_01",
+      "status": "active"
+    },
+    {
+      "id": "4806ed10-604e-5253-88f1-1eac20c9077b",
+      "batch_item_id": "P2-003",
+      "micro_batch_id": "P2-01",
+      "primary": "present_continuous_01",
+      "status": "active"
+    },
+    {
+      "id": "6cb724af-1e78-52e1-8d31-3893f68a783a",
+      "batch_item_id": "P2-004",
+      "micro_batch_id": "P2-01",
+      "primary": "present_continuous_01",
+      "status": "active"
+    },
+    {
+      "id": "28b49c2a-d1fe-54e9-b37d-709578fee039",
+      "batch_item_id": "P2-005",
+      "micro_batch_id": "P2-01",
+      "primary": "present_continuous_01",
+      "status": "active"
+    },
+    {
+      "id": "5859b22a-b232-538d-a18e-af4bd5a8037b",
+      "batch_item_id": "P2-006",
+      "micro_batch_id": "P2-01",
+      "primary": "present_continuous_01",
+      "status": "active"
+    },
+    {
+      "id": "8833b4f5-0e74-5324-8b85-2f52540b7d73",
+      "batch_item_id": "P2-007",
+      "micro_batch_id": "P2-01",
+      "primary": "present_continuous_01",
+      "status": "active"
+    },
+    {
+      "id": "9340b1f6-a641-5f76-a0c7-a9e3f2165429",
+      "batch_item_id": "P2-008",
+      "micro_batch_id": "P2-01",
+      "primary": "present_simple_02",
+      "status": "active"
+    },
+    {
+      "id": "f4993560-27be-524a-8857-d5ffb9fe840b",
+      "batch_item_id": "P2-009",
+      "micro_batch_id": "P2-02",
+      "primary": "present_simple_02",
+      "status": "active"
+    },
+    {
+      "id": "02fada4c-ce3b-5564-8b5c-a5f0de9b59d5",
+      "batch_item_id": "P2-010",
+      "micro_batch_id": "P2-02",
+      "primary": "present_simple_02",
+      "status": "active"
+    },
+    {
+      "id": "f2d27d07-0c59-5a18-88b3-bbe817c03066",
+      "batch_item_id": "P2-011",
+      "micro_batch_id": "P2-02",
+      "primary": "present_simple_02",
+      "status": "active"
+    },
+    {
+      "id": "66711c41-2c07-5bdc-ad91-040df7274ad8",
+      "batch_item_id": "P2-012",
+      "micro_batch_id": "P2-02",
+      "primary": "present_simple_02",
+      "status": "active"
+    },
+    {
+      "id": "9a2431d7-4792-5400-9dbd-e787e0e8611a",
+      "batch_item_id": "P2-013",
+      "micro_batch_id": "P2-02",
+      "primary": "present_simple_02",
+      "status": "active"
+    },
+    {
+      "id": "d0a8fa2d-2679-5763-bc87-d90f3d6cfeb4",
+      "batch_item_id": "P2-014",
+      "micro_batch_id": "P2-02",
+      "primary": "present_simple_02",
+      "status": "active"
+    },
+    {
+      "id": "a6916353-5e40-52bb-b7c9-c1a194d4a272",
+      "batch_item_id": "P2-015",
+      "micro_batch_id": "P2-02",
+      "primary": "future_simple_02",
+      "status": "active"
+    },
+    {
+      "id": "189f6f58-502a-5d9a-ab9b-b2da07282aa5",
+      "batch_item_id": "P2-016",
+      "micro_batch_id": "P2-02",
+      "primary": "future_simple_02",
+      "status": "active"
+    },
+    {
+      "id": "4f76100f-a421-5ec0-b693-2129ce863fcc",
+      "batch_item_id": "P2-017",
+      "micro_batch_id": "P2-03",
+      "primary": "future_simple_02",
+      "status": "active"
+    },
+    {
+      "id": "4bc4cf55-4edb-5254-8498-dbdb8813c13e",
+      "batch_item_id": "P2-018",
+      "micro_batch_id": "P2-03",
+      "primary": "future_simple_02",
+      "status": "active"
+    },
+    {
+      "id": "6a00759d-18d7-51cf-8844-d18c7d6dc83d",
+      "batch_item_id": "P2-019",
+      "micro_batch_id": "P2-03",
+      "primary": "future_simple_02",
+      "status": "active"
+    },
+    {
+      "id": "d5ff18e1-a0a5-5bb4-8e83-ec7fdc23996c",
+      "batch_item_id": "P2-020",
+      "micro_batch_id": "P2-03",
+      "primary": "future_simple_02",
+      "status": "active"
+    },
+    {
+      "id": "622ed982-a662-593b-b38f-05488e142075",
+      "batch_item_id": "P2-021",
+      "micro_batch_id": "P2-03",
+      "primary": "future_simple_03",
+      "status": "active"
+    },
+    {
+      "id": "216f17e4-9159-5680-864b-0ea44cd2ee82",
+      "batch_item_id": "P2-022",
+      "micro_batch_id": "P2-03",
+      "primary": "future_simple_03",
+      "status": "active"
+    },
+    {
+      "id": "70979de9-528b-590e-8766-15f1a08168d4",
+      "batch_item_id": "P2-023",
+      "micro_batch_id": "P2-03",
+      "primary": "future_simple_03",
+      "status": "active"
+    },
+    {
+      "id": "086abceb-f95c-53c1-b199-8cfac7784b0c",
+      "batch_item_id": "P2-024",
+      "micro_batch_id": "P2-03",
+      "primary": "future_simple_03",
+      "status": "active"
+    },
+    {
+      "id": "2b4095f7-2f62-5746-8c6d-1561719b09e7",
+      "batch_item_id": "P2-025",
+      "micro_batch_id": "P2-04",
+      "primary": "future_simple_03",
+      "status": "active"
+    },
+    {
+      "id": "b4ab140a-56dc-5d98-a76f-30820baf84a3",
+      "batch_item_id": "P2-026",
+      "micro_batch_id": "P2-04",
+      "primary": "future_simple_03",
+      "status": "active"
+    },
+    {
+      "id": "f4a13efe-a974-5ff0-add4-804fc0a99f14",
+      "batch_item_id": "P2-027",
+      "micro_batch_id": "P2-04",
+      "primary": "past_simple_03",
+      "status": "active"
+    },
+    {
+      "id": "043bae37-43ee-5a16-8896-93a4c35dae97",
+      "batch_item_id": "P2-028",
+      "micro_batch_id": "P2-04",
+      "primary": "past_simple_03",
+      "status": "active"
+    },
+    {
+      "id": "a9840cd0-ff12-5e04-a2e4-4bce743b4985",
+      "batch_item_id": "P2-029",
+      "micro_batch_id": "P2-04",
+      "primary": "past_simple_03",
+      "status": "active"
+    },
+    {
+      "id": "6088c3a0-e402-5255-861b-9312cfb64733",
+      "batch_item_id": "P2-030",
+      "micro_batch_id": "P2-04",
+      "primary": "past_simple_03",
+      "status": "active"
+    },
+    {
+      "id": "5889b9db-6ec1-57f9-bf65-9465ad6a132a",
+      "batch_item_id": "P2-031",
+      "micro_batch_id": "P2-04",
+      "primary": "past_simple_03",
+      "status": "active"
+    },
+    {
+      "id": "f4e2819a-64fe-56a8-a58d-c0491bd3e543",
+      "batch_item_id": "P2-032",
+      "micro_batch_id": "P2-04",
+      "primary": "past_simple_03",
+      "status": "active"
+    },
+    {
+      "id": "6d97ae36-56c6-5742-bbbd-d418258a2b0a",
+      "batch_item_id": "P2-033",
+      "micro_batch_id": "P2-05",
+      "primary": "present_continuous_02",
+      "status": "active"
+    },
+    {
+      "id": "7c84daa8-8a95-571e-8b27-cd1ce3dcd8f3",
+      "batch_item_id": "P2-034",
+      "micro_batch_id": "P2-05",
+      "primary": "present_continuous_02",
+      "status": "active"
+    },
+    {
+      "id": "211e9796-e0f4-5de1-9a1a-6c6b1132c141",
+      "batch_item_id": "P2-035",
+      "micro_batch_id": "P2-05",
+      "primary": "present_continuous_02",
+      "status": "active"
+    },
+    {
+      "id": "ad0ced5e-4339-5861-ae17-b600288620cb",
+      "batch_item_id": "P2-036",
+      "micro_batch_id": "P2-05",
+      "primary": "present_continuous_02",
+      "status": "active"
+    },
+    {
+      "id": "96b2a07f-5c3b-57b2-8946-ceb750ad767e",
+      "batch_item_id": "P2-037",
+      "micro_batch_id": "P2-05",
+      "primary": "present_continuous_02",
+      "status": "active"
+    },
+    {
+      "id": "87b6766a-3849-5989-9f72-ce359a994664",
+      "batch_item_id": "P2-038",
+      "micro_batch_id": "P2-05",
+      "primary": "present_continuous_02",
+      "status": "active"
+    },
+    {
+      "id": "162d4b18-2339-5c2b-89de-6228b2c99adc",
+      "batch_item_id": "P2-039",
+      "micro_batch_id": "P2-05",
+      "primary": "present_continuous_03",
+      "status": "active"
+    },
+    {
+      "id": "dc521920-e69b-5513-af3f-8b387147b9c7",
+      "batch_item_id": "P2-040",
+      "micro_batch_id": "P2-05",
+      "primary": "present_continuous_03",
+      "status": "active"
+    },
+    {
+      "id": "e63d92b8-b961-558d-9950-77bdcddc8739",
+      "batch_item_id": "P2-041",
+      "micro_batch_id": "P2-06",
+      "primary": "present_continuous_03",
+      "status": "active"
+    },
+    {
+      "id": "bda13f49-3126-54b1-83ea-b70890fc439d",
+      "batch_item_id": "P2-042",
+      "micro_batch_id": "P2-06",
+      "primary": "present_continuous_03",
+      "status": "active"
+    },
+    {
+      "id": "ce14fd77-95f1-5df7-9150-4588b797987e",
+      "batch_item_id": "P2-043",
+      "micro_batch_id": "P2-06",
+      "primary": "present_continuous_03",
+      "status": "active"
+    },
+    {
+      "id": "22be1e29-9b1e-5697-a652-cf724671f484",
+      "batch_item_id": "P2-044",
+      "micro_batch_id": "P2-06",
+      "primary": "present_continuous_03",
+      "status": "active"
+    },
+    {
+      "id": "f7600e2b-6c40-543f-a9e3-9fb35aeda87d",
+      "batch_item_id": "P2-045",
+      "micro_batch_id": "P2-06",
+      "primary": "present_simple_05",
+      "status": "active"
+    },
+    {
+      "id": "e6353d49-0fce-5272-8d1e-4cb4aadd02ee",
+      "batch_item_id": "P2-046",
+      "micro_batch_id": "P2-06",
+      "primary": "present_simple_05",
+      "status": "active"
+    },
+    {
+      "id": "df34900c-a8b8-53b7-9cf6-38917564b5a2",
+      "batch_item_id": "P2-047",
+      "micro_batch_id": "P2-06",
+      "primary": "present_simple_05",
+      "status": "active"
+    },
+    {
+      "id": "7af88c78-33c2-57c7-ae5d-ac20db475921",
+      "batch_item_id": "P2-048",
+      "micro_batch_id": "P2-06",
+      "primary": "present_simple_05",
+      "status": "active"
+    },
+    {
+      "id": "9d06198a-bfd4-526e-af27-ffc0cda52693",
+      "batch_item_id": "P2-049",
+      "micro_batch_id": "P2-07",
+      "primary": "present_simple_05",
+      "status": "active"
+    },
+    {
+      "id": "d58fdcf0-81a9-5a2b-bdba-a70a1f02e471",
+      "batch_item_id": "P2-050",
+      "micro_batch_id": "P2-07",
+      "primary": "present_simple_05",
+      "status": "active"
+    },
+    {
+      "id": "ceda7d72-2c41-54b0-b237-8a38116c2a51",
+      "batch_item_id": "P2-051",
+      "micro_batch_id": "P2-07",
+      "primary": "sent_type_02",
+      "status": "active"
+    },
+    {
+      "id": "cf2aead4-c14a-5135-8b21-99bb311cc2c3",
+      "batch_item_id": "P2-052",
+      "micro_batch_id": "P2-07",
+      "primary": "sent_type_02",
+      "status": "active"
+    },
+    {
+      "id": "5b383048-5b2f-5d33-97b1-f0ff06db60ac",
+      "batch_item_id": "P2-053",
+      "micro_batch_id": "P2-07",
+      "primary": "sent_type_02",
+      "status": "active"
+    },
+    {
+      "id": "2995657b-560c-5545-80db-4e605ce999df",
+      "batch_item_id": "P2-054",
+      "micro_batch_id": "P2-07",
+      "primary": "sent_type_02",
+      "status": "active"
+    },
+    {
+      "id": "1071e567-c25f-551f-99aa-c895493797ba",
+      "batch_item_id": "P2-055",
+      "micro_batch_id": "P2-07",
+      "primary": "sent_type_02",
+      "status": "active"
+    },
+    {
+      "id": "fd17c09a-f323-53c0-bc24-e9340e6f753e",
+      "batch_item_id": "P2-056",
+      "micro_batch_id": "P2-07",
+      "primary": "sent_type_02",
+      "status": "active"
+    },
+    {
+      "id": "ba9896f9-09c4-5c03-9dde-3f251e344ec2",
+      "batch_item_id": "P2-057",
+      "micro_batch_id": "P2-08",
+      "primary": "complex_pattern_05",
+      "status": "active"
+    },
+    {
+      "id": "dd3bd4a0-43ee-5292-b27d-a601ca793222",
+      "batch_item_id": "P2-058",
+      "micro_batch_id": "P2-08",
+      "primary": "complex_pattern_05",
+      "status": "active"
+    },
+    {
+      "id": "4019db0f-e457-55a4-88f0-86d7d4595583",
+      "batch_item_id": "P2-059",
+      "micro_batch_id": "P2-08",
+      "primary": "complex_pattern_05",
+      "status": "active"
+    },
+    {
+      "id": "3372edcf-09c6-5120-85e6-05504d8ebaa8",
+      "batch_item_id": "P2-060",
+      "micro_batch_id": "P2-08",
+      "primary": "complex_pattern_05",
+      "status": "active"
+    },
+    {
+      "id": "69d49c69-4438-5558-8bad-1e3a63a6c7dc",
+      "batch_item_id": "P2-061",
+      "micro_batch_id": "P2-08",
+      "primary": "complex_pattern_05",
+      "status": "active"
+    },
+    {
+      "id": "c27db444-cd7e-5a9d-b479-978c1a5fc910",
+      "batch_item_id": "P2-062",
+      "micro_batch_id": "P2-08",
+      "primary": "complex_pattern_05",
+      "status": "active"
+    },
+    {
+      "id": "18446c7f-1b07-54a0-9bc9-6c77bde226af",
+      "batch_item_id": "P2-063",
+      "micro_batch_id": "P2-08",
+      "primary": "preposition_03",
+      "status": "active"
+    },
+    {
+      "id": "4c15d91d-aec6-5074-a3dc-efa447d04b09",
+      "batch_item_id": "P2-064",
+      "micro_batch_id": "P2-08",
+      "primary": "article_02",
+      "status": "active"
+    }
+  ],
+  "authored_types": {
+    "choice": 51,
+    "judgment": 10,
+    "fill_blank": 3
+  },
+  "authored_tasks": {
+    "recognition": 16,
+    "context_application": 19,
+    "error_correction": 16,
+    "transformation": 13
+  },
+  "authored_difficulty": {
+    "1": 21,
+    "2": 36,
+    "3": 7
+  },
+  "topic_progress": [
+    {
+      "code": "adjective_01",
+      "name": "形容词",
+      "board": "词性篇",
+      "planned": 3,
+      "authored_candidate": 0,
+      "remaining_to_author": 3,
+      "accepted_published": 0
+    },
+    {
+      "code": "adjective_02",
+      "name": "形容词基本用法",
+      "board": "词性篇",
+      "planned": 2,
+      "authored_candidate": 0,
+      "remaining_to_author": 2,
+      "accepted_published": 0
+    },
+    {
+      "code": "adjective_03",
+      "name": "形容词比较级",
+      "board": "词性篇",
+      "planned": 2,
+      "authored_candidate": 0,
+      "remaining_to_author": 2,
+      "accepted_published": 0
+    },
+    {
+      "code": "adjective_04",
+      "name": "形容词最高级",
+      "board": "词性篇",
+      "planned": 2,
+      "authored_candidate": 0,
+      "remaining_to_author": 2,
+      "accepted_published": 0
+    },
+    {
+      "code": "adverb_01",
+      "name": "副词",
+      "board": "词性篇",
+      "planned": 3,
+      "authored_candidate": 0,
+      "remaining_to_author": 3,
+      "accepted_published": 0
+    },
+    {
+      "code": "adverb_02",
+      "name": "副词基本用法",
+      "board": "词性篇",
+      "planned": 2,
+      "authored_candidate": 0,
+      "remaining_to_author": 2,
+      "accepted_published": 0
+    },
+    {
+      "code": "adverb_03",
+      "name": "程度副词",
+      "board": "词性篇",
+      "planned": 5,
+      "authored_candidate": 0,
+      "remaining_to_author": 5,
+      "accepted_published": 0
+    },
+    {
+      "code": "adverb_04",
+      "name": "频率副词",
+      "board": "词性篇",
+      "planned": 2,
+      "authored_candidate": 0,
+      "remaining_to_author": 2,
+      "accepted_published": 0
+    },
+    {
+      "code": "article_01",
+      "name": "冠词",
+      "board": "词性篇",
+      "planned": 3,
+      "authored_candidate": 0,
+      "remaining_to_author": 3,
+      "accepted_published": 0
+    },
+    {
+      "code": "article_02",
+      "name": "不定冠词 a / an",
+      "board": "词性篇",
+      "planned": 1,
+      "authored_candidate": 1,
+      "remaining_to_author": 0,
+      "accepted_published": 1
+    },
+    {
+      "code": "article_03",
+      "name": "定冠词 the",
+      "board": "词性篇",
+      "planned": 5,
+      "authored_candidate": 0,
+      "remaining_to_author": 5,
+      "accepted_published": 0
+    },
+    {
+      "code": "article_04",
+      "name": "零冠词",
+      "board": "词性篇",
+      "planned": 5,
+      "authored_candidate": 0,
+      "remaining_to_author": 5,
+      "accepted_published": 0
+    },
+    {
+      "code": "conjunction_01",
+      "name": "连词",
+      "board": "词性篇",
+      "planned": 3,
+      "authored_candidate": 0,
+      "remaining_to_author": 3,
+      "accepted_published": 0
+    },
+    {
+      "code": "conjunction_02",
+      "name": "并列连词",
+      "board": "词性篇",
+      "planned": 5,
+      "authored_candidate": 0,
+      "remaining_to_author": 5,
+      "accepted_published": 0
+    },
+    {
+      "code": "conjunction_03",
+      "name": "从属连词",
+      "board": "词性篇",
+      "planned": 2,
+      "authored_candidate": 0,
+      "remaining_to_author": 2,
+      "accepted_published": 0
+    },
+    {
+      "code": "interjection_01",
+      "name": "感叹词",
+      "board": "词性篇",
+      "planned": 3,
+      "authored_candidate": 0,
+      "remaining_to_author": 3,
+      "accepted_published": 0
+    },
+    {
+      "code": "noun_01",
+      "name": "名词",
+      "board": "词性篇",
+      "planned": 3,
+      "authored_candidate": 0,
+      "remaining_to_author": 3,
+      "accepted_published": 0
+    },
+    {
+      "code": "noun_02",
+      "name": "可数名词与不可数名词",
+      "board": "词性篇",
+      "planned": 0,
+      "authored_candidate": 0,
+      "remaining_to_author": 0,
+      "accepted_published": 0
+    },
+    {
+      "code": "noun_03",
+      "name": "名词复数规则变化",
+      "board": "词性篇",
+      "planned": 5,
+      "authored_candidate": 0,
+      "remaining_to_author": 5,
+      "accepted_published": 0
+    },
+    {
+      "code": "noun_04",
+      "name": "名词复数不规则变化",
+      "board": "词性篇",
+      "planned": 4,
+      "authored_candidate": 0,
+      "remaining_to_author": 4,
+      "accepted_published": 0
+    },
+    {
+      "code": "noun_05",
+      "name": "名词所有格",
+      "board": "词性篇",
+      "planned": 5,
+      "authored_candidate": 0,
+      "remaining_to_author": 5,
+      "accepted_published": 0
+    },
+    {
+      "code": "numeral_01",
+      "name": "数词",
+      "board": "词性篇",
+      "planned": 3,
+      "authored_candidate": 0,
+      "remaining_to_author": 3,
+      "accepted_published": 0
+    },
+    {
+      "code": "numeral_02",
+      "name": "基数词",
+      "board": "词性篇",
+      "planned": 5,
+      "authored_candidate": 0,
+      "remaining_to_author": 5,
+      "accepted_published": 0
+    },
+    {
+      "code": "numeral_03",
+      "name": "序数词",
+      "board": "词性篇",
+      "planned": 5,
+      "authored_candidate": 0,
+      "remaining_to_author": 5,
+      "accepted_published": 0
+    },
+    {
+      "code": "pos_intro_01",
+      "name": "词性篇",
+      "board": "词性篇",
+      "planned": 3,
+      "authored_candidate": 0,
+      "remaining_to_author": 3,
+      "accepted_published": 0
+    },
+    {
+      "code": "preposition_01",
+      "name": "介词",
+      "board": "词性篇",
+      "planned": 3,
+      "authored_candidate": 0,
+      "remaining_to_author": 3,
+      "accepted_published": 0
+    },
+    {
+      "code": "preposition_02",
+      "name": "时间介词",
+      "board": "词性篇",
+      "planned": 2,
+      "authored_candidate": 0,
+      "remaining_to_author": 2,
+      "accepted_published": 0
+    },
+    {
+      "code": "preposition_03",
+      "name": "方位介词",
+      "board": "词性篇",
+      "planned": 1,
+      "authored_candidate": 1,
+      "remaining_to_author": 0,
+      "accepted_published": 1
+    },
+    {
+      "code": "preposition_04",
+      "name": "其他介词",
+      "board": "词性篇",
+      "planned": 2,
+      "authored_candidate": 0,
+      "remaining_to_author": 2,
+      "accepted_published": 0
+    },
+    {
+      "code": "pronoun_01",
+      "name": "代词",
+      "board": "词性篇",
+      "planned": 3,
+      "authored_candidate": 0,
+      "remaining_to_author": 3,
+      "accepted_published": 0
+    },
+    {
+      "code": "pronoun_02",
+      "name": "人称代词主格",
+      "board": "词性篇",
+      "planned": 2,
+      "authored_candidate": 0,
+      "remaining_to_author": 2,
+      "accepted_published": 0
+    },
+    {
+      "code": "pronoun_03",
+      "name": "人称代词宾格",
+      "board": "词性篇",
+      "planned": 2,
+      "authored_candidate": 0,
+      "remaining_to_author": 2,
+      "accepted_published": 0
+    },
+    {
+      "code": "pronoun_04",
+      "name": "物主代词",
+      "board": "词性篇",
+      "planned": 2,
+      "authored_candidate": 0,
+      "remaining_to_author": 2,
+      "accepted_published": 0
+    },
+    {
+      "code": "pronoun_05",
+      "name": "指示代词",
+      "board": "词性篇",
+      "planned": 2,
+      "authored_candidate": 0,
+      "remaining_to_author": 2,
+      "accepted_published": 0
+    },
+    {
+      "code": "pronoun_06",
+      "name": "不定代词",
+      "board": "词性篇",
+      "planned": 2,
+      "authored_candidate": 0,
+      "remaining_to_author": 2,
+      "accepted_published": 0
+    },
+    {
+      "code": "pronoun_07",
+      "name": "反身代词",
+      "board": "词性篇",
+      "planned": 2,
+      "authored_candidate": 0,
+      "remaining_to_author": 2,
+      "accepted_published": 0
+    },
+    {
+      "code": "pronoun_08",
+      "name": "疑问代词",
+      "board": "词性篇",
+      "planned": 2,
+      "authored_candidate": 0,
+      "remaining_to_author": 2,
+      "accepted_published": 0
+    },
+    {
+      "code": "pronoun_09",
+      "name": "关系代词与相互代词（选学）",
+      "board": "词性篇",
+      "planned": 2,
+      "authored_candidate": 0,
+      "remaining_to_author": 2,
+      "accepted_published": 0
+    },
+    {
+      "code": "verb_01",
+      "name": "动词",
+      "board": "词性篇",
+      "planned": 3,
+      "authored_candidate": 0,
+      "remaining_to_author": 3,
+      "accepted_published": 0
+    },
+    {
+      "code": "verb_02",
+      "name": "be 动词",
+      "board": "词性篇",
+      "planned": 5,
+      "authored_candidate": 0,
+      "remaining_to_author": 5,
+      "accepted_published": 0
+    },
+    {
+      "code": "verb_03",
+      "name": "实义动词",
+      "board": "词性篇",
+      "planned": 2,
+      "authored_candidate": 0,
+      "remaining_to_author": 2,
+      "accepted_published": 0
+    },
+    {
+      "code": "verb_04",
+      "name": "系动词",
+      "board": "词性篇",
+      "planned": 2,
+      "authored_candidate": 0,
+      "remaining_to_author": 2,
+      "accepted_published": 0
+    },
+    {
+      "code": "verb_05",
+      "name": "助动词",
+      "board": "词性篇",
+      "planned": 2,
+      "authored_candidate": 0,
+      "remaining_to_author": 2,
+      "accepted_published": 0
+    },
+    {
+      "code": "verb_06",
+      "name": "情态动词",
+      "board": "词性篇",
+      "planned": 5,
+      "authored_candidate": 0,
+      "remaining_to_author": 5,
+      "accepted_published": 0
+    },
+    {
+      "code": "basic_pattern_01",
+      "name": "基本句型",
+      "board": "句子篇",
+      "planned": 2,
+      "authored_candidate": 0,
+      "remaining_to_author": 2,
+      "accepted_published": 0
+    },
+    {
+      "code": "basic_pattern_02",
+      "name": "主谓结构（SV）",
+      "board": "句子篇",
+      "planned": 5,
+      "authored_candidate": 0,
+      "remaining_to_author": 5,
+      "accepted_published": 0
+    },
+    {
+      "code": "basic_pattern_03",
+      "name": "主谓宾结构（SVO）",
+      "board": "句子篇",
+      "planned": 5,
+      "authored_candidate": 0,
+      "remaining_to_author": 5,
+      "accepted_published": 0
+    },
+    {
+      "code": "basic_pattern_04",
+      "name": "主系表结构（SVP）",
+      "board": "句子篇",
+      "planned": 5,
+      "authored_candidate": 0,
+      "remaining_to_author": 5,
+      "accepted_published": 0
+    },
+    {
+      "code": "basic_pattern_05",
+      "name": "主谓双宾结构（SVOO）",
+      "board": "句子篇",
+      "planned": 5,
+      "authored_candidate": 0,
+      "remaining_to_author": 5,
+      "accepted_published": 0
+    },
+    {
+      "code": "basic_pattern_06",
+      "name": "主谓宾宾补结构（SVOC）",
+      "board": "句子篇",
+      "planned": 5,
+      "authored_candidate": 0,
+      "remaining_to_author": 5,
+      "accepted_published": 0
+    },
+    {
+      "code": "complex_pattern_01",
+      "name": "复杂句型",
+      "board": "句子篇",
+      "planned": 3,
+      "authored_candidate": 0,
+      "remaining_to_author": 3,
+      "accepted_published": 0
+    },
+    {
+      "code": "complex_pattern_02",
+      "name": "并列句",
+      "board": "句子篇",
+      "planned": 5,
+      "authored_candidate": 0,
+      "remaining_to_author": 5,
+      "accepted_published": 0
+    },
+    {
+      "code": "complex_pattern_03",
+      "name": "宾语从句",
+      "board": "句子篇",
+      "planned": 5,
+      "authored_candidate": 0,
+      "remaining_to_author": 5,
+      "accepted_published": 0
+    },
+    {
+      "code": "complex_pattern_04",
+      "name": "条件状语从句（if / unless）",
+      "board": "句子篇",
+      "planned": 5,
+      "authored_candidate": 0,
+      "remaining_to_author": 5,
+      "accepted_published": 0
+    },
+    {
+      "code": "complex_pattern_05",
+      "name": "原因状语从句（because / since / as）",
+      "board": "句子篇",
+      "planned": 6,
+      "authored_candidate": 6,
+      "remaining_to_author": 0,
+      "accepted_published": 6
+    },
+    {
+      "code": "complex_pattern_06",
+      "name": "时间状语从句（when / while / before / after / until / as soon as）",
+      "board": "句子篇",
+      "planned": 5,
+      "authored_candidate": 0,
+      "remaining_to_author": 5,
+      "accepted_published": 0
+    },
+    {
+      "code": "complex_pattern_07",
+      "name": "让步状语从句（although / though）",
+      "board": "句子篇",
+      "planned": 6,
+      "authored_candidate": 0,
+      "remaining_to_author": 6,
+      "accepted_published": 0
+    },
+    {
+      "code": "complex_pattern_08",
+      "name": "比较状语从句（than / as...as）",
+      "board": "句子篇",
+      "planned": 6,
+      "authored_candidate": 0,
+      "remaining_to_author": 6,
+      "accepted_published": 0
+    },
+    {
+      "code": "complex_pattern_09",
+      "name": "结果状语从句（so...that）",
+      "board": "句子篇",
+      "planned": 6,
+      "authored_candidate": 0,
+      "remaining_to_author": 6,
+      "accepted_published": 0
+    },
+    {
+      "code": "sent_component_01",
+      "name": "句子成分",
+      "board": "句子篇",
+      "planned": 2,
+      "authored_candidate": 0,
+      "remaining_to_author": 2,
+      "accepted_published": 0
+    },
+    {
+      "code": "sent_component_02",
+      "name": "主语",
+      "board": "句子篇",
+      "planned": 5,
+      "authored_candidate": 0,
+      "remaining_to_author": 5,
+      "accepted_published": 0
+    },
+    {
+      "code": "sent_component_03",
+      "name": "谓语",
+      "board": "句子篇",
+      "planned": 5,
+      "authored_candidate": 0,
+      "remaining_to_author": 5,
+      "accepted_published": 0
+    },
+    {
+      "code": "sent_component_04",
+      "name": "宾语",
+      "board": "句子篇",
+      "planned": 5,
+      "authored_candidate": 0,
+      "remaining_to_author": 5,
+      "accepted_published": 0
+    },
+    {
+      "code": "sent_component_05",
+      "name": "表语",
+      "board": "句子篇",
+      "planned": 5,
+      "authored_candidate": 0,
+      "remaining_to_author": 5,
+      "accepted_published": 0
+    },
+    {
+      "code": "sent_component_06",
+      "name": "定语",
+      "board": "句子篇",
+      "planned": 5,
+      "authored_candidate": 0,
+      "remaining_to_author": 5,
+      "accepted_published": 0
+    },
+    {
+      "code": "sent_component_07",
+      "name": "状语",
+      "board": "句子篇",
+      "planned": 5,
+      "authored_candidate": 0,
+      "remaining_to_author": 5,
+      "accepted_published": 0
+    },
+    {
+      "code": "sent_component_08",
+      "name": "补语",
+      "board": "句子篇",
+      "planned": 5,
+      "authored_candidate": 0,
+      "remaining_to_author": 5,
+      "accepted_published": 0
+    },
+    {
+      "code": "sent_type_01",
+      "name": "句子类型",
+      "board": "句子篇",
+      "planned": 3,
+      "authored_candidate": 0,
+      "remaining_to_author": 3,
+      "accepted_published": 0
+    },
+    {
+      "code": "sent_type_02",
+      "name": "陈述句",
+      "board": "句子篇",
+      "planned": 6,
+      "authored_candidate": 6,
+      "remaining_to_author": 0,
+      "accepted_published": 6
+    },
+    {
+      "code": "sent_type_03",
+      "name": "疑问句",
+      "board": "句子篇",
+      "planned": 3,
+      "authored_candidate": 0,
+      "remaining_to_author": 3,
+      "accepted_published": 0
+    },
+    {
+      "code": "sent_type_04",
+      "name": "祈使句",
+      "board": "句子篇",
+      "planned": 5,
+      "authored_candidate": 0,
+      "remaining_to_author": 5,
+      "accepted_published": 0
+    },
+    {
+      "code": "sent_type_05",
+      "name": "感叹句",
+      "board": "句子篇",
+      "planned": 5,
+      "authored_candidate": 0,
+      "remaining_to_author": 5,
+      "accepted_published": 0
+    },
+    {
+      "code": "sent_type_06",
+      "name": "There be 句型",
+      "board": "句子篇",
+      "planned": 4,
+      "authored_candidate": 0,
+      "remaining_to_author": 4,
+      "accepted_published": 0
+    },
+    {
+      "code": "sent_type_07",
+      "name": "倒装句",
+      "board": "句子篇",
+      "planned": 6,
+      "authored_candidate": 0,
+      "remaining_to_author": 6,
+      "accepted_published": 0
+    },
+    {
+      "code": "sent_type_08",
+      "name": "补充：小学阶段常见句式",
+      "board": "句子篇",
+      "planned": 6,
+      "authored_candidate": 0,
+      "remaining_to_author": 6,
+      "accepted_published": 0
+    },
+    {
+      "code": "future_simple_01",
+      "name": "一般将来时",
+      "board": "时态篇",
+      "planned": 3,
+      "authored_candidate": 0,
+      "remaining_to_author": 3,
+      "accepted_published": 0
+    },
+    {
+      "code": "future_simple_02",
+      "name": "will + 动词原形",
+      "board": "时态篇",
+      "planned": 6,
+      "authored_candidate": 6,
+      "remaining_to_author": 0,
+      "accepted_published": 6
+    },
+    {
+      "code": "future_simple_03",
+      "name": "be going to + 动词原形",
+      "board": "时态篇",
+      "planned": 6,
+      "authored_candidate": 6,
+      "remaining_to_author": 0,
+      "accepted_published": 6
+    },
+    {
+      "code": "future_simple_04",
+      "name": "will vs be going to 的区别",
+      "board": "时态篇",
+      "planned": 4,
+      "authored_candidate": 0,
+      "remaining_to_author": 4,
+      "accepted_published": 0
+    },
+    {
+      "code": "future_simple_05",
+      "name": "一般将来时的时间标志词",
+      "board": "时态篇",
+      "planned": 3,
+      "authored_candidate": 0,
+      "remaining_to_author": 3,
+      "accepted_published": 0
+    },
+    {
+      "code": "passive_mood_01",
+      "name": "语态与语气",
+      "board": "时态篇",
+      "planned": 3,
+      "authored_candidate": 0,
+      "remaining_to_author": 3,
+      "accepted_published": 0
+    },
+    {
+      "code": "passive_mood_02",
+      "name": "被动语态基础",
+      "board": "时态篇",
+      "planned": 5,
+      "authored_candidate": 0,
+      "remaining_to_author": 5,
+      "accepted_published": 0
+    },
+    {
+      "code": "passive_mood_03",
+      "name": "would / could 的委婉表达",
+      "board": "时态篇",
+      "planned": 5,
+      "authored_candidate": 0,
+      "remaining_to_author": 5,
+      "accepted_published": 0
+    },
+    {
+      "code": "past_continuous_01",
+      "name": "过去进行时",
+      "board": "时态篇",
+      "planned": 3,
+      "authored_candidate": 0,
+      "remaining_to_author": 3,
+      "accepted_published": 0
+    },
+    {
+      "code": "past_continuous_02",
+      "name": "过去进行时的用法与构成",
+      "board": "时态篇",
+      "planned": 5,
+      "authored_candidate": 0,
+      "remaining_to_author": 5,
+      "accepted_published": 0
+    },
+    {
+      "code": "past_continuous_03",
+      "name": "过去进行时与 when / while 搭配",
+      "board": "时态篇",
+      "planned": 5,
+      "authored_candidate": 0,
+      "remaining_to_author": 5,
+      "accepted_published": 0
+    },
+    {
+      "code": "past_simple_01",
+      "name": "一般过去时",
+      "board": "时态篇",
+      "planned": 3,
+      "authored_candidate": 0,
+      "remaining_to_author": 3,
+      "accepted_published": 0
+    },
+    {
+      "code": "past_simple_02",
+      "name": "一般过去时的用法",
+      "board": "时态篇",
+      "planned": 3,
+      "authored_candidate": 0,
+      "remaining_to_author": 3,
+      "accepted_published": 0
+    },
+    {
+      "code": "past_simple_03",
+      "name": "规则动词的过去式（-ed 变化）",
+      "board": "时态篇",
+      "planned": 6,
+      "authored_candidate": 6,
+      "remaining_to_author": 0,
+      "accepted_published": 6
+    },
+    {
+      "code": "past_simple_04",
+      "name": "不规则动词的过去式清单（小学必背）",
+      "board": "时态篇",
+      "planned": 5,
+      "authored_candidate": 0,
+      "remaining_to_author": 5,
+      "accepted_published": 0
+    },
+    {
+      "code": "past_simple_05",
+      "name": "一般过去时的句式：构成、否定与疑问",
+      "board": "时态篇",
+      "planned": 5,
+      "authored_candidate": 0,
+      "remaining_to_author": 5,
+      "accepted_published": 0
+    },
+    {
+      "code": "past_simple_06",
+      "name": "一般过去时的时间标志词",
+      "board": "时态篇",
+      "planned": 4,
+      "authored_candidate": 0,
+      "remaining_to_author": 4,
+      "accepted_published": 0
+    },
+    {
+      "code": "present_continuous_01",
+      "name": "现在进行时",
+      "board": "时态篇",
+      "planned": 7,
+      "authored_candidate": 7,
+      "remaining_to_author": 0,
+      "accepted_published": 7
+    },
+    {
+      "code": "present_continuous_02",
+      "name": "现在进行时的用法",
+      "board": "时态篇",
+      "planned": 6,
+      "authored_candidate": 6,
+      "remaining_to_author": 0,
+      "accepted_published": 6
+    },
+    {
+      "code": "present_continuous_03",
+      "name": "V-ing（现在分词）变化规则",
+      "board": "时态篇",
+      "planned": 6,
+      "authored_candidate": 6,
+      "remaining_to_author": 0,
+      "accepted_published": 6
+    },
+    {
+      "code": "present_continuous_04",
+      "name": "现在进行时的构成与句式",
+      "board": "时态篇",
+      "planned": 5,
+      "authored_candidate": 0,
+      "remaining_to_author": 5,
+      "accepted_published": 0
+    },
+    {
+      "code": "present_continuous_05",
+      "name": "状态动词不用进行时",
+      "board": "时态篇",
+      "planned": 5,
+      "authored_candidate": 0,
+      "remaining_to_author": 5,
+      "accepted_published": 0
+    },
+    {
+      "code": "present_perfect_01",
+      "name": "现在完成时",
+      "board": "时态篇",
+      "planned": 3,
+      "authored_candidate": 0,
+      "remaining_to_author": 3,
+      "accepted_published": 0
+    },
+    {
+      "code": "present_perfect_02",
+      "name": "现在完成时的用法",
+      "board": "时态篇",
+      "planned": 5,
+      "authored_candidate": 0,
+      "remaining_to_author": 5,
+      "accepted_published": 0
+    },
+    {
+      "code": "present_perfect_03",
+      "name": "现在完成时的构成",
+      "board": "时态篇",
+      "planned": 5,
+      "authored_candidate": 0,
+      "remaining_to_author": 5,
+      "accepted_published": 0
+    },
+    {
+      "code": "present_perfect_04",
+      "name": "already / yet / ever / never",
+      "board": "时态篇",
+      "planned": 5,
+      "authored_candidate": 0,
+      "remaining_to_author": 5,
+      "accepted_published": 0
+    },
+    {
+      "code": "present_perfect_05",
+      "name": "for + 时间 vs since + 时间点",
+      "board": "时态篇",
+      "planned": 5,
+      "authored_candidate": 0,
+      "remaining_to_author": 5,
+      "accepted_published": 0
+    },
+    {
+      "code": "present_perfect_06",
+      "name": "瞬间动词 vs 延续性动词（难点）",
+      "board": "时态篇",
+      "planned": 5,
+      "authored_candidate": 0,
+      "remaining_to_author": 5,
+      "accepted_published": 0
+    },
+    {
+      "code": "present_simple_01",
+      "name": "一般现在时",
+      "board": "时态篇",
+      "planned": 4,
+      "authored_candidate": 0,
+      "remaining_to_author": 4,
+      "accepted_published": 0
+    },
+    {
+      "code": "present_simple_02",
+      "name": "一般现在时的用法",
+      "board": "时态篇",
+      "planned": 7,
+      "authored_candidate": 7,
+      "remaining_to_author": 0,
+      "accepted_published": 7
+    },
+    {
+      "code": "present_simple_03",
+      "name": "第三人称单数变化规则",
+      "board": "时态篇",
+      "planned": 5,
+      "authored_candidate": 0,
+      "remaining_to_author": 5,
+      "accepted_published": 0
+    },
+    {
+      "code": "present_simple_04",
+      "name": "一般现在时的句式：肯定/否定/疑问",
+      "board": "时态篇",
+      "planned": 4,
+      "authored_candidate": 0,
+      "remaining_to_author": 4,
+      "accepted_published": 0
+    },
+    {
+      "code": "present_simple_05",
+      "name": "一般现在时的时间标志词",
+      "board": "时态篇",
+      "planned": 6,
+      "authored_candidate": 6,
+      "remaining_to_author": 0,
+      "accepted_published": 6
+    },
+    {
+      "code": "tense_contrast_01",
+      "name": "时态对比综合",
+      "board": "时态篇",
+      "planned": 3,
+      "authored_candidate": 0,
+      "remaining_to_author": 3,
+      "accepted_published": 0
+    },
+    {
+      "code": "tense_contrast_02",
+      "name": "一般过去时 vs 现在完成时（最易混）",
+      "board": "时态篇",
+      "planned": 5,
+      "authored_candidate": 0,
+      "remaining_to_author": 5,
+      "accepted_published": 0
+    },
+    {
+      "code": "tense_contrast_03",
+      "name": "一般现在时 vs 现在进行时",
+      "board": "时态篇",
+      "planned": 5,
+      "authored_candidate": 0,
+      "remaining_to_author": 5,
+      "accepted_published": 0
+    },
+    {
+      "code": "tense_contrast_04",
+      "name": "六大时态综合对比表",
+      "board": "时态篇",
+      "planned": 5,
+      "authored_candidate": 0,
+      "remaining_to_author": 5,
+      "accepted_published": 0
+    },
+    {
+      "code": "tense_overview_01",
+      "name": "时态概览",
+      "board": "时态篇",
+      "planned": 3,
+      "authored_candidate": 0,
+      "remaining_to_author": 3,
+      "accepted_published": 0
+    },
+    {
+      "code": "tense_overview_02",
+      "name": "什么是时态：时间 × 状态",
+      "board": "时态篇",
+      "planned": 5,
+      "authored_candidate": 0,
+      "remaining_to_author": 5,
+      "accepted_published": 0
+    },
+    {
+      "code": "tense_overview_03",
+      "name": "六大时态总览",
+      "board": "时态篇",
+      "planned": 5,
+      "authored_candidate": 0,
+      "remaining_to_author": 5,
+      "accepted_published": 0
+    },
+    {
+      "code": "tense_overview_04",
+      "name": "动词的四种形式",
+      "board": "时态篇",
+      "planned": 5,
+      "authored_candidate": 0,
+      "remaining_to_author": 5,
+      "accepted_published": 0
+    }
+  ],
+  "remaining_types": {
+    "choice": 324,
+    "judgment": 61,
+    "fill_blank": 20
+  },
+  "remaining_tasks": {
+    "recognition": 111,
+    "context_application": 172,
+    "error_correction": 85,
+    "transformation": 37
+  },
+  "remaining_difficulty": {
+    "1": 120,
+    "2": 198,
+    "3": 87
+  },
+  "board_progress": [
+    {
+      "board": "词性篇",
+      "planned": 127,
+      "authored_candidate": 2,
+      "remaining_to_author": 125
+    },
+    {
+      "board": "句子篇",
+      "planned": 149,
+      "authored_candidate": 12,
+      "remaining_to_author": 137
+    },
+    {
+      "board": "时态篇",
+      "planned": 193,
+      "authored_candidate": 50,
+      "remaining_to_author": 143
+    }
+  ],
+  "verification": {
+    "related_tests_passed": 114,
+    "isolated_review_flow": "all64 passed",
+    "choice_grading": "all51 choices and each wrong option passed",
+    "judgment_and_fill_grading": "all13 passed",
+    "pending_isolation": "passed",
+    "edit_invalidates_review": "passed",
+    "reimport_added": 0,
+    "existing_questions_unchanged": true,
+    "canvas_typescript": "passed"
+  },
+  "initial_current_active_grammar": 667,
+  "review_policy": {
+    "method": "assistant_semantic_self_review",
+    "reviewer_kind": "assistant",
+    "human_review_required": false,
+    "blind_attempt": false,
+    "same_author_and_reviewer": true,
+    "authorization": "用户于2026-10-25明确要求长程继续，不需要用户评审。助手自主复核并验收，不伪造教师或独立盲审。"
+  },
+  "review_manifest": "autonomous-review-001-2026-10-25.json",
+  "source_sha256_before_autonomous_revision": "0d60694a7b197abf7fd99991d933d59aefc2559f80e14ba33cfc6d3d30a7ea8d",
+  "scope_note": "初次交付及首轮自审的批次快照；当前全阶段状态请读 current-expansion-progress.json。",
+  "current_progress_file": "current-expansion-progress.json"
+}

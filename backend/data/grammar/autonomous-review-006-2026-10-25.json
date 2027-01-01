@@ -1,0 +1,1170 @@
+{
+  "method": "assistant_semantic_self_review",
+  "reviewer_kind": "assistant",
+  "reviewer_name": "Codex",
+  "blind_attempt": false,
+  "same_author_and_reviewer": true,
+  "authorization": "用户2026-10-25授权长程推进，不需用户评审；助手按实际自主复核验收，不冒充人类教师或独立盲审。",
+  "batches": [
+    "grammar-p2-tense-20261025-v2"
+  ],
+  "scope": "P2题位327—390：64题补齐15个时态点，present_simple_04补2题仍余2；判断正5误4，in填空已显示并保存词库约束，5题按实际难度降至2。",
+  "items": [
+    {
+      "id": "ff8a424c-7f3c-568b-82f1-2df5d0b948f8",
+      "batch_item_id": "P2-327",
+      "fingerprint": "489b240a0170b28ed05c2f97bb90dffa219c17cf9becadc3a1df88a3fc638e82",
+      "checked_answer": "A",
+      "reason": "已阅读题干及每个选项，核对过去视点、状态与动作词义、助动词后原形、同形/不规则词形及未来表达重叠；不以单个时间词机械判错。will承担情态功能，后接meet原形；guide是单数也不使meet加s。",
+      "option_reviews": {
+        "A": "will承担情态功能，后接meet原形；guide是单数也不使meet加s。",
+        "B": "will后用meet，不再加三单s。",
+        "C": "met是过去式，不是will后所需原形。",
+        "D": "will后不能直接接meeting来构成本题简单将来结构。"
+      },
+      "checks": {
+        "context_sufficient": true,
+        "unique_answer": true,
+        "explanation_consistent": true,
+        "answer_supported": true
+      }
+    },
+    {
+      "id": "4ba2e4d7-4373-5a17-b935-60867a4047bb",
+      "batch_item_id": "P2-328",
+      "fingerprint": "7f9ec23c758e7789fe108faf4cc7cd0fa9a6024b28a6c2a50daff628af21acd0",
+      "checked_answer": "B",
+      "reason": "已阅读题干及每个选项，核对过去视点、状态与动作词义、助动词后原形、同形/不规则词形及未来表达重叠；不以单个时间词机械判错。We对应are，结构为are going to repair，不能漏be或to。",
+      "option_reviews": {
+        "A": "We复数用are，不用is。",
+        "B": "We对应are，结构为are going to repair，不能漏be或to。",
+        "C": "该完整陈述漏掉be形式are。",
+        "D": "going to表达计划时需保留to。"
+      },
+      "checks": {
+        "context_sufficient": true,
+        "unique_answer": true,
+        "explanation_consistent": true,
+        "answer_supported": true
+      }
+    },
+    {
+      "id": "8c6e36c1-5d15-5ef9-8986-8762ab493a09",
+      "batch_item_id": "P2-329",
+      "fingerprint": "d0975fa414225958a0a4700f9d8b5ea8c787c4d92554ef4343e23ab1f2415900",
+      "checked_answer": "C",
+      "reason": "已阅读题干及每个选项，核对过去视点、状态与动作词义、助动词后原形、同形/不规则词形及未来表达重叠；不以单个时间词机械判错。动作意愿在当前情境中形成，will在此表达当场决定；这一分析不意味着going to在任何相关语境都不合法。",
+      "option_reviews": {
+        "A": "will get在此回应当前门铃，不叙述昨天过去事件。",
+        "B": "给定对话是此刻反应，不说明每天习惯。",
+        "C": "动作意愿在当前情境中形成，will在此表达当场决定；这一分析不意味着going to在任何相关语境都不合法。",
+        "D": "get the door在情境中指去应门，并非正在修锁。"
+      },
+      "checks": {
+        "context_sufficient": true,
+        "unique_answer": true,
+        "explanation_consistent": true,
+        "answer_supported": true
+      }
+    },
+    {
+      "id": "5c331f8a-be43-5af2-bbb7-701c2d0515ec",
+      "batch_item_id": "P2-330",
+      "fingerprint": "5ba9cb6d5a3c07605e2ab2e67515a88a2007f00fa98c6646046c302099ef7e1f",
+      "checked_answer": "D",
+      "reason": "已阅读题干及每个选项，核对过去视点、状态与动作词义、助动词后原形、同形/不规则词形及未来表达重叠；不以单个时间词机械判错。will可陈述确定的将来事件，不能以事先联系这一线索无条件排除它。",
+      "option_reviews": {
+        "A": "把常见倾向误作互斥规则，两种将来表达有交集。",
+        "B": "will在这里谈将来，不等于已访问。",
+        "C": "过去式visited不按题目表达尚未发生的访问。",
+        "D": "will可陈述确定的将来事件，不能以事先联系这一线索无条件排除它。"
+      },
+      "checks": {
+        "context_sufficient": true,
+        "unique_answer": true,
+        "explanation_consistent": true,
+        "answer_supported": true
+      }
+    },
+    {
+      "id": "2aa75cf3-09db-5936-ba3f-0d3f2f5183d7",
+      "batch_item_id": "P2-331",
+      "fingerprint": "bf4e897e8675c5aba319bf334d4e3b4b51daf7c10b50d9d580cc1be120b24266",
+      "checked_answer": "错误",
+      "reason": "已阅读题干及每个选项，核对过去视点、状态与动作词义、助动词后原形、同形/不规则词形及未来表达重叠；不以单个时间词机械判错。going to可突出眼前迹象，但will也可作预测。Look不是把will判为语法错误的充分条件。",
+      "option_reviews": {},
+      "checks": {
+        "context_sufficient": true,
+        "unique_answer": true,
+        "explanation_consistent": true,
+        "answer_supported": true
+      }
+    },
+    {
+      "id": "d40366d7-eb6f-5c02-9064-5f68f31b8e35",
+      "batch_item_id": "P2-332",
+      "fingerprint": "0a6d62136bea3d7faff450d15eb5880cc5aa5093b68a1defc700a5ffc5d3f88c",
+      "checked_answer": "A",
+      "reason": "已阅读题干及每个选项，核对过去视点、状态与动作词义、助动词后原形、同形/不规则词形及未来表达重叠；不以单个时间词机械判错。本题明确可判的结构错误是going后漏to；不能靠安排或迹象制造两种将来形式的排他规则。",
+      "option_reviews": {
+        "A": "本题明确可判的结构错误是going后漏to；不能靠安排或迹象制造两种将来形式的排他规则。",
+        "B": "will后用原形visit，不加s。",
+        "C": "going to可表将来意图，不等于已在路上移动。",
+        "D": "把倾向误作禁令，已有安排并不排除will。"
+      },
+      "checks": {
+        "context_sufficient": true,
+        "unique_answer": true,
+        "explanation_consistent": true,
+        "answer_supported": true
+      }
+    },
+    {
+      "id": "74f2fe36-8cb3-57a3-bfe7-64f785fb7ed9",
+      "batch_item_id": "P2-333",
+      "fingerprint": "21bd0d02dbe9f54024543340896f77086c51fd8c24c30bf4d619488ab3056b93",
+      "checked_answer": "B",
+      "reason": "已阅读题干及每个选项，核对过去视点、状态与动作词义、助动词后原形、同形/不规则词形及未来表达重叠；不以单个时间词机械判错。按题目指定结构使用is going to paint，并保留fence和tomorrow；不是宣称原will句有误。",
+      "option_reviews": {
+        "A": "He配is，不用are。",
+        "B": "按题目指定结构使用is going to paint，并保留fence和tomorrow；不是宣称原will句有误。",
+        "C": "to后用paint原形，不用painted。",
+        "D": "把tomorrow改yesterday，改变给定时间。"
+      },
+      "checks": {
+        "context_sufficient": true,
+        "unique_answer": true,
+        "explanation_consistent": true,
+        "answer_supported": true
+      }
+    },
+    {
+      "id": "82106e5e-bdde-585d-96cf-679da1f913bb",
+      "batch_item_id": "P2-334",
+      "fingerprint": "cb60e35169419d5a5615517fb8d899811345073132e741f129ef177740734946",
+      "checked_answer": "C",
+      "reason": "已阅读题干及每个选项，核对过去视点、状态与动作词义、助动词后原形、同形/不规则词形及未来表达重叠；不以单个时间词机械判错。给定未来安排语境中in three days向后定位三天，须与ago向过去区分。",
+      "option_reviews": {
+        "A": "三天前通常用three days ago，方向相反。",
+        "B": "in three days在此给将来时点，不表示每天重复。",
+        "C": "给定未来安排语境中in three days向后定位三天，须与ago向过去区分。",
+        "D": "相对时间随说话时点变化，不固定为某个上周日期。"
+      },
+      "checks": {
+        "context_sufficient": true,
+        "unique_answer": true,
+        "explanation_consistent": true,
+        "answer_supported": true
+      }
+    },
+    {
+      "id": "5dd980aa-aa16-5570-a126-c24cbe765f11",
+      "batch_item_id": "P2-335",
+      "fingerprint": "8f9e5e5338ebd89ae21f03f2e16a53d7bcb5460dde186033963f97fb5a9fa064",
+      "checked_answer": "D",
+      "reason": "已阅读题干及每个选项，核对过去视点、状态与动作词义、助动词后原形、同形/不规则词形及未来表达重叠；不以单个时间词机械判错。时刻表常用leaves，个人安排可用are taking；时间词必须与用途、形式一起判断。",
+      "option_reviews": {
+        "A": "未来可由一般现在时或现在进行时表达，tomorrow不强制will。",
+        "B": "忽略时刻表和安排这两个已给语境。",
+        "C": "相对时间由说话日期决定，不永久固定。",
+        "D": "时刻表常用leaves，个人安排可用are taking；时间词必须与用途、形式一起判断。"
+      },
+      "checks": {
+        "context_sufficient": true,
+        "unique_answer": true,
+        "explanation_consistent": true,
+        "answer_supported": true
+      }
+    },
+    {
+      "id": "94cfb5df-786a-58cd-941c-9cb2942f2933",
+      "batch_item_id": "P2-336",
+      "fingerprint": "1499b86d806a50cf8746cf351a620b0b39cbf65b8689c9d1fe404d05042862a7",
+      "checked_answer": "in",
+      "reason": "已阅读题干及每个选项，核对过去视点、状态与动作词义、助动词后原形、同形/不规则词形及未来表达重叠；不以单个时间词机械判错。给定从现在算起两天后的未来安排，用in two days；ago表示此前，at不这样接本题时段。",
+      "option_reviews": {},
+      "checks": {
+        "context_sufficient": true,
+        "unique_answer": true,
+        "explanation_consistent": true,
+        "answer_supported": true
+      }
+    },
+    {
+      "id": "9eb7deec-dd10-5e3e-a6ab-ab88634eab66",
+      "batch_item_id": "P2-337",
+      "fingerprint": "782fab94227c0692cf58a24b111c2dda9e3a01a2c3736c815792dde2e3692064",
+      "checked_answer": "A",
+      "reason": "已阅读题干及每个选项，核对过去视点、状态与动作词义、助动词后原形、同形/不规则词形及未来表达重叠；不以单个时间词机械判错。were是过去be，waiting为ing形式，共同组成过去进行谓语组。",
+      "option_reviews": {
+        "A": "were是过去be，waiting为ing形式，共同组成过去进行谓语组。",
+        "B": "缺少ing形式，不构成目标过去进行式。",
+        "C": "只有分词，缺少有限be形式。",
+        "D": "这是现在进行式，不是过去进行式。"
+      },
+      "checks": {
+        "context_sufficient": true,
+        "unique_answer": true,
+        "explanation_consistent": true,
+        "answer_supported": true
+      }
+    },
+    {
+      "id": "a39dac82-378a-5d2d-82b5-2283d5df6467",
+      "batch_item_id": "P2-338",
+      "fingerprint": "ac1984ba95c0b1752b215f8b4632618340002af51f222b0fbc808db37d517a88",
+      "checked_answer": "B",
+      "reason": "已阅读题干及每个选项，核对过去视点、状态与动作词义、助动词后原形、同形/不规则词形及未来表达重叠；不以单个时间词机械判错。过去六点铺地毯的过程在进行，用were laying。题干明确指定视点与体，不只靠yesterday猜时态。",
+      "option_reviews": {
+        "A": "给定过去视点应为were，不用现在are。",
+        "B": "过去六点铺地毯的过程在进行，用were laying。题干明确指定视点与体，不只靠yesterday猜时态。",
+        "C": "were后目标过程动词用laying。",
+        "D": "完整陈述缺少were。"
+      },
+      "checks": {
+        "context_sufficient": true,
+        "unique_answer": true,
+        "explanation_consistent": true,
+        "answer_supported": true
+      }
+    },
+    {
+      "id": "cea5c666-19ff-5f20-976e-d811b7d517cc",
+      "batch_item_id": "P2-339",
+      "fingerprint": "730ba25d1906de66944fe63106c68be4ea956de5de8218bfd3786496fa006aee",
+      "checked_answer": "错误",
+      "reason": "已阅读题干及每个选项，核对过去视点、状态与动作词义、助动词后原形、同形/不规则词形及未来表达重叠；不以单个时间词机械判错。句子只呈现八点时制作的过程，后来做完或未做完都需额外信息。进行体不能自动推出永久未完成。",
+      "option_reviews": {},
+      "checks": {
+        "context_sufficient": true,
+        "unique_answer": true,
+        "explanation_consistent": true,
+        "answer_supported": true
+      }
+    },
+    {
+      "id": "ef14519b-48e2-5abd-9ea3-e8941a021c9f",
+      "batch_item_id": "P2-340",
+      "fingerprint": "4704388382c57b8b109d7680b014a1fe7433d4577838deabf614eae025635dda",
+      "checked_answer": "C",
+      "reason": "已阅读题干及每个选项，核对过去视点、状态与动作词义、助动词后原形、同形/不规则词形及未来表达重叠；不以单个时间词机械判错。否定was/were加not，原ing分词保留，得到were not packing。",
+      "option_reviews": {
+        "A": "已有were，不按本题叠加did not。",
+        "B": "保留过去进行结构需用packing，不用pack。",
+        "C": "否定was/were加not，原ing分词保留，得到were not packing。",
+        "D": "缺少有限be形式were。"
+      },
+      "checks": {
+        "context_sufficient": true,
+        "unique_answer": true,
+        "explanation_consistent": true,
+        "answer_supported": true
+      }
+    },
+    {
+      "id": "6124a8d1-45aa-5d4c-87d9-0c31f6b077a9",
+      "batch_item_id": "P2-341",
+      "fingerprint": "9ca0ea90179340b8ac7511d637d8f6d186c3994ba197cfe26d56902369f36282",
+      "checked_answer": "D",
+      "reason": "已阅读题干及每个选项，核对过去视点、状态与动作词义、助动词后原形、同形/不规则词形及未来表达重叠；不以单个时间词机械判错。was cleaning呈现过程，rang推进过去事件；不能仅由when判前半结构错误。",
+      "option_reviews": {
+        "A": "把原句两种形式的呈现作用调换。",
+        "B": "原句讲过去这一场景，不陈述日常频率。",
+        "C": "进行背景与when引出事件是常见搭配。",
+        "D": "was cleaning呈现过程，rang推进过去事件；不能仅由when判前半结构错误。"
+      },
+      "checks": {
+        "context_sufficient": true,
+        "unique_answer": true,
+        "explanation_consistent": true,
+        "answer_supported": true
+      }
+    },
+    {
+      "id": "41dee808-1046-587a-bb94-f4f7cec60e5c",
+      "batch_item_id": "P2-342",
+      "fingerprint": "be1c8e3dd13e4c520ebc9079c1e4db2b41af132d8474999290b14bf5ddba8da0",
+      "checked_answer": "A",
+      "reason": "已阅读题干及每个选项，核对过去视点、状态与动作词义、助动词后原形、同形/不规则词形及未来表达重叠；不以单个时间词机械判错。把were置于the children前，drawing保留在主语后。",
+      "option_reviews": {
+        "A": "把were置于the children前，drawing保留在主语后。",
+        "B": "不能这样叠加did与were。",
+        "C": "普通疑问提前were，drawing仍在主语后。",
+        "D": "children复数配were，不用was。"
+      },
+      "checks": {
+        "context_sufficient": true,
+        "unique_answer": true,
+        "explanation_consistent": true,
+        "answer_supported": true
+      }
+    },
+    {
+      "id": "48b68069-89e6-5d06-987d-a4a80822312b",
+      "batch_item_id": "P2-343",
+      "fingerprint": "7b3783e23ff5e07edfb4b096fd23ae9952d9710c9135c33699784c98dc54439d",
+      "checked_answer": "B",
+      "reason": "已阅读题干及每个选项，核对过去视点、状态与动作词义、助动词后原形、同形/不规则词形及未来表达重叠；不以单个时间词机械判错。过去进行可描述过去的临时阶段；时间范围与现在是否仍工作是不同问题。",
+      "option_reviews": {
+        "A": "过去夏天的阶段不等于说话此刻的动作。",
+        "B": "过去进行可描述过去的临时阶段；时间范围与现在是否仍工作是不同问题。",
+        "C": "原句定位过去summer，不是未来开始。",
+        "D": "during可给阶段背景，并不禁止过去进行式。"
+      },
+      "checks": {
+        "context_sufficient": true,
+        "unique_answer": true,
+        "explanation_consistent": true,
+        "answer_supported": true
+      }
+    },
+    {
+      "id": "55d2f9f3-b176-5bfd-b8ea-209b8742d3e3",
+      "batch_item_id": "P2-344",
+      "fingerprint": "b0113d83eac5c14ad375c7ab0dc5d0d433ecdb76f90c02ae12c7ea50e8a8e782",
+      "checked_answer": "C",
+      "reason": "已阅读题干及每个选项，核对过去视点、状态与动作词义、助动词后原形、同形/不规则词形及未来表达重叠；不以单个时间词机械判错。在were后插入not即可，保留carrying、chairs与at noon。",
+      "option_reviews": {
+        "A": "did not后不能直接接carrying构成过去进行否定。",
+        "B": "将过去were改为现在are，改变要求的时态。",
+        "C": "在were后插入not即可，保留carrying、chairs与at noon。",
+        "D": "把chairs改tables，改变动作对象。"
+      },
+      "checks": {
+        "context_sufficient": true,
+        "unique_answer": true,
+        "explanation_consistent": true,
+        "answer_supported": true
+      }
+    },
+    {
+      "id": "e0e52120-1d43-58ec-bf07-b1476e140fa4",
+      "batch_item_id": "P2-345",
+      "fingerprint": "653222e0bfdba07db942da797c7a53dc65a75d0be5e9ff1c0263ffabfc5dad59",
+      "checked_answer": "D",
+      "reason": "已阅读题干及每个选项，核对过去视点、状态与动作词义、助动词后原形、同形/不规则词形及未来表达重叠；不以单个时间词机械判错。when的时间范围可为点或段，不能与某一种时态机械绑定。",
+      "option_reviews": {
+        "A": "when可用于when I was living there等持续背景。",
+        "B": "形式取决于时间线与用途，不由一个连词统一强制。",
+        "C": "when可引出未来时间从句，如when she arrives。",
+        "D": "when的时间范围可为点或段，不能与某一种时态机械绑定。"
+      },
+      "checks": {
+        "context_sufficient": true,
+        "unique_answer": true,
+        "explanation_consistent": true,
+        "answer_supported": true
+      }
+    },
+    {
+      "id": "974c2a6f-da06-51d1-bbaf-c87d887ae52c",
+      "batch_item_id": "P2-346",
+      "fingerprint": "e57062308894ee6cc7d7ec6ffe685a47869291e8cec92b3ef81082b24ef42e13",
+      "checked_answer": "A",
+      "reason": "已阅读题干及每个选项，核对过去视点、状态与动作词义、助动词后原形、同形/不规则词形及未来表达重叠；不以单个时间词机械判错。Dad对应was laying，children对应were folding，同时过程可用while衔接。",
+      "option_reviews": {
+        "A": "Dad对应was laying，children对应were folding，同时过程可用while衔接。",
+        "B": "单数Dad与复数children的be形式都配反了。",
+        "C": "两处过去进行式都缺少ing。",
+        "D": "改成现在进行，没有保留给定过去视点。"
+      },
+      "checks": {
+        "context_sufficient": true,
+        "unique_answer": true,
+        "explanation_consistent": true,
+        "answer_supported": true
+      }
+    },
+    {
+      "id": "c58ca27f-9215-5494-829c-124b7baeb516",
+      "batch_item_id": "P2-347",
+      "fingerprint": "539720549af203fabca6b879a906004c82426c854b3f012c87771f679221edd2",
+      "checked_answer": "正确",
+      "reason": "已阅读题干及每个选项，核对过去视点、状态与动作词义、助动词后原形、同形/不规则词形及未来表达重叠；不以单个时间词机械判错。while作时间连接可引出持续状态，lived可表达那段居住期；不强制每个while从句都用was/were加ing。",
+      "option_reviews": {},
+      "checks": {
+        "context_sufficient": true,
+        "unique_answer": true,
+        "explanation_consistent": true,
+        "answer_supported": true
+      }
+    },
+    {
+      "id": "91142980-846b-55c6-8957-c3474c407d93",
+      "batch_item_id": "P2-348",
+      "fingerprint": "32c43d24ba35fa78acfc71c0cdf7d4f00b1eb7850d907b6e785e84fd54dd9a30",
+      "checked_answer": "B",
+      "reason": "已阅读题干及每个选项，核对过去视点、状态与动作词义、助动词后原形、同形/不规则词形及未来表达重叠；不以单个时间词机械判错。coming down the stairs是有展开过程的移动，不可把某个瞬时到达例句推广成所有come用法禁令。",
+      "option_reviews": {
+        "A": "coming down the stairs可描述移动过程，不只表示到达终点。",
+        "B": "coming down the stairs是有展开过程的移动，不可把某个瞬时到达例句推广成所有come用法禁令。",
+        "C": "was给过去视点，不是现在am/is。",
+        "D": "进行背景不保证共同结束时刻。"
+      },
+      "checks": {
+        "context_sufficient": true,
+        "unique_answer": true,
+        "explanation_consistent": true,
+        "answer_supported": true
+      }
+    },
+    {
+      "id": "c34f021d-0c3a-5572-88ba-0a32113ece3e",
+      "batch_item_id": "P2-349",
+      "fingerprint": "f8409046cafdd9c3dc134f65b3682d9aa557b5c856a6e847a40d3cf46b983d05",
+      "checked_answer": "C",
+      "reason": "已阅读题干及每个选项，核对过去视点、状态与动作词义、助动词后原形、同形/不规则词形及未来表达重叠；不以单个时间词机械判错。while定位看到的事件发生在散步期间，后续是否继续需另有信息。",
+      "option_reviews": {
+        "A": "背景中发生事件不自动带来永久中止。",
+        "B": "while把看到的事件放在散步过程之中。",
+        "C": "while定位看到的事件发生在散步期间，后续是否继续需另有信息。",
+        "D": "过去叙述不给现在的位置保证。"
+      },
+      "checks": {
+        "context_sufficient": true,
+        "unique_answer": true,
+        "explanation_consistent": true,
+        "answer_supported": true
+      }
+    },
+    {
+      "id": "d54cb77d-595b-5a8e-a9f1-b0729d5c34a7",
+      "batch_item_id": "P2-350",
+      "fingerprint": "fd9f26c074eb165705ac5185529c305f209ce760debd97715a782cfb4440babe",
+      "checked_answer": "D",
+      "reason": "已阅读题干及每个选项，核对过去视点、状态与动作词义、助动词后原形、同形/不规则词形及未来表达重叠；不以单个时间词机械判错。一般过去时可描述过去状态，was把room与empty联系起来。",
+      "option_reviews": {
+        "A": "was与last night定位过去状态，不是未来计划。",
+        "B": "empty描述状态，房间不在本句中跑步。",
+        "C": "was为be的过去形式，不是名词词尾。",
+        "D": "一般过去时可描述过去状态，was把room与empty联系起来。"
+      },
+      "checks": {
+        "context_sufficient": true,
+        "unique_answer": true,
+        "explanation_consistent": true,
+        "answer_supported": true
+      }
+    },
+    {
+      "id": "fb663e2c-bd36-52da-9eb0-7dd85e18f458",
+      "batch_item_id": "P2-351",
+      "fingerprint": "a24771ba710f4647363180fa0cee452092492c2557b775c1fea8b1510bc226db",
+      "checked_answer": "A",
+      "reason": "已阅读题干及每个选项，核对过去视点、状态与动作词义、助动词后原形、同形/不规则词形及未来表达重叠；不以单个时间词机械判错。Did承担过去疑问标记，stop用原形。",
+      "option_reviews": {
+        "A": "Did承担过去疑问标记，stop用原形。",
+        "B": "did后用stop，不重复过去式。",
+        "C": "did后不再加三单s。",
+        "D": "did后目标动作需原形，不能直接用stopping。"
+      },
+      "checks": {
+        "context_sufficient": true,
+        "unique_answer": true,
+        "explanation_consistent": true,
+        "answer_supported": true
+      }
+    },
+    {
+      "id": "f0bba18f-9fb5-5d08-8df3-04a1e278756d",
+      "batch_item_id": "P2-352",
+      "fingerprint": "6d5f1a51d36d44a06c22532d71ac0d4939ff06467d5a79269808bdd24b30dc87",
+      "checked_answer": "B",
+      "reason": "已阅读题干及每个选项，核对过去视点、状态与动作词义、助动词后原形、同形/不规则词形及未来表达重叠；不以单个时间词机械判错。opened与checked是过去形式，put为同形过去式；三项动作可顺序推进叙事。",
+      "option_reviews": {
+        "A": "一般过去叙述不要求动作持续到现在。",
+        "B": "opened与checked是过去形式，put为同形过去式；三项动作可顺序推进叙事。",
+        "C": "put过去式与原形同形，须结合语境判断。",
+        "D": "并列过去动作可共同组成叙事。"
+      },
+      "checks": {
+        "context_sufficient": true,
+        "unique_answer": true,
+        "explanation_consistent": true,
+        "answer_supported": true
+      }
+    },
+    {
+      "id": "6de9148c-88d6-5841-9253-172ce608dbe4",
+      "batch_item_id": "P2-353",
+      "fingerprint": "5eecb4f8bb9453dac1ab7d988031a014b671b5d67a36b45230aa45ecd387b96b",
+      "checked_answer": "C",
+      "reason": "已阅读题干及每个选项，核对过去视点、状态与动作词义、助动词后原形、同形/不规则词形及未来表达重叠；不以单个时间词机械判错。every day给频率，When I was ten给过去框架，两者一起决定过去习惯。",
+      "option_reviews": {
+        "A": "过去年龄框架不保证现在仍保持习惯。",
+        "B": "句子谈过去反复行为，不是未来第一次。",
+        "C": "every day给频率，When I was ten给过去框架，两者一起决定过去习惯。",
+        "D": "every day可在过去框架中表示过去频率。"
+      },
+      "checks": {
+        "context_sufficient": true,
+        "unique_answer": true,
+        "explanation_consistent": true,
+        "answer_supported": true
+      }
+    },
+    {
+      "id": "30c51571-c951-5b68-9001-302ef7b086da",
+      "batch_item_id": "P2-354",
+      "fingerprint": "f251180eba3d03057939939cb311d664c23fbc747da30d8fdf72f39e3538d69f",
+      "checked_answer": "正确",
+      "reason": "已阅读题干及每个选项，核对过去视点、状态与动作词义、助动词后原形、同形/不规则词形及未来表达重叠；不以单个时间词机械判错。句子回顾童年居住状态，没有明确交代当前住址；过去式本身不等于现在必不如此。",
+      "option_reviews": {},
+      "checks": {
+        "context_sufficient": true,
+        "unique_answer": true,
+        "explanation_consistent": true,
+        "answer_supported": true
+      }
+    },
+    {
+      "id": "a89f5cc5-542c-5f2f-b27b-7a2f016db972",
+      "batch_item_id": "P2-355",
+      "fingerprint": "d4d64b535daf616e759d49e822546385a9f26c626f1f59fd6e1a81e2820088b8",
+      "checked_answer": "D",
+      "reason": "已阅读题干及每个选项，核对过去视点、状态与动作词义、助动词后原形、同形/不规则词形及未来表达重叠；不以单个时间词机械判错。过去搬家与当前工作是不同时间的信息，moved与works可依各自视点搭配。",
+      "option_reviews": {
+        "A": "各分句可以谈不同时间，不能机械统一。",
+        "B": "搬家已给in 2020，后句现在形式不更改该时间。",
+        "C": "still表示仍然，不是否定从未。",
+        "D": "过去搬家与当前工作是不同时间的信息，moved与works可依各自视点搭配。"
+      },
+      "checks": {
+        "context_sufficient": true,
+        "unique_answer": true,
+        "explanation_consistent": true,
+        "answer_supported": true
+      }
+    },
+    {
+      "id": "8dd7bd38-3b50-5d53-8ae7-bf76a9cb661c",
+      "batch_item_id": "P2-356",
+      "fingerprint": "61ec2ac69a0a0da992f68737a40f7aa3262b5c15962f5fea64163a61cb20e5a5",
+      "checked_answer": "A",
+      "reason": "已阅读题干及每个选项，核对过去视点、状态与动作词义、助动词后原形、同形/不规则词形及未来表达重叠；不以单个时间词机械判错。beat的前两态同形，beaten不同；分类字母指同形位置，不表示时态名称。",
+      "option_reviews": {
+        "A": "beat的前两态同形，beaten不同；分类字母指同形位置，不表示时态名称。",
+        "B": "这是首尾相同的ABA，不是前两同形。",
+        "C": "这是后两同形的ABB。",
+        "D": "这是三态各异的ABC。"
+      },
+      "checks": {
+        "context_sufficient": true,
+        "unique_answer": true,
+        "explanation_consistent": true,
+        "answer_supported": true
+      }
+    },
+    {
+      "id": "63f64537-40e1-5f52-900c-505468d7797b",
+      "batch_item_id": "P2-357",
+      "fingerprint": "e1acf333ba358f1146330caaf4c38f6d54048c3a3198edb8cbeb81a4a8c76fcb",
+      "checked_answer": "B",
+      "reason": "已阅读题干及每个选项，核对过去视点、状态与动作词义、助动词后原形、同形/不规则词形及未来表达重叠；不以单个时间词机械判错。yesterday和过去叙述定位read为过去形式，读/red/，不是原形/riːd/。",
+      "option_reviews": {
+        "A": "read过去式拼写相同但读/red/，不能只凭拼写固定读音。",
+        "B": "yesterday和过去叙述定位read为过去形式，读/red/，不是原形/riːd/。",
+        "C": "read是不规则过去式，不添加ed音节。",
+        "D": "read本身可为过去式，并非没有过去谓语。"
+      },
+      "checks": {
+        "context_sufficient": true,
+        "unique_answer": true,
+        "explanation_consistent": true,
+        "answer_supported": true
+      }
+    },
+    {
+      "id": "02e2d900-9b97-5c94-8b4e-e779455488e2",
+      "batch_item_id": "P2-358",
+      "fingerprint": "7fdad56fc0cc993edef73ab552cf97511a5e44bc7f2a257d05bd3bed5b264e32",
+      "checked_answer": "错误",
+      "reason": "已阅读题干及每个选项，核对过去视点、状态与动作词义、助动词后原形、同形/不规则词形及未来表达重叠；不以单个时间词机械判错。spelled和spelt均有标准用法，不能因为词表只展示spelt就把spelled判错。应区分常见变体与真正的错误词形。",
+      "option_reviews": {},
+      "checks": {
+        "context_sufficient": true,
+        "unique_answer": true,
+        "explanation_consistent": true,
+        "answer_supported": true
+      }
+    },
+    {
+      "id": "f3792053-3fa2-5374-8ac9-144cf568bf34",
+      "batch_item_id": "P2-359",
+      "fingerprint": "2b53779422aa80145196de05fc3eb4313ade57d3be674a92bcbaf788d12689dc",
+      "checked_answer": "C",
+      "reason": "已阅读题干及每个选项，核对过去视点、状态与动作词义、助动词后原形、同形/不规则词形及未来表达重叠；不以单个时间词机械判错。write的一般过去式是wrote；written用于相应分词结构，不能直接替代过去式。",
+      "option_reviews": {
+        "A": "written为过去分词，不能单独作本题一般过去有限谓语。",
+        "B": "write不按writed变化，过去式为wrote。",
+        "C": "write的一般过去式是wrote；written用于相应分词结构，不能直接替代过去式。",
+        "D": "给定普通过去事件叙述不使用现在三单writes。"
+      },
+      "checks": {
+        "context_sufficient": true,
+        "unique_answer": true,
+        "explanation_consistent": true,
+        "answer_supported": true
+      }
+    },
+    {
+      "id": "23019be6-9aa5-5093-ae63-c0b724e03d19",
+      "batch_item_id": "P2-360",
+      "fingerprint": "8d0a45fe1a579b2ee9477abbbeddec6fb9d1de05ec749904943e3a996959c822",
+      "checked_answer": "wore",
+      "reason": "已阅读题干及每个选项，核对过去视点、状态与动作词义、助动词后原形、同形/不规则词形及未来表达重叠；不以单个时间词机械判错。wear—wore—worn，本题普通过去叙述用wore，不用worn或规则化weared。",
+      "option_reviews": {},
+      "checks": {
+        "context_sufficient": true,
+        "unique_answer": true,
+        "explanation_consistent": true,
+        "answer_supported": true
+      }
+    },
+    {
+      "id": "637e4a68-96ce-510d-ad9c-27ee5d9c56d6",
+      "batch_item_id": "P2-361",
+      "fingerprint": "882d6071fe94e7a65bd12af4788bd8c214fd041265640f8abe25ddd6049525af",
+      "checked_answer": "D",
+      "reason": "已阅读题干及每个选项，核对过去视点、状态与动作词义、助动词后原形、同形/不规则词形及未来表达重叠；不以单个时间词机械判错。you即使指单个听话人，在普通标准陈述中仍用were。",
+      "option_reviews": {
+        "A": "普通标准过去状态中you配were，不因只指一人改was。",
+        "B": "did不能直接连接patient作本题系表状态。",
+        "C": "普通陈述过去状态需were，不直接用be。",
+        "D": "you即使指单个听话人，在普通标准陈述中仍用were。"
+      },
+      "checks": {
+        "context_sufficient": true,
+        "unique_answer": true,
+        "explanation_consistent": true,
+        "answer_supported": true
+      }
+    },
+    {
+      "id": "8bd53bf3-7cb4-51a6-8f3f-1fb2b95055f2",
+      "batch_item_id": "P2-362",
+      "fingerprint": "84bb7beae62bc866c0e5129aba453b8697b90f1d53091141e3d1b428f9fc5879",
+      "checked_answer": "A",
+      "reason": "已阅读题干及每个选项，核对过去视点、状态与动作词义、助动词后原形、同形/不规则词形及未来表达重叠；不以单个时间词机械判错。Did问过去是否取件，肯定短答为Yes, she did，代词也与Mina对应。",
+      "option_reviews": {
+        "A": "Did问过去是否取件，肯定短答为Yes, she did，代词也与Mina对应。",
+        "B": "does对应现在，未与Did过去问句匹配。",
+        "C": "问句为实义动词collect的Did结构，不用was作该目标短答。",
+        "D": "给定她确实取了，不应改成否定事实。"
+      },
+      "checks": {
+        "context_sufficient": true,
+        "unique_answer": true,
+        "explanation_consistent": true,
+        "answer_supported": true
+      }
+    },
+    {
+      "id": "a832b0d4-51f6-5bbf-a5f8-b21d99683e67",
+      "batch_item_id": "P2-363",
+      "fingerprint": "a8bb52b8881659eae3d166513fff8909cdc53042d109ef03a78ed77ad886f00f",
+      "checked_answer": "B",
+      "reason": "已阅读题干及每个选项，核对过去视点、状态与动作词义、助动词后原形、同形/不规则词形及未来表达重叠；不以单个时间词机械判错。did承担过去和疑问，do承担做的词义；不是同一功能重复两遍。",
+      "option_reviews": {
+        "A": "这里分别是助动词与实义动词，不是名词。",
+        "B": "did承担过去和疑问，do承担做的词义；不是同一功能重复两遍。",
+        "C": "不按重复过去式构造，本题第二个词形为原形do。",
+        "D": "助动词did后需原形，不应重复过去式。"
+      },
+      "checks": {
+        "context_sufficient": true,
+        "unique_answer": true,
+        "explanation_consistent": true,
+        "answer_supported": true
+      }
+    },
+    {
+      "id": "1abc912f-9163-5691-a405-9b27fde2fcd0",
+      "batch_item_id": "P2-364",
+      "fingerprint": "07e1f97cd65fcf510e4bb037ab91abf3431aa5afd7a4266ff78387e343c56953",
+      "checked_answer": "C",
+      "reason": "已阅读题干及每个选项，核对过去视点、状态与动作词义、助动词后原形、同形/不规则词形及未来表达重叠；不以单个时间词机械判错。blew与were waiting共享过去时间框架但呈现方式不同，不能把时态一致误解成词形完全同类。",
+      "option_reviews": {
+        "A": "两个过去形式可依事件与过程组合，不须都一般过去。",
+        "B": "were给过去视点，不是现在are。",
+        "C": "blew与were waiting共享过去时间框架但呈现方式不同，不能把时态一致误解成词形完全同类。",
+        "D": "whistle为blew的主语，swimmers在主句等待，角色不同。"
+      },
+      "checks": {
+        "context_sufficient": true,
+        "unique_answer": true,
+        "explanation_consistent": true,
+        "answer_supported": true
+      }
+    },
+    {
+      "id": "63cc3727-3b14-5daa-b33a-673e11d597f2",
+      "batch_item_id": "P2-365",
+      "fingerprint": "ef673170ed64ea1b51d136927b1795af75af486da47c7fe04047286f65c9a396",
+      "checked_answer": "D",
+      "reason": "已阅读题干及每个选项，核对过去视点、状态与动作词义、助动词后原形、同形/不规则词形及未来表达重叠；不以单个时间词机械判错。did not承担过去否定，bought恢复buy；两本notebooks的信息保留。",
+      "option_reviews": {
+        "A": "did not后不能保留bought过去式。",
+        "B": "does not改成现在，不符保留过去的要求。",
+        "C": "把notebooks换pencils，改变原物品。",
+        "D": "did not承担过去否定，bought恢复buy；两本notebooks的信息保留。"
+      },
+      "checks": {
+        "context_sufficient": true,
+        "unique_answer": true,
+        "explanation_consistent": true,
+        "answer_supported": true
+      }
+    },
+    {
+      "id": "aafd6ec1-0212-5bb3-82a1-c378f45c7b6f",
+      "batch_item_id": "P2-366",
+      "fingerprint": "6faeb440ed2c143d946c9081ab076681855af23cbfd44bfc26b76c4046533440",
+      "checked_answer": "A",
+      "reason": "已阅读题干及每个选项，核对过去视点、状态与动作词义、助动词后原形、同形/不规则词形及未来表达重叠；不以单个时间词机械判错。ago表示相对于说话时点以前多久，不表示未来等待多久。",
+      "option_reviews": {
+        "A": "ago表示相对于说话时点以前多久，不表示未来等待多久。",
+        "B": "那是未来in two hours的常见意义，方向不同。",
+        "C": "ago为相对时间，不是钟点two o clock。",
+        "D": "相对两小时随当前时间变化，不永久固定。"
+      },
+      "checks": {
+        "context_sufficient": true,
+        "unique_answer": true,
+        "explanation_consistent": true,
+        "answer_supported": true
+      }
+    },
+    {
+      "id": "7a8ed890-53f9-553a-8ddb-e52721fef8ed",
+      "batch_item_id": "P2-367",
+      "fingerprint": "ab6e1877d68fcedaa222aab4c0ed1ad1689e8321177c8a026e41837327e058a8",
+      "checked_answer": "B",
+      "reason": "已阅读题干及每个选项，核对过去视点、状态与动作词义、助动词后原形、同形/不规则词形及未来表达重叠；不以单个时间词机械判错。2024早于明确的2026说话日期，且题干定位为已经发生的搬家，使用moved。",
+      "option_reviews": {
+        "A": "按给定说话日期与回忆任务，2024不是未来安排。",
+        "B": "2024早于明确的2026说话日期，且题干定位为已经发生的搬家，使用moved。",
+        "C": "tomorrow与2024在给定说话日期下冲突。",
+        "D": "are后不能直接接move组成该目标陈述。"
+      },
+      "checks": {
+        "context_sufficient": true,
+        "unique_answer": true,
+        "explanation_consistent": true,
+        "answer_supported": true
+      }
+    },
+    {
+      "id": "b3a0de59-e985-5a8c-91a6-79102fb0c937",
+      "batch_item_id": "P2-368",
+      "fingerprint": "3098586f6759a782427a4c0562b04893e7e786ceab0cfa552ff14069f2793c7d",
+      "checked_answer": "正确",
+      "reason": "已阅读题干及每个选项，核对过去视点、状态与动作词义、助动词后原形、同形/不规则词形及未来表达重叠；不以单个时间词机械判错。at nine yesterday定位过去，were polishing强调那一刻的过程；过去时间与过去进行式相容。",
+      "option_reviews": {},
+      "checks": {
+        "context_sufficient": true,
+        "unique_answer": true,
+        "explanation_consistent": true,
+        "answer_supported": true
+      }
+    },
+    {
+      "id": "2ad741b5-8605-5acc-8a66-4b13a166637b",
+      "batch_item_id": "P2-369",
+      "fingerprint": "bbc8907e9b849a4127a5b309c477db7e19a23861de1d8c65427783d6245b7093",
+      "checked_answer": "C",
+      "reason": "已阅读题干及每个选项，核对过去视点、状态与动作词义、助动词后原形、同形/不规则词形及未来表达重叠；不以单个时间词机械判错。是否完成结构要看have/has是否为助动词并接过去分词，不能只搜索has这个拼写。",
+      "option_reviews": {
+        "A": "本句has后为名词组a music lesson，没有过去分词。",
+        "B": "lesson为课程名词，不是have的过去分词。",
+        "C": "是否完成结构要看have/has是否为助动词并接过去分词，不能只搜索has这个拼写。",
+        "D": "every Friday给习惯频率，不把has变过去形式。"
+      },
+      "checks": {
+        "context_sufficient": true,
+        "unique_answer": true,
+        "explanation_consistent": true,
+        "answer_supported": true
+      }
+    },
+    {
+      "id": "f0789a9d-c0d5-5c99-bff3-6500709ef9b4",
+      "batch_item_id": "P2-370",
+      "fingerprint": "74c679d312f0c95ed5da89a42e1bd32ab292c98f7720fb817dea586016287859",
+      "checked_answer": "D",
+      "reason": "已阅读题干及每个选项，核对过去视点、状态与动作词义、助动词后原形、同形/不规则词形及未来表达重叠；不以单个时间词机械判错。is后加not，sorting保持不变。",
+      "option_reviews": {
+        "A": "does not后不能直接接sorting作目标现在进行否定。",
+        "B": "目标普通否定把not放在is后。",
+        "C": "保留现在进行需sorting，不改原形sort。",
+        "D": "is后加not，sorting保持不变。"
+      },
+      "checks": {
+        "context_sufficient": true,
+        "unique_answer": true,
+        "explanation_consistent": true,
+        "answer_supported": true
+      }
+    },
+    {
+      "id": "ad0561a1-40b6-526c-aabe-ae6daa01f13a",
+      "batch_item_id": "P2-371",
+      "fingerprint": "6f905d50dd54b3679ca540bebf8f397d9c1d45e04a1d5c8eb8ea69f15db08592",
+      "checked_answer": "A",
+      "reason": "已阅读题干及每个选项，核对过去视点、状态与动作词义、助动词后原形、同形/不规则词形及未来表达重叠；不以单个时间词机械判错。who占等待者的主语位置，后接is waiting，不再添加he。",
+      "option_reviews": {
+        "A": "who占等待者的主语位置，后接is waiting，不再添加he。",
+        "B": "这里已由who询问等待者，再添he不是目标主语问句结构。",
+        "C": "现在进行需is waiting，不用does直接接waiting。",
+        "D": "完整目标问句缺少有限be形式is。"
+      },
+      "checks": {
+        "context_sufficient": true,
+        "unique_answer": true,
+        "explanation_consistent": true,
+        "answer_supported": true
+      }
+    },
+    {
+      "id": "dc9cf6eb-4288-5d34-b12f-b0e6d84f345f",
+      "batch_item_id": "P2-372",
+      "fingerprint": "7442feb90691848e49d196ecf30d38e98d1d0b5aad03ed1c2d112d3b4eb664bf",
+      "checked_answer": "错误",
+      "reason": "已阅读题干及每个选项，核对过去视点、状态与动作词义、助动词后原形、同形/不规则词形及未来表达重叠；不以单个时间词机械判错。现在进行式可表达已安排的未来活动，给定约定和next Tuesday能够成立；未来时间不专属will。",
+      "option_reviews": {},
+      "checks": {
+        "context_sufficient": true,
+        "unique_answer": true,
+        "explanation_consistent": true,
+        "answer_supported": true
+      }
+    },
+    {
+      "id": "ba489b06-55c1-59ba-bf6a-8b111f591ef5",
+      "batch_item_id": "P2-373",
+      "fingerprint": "4e4f754fb88fc4e656161a2d105248ad91e7f05309d1afccb1b1ba3b8abdc572",
+      "checked_answer": "B",
+      "reason": "已阅读题干及每个选项，核对过去视点、状态与动作词义、助动词后原形、同形/不规则词形及未来表达重叠；不以单个时间词机械判错。I am加labelling构成现在进行式；labelling为常见英式拼写，labeling也是标准变体。",
+      "option_reviews": {
+        "A": "I配am，不配is。",
+        "B": "I am加labelling构成现在进行式；labelling为常见英式拼写，labeling也是标准变体。",
+        "C": "完整现在进行陈述缺少am。",
+        "D": "am后本题过程动词需labelling，不能用label原形。"
+      },
+      "checks": {
+        "context_sufficient": true,
+        "unique_answer": true,
+        "explanation_consistent": true,
+        "answer_supported": true
+      }
+    },
+    {
+      "id": "b513f8a8-b040-588b-b7dc-4767a3c2ff1c",
+      "batch_item_id": "P2-374",
+      "fingerprint": "3e3c066e1f33d994a7b1846c4d86bf64c9eca099439f9ce4fa83a53207863b37",
+      "checked_answer": "C",
+      "reason": "已阅读题干及每个选项，核对过去视点、状态与动作词义、助动词后原形、同形/不规则词形及未来表达重叠；不以单个时间词机械判错。are提前，they之后保留preparing lunch in the kitchen，不能改变动作对象。",
+      "option_reviews": {
+        "A": "进行式疑问用Are，不用Do直接接preparing。",
+        "B": "保留进行结构需preparing。",
+        "C": "are提前，they之后保留preparing lunch in the kitchen，不能改变动作对象。",
+        "D": "把lunch改dinner，改变原事件内容。"
+      },
+      "checks": {
+        "context_sufficient": true,
+        "unique_answer": true,
+        "explanation_consistent": true,
+        "answer_supported": true
+      }
+    },
+    {
+      "id": "827d48ca-ff23-50de-a0ff-3176ad03d647",
+      "batch_item_id": "P2-375",
+      "fingerprint": "55d5a73ecd32cac94cd4802506374909a61c46c559bd11c4e16eebc5feba4a60",
+      "checked_answer": "D",
+      "reason": "已阅读题干及每个选项，核对过去视点、状态与动作词义、助动词后原形、同形/不规则词形及未来表达重叠；不以单个时间词机械判错。如taste可指味道也可指主动品尝，必须按本句意义与语境判断。",
+      "option_reviews": {
+        "A": "相同词条可有状态与动作词义，词表不是所有用法的禁令。",
+        "B": "now不使know/belong等普通状态都变成进行动作。",
+        "C": "人或物都可涉及状态或过程，不能取代词义分析。",
+        "D": "如taste可指味道也可指主动品尝，必须按本句意义与语境判断。"
+      },
+      "checks": {
+        "context_sufficient": true,
+        "unique_answer": true,
+        "explanation_consistent": true,
+        "answer_supported": true
+      }
+    },
+    {
+      "id": "33bd276d-2cb7-5a10-840d-afc387924d91",
+      "batch_item_id": "P2-376",
+      "fingerprint": "9fa1c1c54717492cacd086f3f4127a9c22e40fd4081f8d959a36493d68eebad4",
+      "checked_answer": "A",
+      "reason": "已阅读题干及每个选项，核对过去视点、状态与动作词义、助动词后原形、同形/不规则词形及未来表达重叠；不以单个时间词机械判错。厨师主动试味是可展开的动作，与The soup tastes salty的状态描述不同。",
+      "option_reviews": {
+        "A": "厨师主动试味是可展开的动作，与The soup tastes salty的状态描述不同。",
+        "B": "taste还可表示人的主动品尝，不只作味道状态。",
+        "C": "chef为动作执行者，soup为被品尝对象。",
+        "D": "品尝过程不保证整锅喝完。"
+      },
+      "checks": {
+        "context_sufficient": true,
+        "unique_answer": true,
+        "explanation_consistent": true,
+        "answer_supported": true
+      }
+    },
+    {
+      "id": "f27e5226-3b94-58c2-800d-1035c52dea1a",
+      "batch_item_id": "P2-377",
+      "fingerprint": "43524ef55cd7cfa5e9f9ad153712920c0ebacccd9c3cab961b0ed968a27bd6f3",
+      "checked_answer": "正确",
+      "reason": "已阅读题干及每个选项，核对过去视点、状态与动作词义、助动词后原形、同形/不规则词形及未来表达重叠；不以单个时间词机械判错。be的进行用法可强调当下行为表现，区别于长期性质陈述；给定临时表现语境可成立。",
+      "option_reviews": {},
+      "checks": {
+        "context_sufficient": true,
+        "unique_answer": true,
+        "explanation_consistent": true,
+        "answer_supported": true
+      }
+    },
+    {
+      "id": "9bf535c8-6adc-5857-8900-9c1148bb85bd",
+      "batch_item_id": "P2-378",
+      "fingerprint": "c8d7059dcb985452e4f8acb8a275693fb4a779a6979867bb09a7d60c8492ccf4",
+      "checked_answer": "B",
+      "reason": "已阅读题干及每个选项，核对过去视点、状态与动作词义、助动词后原形、同形/不规则词形及未来表达重叠；不以单个时间词机械判错。相同词条因重量状态与称量动作而采用不同形式，不能用词表抹掉词义区别。",
+      "option_reviews": {
+        "A": "前句weighs给重量状态，并无Mei作对象。",
+        "B": "相同词条因重量状态与称量动作而采用不同形式，不能用词表抹掉词义区别。",
+        "C": "weigh有称量动作义，可用进行。",
+        "D": "kilos是质量单位，不是时间。"
+      },
+      "checks": {
+        "context_sufficient": true,
+        "unique_answer": true,
+        "explanation_consistent": true,
+        "answer_supported": true
+      }
+    },
+    {
+      "id": "2cd04651-68cb-57a3-b25c-7834fab75bcf",
+      "batch_item_id": "P2-379",
+      "fingerprint": "89cc6b8d0786a016b7e0b6f25adb4f910768e82c4cc4362ef8526dfcb2fae494",
+      "checked_answer": "C",
+      "reason": "已阅读题干及每个选项，核对过去视点、状态与动作词义、助动词后原形、同形/不规则词形及未来表达重叠；不以单个时间词机械判错。归属状态的通常表达是belongs to；题干限定中性状态，不以特殊语境变体制造多解。",
+      "option_reviews": {
+        "A": "给定中性归属状态通常用belongs，不用is belonging。",
+        "B": "单数hat作主语，普通肯定式用belongs。",
+        "C": "归属状态的通常表达是belongs to；题干限定中性状态，不以特殊语境变体制造多解。",
+        "D": "使用does后实义动词回原形，不能保留belongs。"
+      },
+      "checks": {
+        "context_sufficient": true,
+        "unique_answer": true,
+        "explanation_consistent": true,
+        "answer_supported": true
+      }
+    },
+    {
+      "id": "7075ceec-eb64-52fd-a98a-b9ac22ddbfd1",
+      "batch_item_id": "P2-380",
+      "fingerprint": "3194e44082bd0da4f836f2ace370009d0a399cd0a0ecb6672d73060125600b9e",
+      "checked_answer": "D",
+      "reason": "已阅读题干及每个选项，核对过去视点、状态与动作词义、助动词后原形、同形/不规则词形及未来表达重叠；不以单个时间词机械判错。know表示知道这一状态，now不要求改成am knowing。",
+      "option_reviews": {
+        "A": "know在这里是认知状态，不表示跑步过程。",
+        "B": "now给当前状态，不是未来于去年。",
+        "C": "now也可用于当前状态，不强制进行式。",
+        "D": "know表示知道这一状态，now不要求改成am knowing。"
+      },
+      "checks": {
+        "context_sufficient": true,
+        "unique_answer": true,
+        "explanation_consistent": true,
+        "answer_supported": true
+      }
+    },
+    {
+      "id": "f5654bbe-336d-57d9-a8cd-50ffc9f191a1",
+      "batch_item_id": "P2-381",
+      "fingerprint": "a3bc7c4929d751f0ce059cb8ac237fbaff577ecdb48f05e8aa3ae1c32a08a569",
+      "checked_answer": "A",
+      "reason": "已阅读题干及每个选项，核对过去视点、状态与动作词义、助动词后原形、同形/不规则词形及未来表达重叠；不以单个时间词机械判错。checks在此与every evening表达常规，不等于正在检查的现场报告。",
+      "option_reviews": {
+        "A": "checks在此与every evening表达常规，不等于正在检查的现场报告。",
+        "B": "习惯句不自动说明这一瞬间正在做。",
+        "C": "调换主宾语，改变动作方向。",
+        "D": "every evening表达重复频率，不是唯一一次。"
+      },
+      "checks": {
+        "context_sufficient": true,
+        "unique_answer": true,
+        "explanation_consistent": true,
+        "answer_supported": true
+      }
+    },
+    {
+      "id": "f2357fdf-bbe0-52dd-ae98-e59e503b0ae7",
+      "batch_item_id": "P2-382",
+      "fingerprint": "5b0701abe2c2052c1322318af507a952f1498c7461c9120a446e363c4bf8431f",
+      "checked_answer": "B",
+      "reason": "已阅读题干及每个选项，核对过去视点、状态与动作词义、助动词后原形、同形/不规则词形及未来表达重叠；不以单个时间词机械判错。一般现在叙述通常方式，现在进行呈现今天这次不同情况，不必把习惯当无例外事实。",
+      "option_reviews": {
+        "A": "习惯不禁止某一次例外。",
+        "B": "一般现在叙述通常方式，现在进行呈现今天这次不同情况，不必把习惯当无例外事实。",
+        "C": "频率习惯不表示持续不停的此刻动作。",
+        "D": "is taking在此配today谈今天这一安排或过程。"
+      },
+      "checks": {
+        "context_sufficient": true,
+        "unique_answer": true,
+        "explanation_consistent": true,
+        "answer_supported": true
+      }
+    },
+    {
+      "id": "cbf454b5-1f08-5afe-aa4e-7d2e33a297c2",
+      "batch_item_id": "P2-383",
+      "fingerprint": "173cd2b3fb0afd7c46a80e426f065c2be2e746d513a37cb2cb788e931a96c4d1",
+      "checked_answer": "C",
+      "reason": "已阅读题干及每个选项，核对过去视点、状态与动作词义、助动词后原形、同形/不规则词形及未来表达重叠；不以单个时间词机械判错。三单普通肯定动词常加s，但情态can及其后原形结构另有规则。",
+      "option_reviews": {
+        "A": "can后用cut原形，不因machine单数加s。",
+        "B": "情态can不按普通动词加三单s。",
+        "C": "三单普通肯定动词常加s，但情态can及其后原形结构另有规则。",
+        "D": "can后不能直接接cutting构成本题结构。"
+      },
+      "checks": {
+        "context_sufficient": true,
+        "unique_answer": true,
+        "explanation_consistent": true,
+        "answer_supported": true
+      }
+    },
+    {
+      "id": "fbeb057e-e6ae-54fb-830e-862a04544e95",
+      "batch_item_id": "P2-384",
+      "fingerprint": "a833b9e1d8d17e88f38f8d21c2077592c3c865b370144440700656bf467e2772",
+      "checked_answer": "D",
+      "reason": "已阅读题干及每个选项，核对过去视点、状态与动作词义、助动词后原形、同形/不规则词形及未来表达重叠；不以单个时间词机械判错。try的普通三单是tries，区别过去式tried。",
+      "option_reviews": {
+        "A": "辅音r加y结尾，通常变y为i再加es。",
+        "B": "不能保留y再加es，目标形式为tries。",
+        "C": "tried是过去式，不是三单现在形式。",
+        "D": "try的普通三单是tries，区别过去式tried。"
+      },
+      "checks": {
+        "context_sufficient": true,
+        "unique_answer": true,
+        "explanation_consistent": true,
+        "answer_supported": true
+      }
+    },
+    {
+      "id": "402c62a3-07a8-5a71-92df-01926183ad65",
+      "batch_item_id": "P2-385",
+      "fingerprint": "e7c182e74d8c39b022c5273b65dc0d39030a9574ec4f30251a624a00f958f948",
+      "checked_answer": "A",
+      "reason": "已阅读题干及每个选项，核对过去视点、状态与动作词义、助动词后原形、同形/不规则词形及未来表达重叠；不以单个时间词机械判错。三单变化由does承担，balance在其后用原形；不能机械给每个动词加s。",
+      "option_reviews": {
+        "A": "三单变化由does承担，balance在其后用原形；不能机械给每个动词加s。",
+        "B": "有does后用原形，不重复三单变化。",
+        "C": "does后的目标动词为原形，非过去式。",
+        "D": "否定not不改变单数主语与does的配合。"
+      },
+      "checks": {
+        "context_sufficient": true,
+        "unique_answer": true,
+        "explanation_consistent": true,
+        "answer_supported": true
+      }
+    },
+    {
+      "id": "adaad22d-7965-5ba5-81f5-d85954480051",
+      "batch_item_id": "P2-386",
+      "fingerprint": "d47d134cf7e042e8ae15c7ca401157e0c3bbcda6850facd0bd6dc452c0e69f15",
+      "checked_answer": "正确",
+      "reason": "已阅读题干及每个选项，核对过去视点、状态与动作词义、助动词后原形、同形/不规则词形及未来表达重叠；不以单个时间词机械判错。play的y前是元音字母a，通常直接加s；study的y前是辅音字母d，变y为i加es。",
+      "option_reviews": {},
+      "checks": {
+        "context_sufficient": true,
+        "unique_answer": true,
+        "explanation_consistent": true,
+        "answer_supported": true
+      }
+    },
+    {
+      "id": "d67f478b-2df4-5e60-8885-b528fd363ce4",
+      "batch_item_id": "P2-387",
+      "fingerprint": "f3b55614fd88e7f35ff466cf9c9aca1304f6d5ee86672251f20243010836b568",
+      "checked_answer": "B",
+      "reason": "已阅读题干及每个选项，核对过去视点、状态与动作词义、助动词后原形、同形/不规则词形及未来表达重叠；不以单个时间词机械判错。have普通三单用has；having为分词，不能在目标完整陈述中直接替代。",
+      "option_reviews": {
+        "A": "have的三单特殊形式为has，不是haves。",
+        "B": "have普通三单用has；having为分词，不能在目标完整陈述中直接替代。",
+        "C": "普通单数肯定式需has，不用have原形。",
+        "D": "having不能单独构成这里的有限谓语。"
+      },
+      "checks": {
+        "context_sufficient": true,
+        "unique_answer": true,
+        "explanation_consistent": true,
+        "answer_supported": true
+      }
+    },
+    {
+      "id": "1585d3de-558d-5722-a239-e99e47563ef1",
+      "batch_item_id": "P2-388",
+      "fingerprint": "bac4c5c5a78962af61578ff27775407dae7c9a48674ce5343ebfb7c18d7f7f47",
+      "checked_answer": "carries",
+      "reason": "已阅读题干及每个选项，核对过去视点、状态与动作词义、助动词后原形、同形/不规则词形及未来表达重叠；不以单个时间词机械判错。van为单数，carry的y前为辅音字母r，普通三单变y为i加es，得到carries。",
+      "option_reviews": {},
+      "checks": {
+        "context_sufficient": true,
+        "unique_answer": true,
+        "explanation_consistent": true,
+        "answer_supported": true
+      }
+    },
+    {
+      "id": "32852a22-840f-577b-a769-22664b0d907e",
+      "batch_item_id": "P2-389",
+      "fingerprint": "498bfd9c35d984a03683781e942a9c55b8d32a3765218e896f1836e0c2780bc3",
+      "checked_answer": "C",
+      "reason": "已阅读题干及每个选项，核对过去视点、状态与动作词义、助动词后原形、同形/不规则词形及未来表达重叠；不以单个时间词机械判错。Who直接作主语，lives作有限谓语，区别Where does he live?的非主语疑问。",
+      "option_reviews": {
+        "A": "who已占目标主语角色，额外he与does lives均不合要求。",
+        "B": "完整本题问句缺少有限谓语。",
+        "C": "Who直接作主语，lives作有限谓语，区别Where does he live?的非主语疑问。",
+        "D": "不能把do与三单lives这样叠放构成目标主语问句。"
+      },
+      "checks": {
+        "context_sufficient": true,
+        "unique_answer": true,
+        "explanation_consistent": true,
+        "answer_supported": true
+      }
+    },
+    {
+      "id": "143ad7c2-313c-528a-9822-8637b804fde4",
+      "batch_item_id": "P2-390",
+      "fingerprint": "664de4f028935ac23deb5488fd6cc6ccdeb3815abed2ce434efcc79be5ba5b77",
+      "checked_answer": "D",
+      "reason": "已阅读题干及每个选项，核对过去视点、状态与动作词义、助动词后原形、同形/不规则词形及未来表达重叠；不以单个时间词机械判错。brother为三单，普通否定用does not need；有限标记由does承担。",
+      "option_reviews": {
+        "A": "does后不重复给need加s。",
+        "B": "is不能直接与原形need这样组成普通实义否定。",
+        "C": "原句缺少有限助动词，不能仅用not need作该普通目标陈述。",
+        "D": "brother为三单，普通否定用does not need；有限标记由does承担。"
+      },
+      "checks": {
+        "context_sufficient": true,
+        "unique_answer": true,
+        "explanation_consistent": true,
+        "answer_supported": true
+      }
+    }
+  ]
+}

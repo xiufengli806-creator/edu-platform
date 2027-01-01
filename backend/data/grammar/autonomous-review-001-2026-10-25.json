@@ -1,0 +1,1602 @@
+{
+  "method": "assistant_semantic_self_review",
+  "reviewer_kind": "assistant",
+  "reviewer_name": "Codex",
+  "blind_attempt": false,
+  "same_author_and_reviewer": true,
+  "authorization": "用户于2026-10-25明确指示：继续，开始一个长程任务，不需要我来评审。由助手自主内容复核及验收，不伪造教师或独立盲审。",
+  "batches": [
+    "grammar-p1-20261024-v2",
+    "grammar-p2-start-20261025-v2"
+  ],
+  "scope": "现有P1 24道和P2首批64道，已完成5道候选的歧义/干扰项修订；来源讲解7点已版本化纠正。",
+  "items": [
+    {
+      "id": "4df4c73f-d58e-518e-8584-fcb2814fe3db",
+      "batch_item_id": "P1-01",
+      "fingerprint": "0150a66fb245a801feef102f995e6838d1dfae936509db326ec678be62c0e601",
+      "checked_answer": "A",
+      "reason": "本轮已阅读题干并逐项代入核对。练习册与桌面接触，应使用 on。under 表示下方，in 表示内部，behind 表示后面，都与文字位置不符。",
+      "option_reviews": {
+        "A": "练习册与桌面接触，应使用 on。under 表示下方，in 表示内部，behind 表示后面，都与文字位置不符。",
+        "B": "under 表示在下方，不是放在桌面上。",
+        "C": "in 表示在内部，不符合桌面接触的线索。",
+        "D": "behind 表示在后面，不能表达桌面上的位置。"
+      },
+      "checks": {
+        "context_sufficient": true,
+        "unique_answer": true,
+        "explanation_consistent": true,
+        "answer_supported": true
+      }
+    },
+    {
+      "id": "aa7b2ad1-bda3-5f57-822b-d98ba36ed7b2",
+      "batch_item_id": "P1-02",
+      "fingerprint": "203ce84271c2b9575b4cb531ed7f052526f773d2606c6db7d5822f5427a6c880",
+      "checked_answer": "B",
+      "reason": "本轮已阅读题干并逐项代入核对。顺序为面包店、书店、银行，书店位于另外两家之间，用 between A and B。题干已给出全部布局，无需看图。",
+      "option_reviews": {
+        "A": "under 表示下方，与同一排商店的布局不符。",
+        "B": "顺序为面包店、书店、银行，书店位于另外两家之间，用 between A and B。题干已给出全部布局，无需看图。",
+        "C": "inside 表示内部，书店并不在两家商店内部。",
+        "D": "above 表示上方，不能表达同排两个参照物之间。"
+      },
+      "checks": {
+        "context_sufficient": true,
+        "unique_answer": true,
+        "explanation_consistent": true,
+        "answer_supported": true
+      }
+    },
+    {
+      "id": "d1e7ab8c-276f-5d82-9847-0ddda95e89dd",
+      "batch_item_id": "P1-03",
+      "fingerprint": "3acbda7c5d5f0099426dade2f8ecc8f2d13cc645f80ae60039356bc41e63323d",
+      "checked_answer": "C",
+      "reason": "本轮已阅读题干并逐项代入核对。钟在墙上且高于门，没有接触门，应将 on 改为 above。不能因中文都有“上”就把表面接触与空间上方混同。",
+      "option_reviews": {
+        "A": "under 表示下方，与 higher than the door 相反。",
+        "B": "inside 表示在门内部，与墙上挂钟的位置不符。",
+        "C": "钟在墙上且高于门，没有接触门，应将 on 改为 above。不能因中文都有“上”就把表面接触与空间上方混同。",
+        "D": "behind 表示在门后面，不能表达题设的门上方。"
+      },
+      "checks": {
+        "context_sufficient": true,
+        "unique_answer": true,
+        "explanation_consistent": true,
+        "answer_supported": true
+      }
+    },
+    {
+      "id": "20014811-a80e-5af7-966c-18f494f6b8ec",
+      "batch_item_id": "P1-04",
+      "fingerprint": "0325d4de3de434df840ca40eaf29e3a35710685f9cec4203f58702c3f48de56a",
+      "checked_answer": "D",
+      "reason": "本轮已阅读题干并逐项代入核对。先用校门确定观察方向：花园在建筑物前面。交换参照物后，建筑物就在花园后面，用 behind，不能保留 in front of。",
+      "option_reviews": {
+        "A": "交换主语后没有转换前后方向，位置关系被颠倒。",
+        "B": "从道路向内的排列中，建筑物不在校门与花园之间。",
+        "C": "inside 表示在内部，题干只给出了前后排列关系。",
+        "D": "先用校门确定观察方向：花园在建筑物前面。交换参照物后，建筑物就在花园后面，用 behind，不能保留 in front of。"
+      },
+      "checks": {
+        "context_sufficient": true,
+        "unique_answer": true,
+        "explanation_consistent": true,
+        "answer_supported": true
+      }
+    },
+    {
+      "id": "93af1bab-5705-57dd-af0e-0441ca7ed851",
+      "batch_item_id": "P1-05",
+      "fingerprint": "43f9b323fb3dbc625885ef363d891952b65185da438fe040e729766bc0d411c2",
+      "checked_answer": "A",
+      "reason": "本轮已阅读题干并逐项代入核对。a 和 an 根据紧随其后的词的发音选择。首音素为元音用 an，为辅音用 a，与字母数量及名词类别无关。",
+      "option_reviews": {
+        "A": "a 和 an 根据紧随其后的词的发音选择。首音素为元音用 an，为辅音用 a，与字母数量及名词类别无关。",
+        "B": "首字母不等于首音素，如 university 首音是辅音。",
+        "C": "动物或物品的语义分类不能决定不定冠词。",
+        "D": "单词长度与冠词选择无关，应查看实际首音素。"
+      },
+      "checks": {
+        "context_sufficient": true,
+        "unique_answer": true,
+        "explanation_consistent": true,
+        "answer_supported": true
+      }
+    },
+    {
+      "id": "d3ba9758-e89f-57fe-a030-689fae761c37",
+      "batch_item_id": "P1-06",
+      "fingerprint": "06b09e649842f88f2d556295bea077c0c1ab568be274d9afc71597b2ede6f38c",
+      "checked_answer": "B",
+      "reason": "本轮已阅读题干并逐项代入核对。hour-long 的首音与 hour 相同，h 不发音，因此用 an hour-long walk。冠词紧随词是复合形容词，仍按首音素判断。",
+      "option_reviews": {
+        "A": "hour-long 以 hour 的元音音素开头，不能用 a。",
+        "B": "hour-long 的首音与 hour 相同，h 不发音，因此用 an hour-long walk。冠词紧随词是复合形容词，仍按首音素判断。",
+        "C": "hour-long walk 是单数短语，two 不能修饰该单数结构。",
+        "D": "many 后应接可数名词复数，不能接单数 walk。"
+      },
+      "checks": {
+        "context_sufficient": true,
+        "unique_answer": true,
+        "explanation_consistent": true,
+        "answer_supported": true
+      }
+    },
+    {
+      "id": "2e5a173a-f6ca-5d3c-ac96-3e92503cca7c",
+      "batch_item_id": "P1-07",
+      "fingerprint": "85fe598624f1a82c9de211e7d17c96d72537925a8adae2ff24316e576afa8bfe",
+      "checked_answer": "错误",
+      "reason": "本轮已阅读题干并逐项代入核对。university 的首音素是辅音 /j/，不能因为首字母 u 就用 an。应改为 My aunt works at a university.，其余部分保留。",
+      "option_reviews": {},
+      "checks": {
+        "context_sufficient": true,
+        "unique_answer": true,
+        "explanation_consistent": true,
+        "answer_supported": true
+      }
+    },
+    {
+      "id": "413105df-b976-519c-9576-65acaeaad1dd",
+      "batch_item_id": "P1-08",
+      "fingerprint": "1d721c292be010d4380fbf4864ce80811474139ce63dacbf5bdc1ca8d2a68f1c",
+      "checked_answer": "an",
+      "reason": "本轮已阅读题干并逐项代入核对。删去 red 后，冠词后紧接 apple，首音素是元音，因此应把 a 改为 an。答案只填 an，不填写整个短语。",
+      "option_reviews": {},
+      "checks": {
+        "context_sufficient": true,
+        "unique_answer": true,
+        "explanation_consistent": true,
+        "answer_supported": true
+      }
+    },
+    {
+      "id": "a446f6e2-59b1-5312-8650-24008b6a4419",
+      "batch_item_id": "P1-09",
+      "fingerprint": "50b84158cb69207ba49be2e872fac40928f8f580859edbfab7b57720e62f9c3c",
+      "checked_answer": "C",
+      "reason": "本轮已阅读题干并逐项代入核对。The bell rang 和 the children left the room 都能独立成句，由 and 平等连接，因此是并列句，而非主从复合句。",
+      "option_reviews": {
+        "A": "The bell rang 和 the children left 各有一组主谓。",
+        "B": "句中没有 because，也没有原因从句结构。",
+        "C": "The bell rang 和 the children left the room 都能独立成句，由 and 平等连接，因此是并列句，而非主从复合句。",
+        "D": "句中没有 if，也没有条件从句结构。"
+      },
+      "checks": {
+        "context_sufficient": true,
+        "unique_answer": true,
+        "explanation_consistent": true,
+        "answer_supported": true
+      }
+    },
+    {
+      "id": "b763f516-e5dc-5640-b1cf-ab8dd79576f3",
+      "batch_item_id": "P1-10",
+      "fingerprint": "a572e529e6194ac68038623fccdeb2fb794c442b4892f530fd5b7ae589138c2c",
+      "checked_answer": "D",
+      "reason": "本轮已阅读题干并逐项代入核对。主句说明已经关窗，because 从句解释为何关窗。判断关系要结合 Why 提问和完整回答，不能只看从句长短。",
+      "option_reviews": {
+        "A": "回答叙述实际原因，没有提出尚待满足的条件。",
+        "B": "cold 描述风冷，because 引导原因而非时间。",
+        "C": "这里没有转述动词，because 部分不是转述内容。",
+        "D": "主句说明已经关窗，because 从句解释为何关窗。判断关系要结合 Why 提问和完整回答，不能只看从句长短。"
+      },
+      "checks": {
+        "context_sufficient": true,
+        "unique_answer": true,
+        "explanation_consistent": true,
+        "answer_supported": true
+      }
+    },
+    {
+      "id": "b72f75cc-e981-5359-b6b9-b4fec9f957fb",
+      "batch_item_id": "P1-11",
+      "fingerprint": "72ec42c38bf1d0bfec0de169535ab0b6fbcd4b7275969164b84fce141001c743",
+      "checked_answer": "错误",
+      "reason": "本轮已阅读题干并逐项代入核对。bread 和 milk 是同一谓语 bought 的两个并列宾语，没有各自的主谓结构。整句只有 Mia bought 这一组主谓，是简单句，不能见到 and 就判为并列句。",
+      "option_reviews": {},
+      "checks": {
+        "context_sufficient": true,
+        "unique_answer": true,
+        "explanation_consistent": true,
+        "answer_supported": true
+      }
+    },
+    {
+      "id": "acde411b-a90e-5341-8258-6c2148b95543",
+      "batch_item_id": "P1-12",
+      "fingerprint": "f9e679e638a033095326691d0804d29a83878b3e806875a63bbdf3658b76da98",
+      "checked_answer": "A",
+      "reason": "本轮已阅读题干并逐项代入核对。封路是原因、改道是结果。因此主句为 The bus took another route，because 从句为 the road was closed；不能交换因果角色，也不能只留从句。",
+      "option_reviews": {
+        "A": "封路是原因、改道是结果。因此主句为 The bus took another route，because 从句为 the road was closed；不能交换因果角色，也不能只留从句。",
+        "B": "把改道作为封路原因，颠倒题目指定的因果关系。",
+        "C": "仅有 because 原因从句，遗漏了改道这一主句结果。",
+        "D": "把道路变为关闭某物的动作执行者，改变原有事实。"
+      },
+      "checks": {
+        "context_sufficient": true,
+        "unique_answer": true,
+        "explanation_consistent": true,
+        "answer_supported": true
+      }
+    },
+    {
+      "id": "10161dcd-8e22-5d8b-83e8-f459be2be6a5",
+      "batch_item_id": "P1-13",
+      "fingerprint": "6f06cd6cdb6a0e4cea08e327ab4e08b6b4581b43f8f16afba3ba17396dfe5fe7",
+      "checked_answer": "正确",
+      "reason": "本轮已阅读题干并逐项代入核对。Keep quiet! 以动词原形开头，省略主语 you，交际目的是要求保持安静，因此是祈使句。感叹号可以加强语气，不能单凭感叹号判为感叹句。",
+      "option_reviews": {},
+      "checks": {
+        "context_sufficient": true,
+        "unique_answer": true,
+        "explanation_consistent": true,
+        "answer_supported": true
+      }
+    },
+    {
+      "id": "e911acac-c3fc-5b97-a6a8-6f998aa045b2",
+      "batch_item_id": "P1-14",
+      "fingerprint": "e487f52eb1ae38734f8379d32e71f2a6a72b58d83429d73f7859ceaa50b0ae3f",
+      "checked_answer": "B",
+      "reason": "本轮已阅读题干并逐项代入核对。Please speak quietly. 用 Please 加动词原形直接提出请求。其余分别是陈述、提问、感叹，不能满足“用祈使句请求”的限制。",
+      "option_reviews": {
+        "A": "该句用 is 陈述声音的状态，不是用祈使结构请求降低音量。",
+        "B": "Please speak quietly. 用 Please 加动词原形直接提出请求。其余分别是陈述、提问、感叹，不能满足“用祈使句请求”的限制。",
+        "C": "该句询问是否小声说话，是疑问句而非祈使句。",
+        "D": "该句感叹说话声音轻，不是要求降低音量的祈使句。"
+      },
+      "checks": {
+        "context_sufficient": true,
+        "unique_answer": true,
+        "explanation_consistent": true,
+        "answer_supported": true
+      }
+    },
+    {
+      "id": "1f3cd2f0-7bc2-57cb-ac2a-b1fbae90b30d",
+      "batch_item_id": "P1-15",
+      "fingerprint": "819c3c492f2bbc533743328abcb6d0a1340d9f18243d6ab9bb6660602ed8eaac",
+      "checked_answer": "C",
+      "reason": "本轮已阅读题干并逐项代入核对。How old 用来询问年龄，is 提到主语 your brother 前，句末是问号，应归为特殊疑问句。句首 How 并不能单独决定句子类型。",
+      "option_reviews": {
+        "A": "How 也可以引导询问信息的特殊疑问句，不能一概判断。",
+        "B": "要求回答问题不等于使用省略主语的祈使句结构。",
+        "C": "How old 用来询问年龄，is 提到主语 your brother 前，句末是问号，应归为特殊疑问句。句首 How 并不能单独决定句子类型。",
+        "D": "出现主语不等于陈述句，此处有明确疑问语序和问号。"
+      },
+      "checks": {
+        "context_sufficient": true,
+        "unique_answer": true,
+        "explanation_consistent": true,
+        "answer_supported": true
+      }
+    },
+    {
+      "id": "3a1d9f5c-5c6f-5b9a-b4ca-9d4ada005fc6",
+      "batch_item_id": "P1-16",
+      "fingerprint": "7543ce175008065a75eb604c47295815b1452c15f92fe7520e1e1bc66fd90ac2",
+      "checked_answer": "D",
+      "reason": "本轮已阅读题干并逐项代入核对。一般疑问句将 be 动词 is 提到主语 the soup 前，其他核心信息保持，句末改问号。Why 问原因，How ...! 表感叹，都改变用途。",
+      "option_reviews": {
+        "A": "该句询问汤烫的原因，改变了题目限定的提问内容。",
+        "B": "该句表达汤很烫的感叹，没有提出是否很烫的问题。",
+        "C": "cold 与原句 hot 含义相反，改变了要询问的事实。",
+        "D": "一般疑问句将 be 动词 is 提到主语 the soup 前，其他核心信息保持，句末改问号。Why 问原因，How ...! 表感叹，都改变用途。"
+      },
+      "checks": {
+        "context_sufficient": true,
+        "unique_answer": true,
+        "explanation_consistent": true,
+        "answer_supported": true
+      }
+    },
+    {
+      "id": "835d8e78-bf8f-53a9-b3b9-b0fe81bff762",
+      "batch_item_id": "P1-17",
+      "fingerprint": "19a3e8355b764877b7a6bb2e976ca554a3c4ea92ed73d1a55ee2e4ad260a8a00",
+      "checked_answer": "A",
+      "reason": "本轮已阅读题干并逐项代入核对。在题目指定的“此刻才决定”的语境中，I’ll carry 表示临时提供帮助。不能把所有 will 都归为临时决定，本题判断依赖给定情境。",
+      "option_reviews": {
+        "A": "在题目指定的“此刻才决定”的语境中，I’ll carry 表示临时提供帮助。不能把所有 will 都归为临时决定，本题判断依赖给定情境。",
+        "B": "will carry 指向将来，不能表示昨天已完成的动作。",
+        "C": "题干明确是此刻决定帮忙，而非描述日常习惯。",
+        "D": "题干明确决定发生在此刻，没有事先安排这一前提。"
+      },
+      "checks": {
+        "context_sufficient": true,
+        "unique_answer": true,
+        "explanation_consistent": true,
+        "answer_supported": true
+      }
+    },
+    {
+      "id": "1b156552-cab9-5672-92dc-dda8feb9c499",
+      "batch_item_id": "P1-18",
+      "fingerprint": "9761da9ebc07d36a6861d4bcb3e447caae7b49fd119b4f49d00730ed22e21a21",
+      "checked_answer": "B",
+      "reason": "本轮已阅读题干并逐项代入核对。提问明确询问 already planned 的安排，回答用 am going to clean 承接事先计划。这里辨别意图，不把 will 当作在同类语境中绝对错误的形式。",
+      "option_reviews": {
+        "A": "am going to clean 指向将来，并不表示昨天已完成。",
+        "B": "提问明确询问 already planned 的安排，回答用 am going to clean 承接事先计划。这里辨别意图，不把 will 当作在同类语境中绝对错误的形式。",
+        "C": "am going to clean 表示打算，不等于 am cleaning 的进行含义。",
+        "D": "已有某次周六计划不等于每周重复的习惯。"
+      },
+      "checks": {
+        "context_sufficient": true,
+        "unique_answer": true,
+        "explanation_consistent": true,
+        "answer_supported": true
+      }
+    },
+    {
+      "id": "25b2d4d8-a71f-5cbd-8008-2ce2580af5dd",
+      "batch_item_id": "P1-19",
+      "fingerprint": "c8fccd60000f86ecf6e66b3f452ed1cceff00257132668bc94bf0d403da58e18",
+      "checked_answer": "C",
+      "reason": "本轮已阅读题干并逐项代入核对。原句 will + visit 的结构成立。已有约定时，be going to 可以更突出计划，但 will 也可用于表达将来的行为，不能把常见倾向误教为排他语法规则。",
+      "option_reviews": {
+        "A": "把既定计划的常用表达误当排他规则，will 仍可谈已确定的将来事件。",
+        "B": "will 后接动词原形，不能因为有 tomorrow 就改用过去式。",
+        "C": "原句 will + visit 的结构成立。已有约定时，be going to 可以更突出计划，但 will 也可用于表达将来的行为，不能把常见倾向误教为排他语法规则。",
+        "D": "两种形式可以有意义重叠，但不代表在所有语境中意图及语气完全相同。"
+      },
+      "checks": {
+        "context_sufficient": true,
+        "unique_answer": true,
+        "explanation_consistent": true,
+        "answer_supported": true
+      }
+    },
+    {
+      "id": "4e89bf35-1404-5bf3-b47a-a33a66ac38d5",
+      "batch_item_id": "P1-20",
+      "fingerprint": "8041d3464b754f82bce0894e7e94e1863f3096d595200459016a2eb5a4fe4ba0",
+      "checked_answer": "D",
+      "reason": "本轮已阅读题干并逐项代入核对。主语 We 对应 are，be going to 后接原形 paint，时间 tomorrow 保留。这里明确要求改用某结构，并非声称原来的 will 表达错误。",
+      "option_reviews": {
+        "A": "主语 We 应搭配 are，不能使用 is。",
+        "B": "going to 后接动词原形，不能用过去式 painted。",
+        "C": "表示计划的结构需要 going to，不能省去 to。",
+        "D": "主语 We 对应 are，be going to 后接原形 paint，时间 tomorrow 保留。这里明确要求改用某结构，并非声称原来的 will 表达错误。"
+      },
+      "checks": {
+        "context_sufficient": true,
+        "unique_answer": true,
+        "explanation_consistent": true,
+        "answer_supported": true
+      }
+    },
+    {
+      "id": "c3a936d7-bc1c-5293-bb3e-f954656a593d",
+      "batch_item_id": "P1-21",
+      "fingerprint": "5f0bf7aaa4dc5b787ca10a4f5c7072348004b5cf12345271568652cd3071972b",
+      "checked_answer": "A",
+      "reason": "本轮已阅读题干并逐项代入核对。tomorrow 是明天，the day after tomorrow 是明天之后的一天，即后天。其他选项都指过去，不能表达题设的未来日期。",
+      "option_reviews": {
+        "A": "tomorrow 是明天，the day after tomorrow 是明天之后的一天，即后天。其他选项都指过去，不能表达题设的未来日期。",
+        "B": "该短语表示前天，时间方向与题目要求相反。",
+        "C": "该短语表示昨天早晨，不是今天之后第二天。",
+        "D": "该短语表示上个周末，不指题目所说的后天。"
+      },
+      "checks": {
+        "context_sufficient": true,
+        "unique_answer": true,
+        "explanation_consistent": true,
+        "answer_supported": true
+      }
+    },
+    {
+      "id": "b3167733-ebce-5502-998b-7afb2e81b166",
+      "batch_item_id": "P1-22",
+      "fingerprint": "a3aad49619f4940d75e162b992551b894b03ff399190094e1f98b54274f263c4",
+      "checked_answer": "B",
+      "reason": "本轮已阅读题干并逐项代入核对。从现在九点到九点二十相隔二十分钟，用 in twenty minutes 表示二十分钟后。时间间隔先由题干计算，再选未来时间表达。",
+      "option_reviews": {
+        "A": "ago 表示此前二十分钟，与九点二十的未来出发不符。",
+        "B": "从现在九点到九点二十相隔二十分钟，用 in twenty minutes 表示二十分钟后。时间间隔先由题干计算，再选未来时间表达。",
+        "C": "yesterday 指昨天，与下一班车从现在起出发不符。",
+        "D": "last night 指昨晚，不能表达现在之后的出发时间。"
+      },
+      "checks": {
+        "context_sufficient": true,
+        "unique_answer": true,
+        "explanation_consistent": true,
+        "answer_supported": true
+      }
+    },
+    {
+      "id": "0a1a4446-fe00-5b5e-ad57-1bfcf0ff3e9f",
+      "batch_item_id": "P1-23",
+      "fingerprint": "c6680006b99be5c8ba333d968e1e6cf0684b519ff2e61eb32b4d785bb8f1800a",
+      "checked_answer": "C",
+      "reason": "本轮已阅读题干并逐项代入核对。周一到本周三是两天后，应使用 in two days。ago 指两天前，与题设未来聚会冲突。这里依据明确日期，不仅凭 will 机械判断时间词。",
+      "option_reviews": {
+        "A": "yesterday 指过去的周日，与本周三的安排不符。",
+        "B": "last Wednesday 指过去的周三，不是本周三。",
+        "C": "周一到本周三是两天后，应使用 in two days。ago 指两天前，与题设未来聚会冲突。这里依据明确日期，不仅凭 will 机械判断时间词。",
+        "D": "ago 表示距现在多久以前，时间方向与安排相反。"
+      },
+      "checks": {
+        "context_sufficient": true,
+        "unique_answer": true,
+        "explanation_consistent": true,
+        "answer_supported": true
+      }
+    },
+    {
+      "id": "54d99fa3-705a-54ec-b5d0-e76c1d7bc6f7",
+      "batch_item_id": "P1-24",
+      "fingerprint": "fb6121adcb9983f6680b87c55d9df3d77d7352a0e1106a6570e65ce7777697ce",
+      "checked_answer": "D",
+      "reason": "本轮已阅读题干并逐项代入核对。以周四为说话日，周五上午就是 tomorrow morning。改写必须同时保留日期和上午这一时段，不能只匹配 future 或 tomorrow 字样。",
+      "option_reviews": {
+        "A": "yesterday morning 是周三上午，与周五上午不同。",
+        "B": "保留了明天但把上午改成晚上，改变约定时间。",
+        "C": "后天上午是周六上午，比原约定晚一天。",
+        "D": "以周四为说话日，周五上午就是 tomorrow morning。改写必须同时保留日期和上午这一时段，不能只匹配 future 或 tomorrow 字样。"
+      },
+      "checks": {
+        "context_sufficient": true,
+        "unique_answer": true,
+        "explanation_consistent": true,
+        "answer_supported": true
+      }
+    },
+    {
+      "id": "1a93f674-579b-54a6-9011-574007143eea",
+      "batch_item_id": "P2-001",
+      "fingerprint": "22a9b69f155debd8eae02e1c7ed33f65ef8c92843d2f8c76ac87f41ba2bcfa4d",
+      "checked_answer": "A",
+      "reason": "本轮已阅读题干并逐项代入核对。现在进行时用主语加 be 加 V-ing。children 是复数，be 用 are，draw 变为 drawing；只有 The children are drawing. 三部分完整。",
+      "option_reviews": {
+        "A": "现在进行时用主语加 be 加 V-ing。children 是复数，be 用 are，draw 变为 drawing；只有 The children are drawing. 三部分完整。",
+        "B": "仅有现在分词而缺少 be，不能构成完整谓语。",
+        "C": "are 后的动作动词未变为现在分词 drawing。",
+        "D": "draws 既不是进行时，且不能与复数主语 children 搭配。"
+      },
+      "checks": {
+        "context_sufficient": true,
+        "unique_answer": true,
+        "explanation_consistent": true,
+        "answer_supported": true
+      }
+    },
+    {
+      "id": "e934d917-233e-5e87-ae17-f688906240df",
+      "batch_item_id": "P2-002",
+      "fingerprint": "56a3051c3557ef66c3b981f9d88ce1a79d40981168eb32ca1ee1caf7d7821f04",
+      "checked_answer": "B",
+      "reason": "本轮已阅读题干并逐项代入核对。工人眼下正在刷屋顶，应使用现在进行时。复数主语 workers 搭配 are，paint 加 ing，得到 are painting。",
+      "option_reviews": {
+        "A": "workers 是复数，不能使用单数形式 is。",
+        "B": "工人眼下正在刷屋顶，应使用现在进行时。复数主语 workers 搭配 are，paint 加 ing，得到 are painting。",
+        "C": "painted 表示过去动作，不符合眼前正在涂刷的情境。",
+        "D": "现在进行时中 are 后须使用 painting 而非原形 paint。"
+      },
+      "checks": {
+        "context_sufficient": true,
+        "unique_answer": true,
+        "explanation_consistent": true,
+        "answer_supported": true
+      }
+    },
+    {
+      "id": "4806ed10-604e-5253-88f1-1eac20c9077b",
+      "batch_item_id": "P2-003",
+      "fingerprint": "6ccff584abe315f753bebb1c5600aaa8682938cd507ad1a561766fd4b5eea4fd",
+      "checked_answer": "C",
+      "reason": "本轮已阅读题干并逐项代入核对。is making 可以表示现阶段进行中的项目。午休时暂未动手并不妨碍用进行时描述本周的活动，也不能据此推断每周都造桥。",
+      "option_reviews": {
+        "A": "阶段性活动可以有午休等间断，并非持续每一秒执行。",
+        "B": "本周正在推进的表达不表示上周已经完成。",
+        "C": "is making 可以表示现阶段进行中的项目。午休时暂未动手并不妨碍用进行时描述本周的活动，也不能据此推断每周都造桥。",
+        "D": "this week 的临时项目不等于每周重复的固定习惯。"
+      },
+      "checks": {
+        "context_sufficient": true,
+        "unique_answer": true,
+        "explanation_consistent": true,
+        "answer_supported": true
+      }
+    },
+    {
+      "id": "6cb724af-1e78-52e1-8d31-3893f68a783a",
+      "batch_item_id": "P2-004",
+      "fingerprint": "56968fc4dcb982f23c56d82dac30ed3e69f9e2e132228d98b382ddb663545ce8",
+      "checked_answer": "错误",
+      "reason": "本轮已阅读题干并逐项代入核对。sleeping 前缺少 be 动词。主语 The baby 是第三人称单数，应改为 The baby is sleeping in her bed now.，不能把分词单独当完整谓语。",
+      "option_reviews": {},
+      "checks": {
+        "context_sufficient": true,
+        "unique_answer": true,
+        "explanation_consistent": true,
+        "answer_supported": true
+      }
+    },
+    {
+      "id": "28b49c2a-d1fe-54e9-b37d-709578fee039",
+      "batch_item_id": "P2-005",
+      "fingerprint": "e7b86455350e96afc35d5b848114ec2d47c9923a09e37767088866b633c0c280",
+      "checked_answer": "D",
+      "reason": "本轮已阅读题干并逐项代入核对。题目要求保留 is 并描述老师主动正在擦黑板，须把 clean 改为 cleaning，构成 is cleaning。cleans 和 cleaned 都不符合这个结构与意义。",
+      "option_reviews": {
+        "A": "cleans 是一般现在时第三人称单数形式，不能接在 is 后构成进行时。",
+        "B": "is cleaned 常形成被动结构，不能表达老师主动擦黑板。",
+        "C": "描述正在做的动作时，is 后不能直接接 clean 原形。",
+        "D": "题目要求保留 is 并描述老师主动正在擦黑板，须把 clean 改为 cleaning，构成 is cleaning。cleans 和 cleaned 都不符合这个结构与意义。"
+      },
+      "checks": {
+        "context_sufficient": true,
+        "unique_answer": true,
+        "explanation_consistent": true,
+        "answer_supported": true
+      }
+    },
+    {
+      "id": "5859b22a-b232-538d-a18e-af4bd5a8037b",
+      "batch_item_id": "P2-006",
+      "fingerprint": "230d52d37d768c62fd8e847a8231ded7d3bd940c8ad4f651d23b1a713e3e5591",
+      "checked_answer": "A",
+      "reason": "本轮已阅读题干并逐项代入核对。把习惯转换为眼下动作，用现在进行时；twins 对应 are，wash 变成 washing，时间改为 now，主语与洗车对象均保留。",
+      "option_reviews": {
+        "A": "把习惯转换为眼下动作，用现在进行时；twins 对应 are，wash 变成 washing，时间改为 now，主语与洗车对象均保留。",
+        "B": "twins 是复数，be 应用 are，不能用 is。",
+        "C": "are 后的动作动词须用 washing，不能保留原形。",
+        "D": "washed 是过去式，没有按要求表达此刻正在发生的动作。"
+      },
+      "checks": {
+        "context_sufficient": true,
+        "unique_answer": true,
+        "explanation_consistent": true,
+        "answer_supported": true
+      }
+    },
+    {
+      "id": "8833b4f5-0e74-5324-8b85-2f52540b7d73",
+      "batch_item_id": "P2-007",
+      "fingerprint": "46c66c169285de487d2eb2958c640ac13873b1a490fa07275bff92a9986b5d79",
+      "checked_answer": "B",
+      "reason": "本轮已阅读题干并逐项代入核对。What is ... doing? 已经建立此刻动作的语境，回答用 is feeding 自然承接。时间词是线索而非必须出现的标签，不能机械依赖 now。",
+      "option_reviews": {
+        "A": "没有时间词并不决定时态，还要看语境和表达目的。",
+        "B": "What is ... doing? 已经建立此刻动作的语境，回答用 is feeding 自然承接。时间词是线索而非必须出现的标签，不能机械依赖 now。",
+        "C": "feed 可以用于多种时态，动词本身不强制进行时。",
+        "D": "主语人称影响动词搭配，不决定动作是否正在进行。"
+      },
+      "checks": {
+        "context_sufficient": true,
+        "unique_answer": true,
+        "explanation_consistent": true,
+        "answer_supported": true
+      }
+    },
+    {
+      "id": "9340b1f6-a641-5f76-a0c7-a9e3f2165429",
+      "batch_item_id": "P2-008",
+      "fingerprint": "e6a6fa43063457a2232bb20e62198933e8780721b69fd045ee8bd85d057a54e8",
+      "checked_answer": "C",
+      "reason": "本轮已阅读题干并逐项代入核对。check 与 every night 配合，描述每天睡前反复进行的行为，是一般现在时表示习惯的典型用法。",
+      "option_reviews": {
+        "A": "every night 表明重复习惯，没有聚焦正在检查的瞬间。",
+        "B": "every night 不是某次过去事件的时间限定。",
+        "C": "check 与 every night 配合，描述每天睡前反复进行的行为，是一般现在时表示习惯的典型用法。",
+        "D": "这句话报告已有的日常行为，不是在商量未来计划。"
+      },
+      "checks": {
+        "context_sufficient": true,
+        "unique_answer": true,
+        "explanation_consistent": true,
+        "answer_supported": true
+      }
+    },
+    {
+      "id": "f4993560-27be-524a-8857-d5ffb9fe840b",
+      "batch_item_id": "P2-009",
+      "fingerprint": "9bce2fadaa8a3c1a382f6d1e1d65d84c1849873a673ebf0ccab34c2330890d72",
+      "checked_answer": "D",
+      "reason": "本轮已阅读题干并逐项代入核对。介绍目前的学生身份，用 I am a student。描述现在状态可以用一般现在时；“现在”并不自动要求 be 加 V-ing。",
+      "option_reviews": {
+        "A": "was 表示过去身份，不符合题目要求介绍目前身份。",
+        "B": "being 单独放在 I 后不能构成完整的谓语。",
+        "C": "be 原形不能在此直接作 I 的一般现在时谓语。",
+        "D": "介绍目前的学生身份，用 I am a student。描述现在状态可以用一般现在时；“现在”并不自动要求 be 加 V-ing。"
+      },
+      "checks": {
+        "context_sufficient": true,
+        "unique_answer": true,
+        "explanation_consistent": true,
+        "answer_supported": true
+      }
+    },
+    {
+      "id": "02fada4c-ce3b-5564-8b5c-a5f0de9b59d5",
+      "batch_item_id": "P2-010",
+      "fingerprint": "73a88447dd144914712c6e068a4a29b8012c813ee4fe37d091ffbe7adb76eea7",
+      "checked_answer": "A",
+      "reason": "本轮已阅读题干并逐项代入核对。句子明确依据 timetable，使用一般现在时 leaves 表示已排定的明早发车时间。不能仅看到 tomorrow 就判定一般现在时错误。",
+      "option_reviews": {
+        "A": "句子明确依据 timetable，使用一般现在时 leaves 表示已排定的明早发车时间。不能仅看到 tomorrow 就判定一般现在时错误。",
+        "B": "tomorrow morning 是明天早晨，并非过去时间。",
+        "C": "leaves 是第三人称单数现在式，leave 的过去式是 left。",
+        "D": "交通工具名称不强制时态，此处关键是时刻表安排。"
+      },
+      "checks": {
+        "context_sufficient": true,
+        "unique_answer": true,
+        "explanation_consistent": true,
+        "answer_supported": true
+      }
+    },
+    {
+      "id": "f2d27d07-0c59-5a18-88b3-bbe817c03066",
+      "batch_item_id": "P2-011",
+      "fingerprint": "56639e6ee5cb318ca0ad627278146cc604a5345cd6854d5360cbe990dfdb7ff5",
+      "checked_answer": "错误",
+      "reason": "本轮已阅读题干并逐项代入核对。该句是在报告昨天六点十分那一次日出，可以用过去式 rose。概括太阳从东方升起的规律常用一般现在时，不能把规律表达误当成禁止叙述过去事件。",
+      "option_reviews": {},
+      "checks": {
+        "context_sufficient": true,
+        "unique_answer": true,
+        "explanation_consistent": true,
+        "answer_supported": true
+      }
+    },
+    {
+      "id": "66711c41-2c07-5bdc-ad91-040df7274ad8",
+      "batch_item_id": "P2-012",
+      "fingerprint": "8a1acc0e9f89b6059ce6b74a01074e231c5242f34ff8142eeaed6814270e99c2",
+      "checked_answer": "B",
+      "reason": "本轮已阅读题干并逐项代入核对。表达现在每周日的习惯用一般现在时；Nora 为第三人称单数，water 改为 waters，now 改为 every Sunday。",
+      "option_reviews": {
+        "A": "Nora 是第三人称单数，一般现在时肯定句的谓语要用 waters。",
+        "B": "表达现在每周日的习惯用一般现在时；Nora 为第三人称单数，water 改为 waters，now 改为 every Sunday。",
+        "C": "过去式 watered 没有按要求表达目前的日常习惯。",
+        "D": "is 后不能直接接 water 原形构成该句谓语。"
+      },
+      "checks": {
+        "context_sufficient": true,
+        "unique_answer": true,
+        "explanation_consistent": true,
+        "answer_supported": true
+      }
+    },
+    {
+      "id": "9a2431d7-4792-5400-9dbd-e787e0e8611a",
+      "batch_item_id": "P2-013",
+      "fingerprint": "ea290cbb74358a6ad0bd18251b60471ea0fde8308a7b934031aafe36bdba2883",
+      "checked_answer": "C",
+      "reason": "本轮已阅读题干并逐项代入核对。moves 描述地球绕太阳运动这一事实，属于概括性陈述。事实概括用一般现在时，与现在这一秒是否在观察无关。",
+      "option_reviews": {
+        "A": "句中没有限定某一次过去观测，而是在概括运动事实。",
+        "B": "地球运动不是说话者临时作出的行动决定。",
+        "C": "moves 描述地球绕太阳运动这一事实，属于概括性陈述。事实概括用一般现在时，与现在这一秒是否在观察无关。",
+        "D": "句子没有提出未来开始的计划，而是陈述现有事实。"
+      },
+      "checks": {
+        "context_sufficient": true,
+        "unique_answer": true,
+        "explanation_consistent": true,
+        "answer_supported": true
+      }
+    },
+    {
+      "id": "d0a8fa2d-2679-5763-bc87-d90f3d6cfeb4",
+      "batch_item_id": "P2-014",
+      "fingerprint": "19f023b3e738a0ab087ead3291cda1a79a712272cb0eccf7565349241f844a23",
+      "checked_answer": "D",
+      "reason": "本轮已阅读题干并逐项代入核对。第一句用一般现在时说明通常行为，第二句描述今天因雨乘公交的例外。一次例外不会使通常步行这一习惯陈述错误。",
+      "option_reviews": {
+        "A": "Today 的句子明确说明他这次在公交车上，前句是在说通常习惯。",
+        "B": "通常步行不等于从未乘公交，题干还明确给出了当次例外。",
+        "C": "On normal school days 描述目前通常情况，未表示习惯永久终止。",
+        "D": "第一句用一般现在时说明通常行为，第二句描述今天因雨乘公交的例外。一次例外不会使通常步行这一习惯陈述错误。"
+      },
+      "checks": {
+        "context_sufficient": true,
+        "unique_answer": true,
+        "explanation_consistent": true,
+        "answer_supported": true
+      }
+    },
+    {
+      "id": "a6916353-5e40-52bb-b7c9-c1a194d4a272",
+      "batch_item_id": "P2-015",
+      "fingerprint": "0cfdbd2784742fa26c267c2275f3841230216f87392bd0ccef70a2e1ca0e3fcb",
+      "checked_answer": "A",
+      "reason": "本轮已阅读题干并逐项代入核对。will 是情态动词，后面直接接动词原形 open，既不加 s，也不加 to 或 ing。",
+      "option_reviews": {
+        "A": "will 是情态动词，后面直接接动词原形 open，既不加 s，也不加 to 或 ing。",
+        "B": "will 后不能加第三人称单数词尾，应为 open 原形。",
+        "C": "will 后直接接原形，不需要不定式标记 to。",
+        "D": "will 后不能直接接现在分词 opening。"
+      },
+      "checks": {
+        "context_sufficient": true,
+        "unique_answer": true,
+        "explanation_consistent": true,
+        "answer_supported": true
+      }
+    },
+    {
+      "id": "189f6f58-502a-5d9a-ab9b-b2da07282aa5",
+      "batch_item_id": "P2-016",
+      "fingerprint": "0ca5ee440c80ca3f285236d2bfed10b00066f447be61962e537da3955df22a38",
+      "checked_answer": "B",
+      "reason": "本轮已阅读题干并逐项代入核对。承诺涉及明天的归还，题目要求转述 will 表达。Dad 虽是第三人称单数，will 后仍用 return 原形，不加 s。",
+      "option_reviews": {
+        "A": "will 后动词不因 Dad 是单数而加 s。",
+        "B": "承诺涉及明天的归还，题目要求转述 will 表达。Dad 虽是第三人称单数，will 后仍用 return 原形，不加 s。",
+        "C": "will 后直接接 return 原形，不带 to。",
+        "D": "returned 是过去式，不能直接接在 will 后。"
+      },
+      "checks": {
+        "context_sufficient": true,
+        "unique_answer": true,
+        "explanation_consistent": true,
+        "answer_supported": true
+      }
+    },
+    {
+      "id": "4f76100f-a421-5ec0-b693-2129ce863fcc",
+      "batch_item_id": "P2-017",
+      "fingerprint": "f4bfde736d4778431b2afd3bb7aec4c96dc0d17ca03d83776ab6fa2cdf860fd8",
+      "checked_answer": "错误",
+      "reason": "本轮已阅读题干并逐项代入核对。含 will 的否定句直接在 will 后加 not，应改为 We will not forget your help.，也可写作 We won’t forget your help.，不需要 do not。",
+      "option_reviews": {},
+      "checks": {
+        "context_sufficient": true,
+        "unique_answer": true,
+        "explanation_consistent": true,
+        "answer_supported": true
+      }
+    },
+    {
+      "id": "4bc4cf55-4edb-5254-8498-dbdb8813c13e",
+      "batch_item_id": "P2-018",
+      "fingerprint": "d54c15cf90dce56db8c3ca2296f4ccaf24490e22209c21c702aadac8e7009dbd",
+      "checked_answer": "C",
+      "reason": "本轮已阅读题干并逐项代入核对。将 will 移到主语 the team 前，保留动词原形 arrive 和 before lunch，得到 Will the team arrive before lunch?。",
+      "option_reviews": {
+        "A": "已有情态动词 will 时，不另用 Does 引导这个一般疑问句。",
+        "B": "will 后仍须使用原形 arrive，不能加 s。",
+        "C": "将 will 移到主语 the team 前，保留动词原形 arrive 和 before lunch，得到 Will the team arrive before lunch?。",
+        "D": "一般疑问句中 will 后应先放主语 the team，再放 arrive。"
+      },
+      "checks": {
+        "context_sufficient": true,
+        "unique_answer": true,
+        "explanation_consistent": true,
+        "answer_supported": true
+      }
+    },
+    {
+      "id": "6a00759d-18d7-51cf-8844-d18c7d6dc83d",
+      "batch_item_id": "P2-019",
+      "fingerprint": "b2369adad2e495b0e92946e293d487e32ca4d88aec3130087445f05fb267e7c0",
+      "checked_answer": "D",
+      "reason": "本轮已阅读题干并逐项代入核对。your parents 对应 they；Will ...? 的直接肯定简答用 Yes, they will.，不能把 do 或 are 随意代入。",
+      "option_reviews": {
+        "A": "问题使用 will，直接的简短肯定回答也应保留 will。",
+        "B": "your parents 是复数，回答应使用 they 而不是 he。",
+        "C": "are 不是本句 will 一般疑问句对应的简短回答助动词。",
+        "D": "your parents 对应 they；Will ...? 的直接肯定简答用 Yes, they will.，不能把 do 或 are 随意代入。"
+      },
+      "checks": {
+        "context_sufficient": true,
+        "unique_answer": true,
+        "explanation_consistent": true,
+        "answer_supported": true
+      }
+    },
+    {
+      "id": "d5ff18e1-a0a5-5bb4-8e83-ec7fdc23996c",
+      "batch_item_id": "P2-020",
+      "fingerprint": "f7eb8836aea483948cdb403f4f2e8597ba6d040887eba4476ec49b38759b42d5",
+      "checked_answer": "won't",
+      "reason": "本轮已阅读题干并逐项代入核对。will not 的标准缩写是不规则形式 won’t，使用半角撇号写作 won't。只填写缩写词，不再添加 not，也不能写 willn’t。",
+      "option_reviews": {},
+      "checks": {
+        "context_sufficient": true,
+        "unique_answer": true,
+        "explanation_consistent": true,
+        "answer_supported": true
+      }
+    },
+    {
+      "id": "622ed982-a662-593b-b38f-05488e142075",
+      "batch_item_id": "P2-021",
+      "fingerprint": "46fd68dd90b9d96048b70b0ccdf0d3ba7f3a5d3df4d55c8647aaba8d6fc39e6e",
+      "checked_answer": "A",
+      "reason": "本轮已阅读题干并逐项代入核对。正确结构是 I am going to 加动词原形 learn。后面的 to cook 是 learn 的补充内容，不能替代 going 后需要的 to。",
+      "option_reviews": {
+        "A": "正确结构是 I am going to 加动词原形 learn。后面的 to cook 是 learn 的补充内容，不能替代 going 后需要的 to。",
+        "B": "主语 I 后缺少 be 动词 am，结构不完整。",
+        "C": "going 与 learn 之间缺少 to，不构成 be going to 结构。",
+        "D": "表示打算的固定结构中须使用 going，而非 go 原形。"
+      },
+      "checks": {
+        "context_sufficient": true,
+        "unique_answer": true,
+        "explanation_consistent": true,
+        "answer_supported": true
+      }
+    },
+    {
+      "id": "216f17e4-9159-5680-864b-0ea44cd2ee82",
+      "batch_item_id": "P2-022",
+      "fingerprint": "50744bc6e5ab387aa99496c6b1e69eba053363cb7c18b930dd3b1da734ac2a77",
+      "checked_answer": "B",
+      "reason": "本轮已阅读题干并逐项代入核对。主语由 Jill 和 her cousin 两个人组成，视为复数，搭配 are going to。不能只看 and 前的 Jill 就使用 is。",
+      "option_reviews": {
+        "A": "Jill and her cousin 表示两个人，不能按单个人用 is。",
+        "B": "主语由 Jill 和 her cousin 两个人组成，视为复数，搭配 are going to。不能只看 and 前的 Jill 就使用 is。",
+        "C": "am 只与主语 I 搭配，不与这两个并列人称搭配。",
+        "D": "此处需要随主语变位的 are，不能用 be 原形。"
+      },
+      "checks": {
+        "context_sufficient": true,
+        "unique_answer": true,
+        "explanation_consistent": true,
+        "answer_supported": true
+      }
+    },
+    {
+      "id": "70979de9-528b-590e-8766-15f1a08168d4",
+      "batch_item_id": "P2-023",
+      "fingerprint": "c7afbcc273adb194adc8e8701d5cfb4c2d0e788fd44c15c4669aaecd492d5649",
+      "checked_answer": "错误",
+      "reason": "本轮已阅读题干并逐项代入核对。are going to 后应接原形 plant，不能接过去式 planted。改为 The children are going to plant some trees next month.，复数主语搭配 are 是正确的。",
+      "option_reviews": {},
+      "checks": {
+        "context_sufficient": true,
+        "unique_answer": true,
+        "explanation_consistent": true,
+        "answer_supported": true
+      }
+    },
+    {
+      "id": "086abceb-f95c-53c1-b199-8cfac7784b0c",
+      "batch_item_id": "P2-024",
+      "fingerprint": "631d667a66075915cef5bbddb3958b76eb4fc57089e828a03536c33ec4288c78",
+      "checked_answer": "C",
+      "reason": "本轮已阅读题干并逐项代入核对。把 is 放到 your sister 前，going to sing 保留，句末改问号。主语移动不会使 going to 后的原形 sing 加 s。",
+      "option_reviews": {
+        "A": "句中已有 is，应提前 is，不需另加 Does。",
+        "B": "is 后须先接主语 your sister，不能将 going to 一并提前。",
+        "C": "把 is 放到 your sister 前，going to sing 保留，句末改问号。主语移动不会使 going to 后的原形 sing 加 s。",
+        "D": "going to 后必须保留原形 sing，不能使用 sings。"
+      },
+      "checks": {
+        "context_sufficient": true,
+        "unique_answer": true,
+        "explanation_consistent": true,
+        "answer_supported": true
+      }
+    },
+    {
+      "id": "2b4095f7-2f62-5746-8c6d-1561719b09e7",
+      "batch_item_id": "P2-025",
+      "fingerprint": "f53a1256f18680be6fe7c30acc682ef748806c401c1375dac893231d0a649642",
+      "checked_answer": "D",
+      "reason": "本轮已阅读题干并逐项代入核对。按本题明确要求的常规否定结构，在 are 后加 not，其他部分不变。原句在特定强调语境中可能成立，本题不把这种语序一概判作语法错误。",
+      "option_reviews": {
+        "A": "要求的否定结构在 be 后放 not，不是在主语后直接放 not。",
+        "B": "否定形式仍须保留 going to，不能漏去 to。",
+        "C": "已有 be 动词 are，不能再拼入 do not。",
+        "D": "按本题明确要求的常规否定结构，在 are 后加 not，其他部分不变。原句在特定强调语境中可能成立，本题不把这种语序一概判作语法错误。"
+      },
+      "checks": {
+        "context_sufficient": true,
+        "unique_answer": true,
+        "explanation_consistent": true,
+        "answer_supported": true
+      }
+    },
+    {
+      "id": "b4ab140a-56dc-5d98-a76f-30820baf84a3",
+      "batch_item_id": "P2-026",
+      "fingerprint": "548ede35ae2e3c29bf9b8f24641ead95eeebc61de57ffbbc1112cf1aa87c72f1",
+      "checked_answer": "A",
+      "reason": "本轮已阅读题干并逐项代入核对。杯子靠近边缘并正在滑动是眼前迹象，is going to fall 表示由此预测将要掉落。题目辨别表达的意义，不排斥其他可能的将来表达。",
+      "option_reviews": {
+        "A": "杯子靠近边缘并正在滑动是眼前迹象，is going to fall 表示由此预测将要掉落。题目辨别表达的意义，不排斥其他可能的将来表达。",
+        "B": "going to fall 是对将来的预测，并不报告已经掉落或摔碎。",
+        "C": "当前滑动迹象不能建立每日重复的习惯。",
+        "D": "题干描述杯子正在滑动，没有提供说话者计划扔杯子的意图。"
+      },
+      "checks": {
+        "context_sufficient": true,
+        "unique_answer": true,
+        "explanation_consistent": true,
+        "answer_supported": true
+      }
+    },
+    {
+      "id": "f4a13efe-a974-5ff0-add4-804fc0a99f14",
+      "batch_item_id": "P2-027",
+      "fingerprint": "8f873bec12abd3466cc82e35bfd3a5d48ad738d92c470876a6feffdf0a853d6c",
+      "checked_answer": "B",
+      "reason": "本轮已阅读题干并逐项代入核对。smile 是以 e 结尾的规则动词，保留原词并只加 d，得到 smiled；不写 smileed，也不改成现在分词。",
+      "option_reviews": {
+        "A": "smile 已以 e 结尾，不再添加一个完整的 ed。",
+        "B": "smile 是以 e 结尾的规则动词，保留原词并只加 d，得到 smiled；不写 smileed，也不改成现在分词。",
+        "C": "只能加 d，不能同时删除原词的 e。",
+        "D": "smiling 是现在分词，不是题目要求的过去式。"
+      },
+      "checks": {
+        "context_sufficient": true,
+        "unique_answer": true,
+        "explanation_consistent": true,
+        "answer_supported": true
+      }
+    },
+    {
+      "id": "043bae37-43ee-5a16-8896-93a4c35dae97",
+      "batch_item_id": "P2-028",
+      "fingerprint": "dd1a2f6b4a1ae436fa8168794c26778539b8b95845f68e773ffaa339fed3d85b",
+      "checked_answer": "C",
+      "reason": "本轮已阅读题干并逐项代入核对。carry 末尾是辅音 r 加 y，应变 y 为 i 再加 ed，得到 carried。Yesterday 确定叙述过去，不能用 carries。",
+      "option_reviews": {
+        "A": "carry 以辅音 r 加 y 结尾，不能直接在 y 后加 ed。",
+        "B": "该词不能只加 d，须将 y 变为 i 再加 ed。",
+        "C": "carry 末尾是辅音 r 加 y，应变 y 为 i 再加 ed，得到 carried。Yesterday 确定叙述过去，不能用 carries。",
+        "D": "carries 是第三人称单数现在式，不是 yesterday 对应的过去式。"
+      },
+      "checks": {
+        "context_sufficient": true,
+        "unique_answer": true,
+        "explanation_consistent": true,
+        "answer_supported": true
+      }
+    },
+    {
+      "id": "a9840cd0-ff12-5e04-a2e4-4bce743b4985",
+      "batch_item_id": "P2-029",
+      "fingerprint": "5c37ac1230211cfa120ab30ddaaeb3d01ae3e273baedc857d8f638be6baf0d09",
+      "checked_answer": "错误",
+      "reason": "本轮已阅读题干并逐项代入核对。play 中 y 前是元音字母 a，应保留 y 直接加 ed，写作 played。变 y 为 i 的常见规则适用于辅音字母加 y 结尾的规则动词，不能用于所有 y 结尾词。",
+      "option_reviews": {},
+      "checks": {
+        "context_sufficient": true,
+        "unique_answer": true,
+        "explanation_consistent": true,
+        "answer_supported": true
+      }
+    },
+    {
+      "id": "6088c3a0-e402-5255-861b-9312cfb64733",
+      "batch_item_id": "P2-030",
+      "fingerprint": "ae2e5dcd12dfe0949213e7c987e51c73e6eaba90a83abd77ae5538afb8436925",
+      "checked_answer": "D",
+      "reason": "本轮已阅读题干并逐项代入核对。stop 符合重读闭音节且词尾单个辅音字母的条件，写 stopped；open 的末音节不重读，直接加 ed 写 opened。要分别判断，不能见元音加辅音就全部双写。",
+      "option_reviews": {
+        "A": "stop 是符合双写条件的单音节词，应双写 p 再加 ed。",
+        "B": "open 的末音节不重读，不能机械双写末尾 n。",
+        "C": "两词的双写条件都判断反了，应为 stopped 和 opened。",
+        "D": "stop 符合重读闭音节且词尾单个辅音字母的条件，写 stopped；open 的末音节不重读，直接加 ed 写 opened。要分别判断，不能见元音加辅音就全部双写。"
+      },
+      "checks": {
+        "context_sufficient": true,
+        "unique_answer": true,
+        "explanation_consistent": true,
+        "answer_supported": true
+      }
+    },
+    {
+      "id": "5889b9db-6ec1-57f9-bf65-9465ad6a132a",
+      "batch_item_id": "P2-031",
+      "fingerprint": "0829f78100a9d203f2febb8c7158cf95e91bafb1fa81cd5aaf72f6e3f7b0a75d",
+      "checked_answer": "cleaned",
+      "reason": "本轮已阅读题干并逐项代入核对。clean 是规则动词，过去式直接在原形后加 ed，得到 cleaned。yesterday 表示过去，本题只填动词过去式，不另加 be 动词。",
+      "option_reviews": {},
+      "checks": {
+        "context_sufficient": true,
+        "unique_answer": true,
+        "explanation_consistent": true,
+        "answer_supported": true
+      }
+    },
+    {
+      "id": "f4e2819a-64fe-56a8-a58d-c0491bd3e543",
+      "batch_item_id": "P2-032",
+      "fingerprint": "fe4f5f50eccedbc27f873422facced89dce19b22cf71815cb9f6cc4b49d7cbb5",
+      "checked_answer": "A",
+      "reason": "本轮已阅读题干并逐项代入核对。study 中 y 前是辅音 d，过去式 studied；enjoy 中 y 前是元音 o，保留 y 加 ed，得到 enjoyed。不能把一条 y 变化规则套到所有词。",
+      "option_reviews": {
+        "A": "study 中 y 前是辅音 d，过去式 studied；enjoy 中 y 前是元音 o，保留 y 加 ed，得到 enjoyed。不能把一条 y 变化规则套到所有词。",
+        "B": "study 已改正，但 enjoy 中 y 前为元音 o，应保留 y。",
+        "C": "enjoy 已改正，但 study 中 y 前为辅音 d，应变 y 为 i。",
+        "D": "这两个词是现在分词，未按要求改成过去式。"
+      },
+      "checks": {
+        "context_sufficient": true,
+        "unique_answer": true,
+        "explanation_consistent": true,
+        "answer_supported": true
+      }
+    },
+    {
+      "id": "6d97ae36-56c6-5742-bbbd-d418258a2b0a",
+      "batch_item_id": "P2-033",
+      "fingerprint": "61c57156494e16ef02ac5358daf3c5735dadaa4f7aa8722ed9b91bb2dbcf012f",
+      "checked_answer": "B",
+      "reason": "本轮已阅读题干并逐项代入核对。is eating bamboo 表达现在正在吃竹子的动作。其他句子可能在各自语境中正确，但分别描述过去、将来或习惯，未完成本题的表达任务。",
+      "option_reviews": {
+        "A": "该句报告昨天发生的事，不是此刻正在吃。",
+        "B": "is eating bamboo 表达现在正在吃竹子的动作。其他句子可能在各自语境中正确，但分别描述过去、将来或习惯，未完成本题的表达任务。",
+        "C": "该句指向稍后的动作，不描述眼前动作。",
+        "D": "该句说明每日习惯，没有直接描述眼前这一刻。"
+      },
+      "checks": {
+        "context_sufficient": true,
+        "unique_answer": true,
+        "explanation_consistent": true,
+        "answer_supported": true
+      }
+    },
+    {
+      "id": "7c84daa8-8a95-571e-8b27-cd1ce3dcd8f3",
+      "batch_item_id": "P2-034",
+      "fingerprint": "661a1cdfb19f1eda619f7ab199f310a54a5fb7dd95617e9bb843960826c32dc5",
+      "checked_answer": "C",
+      "reason": "本轮已阅读题干并逐项代入核对。are learning 可以覆盖本月这个阶段；当天休息并不影响整个阶段仍在学习。不能把进行时缩窄为只能指说话那一秒的动作。",
+      "option_reviews": {
+        "A": "阶段活动可以间断，不要求每个时刻都在学习。",
+        "B": "this month 配合 are learning 表示本月活动，而不是早已停止。",
+        "C": "are learning 可以覆盖本月这个阶段；当天休息并不影响整个阶段仍在学习。不能把进行时缩窄为只能指说话那一秒的动作。",
+        "D": "本月活动不能直接推断每个月都重复相同安排。"
+      },
+      "checks": {
+        "context_sufficient": true,
+        "unique_answer": true,
+        "explanation_consistent": true,
+        "answer_supported": true
+      }
+    },
+    {
+      "id": "211e9796-e0f4-5de1-9a1a-6c6b1132c141",
+      "batch_item_id": "P2-035",
+      "fingerprint": "42bf30f821c5660e9477498f8bfd0bd7e8aeb94419a2bf1674fedb915c1064be",
+      "checked_answer": "错误",
+      "reason": "本轮已阅读题干并逐项代入核对。are moving 可表达已经安排好的搬家活动，tomorrow 给出将来时间，两者可以搭配。是否可用现在进行时要看用途与安排语境，不能只按 tomorrow 机械排斥。",
+      "option_reviews": {},
+      "checks": {
+        "context_sufficient": true,
+        "unique_answer": true,
+        "explanation_consistent": true,
+        "answer_supported": true
+      }
+    },
+    {
+      "id": "ad0ced5e-4339-5861-ae17-b600288620cb",
+      "batch_item_id": "P2-036",
+      "fingerprint": "93a6e33f12b6705a59e49078ee9cb4710538d21cd9d554dafe67adec98ba5daf",
+      "checked_answer": "D",
+      "reason": "本轮已阅读题干并逐项代入核对。已确定的明早出发安排可以用 are leaving 表达。visitors 要用 are，并保留 tomorrow morning；这是指定表达方式的转换，不是说原来的 will 错误。",
+      "option_reviews": {
+        "A": "visitors 为复数，不能搭配 is。",
+        "B": "把明早的特定安排改成了每天早晨，改变原句时间。",
+        "C": "缺少有限动词 are，不能构成完整的现在进行时句子。",
+        "D": "已确定的明早出发安排可以用 are leaving 表达。visitors 要用 are，并保留 tomorrow morning；这是指定表达方式的转换，不是说原来的 will 错误。"
+      },
+      "checks": {
+        "context_sufficient": true,
+        "unique_answer": true,
+        "explanation_consistent": true,
+        "answer_supported": true
+      }
+    },
+    {
+      "id": "96b2a07f-5c3b-57b2-8946-ceb750ad767e",
+      "batch_item_id": "P2-037",
+      "fingerprint": "b5d067c10916b64234fd53f3d6b655fe96348fb280e044cc785ad58355bddffd",
+      "checked_answer": "A",
+      "reason": "本轮已阅读题干并逐项代入核对。妈妈生气且又看到流水，are always leaving 带有对反复行为的抱怨。always 可以和进行时搭配，不能仅凭这个词就判错。",
+      "option_reviews": {
+        "A": "妈妈生气且又看到流水，are always leaving 带有对反复行为的抱怨。always 可以和进行时搭配，不能仅凭这个词就判错。",
+        "B": "题干的 angrily 明确表示生气，这不是没有态度的中立陈述。",
+        "C": "题干的 again 和 always 强调反复发生，不是在预测明天一次事件。",
+        "D": "always 和 again 指出有过多次类似行为，不能理解为仅此一次。"
+      },
+      "checks": {
+        "context_sufficient": true,
+        "unique_answer": true,
+        "explanation_consistent": true,
+        "answer_supported": true
+      }
+    },
+    {
+      "id": "87b6766a-3849-5989-9f72-ce359a994664",
+      "batch_item_id": "P2-038",
+      "fingerprint": "0db042f3357a50062159c085bcf1025934e1880732262d56dd0ccc077fd56c56",
+      "checked_answer": "B",
+      "reason": "本轮已阅读题干并逐项代入核对。①由 At this moment 锁定此刻；②由 this week 和分次进行的项目锁定当前阶段。相同的 be 加 V-ing 可以根据语境承担这两种用途。",
+      "option_reviews": {
+        "A": "进行时不要求全天不间断，第二句还明确说明可以休息。",
+        "B": "①由 At this moment 锁定此刻；②由 this week 和分次进行的项目锁定当前阶段。相同的 be 加 V-ing 可以根据语境承担这两种用途。",
+        "C": "第一句明确是 at this moment，第二句是 this week 的项目。",
+        "D": "this week 可用于当前阶段的活动，不能据此强制过去式。"
+      },
+      "checks": {
+        "context_sufficient": true,
+        "unique_answer": true,
+        "explanation_consistent": true,
+        "answer_supported": true
+      }
+    },
+    {
+      "id": "162d4b18-2339-5c2b-89de-6228b2c99adc",
+      "batch_item_id": "P2-039",
+      "fingerprint": "086d29bca410430793ab0323a6e7905d43fd699d1691d2f2a6624595e0193826",
+      "checked_answer": "C",
+      "reason": "本轮已阅读题干并逐项代入核对。make 去掉末尾不发音的 e，再加 ing，得到 making。不能保留 e 直接加 ing，也不能写成过去式 made。",
+      "option_reviews": {
+        "A": "原词末尾不发音的 e 应去掉，而不是增加另一个 e。",
+        "B": "该词应采用去 e 规则，不是双写 k 并保留 e。",
+        "C": "make 去掉末尾不发音的 e，再加 ing，得到 making。不能保留 e 直接加 ing，也不能写成过去式 made。",
+        "D": "这既没有形成正确现在分词，也不是 make 的标准过去式。"
+      },
+      "checks": {
+        "context_sufficient": true,
+        "unique_answer": true,
+        "explanation_consistent": true,
+        "answer_supported": true
+      }
+    },
+    {
+      "id": "dc521920-e69b-5513-af3f-8b387147b9c7",
+      "batch_item_id": "P2-040",
+      "fingerprint": "de26caf62bd004449e2da05a4b891dbacb19641986e3212d69e4ac8b0ccaa091",
+      "checked_answer": "D",
+      "reason": "本轮已阅读题干并逐项代入核对。run 是符合双写条件的单音节动词，双写 n 再加 ing，得到 running。拼写规则取决于词的重音与字母结构，不由海报的语气、主语省略或动作类别决定。",
+      "option_reviews": {
+        "A": "不能只看末字母 n，还要看重读及词尾字母结构，open 就不双写。",
+        "B": "双写取决于单词拼写和重音，不取决于海报是否省略主语。",
+        "C": "词义不是这条拼写规则的判断标准，要看 run 的读音与结尾结构。",
+        "D": "run 是符合双写条件的单音节动词，双写 n 再加 ing，得到 running。拼写规则取决于词的重音与字母结构，不由海报的语气、主语省略或动作类别决定。"
+      },
+      "checks": {
+        "context_sufficient": true,
+        "unique_answer": true,
+        "explanation_consistent": true,
+        "answer_supported": true
+      }
+    },
+    {
+      "id": "e63d92b8-b961-558d-9950-77bdcddc8739",
+      "batch_item_id": "P2-041",
+      "fingerprint": "1dfe8f173f3a9fe03c95aacc27a45d436750d66ed8e420bcbf658851fcfdcf64",
+      "checked_answer": "A",
+      "reason": "本轮已阅读题干并逐项代入核对。lie 以 ie 结尾，变现在分词时把 ie 改为 y，再加 ing，写作 lying。不论本题采用的是躺还是说谎的词义，所问 V-ing 拼写均为 lying。",
+      "option_reviews": {
+        "A": "lie 以 ie 结尾，变现在分词时把 ie 改为 y，再加 ing，写作 lying。不论本题采用的是躺还是说谎的词义，所问 V-ing 拼写均为 lying。",
+        "B": "不能保留 ie 后再增添 e，规则是 ie 先变成 y。",
+        "C": "lied 可作为 lie 表示说谎时的过去式，但不是现在分词。",
+        "D": "不能只删去 e 而保留 i，须把整个 ie 改为 y。"
+      },
+      "checks": {
+        "context_sufficient": true,
+        "unique_answer": true,
+        "explanation_consistent": true,
+        "answer_supported": true
+      }
+    },
+    {
+      "id": "bda13f49-3126-54b1-83ea-b70890fc439d",
+      "batch_item_id": "P2-042",
+      "fingerprint": "690b8c34f3f6ef34e0d340bd3203bdd6bd816e846eae7339085e069e0817b8b7",
+      "checked_answer": "B",
+      "reason": "本轮已阅读题干并逐项代入核对。begin 重音在后，符合双写条件，写 beginning；open 重音在前，直接加 ing，写 opening。拼写要结合重音，不能只看末尾都有 n。",
+      "option_reviews": {
+        "A": "begin 的重音在末音节且末尾单个 n，须双写 n。",
+        "B": "begin 重音在后，符合双写条件，写 beginning；open 重音在前，直接加 ing，写 opening。拼写要结合重音，不能只看末尾都有 n。",
+        "C": "open 的末音节不重读，V-ing 不双写 n。",
+        "D": "把两个词的双写条件都判断反了，正确为 beginning 和 opening。"
+      },
+      "checks": {
+        "context_sufficient": true,
+        "unique_answer": true,
+        "explanation_consistent": true,
+        "answer_supported": true
+      }
+    },
+    {
+      "id": "ce14fd77-95f1-5df7-9150-4588b797987e",
+      "batch_item_id": "P2-043",
+      "fingerprint": "bc2481d17ca536e8d110aaee2010534429464bfffb09c9c491556afbb9acff57",
+      "checked_answer": "studying",
+      "reason": "本轮已阅读题干并逐项代入核对。study 变现在分词直接加 ing，保留 y，得到 studying。过去式 studied 的 y 变化不能照搬到 V-ing 中，不能写 studing 或 studyying 一类形式。",
+      "option_reviews": {},
+      "checks": {
+        "context_sufficient": true,
+        "unique_answer": true,
+        "explanation_consistent": true,
+        "answer_supported": true
+      }
+    },
+    {
+      "id": "22be1e29-9b1e-5697-a652-cf724671f484",
+      "batch_item_id": "P2-044",
+      "fingerprint": "765fbd65bab30adcbe985d67608f179bf90a95ff89a2541525c000b105932352",
+      "checked_answer": "C",
+      "reason": "本轮已阅读题干并逐项代入核对。tie 末尾是 ie，先改为 y 再加 ing，得到 tying；play 末尾已有 y，直接加 ing 得到 playing。两者不能采用同一删字母方法。",
+      "option_reviews": {
+        "A": "tie 已正确改为 tying，但 play 的 y 应保留，写 playing。",
+        "B": "play 已正确，但 tie 末尾 ie 须改成 y 再加 ing。",
+        "C": "tie 末尾是 ie，先改为 y 再加 ing，得到 tying；play 末尾已有 y，直接加 ing 得到 playing。两者不能采用同一删字母方法。",
+        "D": "两项都是过去式，未按题目要求改成现在分词。"
+      },
+      "checks": {
+        "context_sufficient": true,
+        "unique_answer": true,
+        "explanation_consistent": true,
+        "answer_supported": true
+      }
+    },
+    {
+      "id": "f7600e2b-6c40-543f-a9e3-9fb35aeda87d",
+      "batch_item_id": "P2-045",
+      "fingerprint": "7add6eb481ab57953856e0d3ff1f76980f3229a7c7554d0e0a69c17699f122cb",
+      "checked_answer": "D",
+      "reason": "本轮已阅读题干并逐项代入核对。twice 是两次，a day 在此表示每天，组合为每天两次。要区分单位时间内次数与每隔几天的间隔。",
+      "option_reviews": {
+        "A": "每两天一次应是 once every two days，与 twice a day 不同。",
+        "B": "两天后是未来时间间隔，不是 twice a day 表示的频率。",
+        "C": "a day 表示按天计的重复频率，没有限定为昨天。",
+        "D": "twice 是两次，a day 在此表示每天，组合为每天两次。要区分单位时间内次数与每隔几天的间隔。"
+      },
+      "checks": {
+        "context_sufficient": true,
+        "unique_answer": true,
+        "explanation_consistent": true,
+        "answer_supported": true
+      }
+    },
+    {
+      "id": "e6353d49-0fce-5272-8d1e-4cb4aadd02ee",
+      "batch_item_id": "P2-046",
+      "fingerprint": "5afa81b2c052d3a06039b1056a5b15e7c016b972b0b79fbef0433c192f14caec",
+      "checked_answer": "A",
+      "reason": "本轮已阅读题干并逐项代入核对。每周一、三、五各见面一次，合计每周三次，所以用 three times a week。不能把频率和从现在起的未来时间间隔混同。",
+      "option_reviews": {
+        "A": "每周一、三、五各见面一次，合计每周三次，所以用 three times a week。不能把频率和从现在起的未来时间间隔混同。",
+        "B": "题干是在一周的三个不同日期活动，不是每天三次。",
+        "C": "每周一、三、五各一次，一周合计三次而非一次。",
+        "D": "in three weeks 表示三周后，不表示每周活动次数。"
+      },
+      "checks": {
+        "context_sufficient": true,
+        "unique_answer": true,
+        "explanation_consistent": true,
+        "answer_supported": true
+      }
+    },
+    {
+      "id": "df34900c-a8b8-53b7-9cf6-38917564b5a2",
+      "batch_item_id": "P2-047",
+      "fingerprint": "a3607f52fbcd758946cf06a9f5c004479415923f91fe5007f588766719625327",
+      "checked_answer": "错误",
+      "reason": "本轮已阅读题干并逐项代入核对。everyday 可作形容词，表示日常的，修饰 bag，原句不需要拆开。表示“每天”作时间状语时才用两个词 every day；要区分词性及在句中的用途。",
+      "option_reviews": {},
+      "checks": {
+        "context_sufficient": true,
+        "unique_answer": true,
+        "explanation_consistent": true,
+        "answer_supported": true
+      }
+    },
+    {
+      "id": "7af88c78-33c2-57c7-ae5d-ac20db475921",
+      "batch_item_id": "P2-048",
+      "fingerprint": "ad21de16e6106cc2e5c6e6ddafa3c70b4e07ceab9e465349d34f20b4d80501bb",
+      "checked_answer": "B",
+      "reason": "本轮已阅读题干并逐项代入核对。grandparents 后的实义动词是 visit，按题目指定的常见句中位置，把 often 放到 visit 前。题目限定位置，不否认句首或句末在某些语境中的用法。",
+      "option_reviews": {
+        "A": "often 不放在物主限定词 My 与名词 grandparents 之间。",
+        "B": "grandparents 后的实义动词是 visit，按题目指定的常见句中位置，把 often 放到 visit 前。题目限定位置，不否认句首或句末在某些语境中的用法。",
+        "C": "按本题要求的句中位置，often 应在 visit 前，不能隔开该动词与宾语。",
+        "D": "often 不能插入 the 与 library 之间来作频率状语。"
+      },
+      "checks": {
+        "context_sufficient": true,
+        "unique_answer": true,
+        "explanation_consistent": true,
+        "answer_supported": true
+      }
+    },
+    {
+      "id": "9d06198a-bfd4-526e-af27-ffc0cda52693",
+      "batch_item_id": "P2-049",
+      "fingerprint": "c7855a89c403d0dc6c80ed695fe1d63d3d9545be50cfe614bee04289be33beea",
+      "checked_answer": "C",
+      "reason": "本轮已阅读题干并逐项代入核对。常规安排中的 on Mondays 表示每逢周一，复数 Mondays 突出反复发生。要结合“常规活动表”的语境理解，不误认成某一次日期。",
+      "option_reviews": {
+        "A": "常规安排和 on Mondays 表示重复活动，不是仅一次过去事件。",
+        "B": "on Mondays 按星期重复，不能据此改成每月一次。",
+        "C": "常规安排中的 on Mondays 表示每逢周一，复数 Mondays 突出反复发生。要结合“常规活动表”的语境理解，不误认成某一次日期。",
+        "D": "该短语表示周一的常规安排，不是未来两周后的间隔。"
+      },
+      "checks": {
+        "context_sufficient": true,
+        "unique_answer": true,
+        "explanation_consistent": true,
+        "answer_supported": true
+      }
+    },
+    {
+      "id": "d58fdcf0-81a9-5a2b-bdba-a70a1f02e471",
+      "batch_item_id": "P2-050",
+      "fingerprint": "42d0a3f2e698bd2be66bc1745e432565657633f05840c545dd2d79cc2a515814",
+      "checked_answer": "D",
+      "reason": "本轮已阅读题干并逐项代入核对。频率词是线索，不能代替对实际语境的判断。are always borrowing 可带抱怨情绪，指反复未经询问借尺；不能把“常见搭配”理解成唯一允许的时态。",
+      "option_reviews": {
+        "A": "always 不是过去时专属词，也不能据此否定进行时。",
+        "B": "borrow 的现在分词 borrowing 形式成立。",
+        "C": "always 配合该情境表达反复行为，不能改解释为一次未安排的未来事件。",
+        "D": "频率词是线索，不能代替对实际语境的判断。are always borrowing 可带抱怨情绪，指反复未经询问借尺；不能把“常见搭配”理解成唯一允许的时态。"
+      },
+      "checks": {
+        "context_sufficient": true,
+        "unique_answer": true,
+        "explanation_consistent": true,
+        "answer_supported": true
+      }
+    },
+    {
+      "id": "ceda7d72-2c41-54b0-b237-8a38116c2a51",
+      "batch_item_id": "P2-051",
+      "fingerprint": "8b4dcfb6bd2059e7c9a8f4da692eb3e88d53f6f6ef2ef0c6a4224b8e2972239d",
+      "checked_answer": "A",
+      "reason": "本轮已阅读题干并逐项代入核对。is not locked 是否定结构，但整个句子仍在陈述事实，所以属于否定陈述句。肯定或否定与是否陈述用途是不同维度。",
+      "option_reviews": {
+        "A": "is not locked 是否定结构，但整个句子仍在陈述事实，所以属于否定陈述句。肯定或否定与是否陈述用途是不同维度。",
+        "B": "句子没有疑问语序，也没有询问门是否锁上的用途。",
+        "C": "句子是在说明状态，不是省略主语并要求别人执行动作。",
+        "D": "句子平实陈述门未锁的情况，不是使用感叹结构表达强烈情绪。"
+      },
+      "checks": {
+        "context_sufficient": true,
+        "unique_answer": true,
+        "explanation_consistent": true,
+        "answer_supported": true
+      }
+    },
+    {
+      "id": "cf2aead4-c14a-5135-8b21-99bb311cc2c3",
+      "batch_item_id": "P2-052",
+      "fingerprint": "2d0f7ff73f6bc005e4d3682eeb4944df5678f5e6cce8bff1cc67b8d248ca4f4c",
+      "checked_answer": "B",
+      "reason": "本轮已阅读题干并逐项代入核对。The box is not empty. 在 is 后加 not，直接陈述箱子不空。疑问句和祈使句即使含相近词汇，也没有表达同一事实。",
+      "option_reviews": {
+        "A": "句中已有 be 动词 is，不能拼接 does not is。",
+        "B": "The box is not empty. 在 is 后加 not，直接陈述箱子不空。疑问句和祈使句即使含相近词汇，也没有表达同一事实。",
+        "C": "该句询问箱子是否为空，不能直接陈述已经确认的否定事实。",
+        "D": "这是要求不要倒空箱子的祈使句，改变了表达内容和用途。"
+      },
+      "checks": {
+        "context_sufficient": true,
+        "unique_answer": true,
+        "explanation_consistent": true,
+        "answer_supported": true
+      }
+    },
+    {
+      "id": "5b383048-5b2f-5d33-97b1-f0ff06db60ac",
+      "batch_item_id": "P2-053",
+      "fingerprint": "763cbb883f1dda7b6d2a1a3cc5cbf0ad4f4b797725c562e63755de6502ffb4bc",
+      "checked_answer": "正确",
+      "reason": "本轮已阅读题干并逐项代入核对。这个否定改写和理由都正确：doesn’t 已与第三人称单数主语 The toy 搭配，后面的实义动词 need 恢复原形，不能再保留 needs。",
+      "option_reviews": {},
+      "checks": {
+        "context_sufficient": true,
+        "unique_answer": true,
+        "explanation_consistent": true,
+        "answer_supported": true
+      }
+    },
+    {
+      "id": "2995657b-560c-5545-80db-4e605ce999df",
+      "batch_item_id": "P2-054",
+      "fingerprint": "98fa57766352d78026cfd8ebbe8e4efdc73eec20c53e29c8b8921b54f4663053",
+      "checked_answer": "C",
+      "reason": "本轮已阅读题干并逐项代入核对。can 的否定形式为 cannot，climb 保持原形，主语不变。Do not ... 改成命令，语法即使成立也没有保留原句的能力陈述用途。",
+      "option_reviews": {
+        "A": "can 的否定直接用 cannot，不需要再加入 does not。",
+        "B": "该句是禁止爬楼的命令，不是在陈述机器人没有该能力。",
+        "C": "can 的否定形式为 cannot，climb 保持原形，主语不变。Do not ... 改成命令，语法即使成立也没有保留原句的能力陈述用途。",
+        "D": "情态动词 cannot 后仍接原形 climb，不能加 s。"
+      },
+      "checks": {
+        "context_sufficient": true,
+        "unique_answer": true,
+        "explanation_consistent": true,
+        "answer_supported": true
+      }
+    },
+    {
+      "id": "1071e567-c25f-551f-99aa-c895493797ba",
+      "batch_item_id": "P2-055",
+      "fingerprint": "672b19f1384450e5bc3bf7f363b132a04f4845b32e05dc3fb67fd578460e879b",
+      "checked_answer": "D",
+      "reason": "本轮已阅读题干并逐项代入核对。never 自带“从不”的否定含义，主语 She 后的谓语用 tells。改写成 She never tells lies.，不保留 doesn’t，也不改成祈使句。",
+      "option_reviews": {
+        "A": "使用 never 后没有 doesn’t，肯定形式的谓语须与 She 搭配为 tells。",
+        "B": "标准英语中这里不再把 doesn’t 和 never 重复拼接表达同一个否定。",
+        "C": "这句省略主语并变成劝诫命令，不再陈述她的行为。",
+        "D": "never 自带“从不”的否定含义，主语 She 后的谓语用 tells。改写成 She never tells lies.，不保留 doesn’t，也不改成祈使句。"
+      },
+      "checks": {
+        "context_sufficient": true,
+        "unique_answer": true,
+        "explanation_consistent": true,
+        "answer_supported": true
+      }
+    },
+    {
+      "id": "fd17c09a-f323-53c0-bc24-e9340e6f753e",
+      "batch_item_id": "P2-056",
+      "fingerprint": "efabc5f06d0ddd1c702029e8ff2e3459ede9e6e6614a40a4d7c95f42dd064412",
+      "checked_answer": "A",
+      "reason": "本轮已阅读题干并逐项代入核对。nobody 表示没有人，整句陈述无人回答这一情况。否定意义可以由主语 nobody 提供，不要求句中必须出现 not。",
+      "option_reviews": {
+        "A": "nobody 表示没有人，整句陈述无人回答这一情况。否定意义可以由主语 nobody 提供，不要求句中必须出现 not。",
+        "B": "Nobody 的含义是否定的没有人，与所有人相反。",
+        "C": "answered 指回答，不是提出问题，nobody 也不是有人。",
+        "D": "原句报告回答情况，没有向听者发出命令。"
+      },
+      "checks": {
+        "context_sufficient": true,
+        "unique_answer": true,
+        "explanation_consistent": true,
+        "answer_supported": true
+      }
+    },
+    {
+      "id": "ba9896f9-09c4-5c03-9dde-3f251e344ec2",
+      "batch_item_id": "P2-057",
+      "fingerprint": "3124cb71182ed131127880db098bedd071ba756f5b559f7007cb95a8cd60b320",
+      "checked_answer": "B",
+      "reason": "本轮已阅读题干并逐项代入核对。主句是 The match stopped，because the lights went out 解释停赛是由于灯熄灭，属于原因状语从句。",
+      "option_reviews": {
+        "A": "灯熄灭在这里作为原因，没有给出具体钟点。",
+        "B": "主句是 The match stopped，because the lights went out 解释停赛是由于灯熄灭，属于原因状语从句。",
+        "C": "because 部分说明导致暂停的原因，不是暂停的后果。",
+        "D": "全句叙述已经停止的比赛，不是在提出未来开始的条件。"
+      },
+      "checks": {
+        "context_sufficient": true,
+        "unique_answer": true,
+        "explanation_consistent": true,
+        "answer_supported": true
+      }
+    },
+    {
+      "id": "dd3bd4a0-43ee-5292-b27d-a601ca793222",
+      "batch_item_id": "P2-058",
+      "fingerprint": "0474353fa563e40da6640ea28a69378416f83b053f5d8994989e28d84a8cdf93",
+      "checked_answer": "C",
+      "reason": "本轮已阅读题干并逐项代入核对。Why 询问原因，已知原路封闭，因此用 Because the usual road was closed. 回答。对话中的 because 短答可以省略已知主句，不能误判为所有场合都必须单独补主句。",
+      "option_reviews": {
+        "A": "该句只是重复已经被问到的改道事实，没有说明为什么。",
+        "B": "该回答提供时间，不说明改道原因。",
+        "C": "Why 询问原因，已知原路封闭，因此用 Because the usual road was closed. 回答。对话中的 because 短答可以省略已知主句，不能误判为所有场合都必须单独补主句。",
+        "D": "该回答只给出目的地，没有说明因封路而改道。"
+      },
+      "checks": {
+        "context_sufficient": true,
+        "unique_answer": true,
+        "explanation_consistent": true,
+        "answer_supported": true
+      }
+    },
+    {
+      "id": "4019db0f-e457-55a4-88f0-86d7d4595583",
+      "batch_item_id": "P2-059",
+      "fingerprint": "3fcb6568040a3040676901588603d5d19dc2b3d155e12a18a6e9f8374b289be1",
+      "checked_answer": "错误",
+      "reason": "本轮已阅读题干并逐项代入核对。it was raining 是含主谓的完整从句，前面应使用 because，改为 because it was raining；若保留 because of，则改用名词短语 the rain。不能把两种结构直接拼接。",
+      "option_reviews": {},
+      "checks": {
+        "context_sufficient": true,
+        "unique_answer": true,
+        "explanation_consistent": true,
+        "answer_supported": true
+      }
+    },
+    {
+      "id": "3372edcf-09c6-5120-85e6-05504d8ebaa8",
+      "batch_item_id": "P2-060",
+      "fingerprint": "7cba1c49f2595c459e8a9756cf051f53a794622daf6e8c42de59099983f67914",
+      "checked_answer": "D",
+      "reason": "本轮已阅读题干并逐项代入核对。改用 because of 后，it snowed heavily 转为名词短语 the heavy snow。除了结构正确，还要保留大雪为原因、路滑为结果，不能改变事件或颠倒因果。",
+      "option_reviews": {
+        "A": "because of 后不能直接放 it snowed heavily 这一完整从句。",
+        "B": "结构可成立，但把大雪换成大雨，改变了给定原因。",
+        "C": "把路滑变成大雪的原因，颠倒了原句因果关系。",
+        "D": "改用 because of 后，it snowed heavily 转为名词短语 the heavy snow。除了结构正确，还要保留大雪为原因、路滑为结果，不能改变事件或颠倒因果。"
+      },
+      "checks": {
+        "context_sufficient": true,
+        "unique_answer": true,
+        "explanation_consistent": true,
+        "answer_supported": true
+      }
+    },
+    {
+      "id": "69d49c69-4438-5558-8bad-1e3a63a6c7dc",
+      "batch_item_id": "P2-061",
+      "fingerprint": "bdf1cf35f8ce6ee3daa5fbcb18dcb6b45cb405dfc5708ab32f180d9c456fbaea",
+      "checked_answer": "A",
+      "reason": "本轮已阅读题干并逐项代入核对。题目指定保留 because 原因从句，删除同层结果分句前重复的 so 即可。该规则针对这一组原因—结果，不表示复杂长句中两个词绝不能在任何位置共现。",
+      "option_reviews": {
+        "A": "题目指定保留 because 原因从句，删除同层结果分句前重复的 so 即可。该规则针对这一组原因—结果，不表示复杂长句中两个词绝不能在任何位置共现。",
+        "B": "这会让原因从句缺少谓语，同时未消除同层重复的 so。",
+        "C": "这样遗漏主句主语，也未按要求保留完整原因与结果。",
+        "D": "重复添加连词不能修正同层结构，反而使句子更混乱。"
+      },
+      "checks": {
+        "context_sufficient": true,
+        "unique_answer": true,
+        "explanation_consistent": true,
+        "answer_supported": true
+      }
+    },
+    {
+      "id": "c27db444-cd7e-5a9d-b479-978c1a5fc910",
+      "batch_item_id": "P2-062",
+      "fingerprint": "1e8baea364f4bcf654d9df6f74060f587ff6d1ca96a98123a6678105577270dc",
+      "checked_answer": "B",
+      "reason": "本轮已阅读题干并逐项代入核对。everyone is here 是已经成立的情况，let’s start 据此提出建议，since 在这里表示既然的原因关系。不能只凭 since 一个词就一律解释为时间起点。",
+      "option_reviews": {
+        "A": "此句没有给持续年数，也不是从过去起点延续到现在的叙述。",
+        "B": "everyone is here 是已经成立的情况，let’s start 据此提出建议，since 在这里表示既然的原因关系。不能只凭 since 一个词就一律解释为时间起点。",
+        "C": "主句是据此建议开始，不是尽管到齐却有相反结果。",
+        "D": "题干明确大家已到齐，不能解释为无人到场的假设。"
+      },
+      "checks": {
+        "context_sufficient": true,
+        "unique_answer": true,
+        "explanation_consistent": true,
+        "answer_supported": true
+      }
+    },
+    {
+      "id": "18446c7f-1b07-54a0-9bc9-6c77bde226af",
+      "batch_item_id": "P2-063",
+      "fingerprint": "f36eae41d711e51517c613d436c26cb1a8ddefa19a09dd6ffa70dccb371219a5",
+      "checked_answer": "C",
+      "reason": "本轮已阅读题干并逐项代入核对。起点是东侧，目标是正对面的西侧，路线要借人行横道横穿街道，用 across。along 是沿道路方向走，不能表达从一侧到另一侧的路径。",
+      "option_reviews": {
+        "A": "沿东侧前进不会到达题设正对面的西侧图书馆。",
+        "B": "停在街道中间不能到达对面的图书馆。",
+        "C": "起点是东侧，目标是正对面的西侧，路线要借人行横道横穿街道，用 across。along 是沿道路方向走，不能表达从一侧到另一侧的路径。",
+        "D": "从东侧远离街道会背离正对面西侧的目标。"
+      },
+      "checks": {
+        "context_sufficient": true,
+        "unique_answer": true,
+        "explanation_consistent": true,
+        "answer_supported": true
+      }
+    },
+    {
+      "id": "4c15d91d-aec6-5074-a3dc-efa447d04b09",
+      "batch_item_id": "P2-064",
+      "fingerprint": "da99dcd4f6b0fd012fcdf373a59fda960c2841ce2216ebf52e88983e667746f0",
+      "checked_answer": "正确",
+      "reason": "本轮已阅读题干并逐项代入核对。在 twice a month 这类频率表达中，a 相当于 per 或 every，表示每个月。a/an 不只用于首次提到一个事物，也可用于按单位计的频率表达。",
+      "option_reviews": {},
+      "checks": {
+        "context_sufficient": true,
+        "unique_answer": true,
+        "explanation_consistent": true,
+        "answer_supported": true
+      }
+    }
+  ]
+}

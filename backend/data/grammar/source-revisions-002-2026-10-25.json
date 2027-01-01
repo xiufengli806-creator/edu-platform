@@ -1,0 +1,199 @@
+{
+  "review_method": "assistant_content_revision",
+  "changes": [
+    {
+      "code": "noun_05",
+      "expected_sections": [
+        {
+          "type": "rule",
+          "title": "什么是名词所有格？",
+          "content": "名词所有格表示**所属关系**，相当于中文的\"……的\"。比如：\n- Tom's book = 汤姆的书\n- the dog's tail = 狗的尾巴"
+        },
+        {
+          "type": "rule",
+          "title": "一、's 所有格（用于人和动物）",
+          "content": "**1. 单数名词：直接加 's**  \n- the boy → the **boy's** bag（男孩的包）\n- Tom → **Tom's** bike（汤姆的自行车）\n- the cat → the **cat's** tail（猫的尾巴）\n- my mother → my **mother's** friend（我妈妈的朋友）\n\n**2. 以 -s 结尾的复数名词：只加 '**  \n- the boys → the **boys'** room（男孩们的房间）\n- the students → the **students'** books（学生们的书）\n- the teachers → the **teachers'** office（教师们的办公室）\n\n**3. 不以 -s 结尾的复数名词：加 's**  \n- the children → the **children's** toys（孩子们的玩具）\n- the men → the **men's** shoes（男人们的鞋）\n- the women → the **women's** rights（妇女们的权利）\n\n**4. 以 -s 结尾的单数专有名词：加 's 或只加 ' 都可以**  \n- James → **James's** car 或 **James'** car（詹姆斯的车）\n- the boss → the **boss's** office 或 the **boss'** office（老板的办公室）\n\n**注意：**  \n- 小学阶段通常统一加 's，如 James's\n- 读音：'s 读 /ɪz/ 或 /z/，如 Tom's /tɒmz/，James's /dʒeɪmzɪz/"
+        },
+        {
+          "type": "rule",
+          "title": "二、of 所有格（用于无生命事物）",
+          "content": "无生命事物通常不用 's，而用 **of + 名词** 表示所属：\n\n- the door of the room = 房间的门\n- the legs of the table = 桌子的腿\n- the name of the book = 书的名字\n- the top of the mountain = 山顶\n- the end of the story = 故事的结尾\n\n**注意：**  \n- 有些无生命事物也可以用 's，如 today's news（今天的新闻）、the earth's surface（地球的表面）\n- 但小学阶段优先掌握 of 结构"
+        },
+        {
+          "type": "rule",
+          "title": "三、双重所有格",
+          "content": "有时可以同时用 of 和 's，表示\"……中的一个\"：\n\n- a friend of my father's = 我爸爸的一个朋友\n- a book of Tom's = 汤姆的一本书\n- a novel of Mo Yan's = 莫言的一部小说\n\n**注意：**  \n- 双重所有格强调\"其中之一\"\n- a friend of my father's = 我爸爸的（多个）朋友中的一个\n- 小学阶段不要求掌握，了解即可"
+        },
+        {
+          "type": "rule",
+          "title": "四、名词性物主代词",
+          "content": "名词性物主代词 = 形容词性物主代词 + 名词，可以单独使用：\n\n| 形容词性 | 名词性 | 例句 |\n|---------|--------|------|\n| my | mine | This is **my** book. = This book is **mine**. |\n| your | yours | This is **your** pen. = This pen is **yours**. |\n| his | his | This is **his** bag. = This bag is **his**. |\n| her | hers | This is **her** hat. = This hat is **hers**. |\n| its | its | The dog eats **its** food. = The food is **its**. |\n| our | ours | This is **our** school. = This school is **ours**. |\n| their | theirs | This is **their** house. = This house is **theirs**. |\n\n**注意：**  \n- 形容词性物主代词后面必须加名词（my book）\n- 名词性物主代词后面不加名词，单独使用（mine = my book）"
+        },
+        {
+          "type": "rule",
+          "title": "五、's 所有格 vs of 所有格 对比",
+          "content": "| 类型 | 用法 | 例句 |\n|------|------|------|\n| 's 所有格 | 用于人、动物、时间、国家等有生命或拟人化事物 | Tom's book, the cat's tail, today's news, China's population |\n| of 所有格 | 用于无生命事物 | the door of the room, the name of the book |\n| 两者皆可 | 某些情况下 | the world's population = the population of the world |"
+        },
+        {
+          "type": "tip",
+          "title": "记忆技巧",
+          "content": "**'s 所有格口诀：**  \n单数直接加 's，  \n复数带 s 只加 '，  \n无生命用 of，  \n有生命用 's 最方便。\n\n**物主代词口诀：**  \n我的 my/mine，你的 your/yours，  \n他的 his/his，她的 her/hers，  \n它的 its/its，我们的 our/ours，  \n他们的 their/theirs，单独使用不加名。"
+        },
+        {
+          "type": "mistake",
+          "title": "常见错误",
+          "content": "❌ 错误：The **boys's** room is big.（boys 以 -s 结尾，只加 '）  \n✅ 正确：The **boys'** room is big.\n\n❌ 错误：The **childrens'** toys are new.（children 不以 -s 结尾，加 's）  \n✅ 正确：The **children's** toys are new.\n\n❌ 错误：This is **my**.（my 是形容词性，后面必须加名词）  \n✅ 正确：This is **mine**.（名词性物主代词单独使用）\n\n❌ 错误：This book is **my's**.（没有 my's 这种形式）  \n✅ 正确：This book is **mine**.\n\n❌ 错误：The **table's** legs are long.（table 无生命，用 of）  \n✅ 正确：The legs of the **table** are long.\n\n❌ 错误：**Her** is a teacher.（her 是宾格/所有格，不能作主语）  \n✅ 正确：**She** is a teacher."
+        }
+      ],
+      "revised_sections": [
+        {
+          "type": "rule",
+          "title": "什么是名词所有格？",
+          "content": "名词所有格表示**所属关系**，相当于中文的\"……的\"。比如：\n- Tom's book = 汤姆的书\n- the dog's tail = 狗的尾巴"
+        },
+        {
+          "type": "rule",
+          "title": "一、's 所有格（用于人和动物）",
+          "content": "**1. 单数名词：直接加 's**  \n- the boy → the **boy's** bag（男孩的包）\n- Tom → **Tom's** bike（汤姆的自行车）\n- the cat → the **cat's** tail（猫的尾巴）\n- my mother → my **mother's** friend（我妈妈的朋友）\n\n**2. 以 -s 结尾的复数名词：只加 '**  \n- the boys → the **boys'** room（男孩们的房间）\n- the students → the **students'** books（学生们的书）\n- the teachers → the **teachers'** office（教师们的办公室）\n\n**3. 不以 -s 结尾的复数名词：加 's**  \n- the children → the **children's** toys（孩子们的玩具）\n- the men → the **men's** shoes（男人们的鞋）\n- the women → the **women's** rights（妇女们的权利）\n\n**4. 以 -s 结尾的单数专有名词：加 's 或只加 ' 都可以**  \n- James → **James's** car 或 **James'** car（詹姆斯的车）\n- the boss → the **boss's** office 或 the **boss'** office（老板的办公室）\n\n**注意：**  \n- 小学阶段通常统一加 's，如 James's\n- 读音：'s 读 /ɪz/ 或 /z/，如 Tom's /tɒmz/，James's /dʒeɪmzɪz/"
+        },
+        {
+          "type": "rule",
+          "title": "二、of 所有格（用于无生命事物）",
+          "content": "of + 名词 可以表达无生命事物的所属关系，例如 the name of the book、the legs of the table、the end of the story。\n但不能据“无生命”就禁止 ’s：the table’s legs、today’s news、the Earth’s surface 等也可以成立。具体选择与表达习惯和语境有关；命题若指定改用 of，就只检查改写是否保留所属关系。"
+        },
+        {
+          "type": "rule",
+          "title": "三、双重所有格",
+          "content": "有时可以同时用 of 和 's，表示\"……中的一个\"：\n\n- a friend of my father's = 我爸爸的一个朋友\n- a book of Tom's = 汤姆的一本书\n- a novel of Mo Yan's = 莫言的一部小说\n\n**注意：**  \n- 双重所有格强调\"其中之一\"\n- a friend of my father's = 我爸爸的（多个）朋友中的一个\n- 小学阶段不要求掌握，了解即可"
+        },
+        {
+          "type": "rule",
+          "title": "四、名词性物主代词",
+          "content": "名词性物主代词 = 形容词性物主代词 + 名词，可以单独使用：\n\n| 形容词性 | 名词性 | 例句 |\n|---------|--------|------|\n| my | mine | This is **my** book. = This book is **mine**. |\n| your | yours | This is **your** pen. = This pen is **yours**. |\n| his | his | This is **his** bag. = This bag is **his**. |\n| her | hers | This is **her** hat. = This hat is **hers**. |\n| its | 通常不作独立形式讲授 | The dog eats **its** food. |\n| our | ours | This is **our** school. = This school is **ours**. |\n| their | theirs | This is **their** house. = This house is **theirs**. |\n\n**注意：**  \n- 形容词性物主代词后面必须加名词（my book）\n- 名词性物主代词后面不加名词，单独使用（mine = my book）"
+        },
+        {
+          "type": "rule",
+          "title": "五、's 所有格 vs of 所有格 对比",
+          "content": "| 类型 | 用法 | 例句 |\n|------|------|------|\n| 's 所有格 | 用于人、动物、时间、国家等有生命或拟人化事物 | Tom's book, the cat's tail, today's news, China's population |\n| of 所有格 | 用于无生命事物 | the door of the room, the name of the book |\n| 两者皆可 | 某些情况下 | the world's population = the population of the world |"
+        },
+        {
+          "type": "tip",
+          "title": "记忆技巧",
+          "content": "**'s 所有格口诀：**  \n单数直接加 's，  \n复数带 s 只加 '，  \n无生命用 of，  \n有生命用 's 最方便。\n\n**物主代词口诀：**  \n我的 my/mine，你的 your/yours，  \n他的 his/his，她的 her/hers，  \n它的 its 后通常接名词，我们的 our/ours，  \n他们的 their/theirs，单独使用不加名。"
+        },
+        {
+          "type": "mistake",
+          "title": "常见错误",
+          "content": "❌ 错误：The **boys's** room is big.（boys 以 -s 结尾，只加 '）  \n✅ 正确：The **boys'** room is big.\n\n❌ 错误：The **childrens'** toys are new.（children 不以 -s 结尾，加 's）  \n✅ 正确：The **children's** toys are new.\n\n❌ 错误：This is **my**.（my 是形容词性，后面必须加名词）  \n✅ 正确：This is **mine**.（名词性物主代词单独使用）\n\n❌ 错误：This book is **my's**.（没有 my's 这种形式）  \n✅ 正确：This book is **mine**.\n\n✅ 可成立：The **table's** legs are long. / The legs of the **table** are long.\n无生命名词不构成禁止 ’s 的充分理由，不能仅据这个规则判前一句错误。\n\n❌ 错误：**Her** is a teacher.（her 是宾格/所有格，不能作主语）  \n✅ 正确：**She** is a teacher."
+        }
+      ],
+      "reason": "纠正无生命名词禁止’s的规则及its独立所有格的常规教学错误。"
+    },
+    {
+      "code": "article_03",
+      "expected_sections": [
+        {
+          "type": "rule",
+          "title": "什么是定冠词？",
+          "content": "定冠词 the 表示**特指**，双方都知道是哪一个。the 是英语中使用频率最高的词。"
+        },
+        {
+          "type": "rule",
+          "title": "定冠词 the 的用法",
+          "content": "**1. 特指前面提到过的事物：**\n- I have **a** book. **The** book is interesting.（我有一本书。这本书很有趣。）\n- There is **a** cat. **The** cat is black.（有一只猫。这只猫是黑色的。）\n\n**2. 特指双方都知道的事物：**\n- Close **the** door, please.（请关门。）—— 双方都知道是哪扇门\n- Where is **the** teacher?（老师在哪里？）—— 双方都知道是哪位老师\n\n**3. 世界上独一无二的事物：**\n- **the** sun（太阳）、**the** moon（月亮）、**the** earth（地球）\n- **the** sky（天空）、**the** world（世界）\n\n**4. 最高级前：**\n- He is **the** tallest boy in the class.（他是班里最高的男孩。）\n- This is **the** most interesting book.（这是最有趣的书。）\n\n**5. 序数词前：**\n- He is **the** first to come.（他是第一个来的。）\n- She lives on **the** second floor.（她住在二楼。）\n\n**6. 乐器前：**\n- She plays **the** piano.（她弹钢琴。）\n- He plays **the** guitar.（他弹吉他。）\n\n**7. 某些专有名词前：**\n- **the** Great Wall（长城）\n- **the** United States（美国）\n- **the** Yellow River（黄河）\n- **the** Pacific Ocean（太平洋）\n\n**8. 形容词前，表示一类人：**\n- **the** rich（富人）、**the** poor（穷人）\n- **the** old（老人）、**the** young（年轻人）\n- **the** blind（盲人）、**the** deaf（聋人）\n\n**9. 用于固定搭配：**\n- in **the** morning（在早上）\n- in **the** afternoon（在下午）\n- in **the** evening（在晚上）\n- at **the** same time（同时）\n- by **the** way（顺便说一下）\n- on **the** other hand（另一方面）"
+        },
+        {
+          "type": "rule",
+          "title": "不用 the 的情况",
+          "content": "**1. 泛指的复数名词前：**\n- **Dogs** are friendly.（狗是友好的。）—— 泛指所有的狗\n- **The dogs** are friendly.（这些狗很友好。）—— 特指某些狗\n\n**2. 不可数名词泛指时：**\n- **Water** is important.（水很重要。）—— 泛指水\n- **The water** in the bottle is hot.（瓶子里的水是热的。）—— 特指\n\n**3. 三餐、球类、学科前：**\n- have **breakfast**（吃早餐）、have **lunch**（吃午餐）、have **dinner**（吃晚餐）\n- play **football**（踢足球）、play **basketball**（打篮球）\n- study **math**（学数学）、study **English**（学英语）\n\n**4. 某些专有名词前：**\n- **China**（中国）、**Beijing**（北京）\n- **Mount Everest**（珠穆朗玛峰）、**Lake Baikal**（贝加尔湖）"
+        },
+        {
+          "type": "rule",
+          "title": "the 的发音",
+          "content": "- 在辅音前读 /ðə/：the book /ðə bʊk/\n- 在元音前读 /ði/：the apple /ði ˈæpl/"
+        },
+        {
+          "type": "mistake",
+          "title": "常见错误",
+          "content": "❌ 错误：I play **the** football.（球类前不加 the）\n✅ 正确：I play **football**.\n\n❌ 错误：She plays **piano**.（乐器前要加 the）\n✅ 正确：She plays **the** piano.\n\n❌ 错误：I have **the** book.（首次提到，用 a）\n✅ 正确：I have **a** book.\n\n❌ 错误：**The** dogs are friendly.（泛指所有的狗，不用 the）\n✅ 正确：**Dogs** are friendly.\n\n---"
+        }
+      ],
+      "revised_sections": [
+        {
+          "type": "rule",
+          "title": "什么是定冠词？",
+          "content": "定冠词 the 表示**特指**，双方都知道是哪一个。the 是英语中使用频率最高的词。"
+        },
+        {
+          "type": "rule",
+          "title": "定冠词 the 的用法",
+          "content": "**1. 特指前面提到过的事物：**\n- I have **a** book. **The** book is interesting.（我有一本书。这本书很有趣。）\n- There is **a** cat. **The** cat is black.（有一只猫。这只猫是黑色的。）\n\n**2. 特指双方都知道的事物：**\n- Close **the** door, please.（请关门。）—— 双方都知道是哪扇门\n- Where is **the** teacher?（老师在哪里？）—— 双方都知道是哪位老师\n\n**3. 世界上独一无二的事物：**\n- **the** sun（太阳）、**the** moon（月亮）、**the** earth（地球）\n- **the** sky（天空）、**the** world（世界）\n\n**4. 最高级前：**\n- He is **the** tallest boy in the class.（他是班里最高的男孩。）\n- This is **the** most interesting book.（这是最有趣的书。）\n\n**5. 序数词前：**\n- He is **the** first to come.（他是第一个来的。）\n- She lives on **the** second floor.（她住在二楼。）\n\n**6. 演奏乐器的常见表达：**\n- She plays **the** piano.（她弹钢琴。）\n- He plays **the** guitar.（他弹吉他。）\n\n**7. 某些专有名词前：**\n- **the** Great Wall（长城）\n- **the** United States（美国）\n- **the** Yellow River（黄河）\n- **the** Pacific Ocean（太平洋）\n\n**8. 形容词前，表示一类人：**\n- **the** rich（富人）、**the** poor（穷人）\n- **the** old（老人）、**the** young（年轻人）\n- **the** blind（盲人）、**the** deaf（聋人）\n\n**9. 用于固定搭配：**\n- in **the** morning（在早上）\n- in **the** afternoon（在下午）\n- in **the** evening（在晚上）\n- at **the** same time（同时）\n- by **the** way（顺便说一下）\n- on **the** other hand（另一方面）\n\n注意：最高级或序数词已带 my 等限定词时，不能再机械添加 the，如 my best friend、my first lesson。演奏乐器常说 play the piano，但 play piano 在一些语境也可成立，不能仅凭缺 the 就一概判错。"
+        },
+        {
+          "type": "rule",
+          "title": "不用 the 的情况",
+          "content": "**1. 泛指的复数名词前：**\n- **Dogs** are friendly.（狗是友好的。）—— 泛指所有的狗\n- **The dogs** are friendly.（这些狗很友好。）—— 特指某些狗\n\n**2. 不可数名词泛指时：**\n- **Water** is important.（水很重要。）—— 泛指水\n- **The water** in the bottle is hot.（瓶子里的水是热的。）—— 特指\n\n**3. 三餐、球类、学科前：**\n- have **breakfast**（吃早餐）、have **lunch**（吃午餐）、have **dinner**（吃晚餐）\n- play **football**（踢足球）、play **basketball**（打篮球）\n- study **math**（学数学）、study **English**（学英语）\n\n**4. 某些专有名词前：**\n- **China**（中国）、**Beijing**（北京）\n- **Mount Everest**（珠穆朗玛峰）、**Lake Baikal**（贝加尔湖）"
+        },
+        {
+          "type": "rule",
+          "title": "the 的发音",
+          "content": "- 在辅音前读 /ðə/：the book /ðə bʊk/\n- 在元音前读 /ði/：the apple /ði ˈæpl/"
+        },
+        {
+          "type": "mistake",
+          "title": "常见错误",
+          "content": "### 用法不能脱离语境\n- the 可以指前文出现的对象，也可以指双方在现场或背景中能确定的对象；I have the book. 不因首次提到 book 就必然错误。\n- 泛指狗这类动物可用 Dogs ...；指某几只明确的狗可用 The dogs ...。\n- play football 谈踢足球运动；the football match 谈某一场明确比赛。\n- play the piano 是常见演奏乐器表达，但不应无条件把 play piano 当作错误。\n判断冠词须同时看泛指/特指、词组用途和具体表达要求。"
+        }
+      ],
+      "reason": "纠正首次提及、乐器与已有限定词的冠词绝对化表述。"
+    },
+    {
+      "code": "article_04",
+      "expected_sections": [
+        {
+          "type": "rule",
+          "title": "什么是零冠词？",
+          "content": "零冠词是指名词前**不用任何冠词**的情况。"
+        },
+        {
+          "type": "rule",
+          "title": "不用冠词的情况",
+          "content": "**1. 泛指的复数名词：**\n- **Dogs** are friendly.（狗是友好的。）\n- **Cats** like fish.（猫喜欢鱼。）\n- **Books** are important.（书很重要。）\n\n**2. 不可数名词泛指：**\n- **Water** is important.（水很重要。）\n- **Music** makes me happy.（音乐让我开心。）\n- **Love** is beautiful.（爱是美好的。）\n\n**3. 三餐前：**\n- have **breakfast**（吃早餐）\n- have **lunch**（吃午餐）\n- have **dinner**（吃晚餐）\n- before **supper**（晚饭前）\n\n**4. 球类、棋类运动前：**\n- play **football**（踢足球）\n- play **basketball**（打篮球）\n- play **chess**（下棋）\n- play **tennis**（打网球）\n\n**5. 学科、语言前：**\n- study **math**（学数学）\n- study **English**（学英语）\n- study **Chinese**（学中文）\n- speak **French**（说法语）\n\n**6. 节日、季节、月份、星期前：**\n- **Spring** is warm.（春天很温暖。）\n- **Summer** is hot.（夏天很热。）\n- **Christmas** is coming.（圣诞节快到了。）\n- **January** is the first month.（一月是第一个月。）\n- **Monday** is the first day.（周一是第一天。）\n\n**7. 交通方式（by + 交通工具）：**\n- by **bus**（坐公交车）\n- by **bike**（骑自行车）\n- by **plane**（坐飞机）\n- by **train**（坐火车）\n- on **foot**（步行）—— 注意用 on\n\n**8. 某些固定搭配：**\n- go to **school**（去上学）\n- go to **bed**（去睡觉）\n- go to **church**（去做礼拜）\n- at **home**（在家）\n- at **night**（在晚上）\n- at **work**（在工作）\n- at **table**（在吃饭）\n\n**9. 称呼语或独一无二的职位前：**\n- They made him **captain** of the team.（他们让他当队长。）\n- He was elected **president**.（他被选为总统。）"
+        },
+        {
+          "type": "rule",
+          "title": "零冠词 vs 定冠词 对比",
+          "content": "| 零冠词（泛指） | 定冠词 the（特指） |\n|--------------|------------------|\n| **Dogs** are friendly.（狗是友好的。） | **The dogs** in the park are friendly.（公园里的狗很友好。） |\n| **Water** is important.（水很重要。） | **The water** in the bottle is hot.（瓶子里的水是热的。） |\n| I play **football**.（我踢足球。） | I like **the** football match.（我喜欢那场足球赛。） |\n| She studies **math**.（她学数学。） | **The** math teacher is kind.（数学老师很和蔼。） |"
+        },
+        {
+          "type": "mistake",
+          "title": "常见错误",
+          "content": "❌ 错误：I go to **the** school every day.（go to school 是固定搭配，不加 the）\n✅ 正确：I go to **school** every day.\n\n❌ 错误：I play **the** basketball.（球类前不加 the）\n✅ 正确：I play **basketball**.\n\n❌ 错误：I have **the** breakfast at 7.（三餐前不加 the）\n✅ 正确：I have **breakfast** at 7.\n\n❌ 错误：I go to bed at **the** night.（at night 是固定搭配）\n✅ 正确：I go to bed at **night**."
+        }
+      ],
+      "revised_sections": [
+        {
+          "type": "rule",
+          "title": "什么是零冠词？",
+          "content": "零冠词是指名词前**不用任何冠词**的情况。"
+        },
+        {
+          "type": "rule",
+          "title": "不用冠词的情况",
+          "content": "**1. 泛指的复数名词：**\n- **Dogs** are friendly.（狗是友好的。）\n- **Cats** like fish.（猫喜欢鱼。）\n- **Books** are important.（书很重要。）\n\n**2. 不可数名词泛指：**\n- **Water** is important.（水很重要。）\n- **Music** makes me happy.（音乐让我开心。）\n- **Love** is beautiful.（爱是美好的。）\n\n**3. 三餐前：**\n- have **breakfast**（吃早餐）\n- have **lunch**（吃午餐）\n- have **dinner**（吃晚餐）\n- before **supper**（晚饭前）\n\n**4. 球类、棋类运动前：**\n- play **football**（踢足球）\n- play **basketball**（打篮球）\n- play **chess**（下棋）\n- play **tennis**（打网球）\n\n**5. 学科、语言前：**\n- study **math**（学数学）\n- study **English**（学英语）\n- study **Chinese**（学中文）\n- speak **French**（说法语）\n\n**6. 节日、季节、月份、星期前：**\n- **Spring** is warm.（春天很温暖。）\n- **Summer** is hot.（夏天很热。）\n- **Christmas** is coming.（圣诞节快到了。）\n- **January** is the first month.（一月是第一个月。）\n- **Monday** is the first day.（周一是第一天。）\n\n**7. 交通方式（by + 交通工具）：**\n- by **bus**（坐公交车）\n- by **bike**（骑自行车）\n- by **plane**（坐飞机）\n- by **train**（坐火车）\n- on **foot**（步行）—— 注意用 on\n\n**8. 某些固定搭配：**\n- go to **school**（去上学）\n- go to **bed**（去睡觉）\n- go to **church**（去做礼拜）\n- at **home**（在家）\n- at **night**（在晚上）\n- at **work**（在工作）\n- at **table**（在吃饭）\n\n**9. 称呼语或独一无二的职位前：**\n- They made him **captain** of the team.（他们让他当队长。）\n- He was elected **president**.（他被选为总统。）\n\n以上零冠词用法有语境范围，不表示这些名词永远不能带冠词。go to school 常指去上学，go to the school 可指前往某所已知学校建筑；普通用餐 have breakfast 与特指的 the breakfast we ordered、一次丰盛早餐 a large breakfast 要区分。"
+        },
+        {
+          "type": "rule",
+          "title": "零冠词 vs 定冠词 对比",
+          "content": "| 零冠词（泛指） | 定冠词 the（特指） |\n|--------------|------------------|\n| **Dogs** are friendly.（狗是友好的。） | **The dogs** in the park are friendly.（公园里的狗很友好。） |\n| **Water** is important.（水很重要。） | **The water** in the bottle is hot.（瓶子里的水是热的。） |\n| I play **football**.（我踢足球。） | I like **the** football match.（我喜欢那场足球赛。） |\n| She studies **math**.（她学数学。） | **The** math teacher is kind.（数学老师很和蔼。） |"
+        },
+        {
+          "type": "mistake",
+          "title": "常见错误",
+          "content": "### 避免绝对化判断\n- 表示学生上学常说 go to school；访客去某所明确学校建筑可说 go to the school，不能仅凭 the 判错。\n- 普通运动名称常用 play basketball；特指某场比赛可用 watch the basketball match。\n- 一般说 have breakfast；特指已知某顿早餐可以用 the breakfast。\n- 表示夜间的常见搭配 at night 不加 the；其他带限定修饰的语境需要另行分析。"
+        }
+      ],
+      "reason": "区分活动惯用语与明确建筑/具体事物，不把零冠词范围扩成永远禁用冠词。"
+    }
+  ]
+}

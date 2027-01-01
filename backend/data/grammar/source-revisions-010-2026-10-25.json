@@ -1,0 +1,141 @@
+{
+  "review_method": "assistant_content_revision",
+  "changes": [
+    {
+      "code": "pronoun_06",
+      "expected_sections": [
+        {
+          "type": "rule",
+          "title": "什么是不定代词？",
+          "content": "不定代词（Indefinite Pronouns）用来指代**不确定的人或事物**，不指明具体的名词。"
+        },
+        {
+          "type": "rule",
+          "title": "常用不定代词清单",
+          "content": "**1. some / any（一些）：**\n\n|  | 用法 | 例句 |\n|--|------|------|\n| some | 肯定句 | I have **some** books.（我有一些书。） |\n| some | 请求/邀请（希望得到肯定回答） | Would you like **some** tea?（你想喝茶吗？） |\n| any | 否定句 | I don't have **any** books.（我没有任何书。） |\n| any | 疑问句 | Do you have **any** books?（你有书吗？） |\n\n**2. many / much / a lot of（许多）：**\n\n|  | 修饰 | 例句 |\n|--|------|------|\n| many | 可数名词复数 | I have **many** books.（我有很多书。） |\n| much | 不可数名词 | I don't have **much** time.（我没有很多时间。） |\n| a lot of | 可数/不可数都可以 | I have **a lot of** books. / I have **a lot of** time. |\n\n**3. few / a few / little / a little（少量）：**\n\n|  | 修饰 | 含义 | 例句 |\n|--|------|------|------|\n| few | 可数名词复数 | 很少（几乎没有） | I have **few** friends.（我几乎没有朋友。） |\n| a few | 可数名词复数 | 有一些 | I have **a few** friends.（我有一些朋友。） |\n| little | 不可数名词 | 很少（几乎没有） | I have **little** time.（我几乎没有时间。） |\n| a little | 不可数名词 | 有一些 | I have **a little** time.（我有一些时间。） |\n\n**4. all / both / each / every（全部/每个）：**\n\n|  | 含义 | 例句 |\n|--|------|------|\n| all | 全部（三者或以上） | **All** the students passed the exam.（所有学生都通过了考试。） |\n| both | 两者都 | **Both** of my parents are teachers.（我父母都是老师。） |\n| each | 每一个（强调个体） | **Each** student has a book.（每个学生都有一本书。） |\n| every | 每一个（强调全体） | **Every** student must take the exam.（每个学生都必须参加考试。） |\n\n**5. other / another（其他/另一个）：**\n\n|  | 含义 | 例句 |\n|--|------|------|\n| other | 其他的（修饰复数或不可数） | Do you have **other** questions?（你还有其他问题吗？） |\n| another | 另一个（单数） | I need **another** chance.（我需要另一次机会。） |\n| the other | 另一个（两者中的） | I have two books. One is new, **the other** is old.（我有两本书，一本是新的，另一本是旧的。） |\n\n**6. none / neither / either（都不/任一）：**\n\n|  | 含义 | 例句 |\n|--|------|------|\n| none | 没有一个（三者或以上） | **None** of the students passed.（没有一个学生通过。） |\n| neither | 两者都不 | **Neither** answer is correct.（两个答案都不对。） |\n| either | 两者任一 | You can sit on **either** side.（你可以坐任何一边。） |\n\n**7. one / ones（一个/一些）：**\n\n|  | 含义 | 例句 |\n|--|------|------|\n| one | 一个（代替前面提到的名词） | I have a red pen and a blue **one**.（我有一支红笔和一支蓝笔。） |\n| ones | 一些（复数） | I like the big **ones**.（我喜欢大的那些。） |"
+        },
+        {
+          "type": "rule",
+          "title": "some 与 any 的区别",
+          "content": "some 常用于肯定陈述或希望肯定回应的请求/邀请；any 常用于否定或不预设有无的提问。\n这不是肯定/否定/疑问句中的互斥禁令：You may choose any book. 中 any 表任意一本；Would you like any more tea? 等问法也可成立。\n命题应给出明确语义或仅有一个符合结构的选项，不把some/any作为仅凭问号就能唯一确定的二选一。"
+        },
+        {
+          "type": "rule",
+          "title": "few / a few 与 little / a little 的区别",
+          "content": "|  | 肯定含义 | 否定含义 |\n|--|---------|---------|\n| 可数名词 | a few（有一些） | few（几乎没有） |\n| 不可数名词 | a little（有一些） | little（几乎没有） |\n\n**对比：**\n- I have **a few** friends.（我有一些朋友。）—— 肯定\n- I have **few** friends.（我几乎没有朋友。）—— 否定\n- I have **a little** time.（我有一些时间。）—— 肯定\n- I have **little** time.（我几乎没有时间。）—— 否定"
+        },
+        {
+          "type": "rule",
+          "title": "不定代词和限定词用法",
+          "content": "some、any、many、much、each、every 等词在不同句子里的用法不完全一样：\n\n- **Some** are red. —— some 单独代替人或物，可以理解为代词。\n- **Some books** are new. —— some 放在名词前限定 books，更精确地说是限定词用法。\n- **Every student** has a book. —— every 不单独使用，后面要跟单数可数名词。\n\n> 小学教材常把这些词放在“不定代词”单元一起学。学习时要同时注意：它是否单独代替名词，还是放在名词前面。"
+        },
+        {
+          "type": "mistake",
+          "title": "常见错误",
+          "content": "❌ 错误：I don't have **some** books.（否定句用 any）\n✅ 正确：I don't have **any** books.\n\n❌ 错误：I have **many** time.（time 不可数，用 much）\n✅ 正确：I have **much** time. / I have **a lot of** time.\n\n❌ 错误：I have **few** money.（money 不可数，用 little）\n✅ 正确：I have **little** money.\n\n❌ 错误：**Every** of the students passed.（every 不能单独使用）\n✅ 正确：**Every** student passed. / **All** of the students passed.\n\n---"
+        }
+      ],
+      "revised_sections": [
+        {
+          "type": "rule",
+          "title": "什么是不定代词？",
+          "content": "不定代词（Indefinite Pronouns）用来指代**不确定的人或事物**，不指明具体的名词。"
+        },
+        {
+          "type": "rule",
+          "title": "常用不定代词清单",
+          "content": "**1. some / any（一些）：**\n\n|  | 用法 | 例句 |\n|--|------|------|\n| some | 肯定句 | I have **some** books.（我有一些书。） |\n| some | 请求/邀请（希望得到肯定回答） | Would you like **some** tea?（你想喝茶吗？） |\n| any | 否定句 | I don't have **any** books.（我没有任何书。） |\n| any | 疑问句 | Do you have **any** books?（你有书吗？） |\n\n**2. many / much / a lot of（许多）：**\n\n|  | 修饰 | 例句 |\n|--|------|------|\n| many | 可数名词复数 | I have **many** books.（我有很多书。） |\n| much | 不可数名词 | I don't have **much** time.（我没有很多时间。） |\n| a lot of | 可数/不可数都可以 | I have **a lot of** books. / I have **a lot of** time. |\n\n**3. few / a few / little / a little（少量）：**\n\n|  | 修饰 | 含义 | 例句 |\n|--|------|------|------|\n| few | 可数名词复数 | 很少（几乎没有） | I have **few** friends.（我几乎没有朋友。） |\n| a few | 可数名词复数 | 有一些 | I have **a few** friends.（我有一些朋友。） |\n| little | 不可数名词 | 很少（几乎没有） | I have **little** time.（我几乎没有时间。） |\n| a little | 不可数名词 | 有一些 | I have **a little** time.（我有一些时间。） |\n\n**4. all / both / each / every（全部/每个）：**\n\n|  | 含义 | 例句 |\n|--|------|------|\n| all | 全部（三者或以上） | **All** the students passed the exam.（所有学生都通过了考试。） |\n| both | 两者都 | **Both** of my parents are teachers.（我父母都是老师。） |\n| each | 每一个（强调个体） | **Each** student has a book.（每个学生都有一本书。） |\n| every | 每一个（强调全体） | **Every** student must take the exam.（每个学生都必须参加考试。） |\n\n**5. other / another（其他/另一个）：**\n\n|  | 含义 | 例句 |\n|--|------|------|\n| other | 其他的（修饰复数或不可数） | Do you have **other** questions?（你还有其他问题吗？） |\n| another | 另一个（单数） | I need **another** chance.（我需要另一次机会。） |\n| the other | 另一个（两者中的） | I have two books. One is new, **the other** is old.（我有两本书，一本是新的，另一本是旧的。） |\n\n**6. none / neither / either（都不/任一）：**\n\n|  | 含义 | 例句 |\n|--|------|------|\n| none | 没有一个（三者或以上） | **None** of the students passed.（没有一个学生通过。） |\n| neither | 两者都不 | **Neither** answer is correct.（两个答案都不对。） |\n| either | 两者任一 | You can sit on **either** side.（你可以坐任何一边。） |\n\n**7. one / ones（一个/一些）：**\n\n|  | 含义 | 例句 |\n|--|------|------|\n| one | 一个（代替前面提到的名词） | I have a red pen and a blue **one**.（我有一支红笔和一支蓝笔。） |\n| ones | 一些（复数） | I like the big **ones**.（我喜欢大的那些。） |\n\n表中数量和名词搭配是入门助记，不能全当绝对边界：all可与不可数名词搭配all the water；none也可表示不可数数量为零，不限三个以上。other可在限定语中修饰单数，如one other child；every还有every two weeks等数词短语用法。"
+        },
+        {
+          "type": "rule",
+          "title": "some 与 any 的区别",
+          "content": "some 常用于肯定陈述或希望肯定回应的请求/邀请；any 常用于否定或不预设有无的提问。\n这不是肯定/否定/疑问句中的互斥禁令：You may choose any book. 中 any 表任意一本；Would you like any more tea? 等问法也可成立。\n命题应给出明确语义或仅有一个符合结构的选项，不把some/any作为仅凭问号就能唯一确定的二选一。"
+        },
+        {
+          "type": "rule",
+          "title": "few / a few 与 little / a little 的区别",
+          "content": "|  | 肯定含义 | 否定含义 |\n|--|---------|---------|\n| 可数名词 | a few（有一些） | few（几乎没有） |\n| 不可数名词 | a little（有一些） | little（几乎没有） |\n\n**对比：**\n- I have **a few** friends.（我有一些朋友。）—— 肯定\n- I have **few** friends.（我几乎没有朋友。）—— 否定\n- I have **a little** time.（我有一些时间。）—— 肯定\n- I have **little** time.（我几乎没有时间。）—— 否定"
+        },
+        {
+          "type": "rule",
+          "title": "不定代词和限定词用法",
+          "content": "some、any、many、much、each、every 等词在不同句子里的用法不完全一样：\n\n- **Some** are red. —— some 单独代替人或物，可以理解为代词。\n- **Some books** are new. —— some 放在名词前限定 books，更精确地说是限定词用法。\n- **Every student** has a book. —— every 不单独使用，后面要跟单数可数名词。\n\n> 小学教材常把这些词放在“不定代词”单元一起学。学习时要同时注意：它是否单独代替名词，还是放在名词前面。"
+        },
+        {
+          "type": "mistake",
+          "title": "常见错误",
+          "content": "若只表达一本书也没有，常说I do not have any books.；I do not have some books.在否定某些特定书等语境也可有不同意思，不能只凭否定句就把some一概判错。\nmany通常配可数复数，much配不可数；给定时间长度可用much time，给定金钱数量少可用little money。\nEvery of the students不是本课常用结构，可改Every student或All of the students；every two weeks等数词短语另有结构，不能混为单独every of。"
+        }
+      ],
+      "reason": "清除some/any章节内部矛盾及all/none/other/every的数量搭配绝对化。"
+    },
+    {
+      "code": "present_simple_01",
+      "expected_sections": [
+        {
+          "type": "rule",
+          "title": "什么是一般现在时？",
+          "content": "一般现在时（Simple Present Tense）表示**经常发生的动作、习惯、客观真理或现在的状态**。它不强调动作正在进行，而是说明\"通常是这样\"。"
+        },
+        {
+          "type": "rule",
+          "title": "六大时态总览中的位置",
+          "content": "| 时态 | 结构 |\n|------|------|\n| **一般现在时** ⭐ | 主语 + 动词原形（三单 +s） |"
+        },
+        {
+          "type": "rule",
+          "title": "一眼判断",
+          "content": "一般现在时常回答“平时怎么样”，而不是“此刻正在做什么”。\n\n- 习惯：I **get up** at seven every day.\n- 事实：The sun **rises** in the east.\n- 状态：Amy **likes** music."
+        },
+        {
+          "type": "rule",
+          "title": "学习路线",
+          "content": "1. 先判断句子表示习惯、事实还是状态。\n2. 看主语是否为 he、she、it 或单数名词。\n3. 肯定句注意第三人称单数动词变化。\n4. 否定和疑问句正确使用 do / does。\n5. 最后检查频率副词和时间状语的位置。\n\nbe和情态动词另按相应结构处理；实义动词使用does后回原形，并非每个三单主语后的所有词都加s。"
+        },
+        {
+          "type": "rule",
+          "title": "与现在进行时快速对比",
+          "content": "- He **plays** football every Sunday. —— 经常发生，用一般现在时。\n- He **is playing** football now. —— 此刻正在发生，用现在进行时。"
+        },
+        {
+          "type": "rule",
+          "title": "入门自测",
+          "content": "1. 描述日常习惯：My father ___ to work every day. (walk / walks)\n2. 明确按每周固定课表的习惯，用一般现在时：We ___ English on Mondays. (have / has)\n3. Does she ___ milk? (likes / like)\n答案：1. walks；2. have；3. like。"
+        }
+      ],
+      "revised_sections": [
+        {
+          "type": "rule",
+          "title": "什么是一般现在时？",
+          "content": "一般现在时（Simple Present Tense）表示**经常发生的动作、习惯、客观真理或现在的状态**。它不强调动作正在进行，而是说明\"通常是这样\"。"
+        },
+        {
+          "type": "rule",
+          "title": "六大时态总览中的位置",
+          "content": "| 时态 | 结构 |\n|------|------|\n| **一般现在时** ⭐ | 主语 + 动词原形（三单 +s） |"
+        },
+        {
+          "type": "rule",
+          "title": "一眼判断",
+          "content": "一般现在时常回答“平时怎么样”，而不是“此刻正在做什么”。\n\n- 习惯：I **get up** at seven every day.\n- 事实：The sun **rises** in the east.\n- 状态：Amy **likes** music.\n\n概括科学规律常用一般现在时；这不禁止报告某次过去自然事件，如The sun rose in the east yesterday.。把过去报告的科学内容按当时视角后移也需看语境，不能宣布客观真理所有场合永远不许过去形式。"
+        },
+        {
+          "type": "rule",
+          "title": "学习路线",
+          "content": "1. 先判断句子表示习惯、事实还是状态。\n2. 看主语是否为 he、she、it 或单数名词。\n3. 肯定句注意第三人称单数动词变化。\n4. 否定和疑问句正确使用 do / does。\n5. 最后检查频率副词和时间状语的位置。\n\nbe和情态动词另按相应结构处理；实义动词使用does后回原形，并非每个三单主语后的所有词都加s。"
+        },
+        {
+          "type": "rule",
+          "title": "与现在进行时快速对比",
+          "content": "- He **plays** football every Sunday. —— 经常发生，用一般现在时。\n- He **is playing** football now. —— 此刻正在发生，用现在进行时。"
+        },
+        {
+          "type": "rule",
+          "title": "入门自测",
+          "content": "1. 描述日常习惯：My father ___ to work every day. (walk / walks)\n2. 明确按每周固定课表的习惯，用一般现在时：We ___ English on Mondays. (have / has)\n3. Does she ___ milk? (likes / like)\n答案：1. walks；2. have；3. like。"
+        }
+      ],
+      "reason": "明确科学规律概括与某次过去自然事件不同，不得把The sun rose一概判错。"
+    }
+  ]
+}

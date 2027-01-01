@@ -1,0 +1,931 @@
+{
+  "adjective_01": [
+    {
+      "type": "rule",
+      "title": "形容词是什么？",
+      "content": "形容词（Adjective）是用来**描述名词特征**的词，说明人或事物的性质、状态、颜色、大小、形状等。比如：\n- a **big** apple（一个大苹果）—— big 描述 apple 的大小\n- a **happy** girl（一个开心的女孩）—— happy 描述 girl 的情绪\n- a **red** car（一辆红色的车）—— red 描述 car 的颜色"
+    },
+    {
+      "type": "rule",
+      "title": "形容词的分类",
+      "content": "**1. 按意义分类：**\n- 性质形容词：big、small、good、bad、beautiful\n- 颜色形容词：red、blue、green、yellow、black、white\n- 材质形容词：wooden（木制的）、metal（金属的）、cotton（棉的）\n- 来源形容词：Chinese（中国的）、English（英国的）、American（美国的）\n- 数量形容词：some、many、few、several\n\n**2. 按音节分类：**\n- 单音节：big、small、tall、short、fast\n- 双音节：happy、careful\n- 多音节：beautiful、interesting、difficult、important\n\n**3. 按功能分类：**\n- 定语形容词（放在名词前）：a **good** student\n- 表语形容词（放在 be 后）：The student is **good**."
+    },
+    {
+      "type": "rule",
+      "title": "形容词在句子中的作用",
+      "content": "**1. 作定语（修饰名词，放在名词前）：**  \n- a **tall** boy（一个高个子男孩）\n- a **beautiful** flower（一朵美丽的花）\n- an **interesting** book（一本有趣的书）\n\n**2. 作表语（放在 be 动词后）：**  \n- The boy is **tall**.（这个男孩很高。）\n- The flower is **beautiful**.（这朵花很美。）\n- The book is **interesting**.（这本书很有趣。）\n\n**3. 作宾语补足语（补充说明宾语）：**  \n- The news made her **happy**.（这个消息让她很开心。）\n- We found the movie **boring**.（我们觉得这部电影很无聊。）"
+    },
+    {
+      "type": "rule",
+      "title": "找形容词的三步法",
+      "content": "1. **找名词**：看看哪个词在说明人或事物的特点。\n2. **看位置**：它常在名词前，或在 be、look、feel、sound 等系动词后。\n3. **问“什么样”**：能回答“什么样的人或事物”，通常就是形容词。\n\n例：`The little dog looks very happy.`\n\n- little 回答“什么样的 dog”，在名词前作定语；\n- happy 说明 dog 的状态，在 looks 后作表语；\n- very 只是加强 happy 的程度，是副词，不是形容词。"
+    },
+    {
+      "type": "rule",
+      "title": "形容词与副词快速辨析",
+      "content": "| 要修饰的对象 | 通常选什么词 | 例子 |\n|---|---|---|\n| 名词 | 形容词 | a **careful** girl |\n| 系动词后的主语状态 | 形容词 | The girl is **careful**. |\n| 动作 | 副词 | The girl writes **carefully**. |\n\n不要看到 `-ly` 才判断副词，也不要认为所有 `-ly` 词都是副词：friendly、lovely 常作形容词；fast 既可作形容词，也可作副词。"
+    },
+    {
+      "type": "rule",
+      "title": "形容词学习路线",
+      "content": "1. 先掌握“名词前、系动词后”两个基本位置；\n2. 再学习比较级，用于两者比较；\n3. 然后学习最高级，用于三者或三者以上比较；\n4. 最后处理不规则变化和多个形容词的顺序。"
+    },
+    {
+      "type": "rule",
+      "title": "形容词入门自测",
+      "content": "1. It is a ___ day.（sunny / sunnily）\n2. The soup smells ___.（good / well）\n3. She sings ___.（beautiful / beautifully）\n4. Tom is ___ than Jack.（tall / taller）\n\n答案：1. sunny；2. good；3. beautifully；4. taller。"
+    },
+    {
+      "type": "mistake",
+      "title": "常见错误：形容词位置",
+      "content": "❌ 错误：She is teacher good.（形容词应放在名词前或 be 后）  \n✅ 正确：She is a **good** teacher.（定语：good 放在 teacher 前）  \n✅ 正确：The teacher is **good**.（表语：good 放在 is 后）\n\n❌ 错误：I have a red big ball.（多个形容词排序不当）  \n✅ 正确：I have a **big red** ball.（大小在前，颜色在后）\n\n---"
+    }
+  ],
+  "adverb_01": [
+    {
+      "type": "rule",
+      "title": "副词是什么？",
+      "content": "副词（Adverb）是用来**修饰动词、形容词或其他副词**的词，说明动作的时间、地点、方式、程度等。比如：\n- He runs **quickly**.（他跑得快。）—— quickly 修饰动词 runs\n- She is **very** happy.（她非常开心。）—— very 修饰形容词 happy\n- He speaks English **quite** well.（他英语说得相当好。）—— quite 修饰副词 well"
+    },
+    {
+      "type": "rule",
+      "title": "副词的分类",
+      "content": "**1. 按意义分类：**\n- 时间副词：now、today、yesterday、tomorrow、soon、later\n- 地点副词：here、there、inside、outside、up、down\n- 方式副词：quickly、slowly、carefully、happily、hard\n- 程度副词：very、quite、rather、too、almost、enough\n- 频率副词：always、usually、often、sometimes、seldom、never\n\n**2. 按构成分类：**\n- 简单副词：now、then、here、there、fast、hard、well\n- 形容词 + ly：quick → quickly、happy → happily、careful → carefully\n- 特殊形式：good → well、fast → fast、hard → hard（注意：hard 和 hardly 意思不同）"
+    },
+    {
+      "type": "rule",
+      "title": "副词在句子中的作用",
+      "content": "**1. 修饰动词（说明动作的方式、时间、地点等）：**\n- She sings **beautifully**.（她唱歌唱得很好听。）\n- He arrived **early**.（他到得很早。）\n- They play **here** every day.（他们每天在这里玩。）\n\n**2. 修饰形容词（表示程度）：**\n- She is **very** tall.（她非常高。）\n- The movie is **quite** interesting.（这部电影相当有趣。）\n- He is **too** young.（他太小了。）\n\n**3. 修饰其他副词（表示程度）：**\n- He runs **very** quickly.（他跑得非常快。）\n- She speaks English **quite** well.（她英语说得相当好。）\n\n**4. 修饰整个句子（表示态度或评价）：**\n- **Luckily**, he passed the exam.（幸运的是，他通过了考试。）\n- **Obviously**, she is right.（显然，她是对的。）\n- **Maybe** he will come.（也许他会来。）"
+    },
+    {
+      "type": "rule",
+      "title": "副词的位置",
+      "content": "**1. 方式副词：通常放在动词后或句末**\n- She sings **beautifully**.\n- He runs **fast**.\n\n**2. 频率副词：放在 be 动词/助动词后，实义动词前**\n- He is **always** late.（be 动词后）\n- She has **never** been to Beijing.（助动词后）\n- He **often** plays football.（实义动词前）\n\n**3. 程度副词：位置依具体词而定，very/quite 等常前置，enough 修饰形容词或副词时常后置**\n- She is **very** tall.\n- The movie is **quite** interesting.\n\n**4. 时间副词：通常放在句首或句末**\n- **Yesterday**, I went to the park.\n- I will go **tomorrow**."
+    },
+    {
+      "type": "rule",
+      "title": "找副词的三步法",
+      "content": "1. **先找它修饰谁**：动词、形容词、另一个副词，还是整句话？\n2. **再问补充什么信息**：怎样、何时、何地、多久一次、到什么程度？\n3. **最后看位置**：频率副词、程度副词和方式副词的位置规律不同。\n\n例：`Lucy often reads very quietly at night.`\n\n- often 说明多久读一次，是频率副词；\n- very 修饰 quietly，说明程度；\n- quietly 说明怎样读，是方式副词；\n- at night 是介词短语，在句中作时间状语。"
+    },
+    {
+      "type": "rule",
+      "title": "形容词与副词快速对比",
+      "content": "- The boy is **quiet**. —— quiet 描写 boy，是形容词。\n- The boy reads **quietly**. —— quietly 说明怎样读，是副词。\n- This is a **fast** train. —— fast 修饰 train，是形容词。\n- The train runs **fast**. —— fast 修饰 runs，是副词。\n\n判断时要看它在句中做什么，不能只看拼写。"
+    },
+    {
+      "type": "rule",
+      "title": "多个状语的常见顺序",
+      "content": "句末同时出现方式、地点和时间信息时，常见顺序是：\n\n> 方式 + 地点 + 时间\n\n- She sang **beautifully at the party last night**.\n- We played **happily in the park yesterday**.\n\n这是一种常见表达顺序，不是不能改变的死规则。为了强调时间，也可以把时间状语放在句首：`Yesterday, we played happily in the park.`"
+    },
+    {
+      "type": "rule",
+      "title": "副词入门自测",
+      "content": "1. The baby sleeps ___.（quiet / quietly）\n2. He is ___ careful.（very / carefully）\n3. She ___ goes to school by bus.（usually / beautiful）\n4. 找出句中的副词：`Tom runs very fast.`\n\n答案：1. quietly；2. very；3. usually；4. very、fast。"
+    },
+    {
+      "type": "mistake",
+      "title": "常见错误",
+      "content": "规范书面表达里，描述唱得好常用 She sings well.，不能把 good 当作所有动词后的通用方式词。\n有些副词与形容词同形，如 fast；部分口语或固定表达也使用平形副词。判断要看具体词、语域和语境，不从“没有 ly”直接判错。\nHe really likes music. / He likes music very much. 均可；不能把 very 当作任意动词的前置修饰语。"
+    }
+  ],
+  "article_01": [
+    {
+      "type": "rule",
+      "title": "冠词是什么？",
+      "content": "冠词（Article）是放在**名词前**的词，用来限定名词的含义。英语只有 3 个冠词：**a、an、the**。"
+    },
+    {
+      "type": "rule",
+      "title": "冠词的分类",
+      "content": "| 类型 | 冠词 | 含义 |\n|------|------|------|\n| 不定冠词 | a、an | 泛指\"一个\"，不特指哪个 |\n| 定冠词 | the | 特指\"这个/那个\"，双方都知道是哪一个 |\n| 零冠词 | （不用冠词） | 某些情况下名词前不加冠词 |"
+    },
+    {
+      "type": "rule",
+      "title": "冠词在句子中的作用",
+      "content": "冠词放在名词前，限定名词的范围：\n- **A** dog is running.（一只狗在跑。）—— 不确定是哪只狗\n- **The** dog is running.（那只狗在跑。）—— 特指某只狗"
+    },
+    {
+      "type": "rule",
+      "title": "冠词和名词怎样合作",
+      "content": "冠词不能脱离名词单独使用。先看名词是不是单数可数名词，再看是泛指还是特指。\n\n| 想表达的意思 | 常用形式 | 例子 |\n|----------------|----------|------|\n| 某一个，不特指 | a/an + 单数可数名词 | a book / an apple |\n| 双方都知道的特定人或物 | the + 名词 | the book on the desk |\n| 一类事物或概念 | 复数/不可数名词前常用零冠词 | Cats are cute. / Milk is good for us. |"
+    },
+    {
+      "type": "rule",
+      "title": "选冠词的四步法",
+      "content": "1. **看名词**：是单数可数、复数可数，还是不可数？\n2. **看含义**：是泛指“某一个”，还是特指“就是那个”？\n3. **看语境**：是不是第一次提到？双方是不是都知道？\n4. **听发音**：如果选 a/an，根据后面单词的开头音选择。"
+    },
+    {
+      "type": "rule",
+      "title": "一个场景看懂 a 和 the",
+      "content": "> I saw **a dog** in the park. **The dog** was playing with a ball.\n\n- 第一句第一次提到这只狗，读者还不知道是哪一只，用 a。\n- 第二句再次提到同一只狗，双方都知道是哪只，用 the。"
+    },
+    {
+      "type": "tip",
+      "title": "记忆口诀",
+      "content": "**首次泛指 a/an，元音开头 an 当先；再提特指要用 the，一类概念常不添。**"
+    },
+    {
+      "type": "rule",
+      "title": "冠词入门自测",
+      "content": "1. I have ___ orange. (a / an)\n2. There is ___ cat under the chair. ___ cat is black. (a / the)\n3. ___ water is important to us. (The / 零冠词)\n4. My sister can play ___ piano. (the / 零冠词)\n\n**答案：**1. an；2. a, The；3. 零冠词；4. the。"
+    },
+    {
+      "type": "mistake",
+      "title": "常见错误",
+      "content": "I have an apple. 中 apple 以元音音素开头，泛指一个苹果时用 an。\nShe is a teacher. 可泛指职业；She is the teacher. 可指双方确定的那位教师，不能无语境判错。\n首次提及也可因共同现场而特指；a/an 根据紧随词的首音素选择，不只看首字母。"
+    }
+  ],
+  "basic_pattern_01": [
+    {
+      "type": "rule",
+      "title": "什么是基本句型？",
+      "content": "本课程用五种常见基本结构帮助分析简单陈述句：SV、SVO、SVP、SVOO、SVOC。它们是本阶段的分析工具，不声称所有英语句式或所有语法体系只能分成这五类。判断时要看本句结构与动词的具体用法。"
+    },
+    {
+      "type": "rule",
+      "title": "五大基本句型一览",
+      "content": "| # | 句型 | 结构 | 例句 |\n|---|------|------|------|\n| 1 | SV | 主语 + 不及物动词 | Birds **fly**. |\n| 2 | SVO | 主语 + 及物动词 + 宾语 | I **like** apples. |\n| 3 | SVP | 主语 + 系动词 + 表语 | She **is** happy. |\n| 4 | SVOO | 主语 + 动词 + 间接宾语 + 直接宾语 | He **gave** me a book. |\n| 5 | SVOC | 主语 + 动词 + 宾语 + 宾补 | We **call** him Tom. |"
+    },
+    {
+      "type": "rule",
+      "title": "如何判断句型",
+      "content": "### 先看本句实际结构，不只看动词名单\n- 某用法不带宾语，如 Birds fly.，可按SV分析。\n- 及物用法带一个宾语，如 She made a paper boat.，按SVO分析。\n- 系动词接表语，如 She looks happy.，按SVP分析。\n- 动词带接受者与物品两个宾语，如 He gave me a book.，按SVOO分析。\n- 宾语后有补充其状态或身份的内容，如 They made me happy.，按SVOC分析。\n同一动词可以有多种用法，不能看到make、give等拼写就把所有句子归为一种。"
+    },
+    {
+      "type": "rule",
+      "title": "五种句型的关系",
+      "content": "五种基础陈述句骨架可以从主语S与谓语V理解，区别在动词后面是否有宾语、表语或宾补。句子表面语序还可能因疑问、祈使等调整，不把S+V的骨架图误解为任何句子的第一个词一定是主语。"
+    },
+    {
+      "type": "rule",
+      "title": "判断句型的四步法",
+      "content": "1. 先去掉时间、地点、方式等状语，看句子骨架。\n2. 找主语和完整谓语。\n3. 看动词后是宾语、表语，还是两个宾语。\n4. 如果宾语后还有内容，检查它是第二个宾语还是宾语补足语。"
+    },
+    {
+      "type": "rule",
+      "title": "骨架与修饰语",
+      "content": "- The little bird **sings** beautifully in the tree every morning.\n- 去掉定语和状语，核心是 Bird sings. → SV。\n\n- My good friend **gave** me a lovely book yesterday.\n- 去掉修饰语，核心是 Friend gave me a book. → SVOO。\n\n> 句子可以很长，但基本骨架仍可能很简单。"
+    },
+    {
+      "type": "mistake",
+      "title": "易混对比",
+      "content": "- He gave **me a book**. —— me ≠ a book，是双宾语，SVOO。\n- We call **him Tom**. —— him = Tom，Tom 说明 him 是谁，SVOC。\n- She is **happy**. —— is 是系动词，happy 是表语，SVP。"
+    },
+    {
+      "type": "tip",
+      "title": "记忆口诀",
+      "content": "**先找主谓看动词，不及物后不带宾；系动词后跟表语，一宾两宾要分清；宾后说明人或物，那是宾补来补充。**"
+    },
+    {
+      "type": "rule",
+      "title": "句型入门自测",
+      "content": "1. Birds fly. 属于哪种句型？\n2. Amy likes music. 属于哪种句型？\n3. The soup tastes good. 属于哪种句型？\n4. Dad bought me a bike. 属于哪种句型？\n5. We keep the room clean. 属于哪种句型？\n\n**答案：**1. SV；2. SVO；3. SVP；4. SVOO；5. SVOC。\n\n---"
+    }
+  ],
+  "conjunction_01": [
+    {
+      "type": "rule",
+      "title": "连词是什么？",
+      "content": "连词（Conjunction）用来**连接词、短语或句子**，表示它们之间的关系。"
+    },
+    {
+      "type": "rule",
+      "title": "连词的分类",
+      "content": "| 类型 | 作用 | 常见连词 |\n|------|------|---------|\n| 并列连词 | 连接平等的词/句 | and、but、or、so、for、yet |\n| 从属连词 | 引导从句 | because、although、if、when、while、that、whether |"
+    },
+    {
+      "type": "rule",
+      "title": "连词连接什么",
+      "content": "连词可以连接三个层次的内容：\n\n- **词与词**：Tom **and** Amy；\n- **短语与短语**：in the morning **or** after school；\n- **分句与分句**：I stayed home **because** it rained.\n\n连接平行内容时，两边的结构最好保持一致：\n\n- She likes **singing and dancing**.（两个 V-ing 结构）\n- ❌ She likes **singing and to dance**.（初学阶段避免结构不平行）"
+    },
+    {
+      "type": "rule",
+      "title": "先判断逻辑关系",
+      "content": "选择连词时，不要只看中文意思，要先看前后关系：\n\n| 关系 | 常用连词 | 例子 |\n|---|---|---|\n| 并列、递进 | and | I washed the apple **and** ate it. |\n| 转折 | but | It is small **but** strong. |\n| 选择 | or | Tea **or** milk? |\n| 结果 | so | It rained, **so** we stayed home. |\n| 原因 | because | We stayed home **because** it rained. |\n| 条件 | if | **If** it is sunny, we will play outside. |\n| 时间 | when | Call me **when** you arrive. |\n| 让步 | although | **Although** he was tired, he kept working. |"
+    },
+    {
+      "type": "rule",
+      "title": "选择连词的三步法",
+      "content": "1. 圈出连词前后要连接的两部分；\n2. 判断它们是并列、转折、选择、原因、结果、条件还是时间关系；\n3. 检查两边结构是否完整、逻辑是否重复。\n\n例：`I was tired, ___ I finished my homework.` 前后意思有转折，所以填 **but**。"
+    },
+    {
+      "type": "rule",
+      "title": "句子连接的常见边界",
+      "content": "- because 表原因，so 表结果；标准英语中通常不把二者成对放在同一主从结构里。\n- although/though 表让步，but 表转折；通常不把二者成对重复使用。\n- if、when 引导将来时间或条件从句时，小学阶段常用“主将从现”：`If it rains, we will stay home.`\n- and、but 可以在一个较长句子中各自连接不同层次的内容，关键是结构清楚。"
+    },
+    {
+      "type": "rule",
+      "title": "连词入门自测",
+      "content": "1. I like apples ___ bananas.（and / because）\n2. It was cold, ___ he opened the window.（but / so）\n3. We stayed home ___ it rained.（because / or）\n4. ___ you study hard, you will improve.（If / But）\n\n答案：1. and；2. but；3. because；4. If。"
+    },
+    {
+      "type": "mistake",
+      "title": "常见错误",
+      "content": "❌ 错误：I like apples **and** oranges but bananas.（but 后面只放 bananas，没有说清“对香蕉怎么样”）\n✅ 正确：I like apples **and** oranges, but I don't like bananas.\n\n> and 和 but 可以出现在同一个句子里，关键是它们要连接结构完整、关系清楚的内容。\n\n---"
+    }
+  ],
+  "conjunction_03": [
+    {
+      "type": "rule",
+      "title": "什么是从属连词？",
+      "content": "从属连词（Subordinating Conjunctions）用来引导**从句**（不能独立使用的句子），连接主句和从句。"
+    },
+    {
+      "type": "rule",
+      "title": "常用从属连词",
+      "content": "### 时间类\n| 连词 | 含义 | 例句 |\n|------|------|------|\n| when | 当……时 | I was doing homework **when** Mom came home. |\n| while | 在……期间 | **While** I was reading, the phone rang. |\n| before | 在……之前 | Wash your hands **before** you eat. |\n| after | 在……之后 | **After** I finished homework, I watched TV. |\n| until / till | 直到 | I waited **until** he came. |\n| as soon as | 一……就 | I'll call you **as soon as** I arrive. |\n| since | 自从 | I've lived here **since** I was born. |\n\n### 原因类\n| 连词 | 含义 | 例句 |\n|------|------|------|\n| because | 因为 | I stayed at home **because** it was raining. |\n| since | 既然 | **Since** you are tired, you can rest. |\n| as | 由于 | **As** it is late, let's go home. |\n\n### 条件类\n| 连词 | 含义 | 例句 |\n|------|------|------|\n| if | 如果 | **If** it rains, I will stay at home. |\n| unless | 除非 | I won't go **unless** you go with me. |\n\n### 让步类\n| 连词 | 含义 | 例句 |\n|------|------|------|\n| although / though | 虽然 | **Although** he is young, he is smart. |\n| even though | 即使 | **Even though** it rained, we went out. |\n\n### 目的/结果类\n| 连词 | 含义 | 例句 |\n|------|------|------|\n| so that | 以便 | I study hard **so that** I can pass the exam. |\n| so ... that | 如此……以至于 | It is **so** hot **that** I can't sleep. |\n\n### 比较类\n| 连词 | 含义 | 例句 |\n|------|------|------|\n| as ... as | 和……一样 | She is **as** tall **as** her mother. |\n| than | 比 | He is taller **than** me. |"
+    },
+    {
+      "type": "rule",
+      "title": "重要规则",
+      "content": "### 常见从属结构的使用边界\n规范完整复合句中，从属分句与主句组合：When I got home, Mom was cooking.\n但对话回答 Why ...? 时 Because ... 可以作自然短答，不能把“从句不能独立”当成任何话语场景都适用的禁令。\n标准的同层原因—结果结构通常不把 because 与 so 成对重复；although/though 与 but 同理。它们可在更长句的不同层次分别出现，要看结构。\nif 表将来条件时，基础常见结构为从句现在时、主句将来表达；if 另有“是否”等含义，不能把规则推广到所有if从句。"
+    },
+    {
+      "type": "mistake",
+      "title": "常见错误",
+      "content": "检查从属结构时先判断关系、用途与层次。\nBecause he was sick, he did not come. 是完整原因结构；He was sick, so he did not come. 是相应并列结果结构。\nIf it rains tomorrow, we will stay home. 是基础将来条件句；不能因此声称if后在任何情况下都禁止will。"
+    }
+  ],
+  "interjection_01": [
+    {
+      "type": "rule",
+      "title": "感叹词是什么？",
+      "content": "感叹词（Interjection）是用来**表达情感**的词，通常独立使用，不与其他句子成分发生语法关系。"
+    },
+    {
+      "type": "rule",
+      "title": "常用感叹词",
+      "content": "| 感叹词 | 表达的情感 | 例句 |\n|--------|-----------|------|\n| oh | 惊讶、醒悟 | **Oh**, I see!（哦，我明白了！） |\n| wow | 惊叹、赞叹 | **Wow**, how beautiful!（哇，多美啊！） |\n| ah | 赞叹、醒悟 | **Ah**, what a surprise!（啊，真是个惊喜！） |\n| hey | 打招呼、引起注意 | **Hey**, what's up?（嘿，怎么了？） |\n| hi | 打招呼 | **Hi**, how are you?（嗨，你好吗？） |\n| hello | 打招呼 | **Hello**, nice to meet you.（你好，很高兴认识你。） |\n| goodbye / bye | 告别 | **Goodbye**, see you tomorrow.（再见，明天见。） |\n| please | 请求 | **Please**, help me.（请帮帮我。） |\n| thanks / thank you | 感谢 | **Thank you** very much.（非常感谢。） |\n| sorry | 道歉 | **Sorry**, I'm late.（对不起，我迟到了。） |\n| excuse me | 打扰、借过 | **Excuse me**, may I come in?（打扰一下，我可以进来吗？） |\n| ouch | 疼痛 | **Ouch**, that hurts!（哎哟，好疼！） |\n| oops | 小失误 | **Oops**, I dropped it.（哎呀，我掉了。） |\n| hmm | 思考 | **Hmm**, let me think.（嗯，让我想想。） |\n| shh | 安静 | **Shh**, be quiet.（嘘，安静。） |\n| bravo | 喝彩 | **Bravo**, well done!（好极了，做得好！） |\n| alas | 遗憾（较正式） | **Alas**, he failed.（唉，他失败了。） |"
+    },
+    {
+      "type": "rule",
+      "title": "感叹词的用法",
+      "content": "**1. 独立使用，后面用感叹号：**\n- **Wow!** What a beautiful girl!\n- **Oh!** I forgot my homework.\n\n**2. 放在句首，后面用逗号：**\n- **Oh**, I see.（哦，我明白了。）\n- **Well**, let me think about it.（嗯，让我想想。）\n\n**3. 与 what / how 构成感叹句：**\n- **What** a beautiful day!（多美的天气！）\n- **How** beautiful the girl is!（这个女孩多美啊！）"
+    },
+    {
+      "type": "mistake",
+      "title": "常见错误",
+      "content": "❌ 错误：**Oh** I see.（感叹词后应加标点）\n✅ 正确：**Oh!** I see. / **Oh**, I see.\n\n❌ 错误：**excuse I**, may I come in?（excuse me 是固定搭配）\n✅ 正确：**Excuse me**, may I come in?"
+    }
+  ],
+  "noun_01": [
+    {
+      "type": "rule",
+      "title": "名词是什么？",
+      "content": "名词（Noun）是用来表示人、事物、地点或抽象概念的名称的词。比如：\n- 人：teacher、boy、Mary\n- 事物：book、water、music\n- 地点：school、park、Beijing\n- 抽象概念：love、time、happiness"
+    },
+    {
+      "type": "rule",
+      "title": "名词的分类",
+      "content": "名词可以从不同角度分类：\n\n**1. 按可数性：**\n- 可数名词（countable）：能数，有单复数，如 apple→apples\n- 不可数名词（uncountable）：不能数，没有复数，如 water、rice\n\n**2. 按构成：**\n- 普通名词：一般名称，如 student、city\n- 专有名词：特定的人名、地名，首字母大写，如 China、Tom\n\n**3. 按组成：**\n- 个体名词：单个的人或物，如 boy、tree\n- 集合名词：一群人或物，如 family、class"
+    },
+    {
+      "type": "rule",
+      "title": "名词在句子中的作用",
+      "content": "名词在句子中可以做：\n\n**1. 主语（动作的执行者）：**  \nThe dog barks.（dog 是主语）\n\n**2. 宾语（动作的承受者）：**  \nI like apples.（apples 是宾语）\n\n**3. 表语（说明主语的身份或特征）：**  \nShe is a teacher.（teacher 是表语）\n\n**4. 定语（修饰另一个名词）：**  \na school bus（school 修饰 bus）"
+    },
+    {
+      "type": "rule",
+      "title": "认识名词的四个问题",
+      "content": "看到一个名词，可以按下面四个问题继续判断：\n\n1. **它表示什么？** 人、事物、地点还是抽象概念？\n2. **它能不能一个一个数？** 能数的是可数名词，不能直接数的是不可数名词。\n3. **它是普通名称还是专有名称？** 专有名词的首字母通常要大写。\n4. **它在句中做什么？** 可能作主语、宾语、表语，也可能放在介词后。\n\n例：`Lucy drinks two glasses of water at school.`\n\n- Lucy 是人名、专有名词，作主语；\n- glasses 是可数名词复数；\n- water 是不可数名词，通过 two glasses of 表示数量；\n- school 是地点名词，放在介词 at 后。"
+    },
+    {
+      "type": "rule",
+      "title": "名词小组怎样组成",
+      "content": "名词常常不是独自出现，而是和限定词、数词、形容词组成“名词小组”：\n\n> 限定词 + 数词 + 形容词 + 名词\n\n- **the two red apples**\n- **my three new books**\n- **some useful information**\n\n名词是小组的中心。判断单复数、冠词和动词形式时，都要先看这个中心名词。"
+    },
+    {
+      "type": "rule",
+      "title": "名词学习路线",
+      "content": "1. 先分清普通名词和专有名词；\n2. 再分清可数名词和不可数名词；\n3. 可数名词继续学习单复数；\n4. 表示“谁的”时学习名词所有格；\n5. 最后把名词放进句子，判断它作主语、宾语还是表语。"
+    },
+    {
+      "type": "rule",
+      "title": "名词入门自测",
+      "content": "1. 哪个是专有名词？（city / Beijing）\n2. 哪个是不可数名词？（book / homework）\n3. two ___（child / children）\n4. a piece of ___（information / informations）\n5. `The cat likes fish.` 中 cat 和 fish 分别作什么成分？\n\n答案：1. Beijing；2. homework；3. children；4. information；5. cat 作主语，fish 作宾语。"
+    },
+    {
+      "type": "mistake",
+      "title": "常见错误：可数与不可数混用",
+      "content": "❌ 错误：I need some informations.（information 是不可数名词，不能加 -s）  \n✅ 正确：I need some information.\n\n❌ 错误：She has many homeworks.（homework 是不可数名词，不能用 many）  \n✅ 正确：She has much homework. / She has a lot of homework.\n\n❌ 错误：I want a bread.（bread 是不可数名词，不能直接加 a）  \n✅ 正确：I want some bread. / I want a piece of bread.\n\n---"
+    }
+  ],
+  "numeral_01": [
+    {
+      "type": "rule",
+      "title": "数词是什么？",
+      "content": "数词（Numeral）用来表示**数量或顺序**。"
+    },
+    {
+      "type": "rule",
+      "title": "数词的分类",
+      "content": "| 类型 | 作用 | 例子 |\n|------|------|------|\n| 基数词 | 表示数量（多少个） | one、two、three、ten、hundred |\n| 序数词 | 表示顺序（第几个） | first、second、third、tenth、hundredth |"
+    },
+    {
+      "type": "rule",
+      "title": "基数词和序数词的核心区别",
+      "content": "- 问 **How many?**（多少），用基数词：There are **three** books.\n- 问 **Which one?**（第几个），用序数词：This is the **third** book.\n- 基数词重点是“数量”，序数词重点是“次序”。\n\n| 场景 | 基数词 | 序数词 |\n|------|----------|----------|\n| 赛跑 | Three students are running. | Tom is the first. |\n| 书本 | I have five books. | I like the second book. |\n| 楼层 | The building has ten floors. | We live on the fifth floor. |"
+    },
+    {
+      "type": "rule",
+      "title": "数词在句子中的位置",
+      "content": "**1. 放在名词前表示数量或顺序：**\n\n- **two** apples\n- the **first** lesson\n\n**2. 单独做主语、宾语或表语：**\n\n- **Two** are red. （两个是红色的。）\n- I need **three**. （我需要三个。）\n- Tom is the **first**. （汤姆是第一名。）\n\n**3. 用在日期、时间、年龄、价格和编号中：**\n\n- May **fifth**\n- at **seven** o'clock\n- **ten** years old\n- **twenty** yuan\n- Lesson **Three**"
+    },
+    {
+      "type": "rule",
+      "title": "怎样选基数词或序数词",
+      "content": "1. 看问题问“多少”还是“第几”。\n2. 看名词前是否表示排列顺序。\n3. 看序数词前是否已经有物主代词等限定词。\n\n- the first day\n- my second book（有 my，不再加 the）"
+    },
+    {
+      "type": "tip",
+      "title": "记忆口诀",
+      "content": "**多少个，用基数；第几个，用序数。序数前面常有 the，有了 my 就不再加 the。**"
+    },
+    {
+      "type": "mistake",
+      "title": "常见错误",
+      "content": "❌ 错误：Today is my **three** birthday.  \n✅ 正确：Today is my **third** birthday.\n\n❌ 错误：He is **first** student to arrive.  \n✅ 正确：He is **the first** student to arrive.\n\n❌ 错误：This is **the my second** book.  \n✅ 正确：This is **my second** book."
+    },
+    {
+      "type": "rule",
+      "title": "数词入门自测",
+      "content": "1. I have ___ pencils. (three / third)\n2. Sunday is the ___ day of the week in many English calendars. (one / first)\n3. This is my ___ visit to Beijing. (two / second)\n\n**答案：**1. three；2. first；3. second。\n\n---"
+    }
+  ],
+  "pos_intro_01": [
+    {
+      "type": "rule",
+      "title": "1. 什么是词性？",
+      "content": "词性是词的语法类别，如名词、动词、形容词、副词。它与“在句中作主语、宾语、表语”等句子成分不同。\n同一个词可以在不同句子中充当不同成分；同一个拼写也可能在不同用法中属于不同词性，例如 a fast train 中 fast 是形容词，run fast 中 fast 是副词。学习时看词在具体语境中的用法，不把“词性”和“句子岗位”简单等同。"
+    },
+    {
+      "type": "rule",
+      "title": "2. 为什么要学习词性？",
+      "content": "学会词性，可以帮助我们完成三件重要的事：\n\n1. **认单词**：不仅知道单词的中文意思，还知道它是什么词。\n2. **读句子**：找到句子中的“谁”“做什么”“怎么样”，更容易理解句意。\n3. **会表达**：把单词放到合适的位置，写出正确、完整的句子。\n\n例如：\n\n- I like **apples**. —— apples 是名词，表示喜欢的事物。\n- I like **happy songs**. —— happy 是形容词，放在名词 songs 前面进行描述。\n- The children sing **happily**. —— happily 是副词，说明“怎样唱”。\n\n学习词性不是为了死记名称，而是为了看懂单词之间怎样合作。"
+    },
+    {
+      "type": "rule",
+      "title": "3. 小学阶段要掌握的十大词性",
+      "content": "1. **名词（noun，n.）**：表示人、事物、地点或抽象概念的名称，如 teacher、book、Beijing、love。\n2. **代词（pronoun，pron.）**：代替名词，避免重复，如 I、you、he、she、they。\n3. **动词（verb，v.）**：表示动作或状态，如 run、read、is、have。\n4. **形容词（adjective，adj.）**：描述人或事物的特征，如 happy、big、red。\n5. **副词（adverb，adv.）**：说明动作怎样、何时、何地发生，也可以修饰形容词，如 quickly、today、very。\n6. **冠词（article，art.）**：放在名词前，帮助说明是“一个”还是“特定的”，包括 a、an、the。\n7. **数词（numeral，num.）**：表示数量或顺序，如 one、ten、first、second。\n8. **介词（preposition，prep.）**：表示时间、地点、方向等关系，如 in、on、at、to。\n9. **连词（conjunction，conj.）**：连接单词、短语或句子，如 and、but、because。\n10. **感叹词（interjection，interj.）**：表达惊喜、赞叹、疼痛等感情，如 oh、wow、ouch。\n\n> 提醒：缩写 n.、v.、adj.、adv. 等经常出现在词典和单词表里。认识它们，就能更快读懂词典。"
+    },
+    {
+      "type": "rule",
+      "title": "4. 十大词性的五支队伍",
+      "content": "为了方便理解，可以把十大词性分成五支“词语小队”：\n\n### 主角队：名词、代词\n\n- 名词负责说出“是谁、是什么”。\n- 代词可以代替前面已经提到的名词。\n- Tom has a dog. **He** likes **it** very much.\n\n### 行动队：动词\n\n- 动词说明主角“做什么”或“处于什么状态”。\n- Birds **fly**. / The sky **is** blue.\n\n### 描写与限定队：形容词、副词、冠词、数词\n\n- 形容词描写名词：a **beautiful** flower。\n- 副词补充动作或程度：run **quickly** / **very** tall。\n- 冠词帮助限定名词：**a** book / **the** book。\n- 数词告诉我们数量或顺序：**three** books / the **first** lesson。\n\n### 关系与连接队：介词、连词\n\n- 介词表示关系：on the desk、at seven、to school。\n- 连词负责连接：Tom **and** Amy / small **but** strong。\n\n### 心情队：感叹词\n\n- 感叹词可以相对独立地表达感情：**Wow!** **Oh!** **Ouch!**"
+    },
+    {
+      "type": "rule",
+      "title": "5. 一句话里的十种词性",
+      "content": "看下面这句话，十大词性正在一起“工作”：\n\n> **Wow! The two happy boys run quickly to school, but they stop at the gate.**  \n> 哇！那两个快乐的男孩快速跑向学校，但是他们在大门口停了下来。\n\n- **Wow** —— 感叹词，表达惊喜。\n- **The** —— 冠词，限定 boys。\n- **two** —— 数词，说明男孩的数量。\n- **happy** —— 形容词，描述 boys。\n- **boys / school / gate** —— 名词，表示人、地点和事物。\n- **run / stop** —— 动词，表示动作。\n- **quickly** —— 副词，说明怎样跑。\n- **to / at** —— 介词，表示方向和地点关系。\n- **but** —— 连词，连接前后两个意思有转折的部分。\n- **they** —— 代词，代替前面已经出现的 boys。\n\n这说明：词性不是十份互不相干的知识，而是十种可以在一句话里互相配合的角色。"
+    },
+    {
+      "type": "rule",
+      "title": "6. 词性之间怎样合作？",
+      "content": "### 围绕名词组成“名词小组”\n\n冠词、数词和形容词经常站在名词前面：\n\n> the + two + happy + boys  \n> 冠词 + 数词 + 形容词 + 名词\n\n名词是这个小组的中心，其他词帮助我们把它说得更清楚。\n\n### 围绕动词补充动作信息\n\n副词可以说明动作的方式、时间或频率：\n\n- run **quickly** —— 怎样跑；\n- play **today** —— 什么时候玩；\n- **often** read —— 多久做一次。\n\n### 用介词建立关系\n\n- **in** the box —— 在盒子里；\n- **at** seven —— 在七点；\n- **to** school —— 向学校。\n\n### 用连词把内容接起来\n\n- Tom **and** Amy；\n- small **but** strong；\n- I stayed home **because** it rained."
+    },
+    {
+      "type": "rule",
+      "title": "7. 从位置寻找词性线索",
+      "content": "单词在句子里的位置，常常能给我们判断词性的线索：\n\n- **冠词、数词、形容词**常出现在名词前：a small dog、three red apples。\n- **动词**常出现在主语后面：Birds fly. / She reads.\n- **副词**常出现在动词附近：run quickly、often reads。\n- **介词**后面常接名词或代词：with Tom、for her、in the room。\n- **连词**常出现在需要连接的两部分之间：tea and milk、tired but happy。\n\n但是，位置只是线索，不是唯一答案。判断词性时，还要看单词的意思和它在句子中的作用。"
+    },
+    {
+      "type": "rule",
+      "title": "8. 同一个单词可以有不同词性",
+      "content": "有些英语单词会根据句子中的工作改变词性，所以不能只看单词本身。\n\n### water\n\n- Please drink some **water**. —— water 表示“水”，是名词。\n- Please **water** the flowers. —— water 表示“浇水”，是动词。\n\n### fast\n\n- It is a **fast** train. —— fast 描写名词 train，是形容词。\n- The train runs **fast**. —— fast 说明怎样运行，是副词。\n\n判断口诀：\n\n> 同一个词身份会变，放进句子再判断。"
+    },
+    {
+      "type": "rule",
+      "title": "9. 判断词性的三步法",
+      "content": "遇到一个单词时，可以按下面三步判断：\n\n1. **看意思**：它表示名称、动作、特征、数量、关系，还是感情？\n2. **看位置**：它站在名词前、主语后、动词附近，还是两个部分中间？\n3. **看作用**：它在给谁起名、描述谁、修饰谁、代替谁或连接谁？\n\n例如，在 `The little dog runs quickly.` 中：\n\n- dog 表示事物名称，是名词；\n- little 描写 dog，是形容词；\n- runs 表示动作，是动词；\n- quickly 说明怎样跑，是副词。\n\n不要只凭单词结尾判断词性。`-ly` 常见于副词，但 friendly 是形容词；fast 虽然没有 `-ly`，也可以作副词。"
+    },
+    {
+      "type": "mistake",
+      "title": "10. 常见易错、记忆口诀与入门自测",
+      "content": "### 常见易错\n\n❌ He runs **quick**.  \n✅ He runs **quickly**. —— 修饰动作 runs，用副词。\n\n❌ **Me** like English.  \n✅ **I** like English. —— 句首作主语，用主格代词 I。\n\n❌ She has **a red three apples**.  \n✅ She has **three red apples**. —— 数词通常放在形容词前，复数名词前不用 a。\n\n❌ I like **happy**.  \n✅ I like **happy songs**. —— happy 是形容词，需要修饰名词 songs。\n\n### 记忆口诀\n\n> 名代做主角，动词说行动；  \n> 形副来描写，冠数帮名词；  \n> 介词表关系，连词来连接；  \n> 感叹表心情，十类组成句。\n\n### 入门自测\n\n说出加粗单词的词性：\n\n1. The **cat** sleeps.  \n2. It is a **red** apple.  \n3. She sings **beautifully**.  \n4. We play **in** the park.  \n5. **Oh!** It is raining.\n\n答案：1. 名词；2. 形容词；3. 副词；4. 介词；5. 感叹词。\n\n---"
+    }
+  ],
+  "preposition_01": [
+    {
+      "type": "rule",
+      "title": "介词是什么？",
+      "content": "介词常表示名词/代词与其他内容之间的关系，如时间、地点、方向、方式。基础教学中，常与名词、代词或动名词组成介词短语，如 on the desk、with him、before leaving。同一拼写在其他结构中可能有副词等用法，须结合具体句子分析。"
+    },
+    {
+      "type": "rule",
+      "title": "介词的分类",
+      "content": "| 类型 | 作用 | 常见介词 |\n|------|------|---------|\n| 时间介词 | 表示时间 | in、on、at、before、after、during、since、for |\n| 方位介词 | 表示位置/方向 | in、on、at、under、behind、between、next to、near |\n| 方式介词 | 表示方式/手段 | by、with、in、without |\n| 其他介词 | 表示原因/目的等 | about、for、of、from、like、as |"
+    },
+    {
+      "type": "rule",
+      "title": "介词在句子中的作用",
+      "content": "介词常与后面的补足内容组成介词短语，作表语、状语或定语。\nThe book is on the desk. —— on the desk 表位置，作表语。\nI study in the morning. —— in the morning 作时间状语。\nThe girl in red is my sister. —— in red 修饰 girl，作定语。\n这些是基础常见结构，不推导成英语里介词在任何语境都必须后接一个明示名词的绝对规则。"
+    },
+    {
+      "type": "rule",
+      "title": "介词短语的结构",
+      "content": "介词不能只背一个词，要和后面的对象一起学习：\n\n> 介词 + 名词 / 宾格代词 / 动名词\n\n- with **Tom**\n- for **her**\n- before **dinner**\n- by **reading**\n\n介词后用人称代词时，要用宾格：`for me`、`with him`，不能说 `for I`、`with he`。"
+    },
+    {
+      "type": "rule",
+      "title": "选择介词的四步法",
+      "content": "1. **判断关系**：是时间、地点、方向、方式，还是对象？\n2. **缩小范围**：例如时间关系再区分时刻、日期和较长时间。\n3. **看固定搭配**：如 listen to、look at、be good at。\n4. **放回句子检查意思**：同一个介词在不同场景中可能有不同含义。\n\n例：`The class begins ___ eight ___ Monday.`\n\n- eight 是具体时刻，用 **at**；\n- Monday 是具体某一天，用 **on**；\n- 完整句：`The class begins at eight on Monday.`"
+    },
+    {
+      "type": "rule",
+      "title": "一张图景理解 in / on / at",
+      "content": "- 时间像“大盒子”：**in** 2026、**in** October、**in** the morning；\n- 日历上的“一页”：**on** Monday、**on** October 5th；\n- 钟表上的“一个点”：**at** seven、**at** noon；\n- 地点也可从范围理解：in the room、on the desk、at the bus stop。\n\n这只是入门线索，遇到固定表达仍要单独记忆，如 at night、in the afternoon。"
+    },
+    {
+      "type": "rule",
+      "title": "介词入门自测",
+      "content": "1. ___ Monday（in / on / at）\n2. ___ six o'clock（in / on / at）\n3. The cat is ___ the box.（in / because）\n4. Please come with ___.（I / me）\n\n答案：1. on；2. at；3. in；4. me。"
+    },
+    {
+      "type": "mistake",
+      "title": "常见错误",
+      "content": "❌ 错误：I go to school **in** Monday.（星期前用 on）\n✅ 正确：I go to school **on** Monday.\n\n❌ 错误：She was born **in** July 1st.（具体日期用 on）\n✅ 正确：She was born **on** July 1st.\n\n---"
+    }
+  ],
+  "preposition_02": [
+    {
+      "type": "rule",
+      "title": "时间介词是什么？",
+      "content": "时间介词用来表示**动作发生的时间**。"
+    },
+    {
+      "type": "rule",
+      "title": "常用时间介词",
+      "content": "### in / on / at（最重要的三个）\n\n| 介词 | 用法 | 例句 |\n|------|------|------|\n| **in** | 年、月、季节、世纪、上午/下午/晚上 | in 2024、in January、in spring、in the 21st century、in the morning |\n| **on** | 星期、具体日期、节日、某一天 | on Monday、on July 1st、on Christmas Day、on my birthday |\n| **at** | 具体时刻、中午/夜晚、节日 | at 8 o'clock、at noon、at night、at Christmas |\n\n**详细对比：**\n\n|  | in | on | at |\n|--|----|----|-----|\n| 年 | in 2024 | — | — |\n| 月 | in January | — | — |\n| 季节 | in spring | — | — |\n| 星期 | — | on Monday | — |\n| 日期 | — | on July 1st | — |\n| 时刻 | — | — | at 8 o'clock |\n| 上午/下午 | in the morning | — | — |\n| 中午 | — | — | at noon |\n| 晚上 | in the evening | — | at night |\n| 节日 | — | on Christmas Day | at Christmas |\n\n### before / after（在……之前/之后）\n- **before** class（课前）\n- **after** school（放学后）\n- **before** 2020（2020 年之前）\n- **after** lunch（午饭后）\n\n### during（在……期间）\n- **during** the summer（在夏天期间）\n- **during** the class（在课上）\n- **during** the holiday（在假期期间）\n\n### since / for（自从/持续）\n- **since** 2020（自从 2020 年）\n- **since** last Monday（自从上周一）\n- **for** two hours（持续两小时）\n- **for** three years（持续三年）\n\n### from ... to ...（从……到……）\n- **from** Monday **to** Friday（从周一到周五）\n- **from** 8 **to** 10（从 8 点到 10 点）\n- **from** Beijing **to** Shanghai（从北京到上海）"
+    },
+    {
+      "type": "tip",
+      "title": "时间介词口诀",
+      "content": "**in/on/at 口诀：**  \n年月季节 in 前来，  \n星期日期 on 不忘，  \n具体时刻 at 在前。"
+    },
+    {
+      "type": "mistake",
+      "title": "常见错误",
+      "content": "❌ 错误：I go to school **in** Monday.\n✅ 正确：I go to school **on** Monday.\n\n❌ 错误：She was born **in** July 1st.\n✅ 正确：She was born **on** July 1st.\n\n❌ 错误：I get up **in** 6 o'clock.\n✅ 正确：I get up **at** 6 o'clock.\n\n❌ 错误：I have lived here **since** 3 years.（since 接时间点）\n✅ 正确：I have lived here **for** 3 years. / **since** 3 years ago.\n\n---"
+    }
+  ],
+  "preposition_04": [
+    {
+      "type": "rule",
+      "title": "常用其他介词",
+      "content": "### about（关于/大约）\n- a book **about** animals（一本关于动物的书）\n- talk **about** the weather（谈论天气）\n- **about** 10 o'clock（大约 10 点）\n- **about** 5 km（大约 5 公里）\n\n### for（为了/因为/持续）\n- a gift **for** you（给你的礼物）\n- **for** two hours（持续两小时）\n- **for** breakfast（作为早餐）\n- I'm sorry **for** being late.（为迟到道歉）\n\n### of（……的/属于）\n- the name **of** the book（书的名字）\n- a cup **of** tea（一杯茶）\n- the capital **of** China（中国的首都）\n- a photo **of** my family（一张我家人的照片）\n\n### from（从/来自）\n- come **from** Beijing（来自北京）\n- **from** Monday to Friday（从周一到周五）\n- a gift **from** Tom（来自汤姆的礼物）\n- prevent ... **from** ...（阻止……）\n\n### with（和/用/带有）\n- go **with** me（和我一起去）\n- write **with** a pen（用笔写）\n- a house **with** a garden（带花园的房子）\n- **with** your help（在你的帮助下）\n\n### without（没有/不）\n- **without** your help（没有你的帮助）\n- go **without** breakfast（不吃早餐就去）\n- **without** doubt（毫无疑问）\n\n### like（像/喜欢）\n- She looks **like** her mother.（她看起来像她妈妈。）\n- I **like** music.（我喜欢音乐。）—— like 做实义动词\n\n### as（作为/像/因为）\n- **as** a teacher（作为一名老师）\n- **as** tall as you（和你一样高）\n- **as** you know（如你所知）\n\n### by（被/通过/在……旁边）\n- written **by** Lu Xun（鲁迅写的）\n- go **by** bus（坐公交车去）\n- **by** the window（在窗边）\n- **by** 8 o'clock（在 8 点之前）"
+    },
+    {
+      "type": "rule",
+      "title": "介词搭配（常考）",
+      "content": "**be good at（擅长）**\n- She is good at **English**.\n\n**be afraid of（害怕）**\n- I am afraid of **dogs**.\n\n**be interested in（对……感兴趣）**\n- He is interested in **science**.\n\n**be different from（与……不同）**\n- My answer is different from **yours**.\n\n**listen to（听）**\n- Listen **to** the teacher.\n\n**look at（看）**\n- Look **at** the blackboard.\n\n**wait for（等待）**\n- Wait **for** me.\n\n**think about（考虑）**\n- Think **about** it.\n\n**depend on（依赖）**\n- It depends **on** the weather."
+    },
+    {
+      "type": "mistake",
+      "title": "常见错误",
+      "content": "❌ 错误：I am interested **at** music.（interested 后接 in）\n✅ 正确：I am interested **in** music.\n\n❌ 错误：She is good **in** English.（good 后接 at）\n✅ 正确：She is good **at** English.\n\n❌ 错误：Listen **the** teacher.（listen 后接 to）\n✅ 正确：Listen **to** the teacher.\n\n❌ 错误：I go to school **by** foot.（步行用 on foot）\n✅ 正确：I go to school **on** foot."
+    }
+  ],
+  "pronoun_01": [
+    {
+      "type": "rule",
+      "title": "代词是什么？",
+      "content": "代词（Pronoun）是用来**代替名词或名词短语**的词，避免重复。比如：\n- **Tom** is my friend. → **He** is my friend.（he 代替 Tom）\n- I like **the book**. → I like **it**.（it 代替 the book）"
+    },
+    {
+      "type": "rule",
+      "title": "代词的分类",
+      "content": "| 类型 | 作用 | 例子 |\n|------|------|------|\n| 人称代词（主格） | 做主语 | I、you、he、she、it、we、they |\n| 人称代词（宾格） | 做宾语 | me、you、him、her、it、us、them |\n| 物主代词（形容词性） | 修饰名词，表示\"谁的\" | my、your、his、her、its、our、their |\n| 物主代词（名词性） | 单独使用，= 形容词性 + 名词 | mine、yours、his、hers、ours、theirs（its 通常没有独立形式） |\n| 反身代词 | 表示\"自己\" | myself、yourself、himself、herself、itself、ourselves、themselves |\n| 指示代词 | 指代人或事物 | this、that、these、those |\n| 不定代词 | 指代不确定的人或事物 | some、any、many、few、all、both、each、every |\n| 疑问代词 | 用于提问 | who、whom、whose、what、which |\n| 关系代词 | 引导定语从句 | who、whom、whose、which、that |\n| 相互代词 | 表示彼此、相互 | each other、one another |"
+    },
+    {
+      "type": "rule",
+      "title": "代词在句子中的作用",
+      "content": "**1. 做主语：**\n- **He** is a student.（他是学生。）\n- **They** are playing football.（他们在踢足球。）\n\n**2. 做宾语：**\n- I like **him**.（我喜欢他。）\n- She gave **me** a book.（她给了我一本书。）\n\n**3. 做表语：**\n- It is **me**.（是我。）\n- The winner is **her**.（获胜者是她。）"
+    },
+    {
+      "type": "rule",
+      "title": "代词选择四步法",
+      "content": "遇到空格需要选择代词时，可以按四步判断：\n\n1. **先找代替谁**：代词指的是人、事物，还是前面的一整件事？\n2. **再看句中位置**：在动词前做主语，还是在动词、介词后做宾语？\n3. **判断是否表示“谁的”**：后面有名词，用形容词性物主代词；后面没有名词，用名词性物主代词。\n4. **检查单复数和远近**：一个还是多个，离说话人近还是远。\n\n例：`Amy is my friend. I often play with ___.`\n\n- 空格代替 Amy；\n- 位于介词 with 后，做宾语；\n- Amy 是女生、单数；\n- 所以填 **her**。"
+    },
+    {
+      "type": "rule",
+      "title": "一张关系图看懂常用代词",
+      "content": "以“我”为例：\n\n- **I** read. —— 我来做动作，主格；\n- Tom helps **me**. —— 动作指向我，宾格；\n- This is **my** book. —— 后面还有名词 book，形容词性物主代词；\n- This book is **mine**. —— 后面不再接名词，名词性物主代词；\n- I made it **myself**. —— 强调“我自己”，反身代词。\n\n换成 he、she、we、they 时，也可以沿着同样的路线判断。"
+    },
+    {
+      "type": "rule",
+      "title": "指代要清楚",
+      "content": "代词虽然能避免重复，但必须让读者知道它代替谁。\n\n- Tom told Jack that **he** won. —— he 可能指 Tom，也可能指 Jack，意思不清楚。\n- Tom told Jack, “**You** won.” —— 用直接引语后，指代清楚。\n- Tom won, and **he** told Jack the news. —— he 明确指 Tom。\n\n写句子时，如果一个代词可能指向两个人或两件事，就应重复名词或改写句子。"
+    },
+    {
+      "type": "rule",
+      "title": "代词入门自测",
+      "content": "1. ___ am a student.（I / Me）\n2. Please help ___.（we / us）\n3. This is ___ ruler.（my / mine）\n4. The blue ruler is ___.（my / mine）\n5. Look at ___ flowers over there.（these / those）\n\n答案：1. I；2. us；3. my；4. mine；5. those。"
+    },
+    {
+      "type": "mistake",
+      "title": "常见错误",
+      "content": "❌ 错误：**Him** is a student.（him 是宾格，不能做主语）\n✅ 正确：**He** is a student.\n\n❌ 错误：I like **he**.（he 是主格，不能做宾语）\n✅ 正确：I like **him**.\n\n---"
+    }
+  ],
+  "pronoun_02": [
+    {
+      "type": "rule",
+      "title": "什么是人称代词主格？",
+      "content": "人称代词主格（Subject Pronouns）用来**做句子的主语**，表示动作的执行者。"
+    },
+    {
+      "type": "rule",
+      "title": "人称代词主格表",
+      "content": "| 人称 | 单数 | 复数 |\n|------|------|------|\n| 第一人称 | I（我） | we（我们） |\n| 第二人称 | you（你） | you（你们） |\n| 第三人称 | he（他）、she（她）、it（它） | they（他们/她们/它们） |"
+    },
+    {
+      "type": "rule",
+      "title": "人称代词主格的用法",
+      "content": "**1. 做主语（放在句首）：**\n- **I** am a student.（我是学生。）\n- **You** are my friend.（你是我的朋友。）\n- **He** is tall.（他很高。）\n- **She** likes music.（她喜欢音乐。）\n- **It** is a cat.（它是一只猫。）\n- **We** are happy.（我们很开心。）\n- **They** are playing football.（他们在踢足球。）\n\n**2. 放在 be 动词后（表语）：**\n- It is **I**.（是我。）—— 正式用法\n- It's **me**.（是我。）—— 口语常用"
+    },
+    {
+      "type": "rule",
+      "title": "注意事项",
+      "content": "1. **you 单复数同形**：you 既可以指\"你\"，也可以指\"你们\"\n2. **it 的特殊用法**：\n   - 指时间：**It** is 8 o'clock.（现在 8 点。）\n   - 指天气：**It** is sunny.（天气晴朗。）\n   - 指距离：**It** is 5 km from here.（离这里 5 公里。）\n3. **they 可指人也可指物**：\n   - The students are here. **They** are ready.（学生们到了，他们准备好了。）\n   - The books are on the desk. **They** are new.（书在桌子上，它们是新的。）"
+    },
+    {
+      "type": "mistake",
+      "title": "常见错误",
+      "content": "❌ 错误：**Me** am a student.（me 是宾格，不能做主语）\n✅ 正确：**I** am a student.\n\n❌ 错误：**Him** is my friend.（him 是宾格，不能做主语）\n✅ 正确：**He** is my friend.\n\n❌ 错误：**Her** likes music.（her 是宾格/所有格，不能做主语）\n✅ 正确：**She** likes music.\n\n---"
+    }
+  ],
+  "pronoun_03": [
+    {
+      "type": "rule",
+      "title": "什么是人称代词宾格？",
+      "content": "人称代词宾格（Object Pronouns）用来**做动词或介词的宾语**。"
+    },
+    {
+      "type": "rule",
+      "title": "人称代词宾格表",
+      "content": "| 人称 | 单数 | 复数 |\n|------|------|------|\n| 第一人称 | me（我） | us（我们） |\n| 第二人称 | you（你） | you（你们） |\n| 第三人称 | him（他）、her（她）、it（它） | them（他们/她们/它们） |"
+    },
+    {
+      "type": "rule",
+      "title": "人称代词宾格的用法",
+      "content": "**1. 做动词的宾语（放在动词后）：**\n- I like **him**.（我喜欢他。）\n- She gave **me** a book.（她给了我一本书。）\n- We know **them**.（我们认识他们。）\n- Please help **us**.（请帮助我们。）\n\n**2. 做介词的宾语（放在介词后）：**\n- This is for **you**.（这是给你的。）\n- I went to the park with **him**.（我和他去了公园。）\n- She is waiting for **us**.（她在等我们。）\n- The gift is from **them**.（这个礼物是他们送的。）\n\n**3. 在口语中做表语（放在 be 后）：**\n- It's **me**.（是我。）—— 口语常用\n- It was **him**.（是他。）—— 口语"
+    },
+    {
+      "type": "rule",
+      "title": "主格 vs 宾格 对比",
+      "content": "| 主格 | 宾格 | 用法 |\n|------|------|------|\n| I | me | I like him. / He likes me. |\n| you | you | You like him. / He likes you. |\n| he | him | He likes her. / She likes him. |\n| she | her | She likes him. / He likes her. |\n| it | it | It is a cat. I like it. |\n| we | us | We like them. / They like us. |\n| they | them | They like us. / We like them. |"
+    },
+    {
+      "type": "mistake",
+      "title": "常见错误",
+      "content": "❌ 错误：I like **he**.（he 是主格，不能做宾语）\n✅ 正确：I like **him**.\n\n❌ 错误：She gave **I** a book.（I 是主格，不能做宾语）\n✅ 正确：She gave **me** a book.\n\n❌ 错误：This is for **they**.（they 是主格，不能做介词宾语）\n✅ 正确：This is for **them**.\n\n❌ 错误：Him and me are friends.（不能做主语）\n✅ 正确：**He and I** are friends.\n\n---"
+    }
+  ],
+  "pronoun_04": [
+    {
+      "type": "rule",
+      "title": "什么是物主代词？",
+      "content": "物主代词（Possessive Pronouns）表示**所属关系**，相当于\"谁的\"。"
+    },
+    {
+      "type": "rule",
+      "title": "物主代词表",
+      "content": "| 人称 | 形容词性（+ 名词） | 名词性（单独使用） |\n|------|------------------|------------------|\n| 第一人称单数 | my（我的） | mine（我的） |\n| 第二人称单数 | your（你的） | yours（你的） |\n| 第三人称单数 | his（他的）、her（她的）、its（它的） | his（他的）、hers（她的） |\n| 第一人称复数 | our（我们的） | ours（我们的） |\n| 第二人称复数 | your（你们的） | yours（你们的） |\n| 第三人称复数 | their（他们的） | theirs（他们的） |"
+    },
+    {
+      "type": "rule",
+      "title": "形容词性物主代词",
+      "content": "**必须放在名词前，修饰名词：**\n- This is **my** book.（这是我的书。）\n- **Your** name is Tom.（你的名字是汤姆。）\n- **His** father is a teacher.（他的爸爸是老师。）\n- **Her** mother is beautiful.（她的妈妈很漂亮。）\n- The dog is eating **its** food.（狗在吃它的食物。）\n- **Our** school is big.（我们的学校很大。）\n- **Their** house is new.（他们的房子是新的。）"
+    },
+    {
+      "type": "rule",
+      "title": "名词性物主代词",
+      "content": "**单独使用，后面不加名词，= 形容词性 + 名词：**\n- This book is **mine**.（= my book）\n- The pen is **yours**.（= your pen）\n- The bag is **his**.（= his bag）\n- The hat is **hers**.（= her hat）\n- The school is **ours**.（= our school）\n- The house is **theirs**.（= their house）"
+    },
+    {
+      "type": "rule",
+      "title": "形容词性 vs 名词性 对比",
+      "content": "| 形容词性（+ 名词） | 名词性（单独使用） | 含义 |\n|------------------|------------------|------|\n| This is **my** book. | This book is **mine**. | 这本书是我的。 |\n| This is **your** pen. | This pen is **yours**. | 这支笔是你的。 |\n| This is **his** bag. | This bag is **his**. | 这个包是他的。 |\n| This is **her** hat. | This hat is **hers**. | 这顶帽子是她的。 |\n| This is **our** school. | This school is **ours**. | 这所学校是我们的。 |\n| This is **their** house. | This house is **theirs**. | 这栋房子是他们的。 |"
+    },
+    {
+      "type": "mistake",
+      "title": "常见错误",
+      "content": "❌ 错误：This book is **my**.（my 是形容词性，后面必须加名词）\n✅ 正确：This book is **mine**.\n\n❌ 错误：This is **mine** book.（mine 是名词性，不能修饰名词）\n✅ 正确：This is **my** book.\n\n❌ 错误：The pen is **her**.（her 是形容词性/宾格，不是名词性）\n✅ 正确：The pen is **hers**.\n\n❌ 错误：**Her** is a teacher.（her 是宾格/所有格，不能做主语）\n✅ 正确：**She** is a teacher.\n\n---"
+    }
+  ],
+  "pronoun_05": [
+    {
+      "type": "rule",
+      "title": "什么是指示代词？",
+      "content": "指示代词（Demonstrative Pronouns）用来**指代特定的人或事物**，表示\"这个/那个/这些/那些\"。"
+    },
+    {
+      "type": "rule",
+      "title": "指示代词表",
+      "content": "|  | 单数 | 复数 |\n|--|------|------|\n| 近指（离说话人近） | this（这个） | these（这些） |\n| 远指（离说话人远） | that（那个） | those（那些） |"
+    },
+    {
+      "type": "rule",
+      "title": "指示代词的用法",
+      "content": "**1. 做主语：**\n- **This** is my book.（这是我的书。）\n- **That** is your pen.（那是你的笔。）\n- **These** are my friends.（这些是我的朋友。）\n- **Those** are their books.（那些是他们的书。）\n\n**2. 做宾语：**\n- I like **this**.（我喜欢这个。）\n- I don't want **that**.（我不想要那个。）\n- Look at **these**.（看这些。）\n- I need **those**.（我需要那些。）\n\n**3. 做定语（修饰名词）：**\n- **This** book is mine.（这本书是我的。）\n- **That** pen is yours.（那支笔是你的。）\n- **These** students are smart.（这些学生很聪明。）\n- **Those** houses are big.（那些房子很大。）"
+    },
+    {
+      "type": "rule",
+      "title": "this vs that 的区别",
+      "content": "| 维度 | this | that |\n|------|------|------|\n| 距离 | 近（离说话人近） | 远（离说话人远） |\n| 时间 | 现在/将来 | 过去 |\n| 介绍 | 介绍某人 | 电话中指自己 |\n| 例句 | **This** is my friend Tom.（这是我的朋友汤姆。） | **That** was a great movie.（那是一部好电影。） |\n\n**特殊用法：**\n- 打电话时：**This** is Tom speaking.（我是汤姆。）\n- 问对方是谁：**Who is that**?（你是谁？）\n- 介绍某人：**This** is my teacher, Mr Li.（这是我们的老师，李老师。）"
+    },
+    {
+      "type": "rule",
+      "title": "these vs those 的区别",
+      "content": "| 维度 | these | those |\n|------|-------|-------|\n| 距离 | 近（离说话人近） | 远（离说话人远） |\n| 例句 | **These** are my books.（这些是我的书。） | **Those** are their books.（那些是他们的书。） |"
+    },
+    {
+      "type": "mistake",
+      "title": "常见错误",
+      "content": "❌ 错误：**This** are my books.（this 是单数，配 is）\n✅ 正确：**This** is my book. / **These** are my books.\n\n❌ 错误：**That** is my friends.（that 是单数，不能配复数名词）\n✅ 正确：**That** is my friend. / **Those** are my friends.\n\n❌ 错误：**These** is my books.（these 是复数，配 are）\n✅ 正确：**These** are my books.\n\n---"
+    }
+  ],
+  "pronoun_06": [
+    {
+      "type": "rule",
+      "title": "什么是不定代词？",
+      "content": "不定代词（Indefinite Pronouns）用来指代**不确定的人或事物**，不指明具体的名词。"
+    },
+    {
+      "type": "rule",
+      "title": "常用不定代词清单",
+      "content": "**1. some / any（一些）：**\n\n|  | 用法 | 例句 |\n|--|------|------|\n| some | 肯定句 | I have **some** books.（我有一些书。） |\n| some | 请求/邀请（希望得到肯定回答） | Would you like **some** tea?（你想喝茶吗？） |\n| any | 否定句 | I don't have **any** books.（我没有任何书。） |\n| any | 疑问句 | Do you have **any** books?（你有书吗？） |\n\n**2. many / much / a lot of（许多）：**\n\n|  | 修饰 | 例句 |\n|--|------|------|\n| many | 可数名词复数 | I have **many** books.（我有很多书。） |\n| much | 不可数名词 | I don't have **much** time.（我没有很多时间。） |\n| a lot of | 可数/不可数都可以 | I have **a lot of** books. / I have **a lot of** time. |\n\n**3. few / a few / little / a little（少量）：**\n\n|  | 修饰 | 含义 | 例句 |\n|--|------|------|------|\n| few | 可数名词复数 | 很少（几乎没有） | I have **few** friends.（我几乎没有朋友。） |\n| a few | 可数名词复数 | 有一些 | I have **a few** friends.（我有一些朋友。） |\n| little | 不可数名词 | 很少（几乎没有） | I have **little** time.（我几乎没有时间。） |\n| a little | 不可数名词 | 有一些 | I have **a little** time.（我有一些时间。） |\n\n**4. all / both / each / every（全部/每个）：**\n\n|  | 含义 | 例句 |\n|--|------|------|\n| all | 全部（三者或以上） | **All** the students passed the exam.（所有学生都通过了考试。） |\n| both | 两者都 | **Both** of my parents are teachers.（我父母都是老师。） |\n| each | 每一个（强调个体） | **Each** student has a book.（每个学生都有一本书。） |\n| every | 每一个（强调全体） | **Every** student must take the exam.（每个学生都必须参加考试。） |\n\n**5. other / another（其他/另一个）：**\n\n|  | 含义 | 例句 |\n|--|------|------|\n| other | 其他的（修饰复数或不可数） | Do you have **other** questions?（你还有其他问题吗？） |\n| another | 另一个（单数） | I need **another** chance.（我需要另一次机会。） |\n| the other | 另一个（两者中的） | I have two books. One is new, **the other** is old.（我有两本书，一本是新的，另一本是旧的。） |\n\n**6. none / neither / either（都不/任一）：**\n\n|  | 含义 | 例句 |\n|--|------|------|\n| none | 没有一个（三者或以上） | **None** of the students passed.（没有一个学生通过。） |\n| neither | 两者都不 | **Neither** answer is correct.（两个答案都不对。） |\n| either | 两者任一 | You can sit on **either** side.（你可以坐任何一边。） |\n\n**7. one / ones（一个/一些）：**\n\n|  | 含义 | 例句 |\n|--|------|------|\n| one | 一个（代替前面提到的名词） | I have a red pen and a blue **one**.（我有一支红笔和一支蓝笔。） |\n| ones | 一些（复数） | I like the big **ones**.（我喜欢大的那些。） |"
+    },
+    {
+      "type": "rule",
+      "title": "some 与 any 的区别",
+      "content": "some 常用于肯定陈述或希望肯定回应的请求/邀请；any 常用于否定或不预设有无的提问。\n这不是肯定/否定/疑问句中的互斥禁令：You may choose any book. 中 any 表任意一本；Would you like any more tea? 等问法也可成立。\n命题应给出明确语义或仅有一个符合结构的选项，不把some/any作为仅凭问号就能唯一确定的二选一。"
+    },
+    {
+      "type": "rule",
+      "title": "few / a few 与 little / a little 的区别",
+      "content": "|  | 肯定含义 | 否定含义 |\n|--|---------|---------|\n| 可数名词 | a few（有一些） | few（几乎没有） |\n| 不可数名词 | a little（有一些） | little（几乎没有） |\n\n**对比：**\n- I have **a few** friends.（我有一些朋友。）—— 肯定\n- I have **few** friends.（我几乎没有朋友。）—— 否定\n- I have **a little** time.（我有一些时间。）—— 肯定\n- I have **little** time.（我几乎没有时间。）—— 否定"
+    },
+    {
+      "type": "rule",
+      "title": "不定代词和限定词用法",
+      "content": "some、any、many、much、each、every 等词在不同句子里的用法不完全一样：\n\n- **Some** are red. —— some 单独代替人或物，可以理解为代词。\n- **Some books** are new. —— some 放在名词前限定 books，更精确地说是限定词用法。\n- **Every student** has a book. —— every 不单独使用，后面要跟单数可数名词。\n\n> 小学教材常把这些词放在“不定代词”单元一起学。学习时要同时注意：它是否单独代替名词，还是放在名词前面。"
+    },
+    {
+      "type": "mistake",
+      "title": "常见错误",
+      "content": "❌ 错误：I don't have **some** books.（否定句用 any）\n✅ 正确：I don't have **any** books.\n\n❌ 错误：I have **many** time.（time 不可数，用 much）\n✅ 正确：I have **much** time. / I have **a lot of** time.\n\n❌ 错误：I have **few** money.（money 不可数，用 little）\n✅ 正确：I have **little** money.\n\n❌ 错误：**Every** of the students passed.（every 不能单独使用）\n✅ 正确：**Every** student passed. / **All** of the students passed.\n\n---"
+    }
+  ],
+  "pronoun_07": [
+    {
+      "type": "rule",
+      "title": "什么是反身代词？",
+      "content": "反身代词（Reflexive Pronouns）表示“我自己、你自己、他自己……”。当动作的执行者和承受者是同一人或同一事物时，常使用反身代词。"
+    },
+    {
+      "type": "rule",
+      "title": "反身代词表",
+      "content": "| 人称 | 单数 | 复数 |\n|------|------|------|\n| 第一人称 | myself | ourselves |\n| 第二人称 | yourself | yourselves |\n| 第三人称 | himself、herself、itself | themselves |"
+    },
+    {
+      "type": "rule",
+      "title": "三种常见用法",
+      "content": "**1. 主语和宾语是同一人/物：**\n\n- I taught **myself** to draw. （我自学了画画。）\n- Tom hurt **himself**. （汤姆伤到了自己。）\n\n**2. 用来强调“亲自”：**\n\n- I made the cake **myself**. （这个蛋糕是我亲自做的。）\n- The teacher **herself** opened the door. （老师亲自开了门。）\n\n**3. by oneself 表示“独自”：**\n\n- She went home **by herself**. （她独自回家。）"
+    },
+    {
+      "type": "tip",
+      "title": "记忆规则",
+      "content": "- my / your / him / her / it + self\n- our / your / them + selves\n- 单数多用 -self，复数多用 -selves。"
+    },
+    {
+      "type": "mistake",
+      "title": "常见错误",
+      "content": "❌ 错误：**Myself** finished the homework.  \n✅ 正确：**I** finished the homework myself.\n\n❌ 错误：They enjoyed **them** at the party.  \n✅ 正确：They enjoyed **themselves** at the party."
+    },
+    {
+      "type": "rule",
+      "title": "快速练习",
+      "content": "1. Be careful! Don't hurt ___. (you / yourself)\n2. We made the model by ___. (ourselves / us)\n\n**答案：**1. yourself；2. ourselves。\n\n---"
+    }
+  ],
+  "pronoun_08": [
+    {
+      "type": "rule",
+      "title": "什么是疑问代词？",
+      "content": "疑问代词（Interrogative Pronouns）用来询问“谁、谁的、什么、哪一个”。"
+    },
+    {
+      "type": "rule",
+      "title": "常用疑问代词",
+      "content": "| 词 | 询问内容 | 例句 |\n|----|----------|------|\n| who | 谁，可作主语，口语中也常作宾语 | **Who** is at the door? / **Who** did you see? |\n| whom | 谁，正式用法中作宾语 | **Whom** did you meet? |\n| whose | 谁的 | **Whose** is this? / **Whose book** is this? |\n| what | 什么 | **What** is this? |\n| which | 哪一个，常在有限范围中选择 | **Which** do you want, tea or juice? |"
+    },
+    {
+      "type": "rule",
+      "title": "who 和 whom",
+      "content": "- **Who called you?** —— who 是动作执行者，作主语。\n- **Whom did you call?** —— whom 是 call 的对象，作宾语。\n- 日常口语中，常说 **Who did you call?**"
+    },
+    {
+      "type": "rule",
+      "title": "what 和 which",
+      "content": "- **What** is your favourite animal? —— 没有给出有限选项。\n- **Which** is your bag, the red one or the blue one? —— 在两个明确选项中选择。"
+    },
+    {
+      "type": "mistake",
+      "title": "常见错误",
+      "content": "❌ 错误：**Who book** is this?  \n✅ 正确：**Whose book** is this?\n\n❌ 错误：**Whose is your name?**  \n✅ 正确：**What is your name?**"
+    },
+    {
+      "type": "rule",
+      "title": "快速练习",
+      "content": "1. ___ is your English teacher? (Who / Whose)\n2. ___ pencil is this? (Who / Whose)\n3. ___ do you prefer, cats or dogs? (What / Which)\n\n**答案：**1. Who；2. Whose；3. Which。\n\n---"
+    }
+  ],
+  "pronoun_09": [
+    {
+      "type": "rule",
+      "title": "关系代词是什么？",
+      "content": "关系代词可以把名词和后面的说明连接起来。小学阶段以看懂常见句子为主。\n\n| 关系代词 | 常指 | 例句 |\n|----------|------|------|\n| who | 人 | The girl **who is singing** is Amy. |\n| which | 物 | The book **which is on the desk** is mine. |\n| that | 人或物 | The dog **that helped me** is very clever. |\n| whose | 所属关系 | I know the boy **whose bike is red**. |"
+    },
+    {
+      "type": "rule",
+      "title": "相互代词",
+      "content": "- each other / one another 表示“彼此、互相”。\n- Tom and Amy help **each other**. （汤姆和艾米互相帮助。）\n- The team members learn from **one another**. （队员们相互学习。）"
+    },
+    {
+      "type": "mistake",
+      "title": "易错提醒",
+      "content": "❌ 错误：Tom and Amy help **themselves**.（意思变成“他们各自帮自己”）  \n✅ 正确：Tom and Amy help **each other**.（他们互相帮助。）"
+    },
+    {
+      "type": "rule",
+      "title": "学习边界",
+      "content": "- 反身代词和疑问代词属于小学高年级常见拓展。\n- 关系代词与定语从句主要作为识读内容，不要一次要求学生背完所有规则。"
+    }
+  ],
+  "sent_component_01": [
+    {
+      "type": "rule",
+      "title": "什么是句子成分？",
+      "content": "句子成分（Sentence Elements）就是句子的\"零件\"——一个完整的句子由哪些部分组成，每个部分叫什么、做什么用。"
+    },
+    {
+      "type": "rule",
+      "title": "七大句子成分一览",
+      "content": "| 成分 | 作用 | 位置 | 例句 |\n|------|------|------|------|\n| 主语 | 谁/什么 | 句首 | **Tom** runs fast. |\n| 谓语 | 做什么/是什么 | 主语后 | Tom **runs** fast. |\n| 宾语 | 动作对象 | 动词后 | Tom likes **apples**. |\n| 表语 | 主语是什么/怎样 | 系动词后 | Tom is **a student**. |\n| 定语 | 修饰名词 | 名词前 | the **tall** boy |\n| 状语 | 修饰动词/形容词 | 灵活 | He runs **fast**. / **Yesterday**, I went out. |\n| 补语 | 补充说明宾语 | 宾语后 | We call him **Tom**. |"
+    },
+    {
+      "type": "rule",
+      "title": "词性和句子成分不一样",
+      "content": "**词性**说的是“一个词属于哪一类”，如名词、动词、形容词。  \n**句子成分**说的是“一个词或短语在这句话里做什么工作”，如主语、宾语、定语。\n\n| 角度 | 要回答的问题 | 例子 |\n|------|----------------|------|\n| 词性 | 它是什么词？ | dog 是名词，happy 是形容词 |\n| 句子成分 | 它在这句话里做什么？ | dog 可以做主语或宾语 |\n\n看同一个名词 dog：\n\n- **The dog** runs. —— dog 是名词，在句中做**主语**。\n- I like **the dog**. —— dog 仍然是名词，在句中做**宾语**。\n- It is **a dog**. —— dog 仍然是名词，在句中做**表语**。\n\n> 记住：词性像“身份证”，句子成分像“工作岗位”。身份可以不变，在不同句子里的工作却可以改变。"
+    },
+    {
+      "type": "rule",
+      "title": "句子的三层结构",
+      "content": "### 第一层：核心骨架\n\n**主语 + 谓语**是大多数英语句子的核心。\n\n- Birds **fly**.\n- The baby **is sleeping**.\n\n### 第二层：必要内容\n\n有些动词后还需要宾语、表语或补语，句意才完整。\n\n- I like **music**.（宾语）\n- Amy is **kind**.（表语）\n- The news made me **happy**.（补语）\n\n### 第三层：修饰与扩展\n\n定语和状语把人、物和动作说得更具体。\n\n- The **little** dog runs **quickly** **in the park** **every morning**.\n- little 是定语，修饰 dog。\n- quickly、in the park、every morning 是状语，说明怎样跑、在哪里跑、什么时候跑。"
+    },
+    {
+      "type": "rule",
+      "title": "判断句子成分的三步法",
+      "content": "### 第1步：先找谓语\n\n找出表示动作或状态的动词核心。如果是 is running、can swim、has finished，要把整组动词看在一起。\n\n### 第2步：顺着动词找主干\n\n- 问“谁/什么做”，找主语。\n- 问“做谁/做什么”，找宾语。\n- 遇到系动词，看后面说明主语“是什么/怎么样”的表语。\n- 宾语后若还要说明“宾语怎么样/做什么”，再找补语。\n\n### 第3步：最后找修饰语\n\n- 修饰名词或代词的，是定语。\n- 说明时间、地点、方式、程度、频率等的，是状语。\n\n**口诀：先找动词定谓语，再问谁做找主语；动词后面找对象，名词边上找定语；时地方程是状语，补足意思找补语。**"
+    },
+    {
+      "type": "rule",
+      "title": "完整句子拆解",
+      "content": "> The two happy boys play football happily in the park every afternoon.\n\n1. **play**：谓语，表示动作。\n2. **The two happy boys**：主语，是“玩”的人。\n3. **The / two / happy**：都在修饰 boys，是定语。\n4. **football**：宾语，是 play 的对象。\n5. **happily**：方式状语。\n6. **in the park**：地点状语。\n7. **every afternoon**：时间状语。\n\n去掉修饰语后，可以看到核心骨架：\n\n> Boys play football. → 主语 + 谓语 + 宾语"
+    },
+    {
+      "type": "rule",
+      "title": "语序变了，成分仍要看作用",
+      "content": "**1. 疑问句：**\n\n- Does **Tom** like apples?\n- Tom 仍是主语，like 是谓语核心，apples 是宾语；does 帮助构成疑问句。\n\n**2. 祈使句：**\n\n- Open the door, please.\n- 主语 you 被省略，open 是谓语，the door 是宾语。\n\n**3. There be 句型：**\n\n- There is **a book** on the desk.\n- 小学阶段可先记住：There be 表示“某处有某物”，be 动词后的名词是真正要介绍的人或物。"
+    },
+    {
+      "type": "rule",
+      "title": "入门自测",
+      "content": "**1. 找主语和谓语：**The birds sing beautifully.  \n**2. 找宾语：**Amy reads an English book.  \n**3. 找表语：**The soup tastes delicious.  \n**4. 找定语：**The little girl has a red bag.  \n**5. 找状语：**Tom plays football in the park every Sunday.  \n**6. 找补语：**We keep our classroom clean.\n\n**答案：**\n\n1. The birds（主语），sing（谓语）；beautifully 是状语。\n2. an English book（宾语）；English 是定语。\n3. delicious（表语）。\n4. little、red（定语）。\n5. in the park、every Sunday（状语）。\n6. clean（宾语补足语）。"
+    },
+    {
+      "type": "tip",
+      "title": "口诀",
+      "content": "**句子成分口诀：**  \n主谓宾，定状补，  \n主语在前谓跟随，  \n宾语跟在及物后，  \n表语跟在系动词，  \n定语修饰名和代，  \n状语修饰动形副，  \n补语补充宾和主。\n\n---"
+    }
+  ],
+  "verb_01": [
+    {
+      "type": "rule",
+      "title": "动词是什么？",
+      "content": "动词常表示动作或状态，如 run、read、is、have。规范完整的陈述句通常需要有限动词构成谓语，但对话中的短答、标题和感叹话语可能省略，不能据此声称任何独立话语都必须明示一个动词。"
+    },
+    {
+      "type": "rule",
+      "title": "动词的分类",
+      "content": "**1. 按功能分类（最重要）：**\n- **be 动词**：am、is、are、was、were（表示\"是\"或状态）\n- **实义动词**：run、eat、read、like、have（有实际意义，表示动作或状态）\n- **系动词**：look、sound、feel、become、get（连接主语和表语）\n- **助动词**：do、does、did、have、has、had（帮助构成时态、否定、疑问）\n- **情态动词**：can、could、may、must、should、would（表示能力、许可、义务等）\n\n**2. 按及物性分类：**\n- 及物用法：动词带宾语，如 eat an apple、read a book；eat、read 等词也可在其他语境作不及物用法\n  - I **eat** an apple.（apple 是宾语）\n- 不及物用法：该用法不直接带宾语，如 sleep、arrive；run 等词也有其他及物用法，要按具体句子判断\n  - I **run** every day.（后面没有宾语）\n\n**3. 按规则性分类：**\n- 规则动词：过去式加 -ed（play → played）\n- 不规则动词：过去式特殊变化（go → went、see → saw）"
+    },
+    {
+      "type": "rule",
+      "title": "动词在句子中的作用",
+      "content": "动词是句子的**核心**，做谓语或谓语的一部分：\n- She **reads** books.（reads 做谓语）\n- He **is running**.（is running 做谓语）\n- They **have finished** homework.（have finished 做谓语）"
+    },
+    {
+      "type": "rule",
+      "title": "先分清“动词”和“完整谓语”",
+      "content": "一句话里可能连续出现几个动词词形，它们可以共同组成一个完整谓语：\n\n- She **can swim**. —— 情态动词 can + 实义动词 swim；\n- He **is reading**. —— be 动词 is + V-ing；\n- They **have finished**. —— 助动词 have + 过去分词；\n- The door **was opened**. —— be 动词 was + 过去分词。\n\n因此，找谓语时不能只圈最后一个动词，要把帮助表达时态、语态或语气的词一起看。"
+    },
+    {
+      "type": "rule",
+      "title": "认识动词的五个问题",
+      "content": "学习一个动词时，可以连续问：\n\n1. 它表示动作还是状态？\n2. 它是实义动词、系动词、助动词还是情态动词？\n3. 后面要不要宾语？\n4. 主语变化时，动词要不要变？\n5. 时间变化时，该用原形、三单、过去式、V-ing 还是过去分词？\n\n例：`She is reading a book.` 中，is 帮助构成现在进行时，reading 表示实际动作，a book 是宾语。"
+    },
+    {
+      "type": "rule",
+      "title": "动词形式与句子信号",
+      "content": "| 句子任务 | 常见结构 | 例子 |\n|---|---|---|\n| 一般现在时三单 | V-s / V-es | He **plays**. |\n| 一般过去时 | V-ed / 不规则过去式 | He **played**. / He **went**. |\n| 进行时 | be + V-ing | He **is playing**. |\n| 完成时 | have/has + 过去分词 | He **has played**. |\n| 情态表达 | 情态动词 + 原形 | He **can play**. |\n\n时间词能提供线索，但最终要同时检查句意、主语和动词结构。"
+    },
+    {
+      "type": "rule",
+      "title": "动词入门自测",
+      "content": "1. She ___ English every day.（study / studies）\n2. They are ___ football now.（play / playing）\n3. He can ___ very fast.（runs / run）\n4. The soup ___ good.（tastes / quickly）\n\n答案：1. studies；2. playing；3. run；4. tastes。"
+    },
+    {
+      "type": "mistake",
+      "title": "常见错误",
+      "content": "❌ 错误：She **like** music.（第三人称单数要加 -s）\n✅ 正确：She **likes** music.\n\n❌ 错误：He **go** to school every day.（第三人称单数要用 goes）\n✅ 正确：He **goes** to school every day.\n\n---"
+    }
+  ],
+  "verb_03": [
+    {
+      "type": "rule",
+      "title": "实义动词是什么？",
+      "content": "实义动词（Action Verbs / Notional Verbs）是有**实际意义**的动词，表示具体的动作或心理状态。"
+    },
+    {
+      "type": "rule",
+      "title": "常用实义动词清单",
+      "content": "**动作类：**\n- run（跑）、walk（走）、jump（跳）、swim（游泳）、fly（飞）\n- eat（吃）、drink（喝）、cook（烹饪）、wash（洗）、clean（打扫）\n- read（读）、write（写）、draw（画）、sing（唱）、dance（跳舞）\n- play（玩）、study（学习）、work（工作）、sleep（睡觉）、rest（休息）\n\n**心理状态类：**\n- like（喜欢）、love（爱）、hate（讨厌）、want（想要）、need（需要）\n- think（想）、know（知道）、understand（理解）、remember（记得）、forget（忘记）\n- hope（希望）、wish（希望）、believe（相信）、feel（感觉）\n\n**拥有/变化类：**\n- have（有）、own（拥有）、get（得到）、give（给）、take（拿）\n- become（变成）、turn（变成）、grow（成长）、change（改变）"
+    },
+    {
+      "type": "rule",
+      "title": "实义动词的第三人称单数变化",
+      "content": "**一般情况：直接加 -s**\n- run → runs，walk → walks，eat → eats，read → reads\n\n**以 s、x、ch、sh 结尾：加 -es**\n- wash → washes，watch → watches，teach → teaches\n\n**辅音 + y 结尾：变 y 为 i 加 -es**\n- study → studies，fly → flies，carry → carries\n\n**以 o 结尾：加 -es**\n- go → goes，do → does\n\n**特殊：**\n- have → has"
+    },
+    {
+      "type": "rule",
+      "title": "实义动词的过去式",
+      "content": "**规则变化（加 -ed）：**\n- play → played，walk → walked，study → studied\n\n**不规则变化（需单独记忆）：**\n- go → went，see → saw，eat → ate，have → had\n- run → ran，swim → swam，read → read，write → wrote\n- come → came，give → gave，take → took，make → made"
+    },
+    {
+      "type": "mistake",
+      "title": "常见错误",
+      "content": "❌ 错误：He **go** to school every day.\n✅ 正确：He **goes** to school every day.\n\n❌ 错误：She **study** English every day.\n✅ 正确：She **studies** English every day.\n\n❌ 错误：I **eated** lunch.\n✅ 正确：I **ate** lunch.（eat 的过去式是 ate，不规则）\n\n---"
+    }
+  ],
+  "verb_04": [
+    {
+      "type": "rule",
+      "title": "系动词是什么？",
+      "content": "系动词在特定用法中连接主语和表语，说明主语身份、状态或特征。常见有 be、look、sound、feel、become 等。同一词在别的句子中也可能是实义动词，不能只凭词表归类。"
+    },
+    {
+      "type": "rule",
+      "title": "常用系动词清单",
+      "content": "**1. be 动词（最常用）：**\n- am、is、are、was、were\n- She **is** happy.（她很开心。）\n\n**2. 感官动词（表示\"感觉\"）：**\n- look（看起来）、sound（听起来）、smell（闻起来）、taste（尝起来）、feel（感觉）\n- You **look** tired.（你看起来很累。）\n- The music **sounds** beautiful.（音乐听起来很美。）\n- The food **tastes** delicious.（食物尝起来很美味。）\n- The silk **feels** smooth.（丝绸摸起来很光滑。）\n\n**3. 变化类动词（表示\"变成\"）：**\n- become（变成）、get（变得）、turn（变成）、grow（逐渐变得）\n- He **became** a teacher.（他成了一名老师。）\n- The weather **gets** cold.（天气变冷了。）\n- The leaves **turn** yellow.（叶子变黄了。）\n\n**4. 保持类动词（表示\"保持\"）：**\n- keep（保持）、stay（保持）、remain（仍然）\n- Please **keep** quiet.（请保持安静。）\n- She **stayed** single.（她保持单身。）"
+    },
+    {
+      "type": "rule",
+      "title": "系动词 vs 实义动词",
+      "content": "有些词既可以做系动词，也可以做实义动词，意思不同：\n\n| 动词 | 做实义动词 | 做系动词 |\n|------|-----------|---------|\n| look | 看（动作） | 看起来（状态） |\n| feel | 触摸（动作） | 感觉（状态） |\n| taste | 品尝（动作） | 尝起来（状态） |\n| smell | 闻（动作） | 闻起来（状态） |\n| grow | 种植（动作） | 变得（状态） |\n\n**对比：**\n- She **looks** at the picture.（看，实义动词）\n- She **looks** happy.（看起来，系动词）"
+    },
+    {
+      "type": "mistake",
+      "title": "常见错误",
+      "content": "The music sounds beautiful. 中 sound 作系动词，beautiful 说明音乐的特征；不能在这一结构里直接用方式副词 beautifully 替代。\nwell 不仅可作副词，也可作表示健康的形容词：She looks well. 可以成立。不能简单说well不能作表语。\nThe cook tastes the soup carefully. 中 taste 表品尝动作，可由方式副词修饰；The soup tastes good. 中 taste 作系动词。"
+    }
+  ],
+  "verb_05": [
+    {
+      "type": "rule",
+      "title": "助动词是什么？",
+      "content": "助动词在特定结构中帮助表达时态、语态、否定、疑问或强调，如 do/does/did、be、have。它们与实义动词共同组成谓语，简短回答中也可省略已知部分，如 Yes, I do.。同一拼写也可能有实义用法，如 do homework、have a bicycle，不只看拼写来分类。"
+    },
+    {
+      "type": "rule",
+      "title": "常用助动词清单",
+      "content": "**1. do 家族（帮助构成时态、否定、疑问）：**\n- do、does（一般现在时）\n- did（一般过去时）\n\n**2. be 家族（帮助构成进行时、被动语态）：**\n- am、is、are（现在时）\n- was、were（过去时）\n- be、being、been\n\n**3. have 家族（帮助构成完成时）：**\n- have、has（现在完成时）\n- had（过去完成时）"
+    },
+    {
+      "type": "rule",
+      "title": "助动词的用法",
+      "content": "**1. 构成否定句：**\n- I **do not** (don't) like fish.（我不喜欢鱼。）\n- She **does not** (doesn't) like fish.（她不喜欢鱼。）\n- He **did not** (didn't) go to school.（他没去上学。）\n\n**2. 构成疑问句：**\n- **Do** you like fish? — Yes, I do. / No, I don't.\n- **Does** she like fish? — Yes, she does. / No, she doesn't.\n- **Did** he go to school? — Yes, he did. / No, he didn't.\n\n**3. 构成进行时（be + 现在分词）：**\n- I **am** reading.（我正在读。）\n- She **is** running.（她正在跑。）\n- They **are** playing.（他们正在玩。）\n\n**4. 构成完成时（have + 过去分词）：**\n- I **have** finished my homework.（我已经完成了作业。）\n- She **has** gone to school.（她已经去上学了。）\n\n**5. 强调（do/does + 动词原形）：**\n- I **do** like you.（我确实喜欢你。）\n- He **does** look tired.（他确实看起来很累。）"
+    },
+    {
+      "type": "rule",
+      "title": "do/does/did 的用法对比",
+      "content": "| 助动词 | 时态 | 主语 | 例句 |\n|--------|------|------|------|\n| do | 一般现在时 | I/you/we/they | I **do** like music. |\n| does | 一般现在时 | he/she/it | She **does** like music. |\n| did | 一般过去时 | 所有人称 | He **did** go to school. |"
+    },
+    {
+      "type": "mistake",
+      "title": "常见错误",
+      "content": "❌ 错误：She **don't** like fish.（第三人称单数用 doesn't）\n✅ 正确：She **doesn't** like fish.\n\n❌ 错误：**Does** you like music?（you 用 do）\n✅ 正确：**Do** you like music?\n\n❌ 错误：He **didn't went** to school.（did 后动词用原形）\n✅ 正确：He **didn't go** to school.\n\n---"
+    }
+  ]
+}

@@ -1,0 +1,150 @@
+{
+  "method": "assistant_semantic_self_review",
+  "items": [
+    {
+      "id": "e911acac-c3fc-5b97-a6a8-6f998aa045b2",
+      "batch_item_id": "P1-14",
+      "expected_fingerprint": "0088f862bfde1c52d7a9ea27043fbdb5cc2b1a5f261a7585eaec6912b3d73124",
+      "post_fingerprint": "e487f52eb1ae38734f8379d32e71f2a6a72b58d83429d73f7859ceaa50b0ae3f",
+      "patch": {
+        "options": {
+          "A": "Your voice is quiet.",
+          "B": "Please speak quietly.",
+          "C": "Do you speak quietly?",
+          "D": "How quietly you speak!"
+        },
+        "distractor_diagnostics": {
+          "A": {
+            "misconception_code": "request_vs_statement_1",
+            "explanation": "该句用 is 陈述声音的状态，不是用祈使结构请求降低音量。"
+          },
+          "C": {
+            "misconception_code": "request_vs_statement_3",
+            "explanation": "该句询问是否小声说话，是疑问句而非祈使句。"
+          },
+          "D": {
+            "misconception_code": "request_vs_statement_4",
+            "explanation": "该句感叹说话声音轻，不是要求降低音量的祈使句。"
+          }
+        }
+      },
+      "reason": "助手自主语义复核：收紧语境与选项，消除可成立的替代句式或不合理干扰项；保留题目ID、考点和原标准答案。"
+    },
+    {
+      "id": "3a1d9f5c-5c6f-5b9a-b4ca-9d4ada005fc6",
+      "batch_item_id": "P1-16",
+      "expected_fingerprint": "4f3e62d8f140ce681224e3b35621888fb057086e565231606cc26ec038dec4c2",
+      "post_fingerprint": "7543ce175008065a75eb604c47295815b1452c15f92fe7520e1e1bc66fd90ac2",
+      "patch": {
+        "options": {
+          "A": "Why is the soup very hot?",
+          "B": "How hot the soup is!",
+          "C": "Is the soup very cold?",
+          "D": "Is the soup very hot?"
+        },
+        "distractor_diagnostics": {
+          "A": {
+            "misconception_code": "same_scene_new_purpose_1",
+            "explanation": "该句询问汤烫的原因，改变了题目限定的提问内容。"
+          },
+          "B": {
+            "misconception_code": "same_scene_new_purpose_2",
+            "explanation": "该句表达汤很烫的感叹，没有提出是否很烫的问题。"
+          },
+          "C": {
+            "misconception_code": "same_scene_new_purpose_3",
+            "explanation": "cold 与原句 hot 含义相反，改变了要询问的事实。"
+          }
+        }
+      },
+      "reason": "助手自主语义复核：收紧语境与选项，消除可成立的替代句式或不合理干扰项；保留题目ID、考点和原标准答案。"
+    },
+    {
+      "id": "25b2d4d8-a71f-5cbd-8008-2ce2580af5dd",
+      "batch_item_id": "P1-19",
+      "expected_fingerprint": "3041b9379f973ace793a24f2373e86943be5a5d7fb9be40f9bbd46b5ebcb52ad",
+      "post_fingerprint": "c8fccd60000f86ecf6e66b3f452ed1cceff00257132668bc94bf0d403da58e18",
+      "patch": {
+        "options": {
+          "A": "评价正确；已经约好就只能用 be going to，使用 will 本身就是结构错误。",
+          "B": "评价正确；tomorrow 前用了 will，就必须把 visit 改为 visited。",
+          "C": "这个断言过于绝对；be going to 可突出既定计划，但已有约定本身不能证明 will 句有语法错误。",
+          "D": "评价错误；will 与 be going to 在任何语境里的意义和语气都完全相同。"
+        },
+        "distractor_diagnostics": {
+          "A": {
+            "misconception_code": "avoid_absolute_exclusion_1",
+            "explanation": "把既定计划的常用表达误当排他规则，will 仍可谈已确定的将来事件。"
+          },
+          "B": {
+            "misconception_code": "avoid_absolute_exclusion_2",
+            "explanation": "will 后接动词原形，不能因为有 tomorrow 就改用过去式。"
+          },
+          "D": {
+            "misconception_code": "avoid_absolute_exclusion_4",
+            "explanation": "两种形式可以有意义重叠，但不代表在所有语境中意图及语气完全相同。"
+          }
+        }
+      },
+      "reason": "助手自主语义复核：收紧语境与选项，消除可成立的替代句式或不合理干扰项；保留题目ID、考点和原标准答案。"
+    },
+    {
+      "id": "b4ab140a-56dc-5d98-a76f-30820baf84a3",
+      "batch_item_id": "P2-026",
+      "expected_fingerprint": "b020af5feb75b505cc5ea07704cc914e6ec68bf58bcebb81618b3416437cf943",
+      "post_fingerprint": "548ede35ae2e3c29bf9b8f24641ead95eeebc61de57ffbbc1112cf1aa87c72f1",
+      "patch": {
+        "options": {
+          "A": "根据眼前的滑动迹象预测杯子要掉落。",
+          "B": "证明杯子已经掉到地上并摔碎了。",
+          "C": "说明杯子每天固定在这个时间掉落。",
+          "D": "说明说话者事先决定要把杯子扔到地上。"
+        },
+        "distractor_diagnostics": {
+          "B": {
+            "misconception_code": "visible_evidence_meaning_2",
+            "explanation": "going to fall 是对将来的预测，并不报告已经掉落或摔碎。"
+          },
+          "C": {
+            "misconception_code": "visible_evidence_meaning_3",
+            "explanation": "当前滑动迹象不能建立每日重复的习惯。"
+          },
+          "D": {
+            "misconception_code": "visible_evidence_meaning_4",
+            "explanation": "题干描述杯子正在滑动，没有提供说话者计划扔杯子的意图。"
+          }
+        }
+      },
+      "reason": "助手自主语义复核：收紧语境与选项，消除可成立的替代句式或不合理干扰项；保留题目ID、考点和原标准答案。"
+    },
+    {
+      "id": "96b2a07f-5c3b-57b2-8946-ceb750ad767e",
+      "batch_item_id": "P2-037",
+      "expected_fingerprint": "0c296b270962d08598e1990222b4aaa860f3cc0493de36e17a341f9c1a16c8f6",
+      "post_fingerprint": "b5d067c10916b64234fd53f3d6b655fe96348fb280e044cc785ad58355bddffd",
+      "patch": {
+        "options": {
+          "A": "对反复不关水龙头的行为感到不满。",
+          "B": "中立地说明常规用水习惯，没有表达态度。",
+          "C": "推测明天可能发生的一次忘关水龙头行为。",
+          "D": "只描述此刻这一次忘关，与过去是否发生无关。"
+        },
+        "distractor_diagnostics": {
+          "B": {
+            "misconception_code": "always_progressive_complaint_2",
+            "explanation": "题干的 angrily 明确表示生气，这不是没有态度的中立陈述。"
+          },
+          "C": {
+            "misconception_code": "always_progressive_complaint_3",
+            "explanation": "题干的 again 和 always 强调反复发生，不是在预测明天一次事件。"
+          },
+          "D": {
+            "misconception_code": "always_progressive_complaint_4",
+            "explanation": "always 和 again 指出有过多次类似行为，不能理解为仅此一次。"
+          }
+        }
+      },
+      "reason": "助手自主语义复核：收紧语境与选项，消除可成立的替代句式或不合理干扰项；保留题目ID、考点和原标准答案。"
+    }
+  ]
+}

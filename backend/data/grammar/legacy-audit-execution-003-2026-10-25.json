@@ -1,0 +1,38 @@
+{
+  "scope": "legacy audit items135—224",
+  "reviewed": 90,
+  "revised": 35,
+  "unchanged_content": 55,
+  "cumulative_reviewed": 225,
+  "cumulative_revised": 106,
+  "remaining": 171,
+  "revision_result": {
+    "validated": 35,
+    "applied": 35,
+    "backup": "/Users/01代码/code/edu/spec-edu5_1/backend/ai_learning.db.bak_legacy_revise_20261025_110827_402009.gz",
+    "mode": "revise"
+  },
+  "review_result": {
+    "validated": 90,
+    "applied": 90,
+    "backup": "/Users/01代码/code/edu/spec-edu5_1/backend/ai_learning.db.bak_legacy_review_20261025_110831_715335.gz",
+    "mode": "review"
+  },
+  "review_manifest": "legacy-review-003-2026-10-25.json",
+  "revision_manifest": "legacy-revisions-003-2026-10-25.json",
+  "other_rows_unchanged": true,
+  "current_active": 1160,
+  "baseline_active": 667,
+  "coverage": 116,
+  "review_reapply_added": 0,
+  "revision_reapply_added": 0,
+  "status": "partial_legacy_audit_complete_goal_active",
+  "verification": {
+    "legacy_guard_tests_passed": 11,
+    "prior_related_suite_passed": 145,
+    "current_batch_answers_and_all_options_graded": 90,
+    "revision_withdraws_review": true,
+    "review_reapply_added": 0,
+    "revision_reapply_added": 0
+  }
+}

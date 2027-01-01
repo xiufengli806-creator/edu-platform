@@ -1,0 +1,23 @@
+{
+  "knowledge_point_code": "ZH-ATLAS-2024-2B-L01",
+  "title": "古诗二首",
+  "scope": "统编小学语文新版二年级下册",
+  "student_task": "选读《咏柳》或《村居》。读完用一句话说出你想象的春天画面。根据反馈再录一次。",
+  "criteria": [
+    {
+      "id": "delivery",
+      "label": "表达是否清楚",
+      "look_for": "字音清楚，按诗句意义停顿，读完整首。"
+    },
+    {
+      "id": "meaning_or_response",
+      "label": "是否表现出理解",
+      "look_for": "能用诗中的景物或动作说出一幅春景。"
+    },
+    {
+      "id": "retry",
+      "label": "再次表现",
+      "look_for": "再次朗读时调整教师指出的字音或停顿。"
+    }
+  ]
+}

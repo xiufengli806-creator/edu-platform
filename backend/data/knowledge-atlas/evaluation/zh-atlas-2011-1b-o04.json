@@ -1,0 +1,23 @@
+{
+  "knowledge_point_code": "ZH-ATLAS-2011-1B-O04",
+  "title": "口语交际·一起做游戏",
+  "scope": "人教历史一年级下册，课堂听评任务",
+  "student_task": "给没玩过的同学介绍一个简单游戏，请他试做一轮。",
+  "criteria": [
+    {
+      "id": "delivery",
+      "look_for": "按顺序讲清准备、行动和结束条件。",
+      "label": "表达是否清楚"
+    },
+    {
+      "id": "meaning_or_response",
+      "look_for": "对方提出疑问后能补说遗漏的规则，让对方完成一轮。",
+      "label": "是否表现出理解或回应"
+    },
+    {
+      "id": "retry",
+      "label": "再次表现",
+      "look_for": "重做时能指出上次反馈涉及的停顿、用语或回应，并实际尝试调整。"
+    }
+  ]
+}

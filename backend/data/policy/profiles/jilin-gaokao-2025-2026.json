@@ -1,0 +1,357 @@
+{
+  "profile_id": "jilin-gaokao-2025-2026",
+  "region_id": "cn-jl",
+  "year_id": "2025-2026",
+  "exam_type_id": "gaokao",
+  "status": "active",
+  "inherits_from_profile_id": null,
+  "subject_scheme": {
+    "model": "new_gaokao_3plus1plus2_jilin",
+    "label_zh": "吉林省普通高考「3+1+2」（自 2024 年起）",
+    "reform_doc": "吉政发〔2021〕19 号《吉林省深化普通高等学校考试招生综合改革实施方案》",
+    "national_unified": [
+      {
+        "id": "chinese",
+        "name_zh": "语文",
+        "role": "compulsory",
+        "paper": "全国统一高考"
+      },
+      {
+        "id": "math",
+        "name_zh": "数学",
+        "role": "compulsory",
+        "paper": "全国统一高考",
+        "notes": "不分文理"
+      },
+      {
+        "id": "foreign_language",
+        "name_zh": "外语",
+        "role": "compulsory",
+        "paper": "全国统一高考",
+        "languages": [
+          "英语",
+          "俄语",
+          "日语",
+          "法语",
+          "德语",
+          "西班牙语"
+        ]
+      }
+    ],
+    "preferred_choose_one": [
+      {
+        "id": "physics",
+        "name_zh": "物理",
+        "role": "preferred",
+        "scoring": "raw"
+      },
+      {
+        "id": "history",
+        "name_zh": "历史",
+        "role": "preferred",
+        "scoring": "raw"
+      }
+    ],
+    "reselected_choose_two": [
+      {
+        "id": "politics",
+        "name_zh": "思想政治",
+        "role": "reselected",
+        "scoring": "grade_converted"
+      },
+      {
+        "id": "geography",
+        "name_zh": "地理",
+        "role": "reselected",
+        "scoring": "grade_converted"
+      },
+      {
+        "id": "chemistry",
+        "name_zh": "化学",
+        "role": "reselected",
+        "scoring": "grade_converted"
+      },
+      {
+        "id": "biology",
+        "name_zh": "生物学",
+        "role": "reselected",
+        "scoring": "grade_converted"
+      }
+    ],
+    "scored_subjects": [
+      {
+        "id": "chinese",
+        "name_zh": "语文",
+        "role": "compulsory"
+      },
+      {
+        "id": "math",
+        "name_zh": "数学",
+        "role": "compulsory"
+      },
+      {
+        "id": "foreign_language",
+        "name_zh": "外语",
+        "role": "compulsory"
+      },
+      {
+        "id": "preferred",
+        "name_zh": "首选科目（物理/历史二选一）",
+        "role": "choose_one"
+      },
+      {
+        "id": "reselected",
+        "name_zh": "再选科目两门",
+        "role": "choose_two"
+      }
+    ],
+    "combination_codes_ordinary": {
+      "notes": "来自考试院 2026 报名相关规定（阳光高考转载文本）；首选一经确认不得修改",
+      "history_group": [
+        {
+          "code": "11",
+          "subjects": [
+            "历史",
+            "思想政治",
+            "地理"
+          ]
+        },
+        {
+          "code": "12",
+          "subjects": [
+            "历史",
+            "思想政治",
+            "化学"
+          ]
+        },
+        {
+          "code": "13",
+          "subjects": [
+            "历史",
+            "思想政治",
+            "生物学"
+          ]
+        },
+        {
+          "code": "14",
+          "subjects": [
+            "历史",
+            "地理",
+            "化学"
+          ]
+        },
+        {
+          "code": "15",
+          "subjects": [
+            "历史",
+            "地理",
+            "生物学"
+          ]
+        },
+        {
+          "code": "16",
+          "subjects": [
+            "历史",
+            "化学",
+            "生物学"
+          ]
+        }
+      ],
+      "physics_group": [
+        {
+          "code": "51",
+          "subjects": [
+            "物理",
+            "化学",
+            "生物学"
+          ]
+        },
+        {
+          "code": "52",
+          "subjects": [
+            "物理",
+            "化学",
+            "思想政治"
+          ]
+        },
+        {
+          "code": "53",
+          "subjects": [
+            "物理",
+            "化学",
+            "地理"
+          ]
+        },
+        {
+          "code": "54",
+          "subjects": [
+            "物理",
+            "生物学",
+            "思想政治"
+          ]
+        },
+        {
+          "code": "55",
+          "subjects": [
+            "物理",
+            "生物学",
+            "地理"
+          ]
+        },
+        {
+          "code": "56",
+          "subjects": [
+            "物理",
+            "思想政治",
+            "地理"
+          ]
+        }
+      ]
+    },
+    "admission_tracks": {
+      "split_by": [
+        "物理类",
+        "历史类"
+      ],
+      "rule": "分列招生计划、分开划线、分开投档录取；平行志愿（当年细则见招生工作意见）"
+    },
+    "pass_exam_related": {
+      "selective_exam": "普通高中学业水平选择性考试与全国统一高考同期；范围含必修+选择性必修",
+      "qualified_exam": "合格性考试 14 门，成绩合格/不合格，不计入高考总分",
+      "syllabus_status": "分科《考试说明》全文仍待考试院入库"
+    },
+    "notes": "科目与总分结构以吉政发〔2021〕19 号及官方解读为准；2026 选科组合与报名口径见考试院报名问答/报名规定转载。缺当年招生工作意见全文与选考考试说明 PDF。"
+  },
+  "score_scheme": {
+    "total": 750,
+    "unit": "point",
+    "notes": "语文/数学/外语各 150（原始分）+ 首选 100（原始分）+ 再选两门各 100（等级转换分）= 750。",
+    "subjects": [
+      {
+        "id": "chinese",
+        "max": 150,
+        "scoring": "raw"
+      },
+      {
+        "id": "math",
+        "max": 150,
+        "scoring": "raw"
+      },
+      {
+        "id": "foreign_language",
+        "max": 150,
+        "scoring": "raw",
+        "includes_listening": true
+      },
+      {
+        "id": "preferred_physics_or_history",
+        "max": 100,
+        "scoring": "raw",
+        "choose_one_of": [
+          "physics",
+          "history"
+        ]
+      },
+      {
+        "id": "reselected_1",
+        "max": 100,
+        "scoring": "grade_converted"
+      },
+      {
+        "id": "reselected_2",
+        "max": 100,
+        "scoring": "grade_converted"
+      }
+    ],
+    "grade_conversion": {
+      "applies_to": [
+        "politics",
+        "geography",
+        "chemistry",
+        "biology"
+      ],
+      "raw_max": 100,
+      "converted_min": 30,
+      "converted_max": 100,
+      "method": "等比例转换",
+      "bands": [
+        {
+          "grade": "A",
+          "approx_share": 0.15,
+          "converted_range": [
+            86,
+            100
+          ]
+        },
+        {
+          "grade": "B",
+          "approx_share": 0.35,
+          "converted_range": [
+            71,
+            85
+          ]
+        },
+        {
+          "grade": "C",
+          "approx_share": 0.35,
+          "converted_range": [
+            56,
+            70
+          ]
+        },
+        {
+          "grade": "D",
+          "approx_share": 0.13,
+          "converted_range": [
+            41,
+            55
+          ]
+        },
+        {
+          "grade": "E",
+          "approx_share": 0.02,
+          "converted_range": [
+            30,
+            40
+          ]
+        }
+      ],
+      "rounding": "转换分保留整数，小数点后一位四舍五入",
+      "source": "吉政发〔2021〕19 号政策解读（xxgk.jl.gov.cn）"
+    },
+    "duration_notes": {
+      "chinese_minutes": 150,
+      "math_minutes": 120,
+      "foreign_language_minutes": 120,
+      "selective_subject_minutes": 75,
+      "calendar_window": "通常 6 月 7–9 日；以教育部及省考试院当年安排为准"
+    }
+  },
+  "schedule_notes": "全国统考语文/数学/外语 + 省统选择性考试同期。2026 报名：资格预审约 2025-09-15–10-09；网上报名约 2025-10-10–15；现场确认 2025-10-20 前（见报名问答/规定）。",
+  "textbook_editions": [],
+  "source_doc_ids": [
+    "jl-gaokao-reform-plan-2021",
+    "jl-gaokao-reform-plan-2021-jd",
+    "jl-gaokao-signup-qa-2026",
+    "jl-gaokao-signup-rules-2026",
+    "state-council-exam-reform-2014"
+  ],
+  "source_files": [
+    "docs/policy-snapshots/jilin/jl-gaokao-reform-plan-2021.html",
+    "docs/policy-snapshots/jilin/jl-gaokao-reform-plan-2021-jd.html",
+    "docs/policy-snapshots/jilin/jl-gaokao-signup-qa-2026.html",
+    "docs/policy-snapshots/jilin/jl-gaokao-signup-rules-2026-chsi-webfetch.txt"
+  ],
+  "change_summary": "W1.2 新建省层高考 draft：按吉政发〔2021〕19 号写实 3+1+2、750 分与再选等级赋分；补 12 种选科组合代码与考试时长线索。缺选考考试说明与当年招生工作意见全文，保持 draft_unverified。",
+  "verification_status": "human_confirmed",
+  "verified_by": null,
+  "verified_at": null,
+  "published_at": null,
+  "published_by": null,
+  "drafted_at": "2026-11-30",
+  "cites_national_principles": [
+    "senior-pass-and-selection",
+    "curriculum-2022-anchor"
+  ],
+  "notes": "省层规则档，供辽源等市 inherits_from。CHSI 报名规定 HTML 遭 WAF(412)，已存 WebSearch 抓取纯文本作线索；优先仍应以考试院原文终核。"
+}

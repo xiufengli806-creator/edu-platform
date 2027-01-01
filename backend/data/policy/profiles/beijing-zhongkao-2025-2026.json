@@ -1,0 +1,94 @@
+{
+  "profile_id": "beijing-zhongkao-2025-2026",
+  "region_id": "cn-bj-beijing",
+  "year_id": "2025-2026",
+  "exam_type_id": "zhongkao",
+  "status": "draft",
+  "inherits_from_profile_id": null,
+  "subject_scheme": {
+    "model": "two_exams_in_one",
+    "label_zh": "初中学业水平考试（毕业与中招两考合一）",
+    "scored_subjects": [
+      { "id": "chinese", "name_zh": "语文", "role": "compulsory" },
+      { "id": "math", "name_zh": "数学", "role": "compulsory" },
+      { "id": "foreign_language", "name_zh": "外语", "role": "compulsory" },
+      { "id": "morality_law", "name_zh": "道德与法治", "role": "compulsory" },
+      { "id": "physics", "name_zh": "物理", "role": "compulsory" },
+      { "id": "pe", "name_zh": "体育与健康", "role": "compulsory" }
+    ],
+    "optional_groups": [],
+    "notes": "计入中招总分的科目以上列为准。历史、地理、生物等是否另有学考呈现，不以本 profile 的升学主路径计分科目论处；以当年考试院通知为准。"
+  },
+  "score_scheme": {
+    "total": 510,
+    "unit": "point",
+    "subjects": [
+      { "id": "chinese", "max": 100 },
+      { "id": "math", "max": 100 },
+      {
+        "id": "foreign_language",
+        "max": 100,
+        "components": [
+          { "name_zh": "笔试", "max": 60 },
+          { "name_zh": "听力与口语（机考，与笔试分离，可考两次）", "max": 40 }
+        ]
+      },
+      {
+        "id": "morality_law",
+        "max": 80,
+        "components": [
+          { "name_zh": "笔试（开卷）", "max": 70 },
+          { "name_zh": "综合素质评价计入", "max": 10 }
+        ]
+      },
+      {
+        "id": "physics",
+        "max": 80,
+        "components": [
+          { "name_zh": "笔试", "max": 70 },
+          { "name_zh": "实验操作", "max": 10 }
+        ]
+      },
+      {
+        "id": "pe",
+        "max": 50,
+        "components": [
+          { "name_zh": "现场考试", "max": 30 },
+          { "name_zh": "过程性考核", "max": 20 }
+        ]
+      }
+    ]
+  },
+  "admission_notes": {
+    "volunteer_mode": "知分填报（考后知分）",
+    "stages": ["提前招生", "指标分配招生（校额到校、市级统筹）", "统一招生", "征集志愿"],
+    "quota_to_school_threshold": {
+      "min_total": 430,
+      "comprehensive_eval": "B等及以上",
+      "applies_to": "校额到校等指标分配相关志愿"
+    },
+    "notes_2026": "贯通培养项目自2026年起调整至统一招生批次；登记入学试点含东城、西城、平谷。"
+  },
+  "schedule_notes": "2026 年初三语文、数学、外语、道德与法治、物理笔试窗口约为 6 月 24–25 日；外语听说机考时间另通。具体以北京教育考试院当年安排为准。",
+  "textbook_editions": [],
+  "source_doc_ids": [
+    "bj-zhongkao-opinion-2025",
+    "bj-zhongkao-opinion-2026",
+    "bj-zhongkao-opinion-2026-jd",
+    "bj-zhongkao-exam-notice-2025",
+    "bj-zhongkao-exam-notice-2026"
+  ],
+  "source_files": [
+    "docs/policy-snapshots/beijing/bj-zhongkao-opinion-2025.html",
+    "docs/policy-snapshots/beijing/bj-zhongkao-opinion-2026.html",
+    "docs/policy-snapshots/beijing/bj-zhongkao-exam-notice-2026.html"
+  ],
+  "change_summary": "相对京教计〔2016〕15 号改革方案中曾出现的中考计分结构（如历史口径 580 分及更广计分科目），2025–2026 中招意见统一为录取总分 510 分，计入语文、数学、外语、道德与法治、物理、体育与健康。2025 与 2026 科目分值口径一致；2026 普通高中计划约 9.5 万人（2025 约 8.5 万），贯通项目批次调整、登记入学试点扩至平谷。",
+  "verification_status": "draft_unverified",
+  "verified_by": null,
+  "verified_at": null,
+  "published_at": null,
+  "published_by": null,
+  "drafted_at": "2026-11-27",
+  "notes": "风向标考区 profile。未人工终核前不得标 active。产品主路径仍以辽源/南京为主；本档供对照与可选考区配置。"
+}

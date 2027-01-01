@@ -1,0 +1,315 @@
+{
+  "plan_id": "grammar-double-20261024",
+  "authorization": "用户2026-10-25授权长程修复，无需用户评审；助手真实复核历史题，保留ID和旧版。",
+  "items": [
+    {
+      "id": "383b16c4-dec4-4b14-93da-ec72efcaf83a",
+      "expected_fingerprint": "f2ae733f57c2e907bc4f19a8976f0fadfb3e426802cf5e4129a8c4e859a8555e",
+      "post_fingerprint": "1052ebf0652d53e89b8151d825d291282be42567f07c4c47cef74b7cfb169612",
+      "patch": {
+        "text": "判断：在不强调对比的普通描述中，a red big ball比a big red ball更惯常。",
+        "explanation": "错误。普通描述通常按大小再颜色，a big red ball更惯常；这不是所有强调或对比语境中都不能调整的绝对排序。"
+      },
+      "reason": "旧来源修订后逐题复核发现题干或解析存在歧义、过度概括或缺词，按明确目标修订。限定普通排序后，大小big通常前于颜色red，判断更惯常的说法为错误；已排除强调语境绝对禁令。"
+    },
+    {
+      "id": "20b6beb5-9366-4817-967d-c369b7cad6d1",
+      "expected_fingerprint": "b20aeb3fac31b58558b66d1842e2cef3bc1277d8ece1148f63fc1d51017bdb0a",
+      "post_fingerprint": "4e838b9b881e3084ae3b8710941c70071acdb2a843ac1f07fb54facbc0c5c508",
+      "patch": {
+        "text": "判断：所有副词都必须以-ly结尾，因此fast和often都不能作副词。",
+        "explanation": "错误。副词不都以-ly结尾，fast可说明动作速度，often可说明发生频率；应结合词义和句中作用判断。"
+      },
+      "reason": "旧来源修订后逐题复核发现题干或解析存在歧义、过度概括或缺词，按明确目标修订。副词不必以ly结尾，fast与often可作副词；修改后判断错误且无口语quick变体争议。"
+    },
+    {
+      "id": "ce204c4b-6384-5bb9-a1f9-e4e6f89822d6",
+      "expected_fingerprint": "795881544d2027335eda1da5c330145a682957e651d3809e6abfb50642e916d0",
+      "post_fingerprint": "81ec88f8df3703552181da6ff9d1111538c84f565a8e4cce2d2996d339ce3a6c",
+      "patch": {
+        "text": "选择quiet对应的通常-ly副词，说明轻声说话：Please speak ____. The baby is sleeping.（本题选择方式副词，不选形容词或比较级。）",
+        "explanation": "quietly是quiet对应的常见-ly方式副词，符合本题限定；quiet为形容词，quieter是比较形式，quietness为名词。此题不据口语变体宣布所有其他形式永远非法。"
+      },
+      "reason": "旧来源修订后逐题复核发现题干或解析存在歧义、过度概括或缺词，按明确目标修订。已指定quiet的通常ly副词，quietly满足；quiet/quieter/quietness不合目标形式。"
+    },
+    {
+      "id": "1fd0326e-b8e5-443a-bc29-64bce58241bd",
+      "expected_fingerprint": "94c713797ebb8db7188660d99fc413a8854f79621cbd2f805e6cb02c13cdb78e",
+      "post_fingerprint": "c71a2d119804805ab3a497cdbaa62e596fa8e1de8c5f9133854172abe5b94351",
+      "patch": {
+        "text": "按本课频率副词位于实义动词前的通常词序连词成句：\nusually / She / to / walks / school",
+        "explanation": "按指定通常位置，She usually walks to school满足主语+usually+实义动词的顺序。B未采用指定位置，C/D词序不合目标；其他强调位置不在本题范围。"
+      },
+      "reason": "旧来源修订后逐题复核发现题干或解析存在歧义、过度概括或缺词，按明确目标修订。明确要求实义动词前的通常位置，A符合；B不合指定位置，C/D破坏普通词序。"
+    },
+    {
+      "id": "3a89c0b0-3a07-45e3-bcd3-8faf85d2dc38",
+      "expected_fingerprint": "8a98d3d5ff224d4106a22b999d52e49b7d0fda15da5d8fdb6c2a4678380f5411",
+      "post_fingerprint": "138c81dfa61031fb10e44fd0d79a6688e8269cfece79a6c34935b4d5f30dab01",
+      "patch": {
+        "explanation": "always、never、often表示频率，回答how often；yesterday定位昨天而非发生频率，故为不同类。不把yesterday当作只能配一种过去时形式的按钮。"
+      },
+      "reason": "旧来源修订后逐题复核发现题干或解析存在歧义、过度概括或缺词，按明确目标修订。前三项表示发生频率，yesterday表示过去日期定位；未据此强制某种过去时。"
+    },
+    {
+      "id": "4a419187-4e4d-40ec-9123-b4b7ffe6925b",
+      "expected_fingerprint": "aab09172ed96fa808443a81d3110acfe0f0f76b119551bb7aaa472ef426c07ae",
+      "post_fingerprint": "eb18d61982f840039e1b32c103e858cf2c8dc1afbb040f485a9b7fa282760ec1",
+      "patch": {
+        "explanation": "hardly ever表示几乎从不，always表示总是，sometimes表示有时，every day表示每天。这些频率表达不对应语境外固定的精确百分比。"
+      },
+      "reason": "旧来源修订后逐题复核发现题干或解析存在歧义、过度概括或缺词，按明确目标修订。hardly ever即几乎从不，其余总是/有时/每天语义不同；已删无依据固定百分比。"
+    },
+    {
+      "id": "4d9103db-733d-424a-b8bc-a50936ea5859",
+      "expected_fingerprint": "9c9b2927baf7ef03b0d80c28260182efd79519338128f83b29988a87e54e2620",
+      "post_fingerprint": "093ac36c0f344fb9656ff134c8b7efa671f7b15977aa9afe6e35511bf7f9d223",
+      "patch": {
+        "text": "判断：I am always happy.是常见语序；I always am happy.在适当的强调语境中也可成立，不能一概判错。",
+        "answer": "正确",
+        "explanation": "正确。频率副词通常位于be后，但be前也可用于强调等语境。常见位置是学习重点，不是排除其他合法语序的绝对禁令。"
+      },
+      "reason": "旧来源修订后逐题复核发现题干或解析存在歧义、过度概括或缺词，按明确目标修订。常规am always与强调always am均可在相应语境成立，已将过度判错改为正确判断。"
+    },
+    {
+      "id": "96e6de29-3c12-417c-8023-0af225308dda",
+      "expected_fingerprint": "2459e965e65ea358f4595893defd90ba4b3c104ab301ffe29de71a37af493ba4",
+      "post_fingerprint": "1cb5414056c3b14b2ef122955aa64c20cb55c9c70b6c46ca378ab140ba4648df",
+      "patch": {
+        "explanation": "题干中文明确给一周三次，故填写three，three times a week表示这一频率；不是因为three最常见才设为唯一答案。"
+      },
+      "reason": "旧来源修订后逐题复核发现题干或解析存在歧义、过度概括或缺词，按明确目标修订。中文已明确三次，three唯一；修复解析以常见程度猜答案的错误理由。"
+    },
+    {
+      "id": "b28f956d-9a19-4a34-99a8-d8ea2bfcbd4e",
+      "expected_fingerprint": "ee310d1f6cc76523b3909f744b9aecdf0568aa4dcab543fa09196bc48fde4931",
+      "post_fingerprint": "d08864ced8370e939bd7bfcb7b7b757c67e1e5b8d05dd2aaa27ff6c7ec4a9905",
+      "patch": {
+        "explanation": "题目要求按最惯常词序用usually替换原频率，I usually play football符合要求。A/B未移除原sometimes而改变任务，D未用指定通常位置；不把全部副词位置一概视为禁令。"
+      },
+      "reason": "旧来源修订后逐题复核发现题干或解析存在歧义、过度概括或缺词，按明确目标修订。C完成usually替换并符合最惯常位置；A/B保留旧频率，D不合指定常规顺序。"
+    },
+    {
+      "id": "174fa860-6cba-5a80-b64d-de5a7b68ddfb",
+      "expected_fingerprint": "12a055fa23de9703e0bc687322d10d3f3ccefadadb6753bca6a983d69241e78f",
+      "post_fingerprint": "903fbcb60d0f2fc1eac0cbf810ae09bbbc958109957306302b006d9a46aca1d9",
+      "patch": {
+        "text": "从抽屉里发现一张旧照片，未指定是哪张，按单数泛指补全：I found ____ old photo in the drawer.",
+        "explanation": "本题明确单数泛指一张旧照片，old以元音音素开头，用an。a不合首音，the不符合明确的非特指要求，不填不能构成这里的单数可数名词组。首次提及本身不在所有语境排除the。"
+      },
+      "reason": "旧来源修订后逐题复核发现题干或解析存在歧义、过度概括或缺词，按明确目标修订。已补单数泛指非特指条件，old元音首音选an；a读音不合，the改特指，零冠词缺限定。"
+    },
+    {
+      "id": "4457a93f-2d63-5c0b-b391-eee07c798dc2",
+      "expected_fingerprint": "94bd8fa3991ecc1d5d17c942560ab38013b6b002033c8b34cb4cb628c6dba4f7",
+      "post_fingerprint": "42d2b91c89d6a35df806ea35d8607a9afa58f68cb815e8ebd35a322769f458c3",
+      "patch": {
+        "text": "按日常饮食习惯说“每天吃一个苹果”，泛指任一苹果，不指定哪一个：My brother eats ____ apple every day.",
+        "explanation": "题干限定单数泛指，apple首音为元音音素，选an；a不合读音，the改成特定对象，不填不合本题单数名词组。"
+      },
+      "reason": "旧来源修订后逐题复核发现题干或解析存在歧义、过度概括或缺词，按明确目标修订。每天一个未指定苹果为单数泛指，an匹配apple首音；a/the/不填不合明确任务。"
+    },
+    {
+      "id": "a68f42de-a30b-58fb-a533-f5358629b5c4",
+      "expected_fingerprint": "1da89d7a43eecd4e9988900559e5a98c1acfd752deff413789a1ee718f139b07",
+      "post_fingerprint": "c849e5119fd5508d339a900a0f7be008729841aa18f4e3d0e0363a6255d68dcb",
+      "patch": {
+        "text": "双方已确认只有一扇紧邻你的门；再次指这同一扇已知门：Please close ____ door next to you.",
+        "explanation": "双方明确知道并再次指同一扇门，选the。a改变为未特定的一扇，an不合door首音，零冠词不构成本题单数名词组。"
+      },
+      "reason": "旧来源修订后逐题复核发现题干或解析存在歧义、过度概括或缺词，按明确目标修订。已知唯一紧邻门且再次提同一扇，the符合；a改变指称，an首音错误，零冠词不合单数。"
+    },
+    {
+      "id": "2c46e2af-7693-4643-b0d5-d7000542cc20",
+      "expected_fingerprint": "5bf165668b9695f73b0a4ac156973b8fb38cdaa1bdab33f150ab1ac71e68685d",
+      "post_fingerprint": "b56fd9a5dc2bffc658ea0f9b7c0c013020fcee62f49d34f4e438bdf596a0a7c7",
+      "patch": {
+        "explanation": "本句河流专名Yellow River采用常用定冠词搭配the Yellow River。A/An不符合该专名用法，零冠词也不合本题；不把the Great Wall误当山脉例子。"
+      },
+      "reason": "旧来源修订后逐题复核发现题干或解析存在歧义、过度概括或缺词，按明确目标修订。Yellow River为本句河流专名常用the，其他冠词或裸形式不合；解析已去错类例子。"
+    },
+    {
+      "id": "778fcc5f-bb70-4901-92dc-ff89fe8a77df",
+      "expected_fingerprint": "bdf22f93cfbfd1019e2b6881420ea8f6ff3d0ff3e6a9602d0d7193aaa52a4973",
+      "post_fingerprint": "e367844bd19137ca703de7620b0bbb6cdaf2d7259b9c84019e385cb27dad9f8f",
+      "patch": {
+        "text": "上文已介绍房间里的那架钢琴；本题再次指同一架，并要求选择定冠词：She plays ____ piano very well.",
+        "explanation": "题目明确再次特指同一架并要求定冠词，选the；a/an不是定冠词，不填不满足要求。play piano在某些标准表达中也可用，不据此题否定所有零冠词乐器表达。"
+      },
+      "reason": "旧来源修订后逐题复核发现题干或解析存在歧义、过度概括或缺词，按明确目标修订。本题明确再次特指并选择定冠词，the唯一；不再把play piano所有标准用法判错。"
+    },
+    {
+      "id": "cf6caee0-633e-4ab0-88dd-fd1def41001d",
+      "expected_fingerprint": "3cbc391d64af63412ed41c9b32876e5d2b925c283879ffce5d711e462cd1e7af",
+      "post_fingerprint": "136b8b401e4c60276816b26b3c6659e047459275f17c28a5a7015b8b27adb716",
+      "patch": {
+        "explanation": "本句按日常说明太阳的常见表达用the sun，选The；不以Sun/Earth等不同专名格式推出所有独一对象任何场合都必须有the。"
+      },
+      "reason": "旧来源修订后逐题复核发现题干或解析存在歧义、过度概括或缺词，按明确目标修订。本句太阳采用the sun常见表达，The符合；解析不再把所有独一专名一概强加冠词。"
+    },
+    {
+      "id": "23bcd8f5-dd18-4294-9e2b-4c53c832f342",
+      "expected_fingerprint": "e7bbf63ebfb9e421e3103e6f642141df2d32932ea69ec942119a1311fab36d44",
+      "post_fingerprint": "c518c1e9bd5d377bf0b1511fb4a096fd5295483312ea98e694a7f3b6bf3f5ada",
+      "patch": {
+        "text": "按on直接加星期名指已约定的本周日，不添加限定词：We have a big party on ____ Sunday.",
+        "explanation": "本题指定on直接加星期名，填零冠词。on a Sunday可指某个周日，the Sunday可在限定语境出现，但不符合本题明确的无额外限定表达；不把所有季节节日一概禁加冠词。"
+      },
+      "reason": "旧来源修订后逐题复核发现题干或解析存在歧义、过度概括或缺词，按明确目标修订。指定on直接加本周Sunday且不添加限定词，零冠词符合；排除某个星期日等其他意义。"
+    },
+    {
+      "id": "34a56e57-a5b8-4bc2-906e-e613f91f036b",
+      "expected_fingerprint": "ac2eae87e36f3888719f66cd8d9693d3ba75fc3c46b960d320e1e441b90cb979",
+      "post_fingerprint": "ef45dc4c09e4faa93b07eaf988993a13cbc88589b9f76b7cfeb985cd6063bedc",
+      "patch": {
+        "text": "泛指每天吃早餐这项活动，不指某份特别早餐；按通常have breakfast搭配：We have ____ breakfast at seven o’clock.",
+        "explanation": "本题限定普通吃早餐活动，用have breakfast零冠词。a/the breakfast在某种份量或特指语境可成立，但本题排除了那些语境，不把它们一概说成非法。"
+      },
+      "reason": "旧来源修订后逐题复核发现题干或解析存在歧义、过度概括或缺词，按明确目标修订。指定普通早餐活动，零冠词符合；已限制特定份量或特指早餐并修正解析。"
+    },
+    {
+      "id": "ae1a469e-05c6-4d8a-a8bb-3e1805ad7d51",
+      "expected_fingerprint": "43304157f803311627eb98ea2140db1087fb6448a74d13daed3cc5dc7114e3a2",
+      "post_fingerprint": "6ccc72219014ea3c188d758aef35b0cea0b0e324bcc4345a70c2e53784618c80",
+      "patch": {
+        "text": "按表示上学活动、不特指学校建筑的零冠词固定表达补全：They go to ____ at eight every morning.",
+        "explanation": "本题明确要求上学活动的零冠词表达go to school，选school。a/the school指建筑或特定学校的用法可在其他语境成立；an school不合首音。"
+      },
+      "reason": "旧来源修订后逐题复核发现题干或解析存在歧义、过度概括或缺词，按明确目标修订。指定上学活动的零冠词固定表达，school唯一；a/the school另指建筑等，an首音不合。"
+    },
+    {
+      "id": "fb225965-37ea-4189-87cb-b878caea9806",
+      "expected_fingerprint": "1d66c362fe8fd4adcb30ca99be050a344cd72cfa23bf1279c752f2669d5e4e8b",
+      "post_fingerprint": "52ec55033951aa94c76599da1e0a5a21981a6da95c2da1b2326b31535f8730f4",
+      "patch": {
+        "text": "按本课通常泛指篮球运动的play basketball表达，判断I play the basketball after school.是否符合该目标。",
+        "explanation": "不符合。泛指参加篮球运动通常用play basketball；带the指某只球等其他语境不属于本题限定，不由本题宣布一切相关the用法都不可能。"
+      },
+      "reason": "旧来源修订后逐题复核发现题干或解析存在歧义、过度概括或缺词，按明确目标修订。指定本课泛指篮球运动，play basketball为目标，原带the不符合；并未排除其他物品读法。"
+    },
+    {
+      "id": "1296e92a-36cb-4d4d-9646-d2d969d72ba5",
+      "expected_fingerprint": "3e9fdd502ff4cee857baebfddb87e95bd1bc74cef9d343799dfc5804c4f84f87",
+      "post_fingerprint": "67cb22c50a06df4a91dabb41aa6930348601cdad4fb452b39baf489bc2b3ae1e",
+      "patch": {
+        "text": "按现代中性英语，直接陈述太阳通常升起的习惯，不用文学或古体表达：The sun ____ in the east.",
+        "explanation": "本题普通习惯用rises，rise在本句不带直接宾语。raises不表达给定升起，rising不能单独作完整有限谓语，is risen不属题目指定的现代中性习惯表达；不把文学古体形式概括为永远不存在。"
+      },
+      "reason": "旧来源修订后逐题复核发现题干或解析存在歧义、过度概括或缺词，按明确目标修订。限定现代中性习惯，rises正确；raises不表给定升起，rising非有限谓语，is risen不合指定文体。"
+    },
+    {
+      "id": "a6093c0d-2357-4457-8db8-776f1a6712ed",
+      "expected_fingerprint": "5cc916001a02f01177d640149cf24c9cdc2d20e63feb78d0a85bdc982b7d8c56",
+      "post_fingerprint": "a60c69dc243b2ef344109ca90e8150472c44963af28ad4498d2ff35cb7125e7c",
+      "patch": {
+        "explanation": "B的主干为The baby+sleeps，没有动词直接宾语。A为SVO，C为系表SVP，D为双宾SVOO；SV是核心成分标签，不意味着句子永远不能另有状语。"
+      },
+      "reason": "旧来源修订后逐题复核发现题干或解析存在歧义、过度概括或缺词，按明确目标修订。baby sleeps无直接宾语，B为SV；A直接宾语、C系表、D双宾；解析已改主干而非绝对词数。"
+    },
+    {
+      "id": "b0fdeb19-7fff-4756-a9b4-f18a8217de11",
+      "expected_fingerprint": "c4c1b33ae120ea7a765c108c139566f071d3f7af809e944c02fbf99e07c1a0ac",
+      "post_fingerprint": "2f73531edbc6bec583c4bd7b3c16b18d46dee406ac02aca13a4bffe92c758064",
+      "patch": {
+        "explanation": "本题arrive不直接带the school，通常说He arrived at the school.。at/in取决于具体地点表达与视角，不能仅凭地点大小机械判断。"
+      },
+      "reason": "旧来源修订后逐题复核发现题干或解析存在歧义、过度概括或缺词，按明确目标修订。本句arrive须介词引地点，arrived at the school符合；原直接接学校不合目标。"
+    },
+    {
+      "id": "d7088f29-52c3-409a-90c5-8ae585c9ce6b",
+      "expected_fingerprint": "5bb054a9d097664c74f5a2eeae0b86e0c9bdda990d4249018e32b15054f1da19",
+      "post_fingerprint": "811830e21141cc66a801c1f6024e77375bd7e6a4b791fa34b4e87ad63f524c51",
+      "patch": {
+        "text": "按普通主语开头的陈述语序连词成句，用齐所给词（有两个the）：\nchildren / The / park / in / run / the",
+        "explanation": "The children run in the park.用齐两个the，主语The children、谓语run、地点短语in the park。其他选项不合该普通结构；原题缺少第二个the，已补齐。"
+      },
+      "reason": "旧来源修订后逐题复核发现题干或解析存在歧义、过度概括或缺词，按明确目标修订。原给词缺第二个the已补；C用齐词并符合普通主语开头结构，其他选项不合。"
+    },
+    {
+      "id": "6d4502c2-4eea-4c2d-91f1-194288c3a27c",
+      "expected_fingerprint": "9923b503d144f1aaf65dd56351c4011fbaae59043393ba32d7575d3f681570ad",
+      "post_fingerprint": "dffe0a5ccf7252bb4b4896e6e68a9a6d99a9831d552255b3bd910f70f581d120",
+      "patch": {
+        "explanation": "本句I为主语，like为谓语，apples为直接宾语，构成SVO；不把某次及物用法扩大成所有含like的表达都必须明示同一宾语。"
+      },
+      "reason": "旧来源修订后逐题复核发现题干或解析存在歧义、过度概括或缺词，按明确目标修订。I/like/apples为SVO，B正确；已删除及物词条任何用法都必须有宾语的断言。"
+    },
+    {
+      "id": "7fe6bc22-3f00-48b2-a73f-ba574590abb1",
+      "expected_fingerprint": "27d47afc2cac8daccea35fb99ba8de313610b775a0a3139027d728cfbe0a584d",
+      "post_fingerprint": "1daffe983743c91f8abee7112e4720b2db8334c88a7446da236ebc3351ac8fde",
+      "patch": {
+        "explanation": "本题明确请求帮我本人，help后用人称宾格me。I为主格，my需搭配名词，mine表示我的东西而非我本人；mine在别的句子可作宾语，不能一概禁止。"
+      },
+      "reason": "旧来源修订后逐题复核发现题干或解析存在歧义、过度概括或缺词，按明确目标修订。明确帮我本人用me；I主格、my需名词、mine表我的东西；已修复mine永不作宾语的错解。"
+    },
+    {
+      "id": "b26a7941-3bd6-401e-8019-0a4d84d08633",
+      "expected_fingerprint": "268e4a726930d6a7ca5973c715a5dde92c0d08eec2672f292f75c39d6f4bfeb1",
+      "post_fingerprint": "ed1d86c2a32e0f92574193877c94c4a6a29b233f2183f13818903d2aa2d49b87",
+      "patch": {
+        "explanation": "给定每天开窗的意思，用opens直接带the window。goes/comes/arrives不按本句表达打开窗户；本题不推断这些词在所有其他用法都不及物。"
+      },
+      "reason": "旧来源修订后逐题复核发现题干或解析存在歧义、过度概括或缺词，按明确目标修订。中文指定打开窗户用opens；其他词不表达给定打开事件，不按词表推断永久及物性。"
+    },
+    {
+      "id": "eea5fdce-a4c6-41cb-98f8-23c977247a19",
+      "expected_fingerprint": "5ee3c96cf88fe62863d2b5bc537950bdd3626a075ad123c792e75cae4d63e8ee",
+      "post_fingerprint": "c14334b00909924912b843cbc87dfda12dff0c59fad0d6f963d86d5cb908649e",
+      "patch": {
+        "text": "按主语I开头、普通主谓宾的陈述语序，用齐所给词：\nlike / I / beautiful / flowers",
+        "explanation": "目标为I like beautiful flowers，I主语、like谓语、beautiful flowers宾语。C可在话题前置等语境成立，但不是本题指定I开头的普通语序；A/B不合目标结构。"
+      },
+      "reason": "旧来源修订后逐题复核发现题干或解析存在歧义、过度概括或缺词，按明确目标修订。指定I开头普通SVO后D唯一；C话题前置虽可成立但不满足目标，不再无条件排除。"
+    },
+    {
+      "id": "2268fd00-7256-4c93-a000-5733f3bd038a",
+      "expected_fingerprint": "0d9b7d9821d5adcf138275b93dec23974b7cb48dc723c0198c1eeec7a1caf50b",
+      "post_fingerprint": "5ef7c93f33a72882fd56725dec12083864752f80feb42976573fe67c054aa9da",
+      "patch": {
+        "text": "smell在此作系动词，选择表示香甜的形容词说明花的气味：The flower smells ____.",
+        "explanation": "sweet为本题描述香甜气味的形容词，smells sweet。sweetly/badly为副词，不合目标；well也有健康形容词义，但不表示本题要求的香甜，不能笼统说well永远不能作表语。"
+      },
+      "reason": "旧来源修订后逐题复核发现题干或解析存在歧义、过度概括或缺词，按明确目标修订。目标香甜形容词sweet；well有健康形容词义但不表香甜，副词不满足指定成分。"
+    },
+    {
+      "id": "2a46e1ea-0ed0-412f-a66a-fbaf10ca89a7",
+      "expected_fingerprint": "63abdb10a22c6439407fd2d9690e0ee2e40c5533dfd529da43723f43c180114b",
+      "post_fingerprint": "3a3c8921a43bf9150ae6492061b02493b4e4a3281acf449667266e3e0f0e7b0f",
+      "patch": {
+        "text": "按be提前到主语前的常规一般疑问结构改写：\nShe is happy.",
+        "explanation": "按题目指定be前置，Is she happy?符合。B可作回声确认等但不是指定前置结构；A缺有限谓语，D不是目标普通语序。这里只说be句，不把所有非be系动词都直接提前。"
+      },
+      "reason": "旧来源修订后逐题复核发现题干或解析存在歧义、过度概括或缺词，按明确目标修订。指定be前置后C唯一；B可为回声问但非该结构，A缺be，D非普通目标顺序。"
+    },
+    {
+      "id": "5ed92860-be2d-4b83-841a-78cec0fa63c5",
+      "expected_fingerprint": "902fbd4f6695fa7b35a1cb7b24a56c86fc5b0939300e7269e4455000d0c44177",
+      "post_fingerprint": "1966345662c4eb4d2aa7b9cd6a53aefeb62de42af3a7185b5ee7eb45b795357a",
+      "patch": {
+        "text": "泛指成为一名工程师，不指某个已知职位或人：He became ____ engineer.",
+        "explanation": "题干明确泛指单数身份，engineer首音为元音音素，选an。a不合读音，the不合非特指要求，零冠词不符合本题普通名词组。"
+      },
+      "reason": "旧来源修订后逐题复核发现题干或解析存在歧义、过度概括或缺词，按明确目标修订。明确泛指一名工程师，an与engineer首音匹配；a/the/零冠词不合条件。"
+    },
+    {
+      "id": "168a4532-46b5-4cf8-a937-3433308b378c",
+      "expected_fingerprint": "f54a7d6b171fcf80fb9c0cdf850ca9e73c7903f37a0bddeb5a1109df8cc3bc14",
+      "post_fingerprint": "dc27790c0f821ce5e3aba16615cecc8c9d3119f05adf4f6ba00db81626a725f4",
+      "patch": {
+        "text": "将Mom bought a gift for me.改成动词直接接“接受者+物品”的双宾语结构，保留原意。",
+        "explanation": "A为bought me a gift直接双宾语，保留购买者、受益者和礼物。B缺to/for等且次序不合目标，C仍含for短语而非指定直接双宾，D改变人物角色和原义；不一概否定C在其他语境的可用性。"
+      },
+      "reason": "旧来源修订后逐题复核发现题干或解析存在歧义、过度概括或缺词，按明确目标修订。指定直接接受者加物品，A符合；C含for短语不是目标，其他两项角色或结构不同。"
+    },
+    {
+      "id": "7844baec-f736-4c23-9ad2-2b381bde2745",
+      "expected_fingerprint": "68ffb0e4137f637162ce47050012d826b17cbb8c12b374883852a417a8a62447",
+      "post_fingerprint": "7eacb62ea64f0646863fe6e25cc96b7850ce2da60761c347e70e128a3174e755",
+      "patch": {
+        "explanation": "本题show的观看接受者用to me，选to。for me表示受益或代我等不同关系，不等于向我出示；at/of也不合目标搭配，不把所有动词永久分成只允许to或for的词表。"
+      },
+      "reason": "旧来源修订后逐题复核发现题干或解析存在歧义、过度概括或缺词，按明确目标修订。本题向我出示ID用to，for表示受益等另一关系，at/of不合目标；不泛化永久to/for词表。"
+    }
+  ]
+}

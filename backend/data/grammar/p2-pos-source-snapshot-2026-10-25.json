@@ -1,0 +1,449 @@
+{
+  "adjective_02": [
+    {
+      "type": "rule",
+      "title": "形容词的位置",
+      "content": "**1. 放在名词前（作定语）：**  \n- a **good** student（一个好学生在）\n- an **old** man（一个老人）\n- a **beautiful** garden（一个美丽的花园）\n\n**2. 放在 be 动词后（作表语）：**  \n- The student is **good**.（这个学生很好。）\n- The man is **old**.（这个老人年纪大。）\n- The garden is **beautiful**.（这个花园很美。）\n\n**3. 放在系动词后（作表语）：**  \n系动词包括：look（看起来）、sound（听起来）、smell（闻起来）、taste（尝起来）、feel（感觉）、become（变得）、get（变得）、turn（变成）\n\n- You look **tired**.（你看起来很累。）\n- The music sounds **beautiful**.（这音乐听起来很美。）\n- The food tastes **delicious**.（这食物尝起来很美味。）\n- The leaves turn **yellow**.（叶子变黄了。）"
+    },
+    {
+      "type": "rule",
+      "title": "多个形容词的排序",
+      "content": "当多个形容词同时修饰一个名词时，通常按以下顺序排列：\n\n**限定词 → 观点 → 大小 → 形状 → 年龄 → 颜色 → 来源 → 材质 → 用途 → 名词**\n\n简化版（小学常用）：**大小 → 颜色 → 名词**\n\n- a **big red** ball（一个大红球）\n- a **small black** cat（一只小黑猫）\n- a **long straight** road（一条长长的直路）\n\n**注意：**  \n- 中文和英文的形容词顺序不同！中文说\"红色大球\"，英文说\"big red ball\"（大小在前，颜色在后）\n- 小学阶段主要掌握\"大小 + 颜色 + 名词\"的顺序"
+    },
+    {
+      "type": "rule",
+      "title": "形容词 + 介词搭配",
+      "content": "有些形容词后面固定搭配特定介词：\n\n**be good at（擅长）：**  \n- She is good at **English**.（她擅长英语。）\n- He is good at **swimming**.（他擅长游泳。）\n\n**be afraid of（害怕）：**  \n- I am afraid of **dogs**.（我怕狗。）\n- She is afraid of **the dark**.（她怕黑。）\n\n**be interested in（对……感兴趣）：**  \n- I am interested in **music**.（我对音乐感兴趣。）\n- He is interested in **science**.（他对科学感兴趣。）\n\n**be different from（与……不同）：**  \n- My answer is different from **yours**.（我的答案和你的不同。）\n- This book is different from **that one**.（这本书和那本不同。）"
+    },
+    {
+      "type": "mistake",
+      "title": "常见错误",
+      "content": "❌ 错误：She is **interest** in music.（interest 是名词/动词，不能作表语）  \n✅ 正确：She is **interested** in music.（interested 是形容词）\n\n❌ 错误：I am **bore**.（bore 是动词，不能作表语）  \n✅ 正确：I am **bored**.（bored 是形容词，表示\"感到无聊的\"）\n\n❌ 错误：The movie is **interest**.（interest 不是形容词）  \n✅ 正确：The movie is **interesting**.（interesting 是形容词，表示\"有趣的\"）\n\n**注意 -ed 和 -ing 形容词的区别：**  \n- **-ed 形容词**：描述人的感受，如 bored（感到无聊的）、interested（感兴趣的）\n- **-ing 形容词**：描述事物的特征，如 boring（令人无聊的）、interesting（令人感兴趣的）\n\n对比：  \n- I am **bored**.（我感到无聊。）  \n- The movie is **boring**.（这部电影很无聊。）\n\n---"
+    }
+  ],
+  "adjective_03": [
+    {
+      "type": "rule",
+      "title": "比较级基本用法",
+      "content": "比较级用于**两者之间的比较**，结构为：**A + be + 比较级 + than + B**\n\n- Tom is **taller than** Jim.（汤姆比吉姆高。）\n- This book is **more interesting than** that one.（这本书比那本更有趣。）"
+    },
+    {
+      "type": "rule",
+      "title": "形容词变比较级的完整规则与示例",
+      "content": "### 1. 一般情况：直接加 -er\n\n| 原级 | 比较级 | 中文 |\n|------|--------|------|\n| tall | taller | 高的 |\n| short | shorter | 矮的 |\n| long | longer | 长的 |\n| small | smaller | 小的 |\n| old | older | 老的 |\n| young | younger | 年轻的 |\n| fast | faster | 快的 |\n| slow | slower | 慢的 |\n| hard | harder | 硬的 |\n| soft | softer | 软的 |\n| cold | colder | 冷的 |\n| hot | hotter | 热的 |\n| warm | warmer | 温暖的 |\n| cool | cooler | 凉爽的 |\n| dark | darker | 暗的 |\n| light | lighter | 亮的 |\n| bright | brighter | 明亮的 |\n| clean | cleaner | 干净的 |\n| dry | drier | 干的 |\n| wet | wetter | 湿的 |\n| high | higher | 高的 |\n| low | lower | 低的 |\n| near | nearer | 近的 |\n| rich | richer | 富有的 |\n| poor | poorer | 贫穷的 |\n| sharp | sharper | 锋利的 |\n| thick | thicker | 厚的 |\n| thin | thinner | 薄的 |\n| wide | wider | 宽的 |\n| narrow | narrower | 窄的 |\n| deep | deeper | 深的 |\n| strong | stronger | 强壮的 |\n| weak | weaker | 弱的 |\n| tight | tighter | 紧的 |\n| loose | looser | 松的 |\n| full | fuller | 满的 |\n| empty | emptier | 空的 |\n| cheap | cheaper | 便宜的 |\n| dear | dearer | 亲爱的 |\n| fair | fairer | 公平的 |\n| kind | kinder | 善良的 |\n| brave | braver | 勇敢的 |\n| wise | wiser | 聪明的 |\n| clever | cleverer | 聪明的 |\n| proud | prouder | 骄傲的 |\n| polite | politer | 礼貌的 |\n| rude | ruder | 粗鲁的 |\n| gentle | gentler | 温柔的 |\n| rough | rougher | 粗糙的 |\n| smooth | smoother | 光滑的 |\n| neat | neater | 整洁的 |\n| dirty | dirtier | 脏的 |\n| tidy | tidier | 整洁的 |\n| calm | calmer | 平静的 |\n| safe | safer | 安全的 |\n| glad | gladder | 高兴的 |\n| mad | madder | 生气的 |\n| sad | sadder | 悲伤的 |\n\n### 2. 以不发音 e 结尾：加 -r\n\n| 原级 | 比较级 | 中文 |\n|------|--------|------|\n| nice | nicer | 好的 |\n| large | larger | 大的 |\n| fine | finer | 好的 |\n| brave | braver | 勇敢的 |\n| close | closer | 近的 |\n| dear | dearer | 亲爱的 |\n| free | freer | 自由的 |\n| late | later | 晚的 |\n| loose | looser | 松的 |\n| pale | paler | 苍白的 |\n| rare | rarer | 稀有的 |\n| ripe | riper | 熟的 |\n| rude | ruder | 粗鲁的 |\n| safe | safer | 安全的 |\n| sincere | sincerer | 真诚的 |\n| spare | sparer | 多余的 |\n| stale | staler | 不新鲜的 |\n| strange | stranger | 奇怪的 |\n| sure | surer | 确定的 |\n| tame | tamer | 驯服的 |\n| tense | tenser | 紧张的 |\n| true | truer | 真实的 |\n| vague | vaguer | 模糊的 |\n| vile | viler | 卑鄙的 |\n| warm | warmer | 温暖的 |\n| white | whiter | 白的 |\n| whole | wholer | 完整的 |\n| wise | wiser | 聪明的 |\n\n### 3. 辅音字母 + y 结尾：变 y 为 i 加 -er\n\n| 原级 | 比较级 | 中文 |\n|------|--------|------|\n| happy | happier | 快乐的 |\n| easy | easier | 容易的 |\n| busy | busier | 忙的 |\n| heavy | heavier | 重的 |\n| early | earlier | 早的 |\n| funny | funnier | 有趣的 |\n| angry | angrier | 生气的 |\n| hungry | hungrier | 饥饿的 |\n| lucky | luckier | 幸运的 |\n| merry | merrier | 快乐的 |\n| dirty | dirtier | 脏的 |\n| lazy | lazier | 懒的 |\n| crazy | crazier | 疯狂的 |\n| dizzy | dizzier | 头晕的 |\n| guilty | guiltier | 内疚的 |\n| hairy | hairier | 多毛的 |\n| juicy | juicier | 多汁的 |\n| nasty | nastier | 肮脏的 |\n| noisy | noisier | 吵闹的 |\n| pretty | prettier | 漂亮的 |\n| rainy | rainier | 多雨的 |\n| risky | riskier | 冒险的 |\n| rusty | rustier | 生锈的 |\n| sandy | sandier | 沙质的 |\n| scary | scarier | 可怕的 |\n| shady | shadier | 阴凉的 |\n| shabby | shabbier | 破旧的 |\n| shiny | shinier | 闪亮的 |\n| silly | sillier | 愚蠢的 |\n| skinny | skinnier | 瘦的 |\n| sleepy | sleepier | 困倦的 |\n| smelly | smellier | 臭的 |\n| snappy | snappier | 敏捷的 |\n| snowy | snowier | 多雪的 |\n| sticky | stickier | 粘的 |\n| stormy | stormier | 暴风雨的 |\n| sturdy | sturdier | 结实的 |\n| sulky | sulkier | 闷闷不乐的 |\n| sunny | sunnier | 晴朗的 |\n| tasty | tastier | 美味的 |\n| thirsty | thirstier | 口渴的 |\n| tiny | tinier | 极小的 |\n| tricky | trickier | 狡猾的 |\n| ugly | uglier | 丑的 |\n| weary | wearier | 疲倦的 |\n| windy | windier | 有风的 |\n| witty | wittier | 机智的 |\n| worried | more worried | 担心的 |\n\n### 4. 重读闭音节（辅元辅）结尾：双写末字母加 -er\n\n| 原级 | 比较级 | 中文 |\n|------|--------|------|\n| big | bigger | 大的 |\n| hot | hotter | 热的 |\n| thin | thinner | 薄的 |\n| fat | fatter | 胖的 |\n| sad | sadder | 悲伤的 |\n| fit | fitter | 合适的 |\n| mad | madder | 生气的 |\n| wet | wetter | 湿的 |\n| red | redder | 红的 |\n| dim | dimmer | 暗的 |\n| flat | flatter | 平的 |\n| glad | gladder | 高兴的 |\n| grim | grimmer | 严酷的 |\n\n### 5. 多音节词和部分双音节词：前面加 more\n\n| 原级 | 比较级 | 中文 |\n|------|--------|------|\n| beautiful | more beautiful | 美丽的 |\n| interesting | more interesting | 有趣的 |\n| careful | more careful | 小心的 |\n| difficult | more difficult | 困难的 |\n| important | more important | 重要的 |\n| expensive | more expensive | 昂贵的 |\n| comfortable | more comfortable | 舒适的 |\n| wonderful | more wonderful | 精彩的 |\n| fantastic | more fantastic | 极好的 |\n| excellent | more excellent | 优秀的 |\n| delicious | more delicious | 美味的 |\n| dangerous | more dangerous | 危险的 |\n| famous | more famous | 著名的 |\n| serious | more serious | 严重的 |\n| nervous | more nervous | 紧张的 |\n| anxious | more anxious | 焦虑的 |\n| curious | more curious | 好奇的 |\n| generous | more generous | 慷慨的 |\n| humorous | more humorous | 幽默的 |\n| jealous | more jealous | 嫉妒的 |\n| miserable | more miserable | 可怜的 |\n| ridiculous | more ridiculous | 荒谬的 |\n| terrific | more terrific | 极好的 |\n| terrible | more terrible | 可怕的 |\n| horrible | more horrible | 可怕的 |\n| possible | more possible | 可能的 |\n| impossible | more impossible | 不可能的 |\n| incredible | more incredible | 难以置信的 |\n\n### 6. 不规则变化\n\n| 原级 | 比较级 | 中文 |\n|------|--------|------|\n| good / well | better | 好的 |\n| bad / badly | worse | 坏的 |\n| many / much | more | 多的 |\n| little | less | 少的 |\n| far | farther / further | 远的 |\n| old | older / elder | 老的 |\n\n**注意：** elder 只用于家庭成员之间的长幼关系，如 my elder brother（我哥哥）"
+    },
+    {
+      "type": "rule",
+      "title": "比较级的修饰词",
+      "content": "比较级前面可以用以下词修饰，表示程度：\n- **much**（……得多）：much taller（高得多）\n- **a lot**（很多）：a lot better（好很多）\n- **a little**（一点）：a little older（大一点）\n- **even**（甚至更）：even more interesting（甚至更有趣）\n\n**注意：** 比较级前**不能**用 very、quite、rather 等词修饰。\n\n❌ 错误：He is **very taller** than me.  \n✅ 正确：He is **much taller** than me."
+    },
+    {
+      "type": "tip",
+      "title": "记忆口诀",
+      "content": "**比较级变化口诀：**  \n一般加 -er 没问题，  \n不发音 e 加 -r 记心里，  \n辅音加 y 变 i 加 -er，  \n辅元辅双写加 -er 别忘记，  \n多音节词前加 more 最方便。"
+    },
+    {
+      "type": "mistake",
+      "title": "常见错误",
+      "content": "❌ 错误：She is **taller to** him.（比较级后只用 than）  \n✅ 正确：She is **taller than** him.\n\n❌ 错误：This is **interestinger** than that.（多音节词不能加 -er）  \n✅ 正确：This is **more interesting** than that.\n\n❌ 错误：He is **more taller** than me.（不能同时用 more 和 -er）  \n✅ 正确：He is **taller** than me.\n\n❌ 错误：She is **very taller** than me.（very 不能修饰比较级）  \n✅ 正确：She is **much taller** than me.\n\n---"
+    }
+  ],
+  "adjective_04": [
+    {
+      "type": "rule",
+      "title": "最高级基本用法",
+      "content": "最高级用于**三者或三者以上的比较**，表示\"最……\"，结构为：**A + be + the + 最高级 + in/of 短语**\n\n- Tom is **the tallest** in the class.（汤姆是班里最高的。）\n- This is **the most interesting** book of all.（这是所有书中最有趣的。）\n\n**注意：** 最高级前通常要加 **the**（多音节词用 the most）。"
+    },
+    {
+      "type": "rule",
+      "title": "形容词变最高级的完整规则与示例",
+      "content": "### 1. 一般情况：直接加 -est\n\n| 原级 | 最高级 | 中文 |\n|------|--------|------|\n| tall | the tallest | 高的 |\n| short | the shortest | 矮的 |\n| long | the longest | 长的 |\n| small | the smallest | 小的 |\n| old | the oldest | 老的 |\n| young | the youngest | 年轻的 |\n| fast | the fastest | 快的 |\n| slow | the slowest | 慢的 |\n| hard | the hardest | 硬的 |\n| soft | the softest | 软的 |\n| cold | the coldest | 冷的 |\n| hot | the hottest | 热的 |\n| warm | the warmest | 温暖的 |\n| cool | the coolest | 凉爽的 |\n| dark | the darkest | 暗的 |\n| light | the lightest | 亮的 |\n| bright | the brightest | 明亮的 |\n| clean | the cleanest | 干净的 |\n| dry | the driest | 干的 |\n| wet | the wettest | 湿的 |\n| high | the highest | 高的 |\n| low | the lowest | 低的 |\n| near | the nearest | 近的 |\n| rich | the richest | 富有的 |\n| poor | the poorest | 贫穷的 |\n| sharp | the sharpest | 锋利的 |\n| thick | the thickest | 厚的 |\n| thin | the thinnest | 薄的 |\n| wide | the widest | 宽的 |\n| narrow | the narrowest | 窄的 |\n| deep | the deepest | 深的 |\n| strong | the strongest | 强壮的 |\n| weak | the weakest | 弱的 |\n| tight | the tightest | 紧的 |\n| loose | the loosest | 松的 |\n| full | the fullest | 满的 |\n| empty | the emptiest | 空的 |\n| cheap | the cheapest | 便宜的 |\n| dear | the dearest | 亲爱的 |\n| fair | the fairest | 公平的 |\n| kind | the kindest | 善良的 |\n| brave | the bravest | 勇敢的 |\n| wise | the wisest | 聪明的 |\n| clever | the cleverest | 聪明的 |\n| proud | the proudest | 骄傲的 |\n| polite | the politest | 礼貌的 |\n| rude | the rudest | 粗鲁的 |\n| gentle | the gentlest | 温柔的 |\n| rough | the roughest | 粗糙的 |\n| smooth | the smoothest | 光滑的 |\n| neat | the neatest | 整洁的 |\n| dirty | the dirtiest | 脏的 |\n| tidy | the tidiest | 整洁的 |\n| calm | the calmest | 平静的 |\n| safe | the safest | 安全的 |\n| glad | the gladdest | 高兴的 |\n| mad | the maddest | 生气的 |\n| sad | the saddest | 悲伤的 |\n\n### 2. 以不发音 e 结尾：加 -st\n\n| 原级 | 最高级 | 中文 |\n|------|--------|------|\n| nice | the nicest | 好的 |\n| large | the largest | 大的 |\n| fine | the finest | 好的 |\n| brave | the bravest | 勇敢的 |\n| close | the closest | 近的 |\n| dear | the dearest | 亲爱的 |\n| free | the freest | 自由的 |\n| late | the latest | 晚的 |\n| loose | the loosest | 松的 |\n| pale | the palest | 苍白的 |\n| rare | the rarest | 稀有的 |\n| ripe | the ripest | 熟的 |\n| rude | the rudest | 粗鲁的 |\n| safe | the safest | 安全的 |\n| sincere | the sincerest | 真诚的 |\n| spare | the sparest | 多余的 |\n| stale | the stalest | 不新鲜的 |\n| strange | the strangest | 奇怪的 |\n| sure | the surest | 确定的 |\n| tame | the tamest | 驯服的 |\n| tense | the tensest | 紧张的 |\n| true | the truest | 真实的 |\n| vague | the vaguest | 模糊的 |\n| vile | the vilest | 卑鄙的 |\n| warm | the warmest | 温暖的 |\n| white | the whitest | 白的 |\n| whole | the wholest | 完整的 |\n| wise | the wisest | 聪明的 |\n\n### 3. 辅音字母 + y 结尾：变 y 为 i 加 -est\n\n| 原级 | 最高级 | 中文 |\n|------|--------|------|\n| happy | the happiest | 快乐的 |\n| easy | the easiest | 容易的 |\n| busy | the busiest | 忙的 |\n| heavy | the heaviest | 重的 |\n| early | the earliest | 早的 |\n| funny | the funniest | 有趣的 |\n| angry | the angriest | 生气的 |\n| hungry | the hungriest | 饥饿的 |\n| lucky | the luckiest | 幸运的 |\n| merry | the merriest | 快乐的 |\n| dirty | the dirtiest | 脏的 |\n| lazy | the laziest | 懒的 |\n| crazy | the craziest | 疯狂的 |\n| dizzy | the dizziest | 头晕的 |\n| guilty | the guiltiest | 内疚的 |\n| hairy | the hairiest | 多毛的 |\n| juicy | the juiciest | 多汁的 |\n| nasty | the nastiest | 肮脏的 |\n| noisy | the noisiest | 吵闹的 |\n| pretty | the prettiest | 漂亮的 |\n| rainy | the rainiest | 多雨的 |\n| risky | the riskiest | 冒险的 |\n| rusty | the rustiest | 生锈的 |\n| sandy | the sandiest | 沙质的 |\n| scary | the scariest | 可怕的 |\n| shady | the shadiest | 阴凉的 |\n| shabby | the shabbiest | 破旧的 |\n| shiny | the shiniest | 闪亮的 |\n| silly | the silliest | 愚蠢的 |\n| skinny | the skinniest | 瘦的 |\n| sleepy | the sleepiest | 困倦的 |\n| smelly | the smelliest | 臭的 |\n| snappy | the snappiest | 敏捷的 |\n| snowy | the snowiest | 多雪的 |\n| sticky | the stickiest | 粘的 |\n| stormy | the stormiest | 暴风雨的 |\n| sturdy | the sturdiest | 结实的 |\n| sulky | the sulkiest | 闷闷不乐的 |\n| sunny | the sunniest | 晴朗的 |\n| tasty | the tastiest | 美味的 |\n| thirsty | the thirstiest | 口渴的 |\n| tiny | the tiniest | 极小的 |\n| tricky | the trickiest | 狡猾的 |\n| ugly | the ugliest | 丑的 |\n| weary | the weariest | 疲倦的 |\n| windy | the windiest | 有风的 |\n| witty | the wittiest | 机智的 |\n| worried | the most worried | 担心的 |\n\n### 4. 重读闭音节（辅元辅）结尾：双写末字母加 -est\n\n| 原级 | 最高级 | 中文 |\n|------|--------|------|\n| big | the biggest | 大的 |\n| hot | the hottest | 热的 |\n| thin | the thinnest | 薄的 |\n| fat | the fattest | 胖的 |\n| sad | the saddest | 悲伤的 |\n| fit | the fittest | 合适的 |\n| mad | the maddest | 生气的 |\n| wet | the wettest | 湿的 |\n| red | the reddest | 红的 |\n| dim | the dimmest | 暗的 |\n| flat | the flattest | 平的 |\n| glad | the gladdest | 高兴的 |\n| grim | the grimmest | 严酷的 |\n\n### 5. 多音节词和部分双音节词：前面加 the most\n\n| 原级 | 最高级 | 中文 |\n|------|--------|------|\n| beautiful | the most beautiful | 美丽的 |\n| interesting | the most interesting | 有趣的 |\n| careful | the most careful | 小心的 |\n| difficult | the most difficult | 困难的 |\n| important | the most important | 重要的 |\n| expensive | the most expensive | 昂贵的 |\n| comfortable | the most comfortable | 舒适的 |\n| wonderful | the most wonderful | 精彩的 |\n| fantastic | the most fantastic | 极好的 |\n| excellent | the most excellent | 优秀的 |\n| delicious | the most delicious | 美味的 |\n| dangerous | the most dangerous | 危险的 |\n| famous | the most famous | 著名的 |\n| serious | the most serious | 严重的 |\n| nervous | the most nervous | 紧张的 |\n| anxious | the most anxious | 焦虑的 |\n| curious | the most curious | 好奇的 |\n| generous | the most generous | 慷慨的 |\n| humorous | the most humorous | 幽默的 |\n| jealous | the most jealous | 嫉妒的 |\n| miserable | the most miserable | 可怜的 |\n| ridiculous | the most ridiculous | 荒谬的 |\n| terrific | the most terrific | 极好的 |\n| terrible | the most terrible | 可怕的 |\n| horrible | the most horrible | 可怕的 |\n| possible | the most possible | 可能的 |\n| impossible | the most impossible | 不可能的 |\n| incredible | the most incredible | 难以置信的 |\n\n### 6. 不规则变化\n\n| 原级 | 最高级 | 中文 |\n|------|--------|------|\n| good / well | the best | 好的 |\n| bad / badly | the worst | 坏的 |\n| many / much | the most | 多的 |\n| little | the least | 少的 |\n| far | the farthest / the furthest | 远的 |\n| old | the oldest / the eldest | 老的 |"
+    },
+    {
+      "type": "rule",
+      "title": "最高级的使用范围",
+      "content": "**in + 范围（地点、组织等）：**  \n- He is **the tallest** in the class.（他是班里最高的。）\n- She is **the best** in our team.（她是我们队里最好的。）\n- This is **the most beautiful** park in the city.（这是城里最美的公园。）\n\n**of + 范围（人或事物）：**  \n- He is **the tallest** of the three boys.（他是三个男孩中最高的。）\n- This is **the most interesting** of all the books.（这是所有书中最有趣的。）\n- She is **the youngest** of the four sisters.（她是四姐妹中最年轻的。）"
+    },
+    {
+      "type": "rule",
+      "title": "比较级 vs 最高级 对比",
+      "content": "| 维度 | 比较级 | 最高级 |\n|------|--------|--------|\n| 比较对象 | 两者 | 三者或以上 |\n| 结构 | A + be + 比较级 + than + B | A + be + the + 最高级 + in/of |\n| 冠词 | 不用 the | 通常用 the |\n| 变化规则 | 加 -er 或 more | 加 -est 或 the most |\n| 例句 | Tom is taller than Jim. | Tom is the tallest in the class. |"
+    },
+    {
+      "type": "tip",
+      "title": "记忆口诀",
+      "content": "**最高级变化口诀：**  \n一般加 -est 没问题，  \n不发音 e 加 -st 记心里，  \n辅音加 y 变 i 加 -est，  \n辅元辅双写加 -est 别忘记，  \n多音节词前加 the most 最方便。"
+    },
+    {
+      "type": "mistake",
+      "title": "常见错误",
+      "content": "❌ 错误：She is **tallest** in the class.（最高级前要加 the）  \n✅ 正确：She is **the tallest** in the class.\n\n❌ 错误：This is **the beautifulest** park.（多音节词不能加 -est）  \n✅ 正确：This is **the most beautiful** park.\n\n❌ 错误：He is **the most tallest** boy.（不能同时用 most 和 -est）  \n✅ 正确：He is **the tallest** boy.\n\n❌ 错误：She is **the best** of the two girls.（两者比较用比较级，不用最高级）  \n✅ 正确：She is **the better** of the two girls.\n\n❌ 错误：This is **the more interesting** book of all.（三者以上用最高级）  \n✅ 正确：This is **the most interesting** book of all."
+    }
+  ],
+  "adverb_02": [
+    {
+      "type": "rule",
+      "title": "副词的构成",
+      "content": "**1. 形容词 + ly（最常见）：**\n- quick → quickly（快地）\n- happy → happily（快乐地）\n- careful → carefully（仔细地）\n- beautiful → beautifully（美丽地）\n- easy → easily（容易地）\n- simple → simply（简单地）\n- gentle → gently（温柔地）\n- terrible → terribly（可怕地）\n- possible → possibly（可能地）\n- comfortable → comfortably（舒适地）\n\n**注意拼写变化：**\n- 以 -y 结尾：变 y 为 i 加 -ly（happy → happily）\n- 以 -le 结尾：去 e 加 -ly（simple → simply）\n- 以 -ll 结尾：直接加 -ly（full → fully）\n\n**2. 与形容词同形：**\n- fast → fast（快）、hard → hard（努力）、early → early（早）\n- late → late（晚）、high → high（高）、low → low（低）\n- far → far（远）、near → near（近）、long → long（长）\n\n**3. 特殊形式：**\n- good → well（好）、bad → badly（坏）\n\n**注意：hard 和 hardly 意思不同**\n- hard（努力地）：He works **hard**.（他工作努力。）\n- hardly（几乎不）：He **hardly** works.（他几乎不工作。）"
+    },
+    {
+      "type": "rule",
+      "title": "副词的比较级和最高级",
+      "content": "**1. 单音节副词：加 -er / -est**\n- fast → faster → fastest\n- hard → harder → hardest\n- early → earlier → earliest\n- late → later → latest\n\n**2. 以 -ly 结尾的多音节副词：加 more / the most**\n- quickly → more quickly → most quickly\n- carefully → more carefully → most carefully\n- beautifully → more beautifully → most beautifully\n\n**3. 不规则副词：**\n- well → better → best\n- badly → worse → worst\n- much → more → most\n- little → less → least\n- far → farther/further → farthest/furthest\n\n**例句：**\n- He runs **faster than** me.（他跑得比我快。）\n- She sings **more beautifully than** her sister.（她唱歌比她姐姐好听。）\n- He works **the hardest** in the class.（他是班里学习最努力的。）"
+    },
+    {
+      "type": "mistake",
+      "title": "常见错误",
+      "content": "❌ 错误：He runs **fasterer** than me.\n✅ 正确：He runs **faster** than me.\n\n❌ 错误：He works **hardly**.（hardly 是\"几乎不\"）\n✅ 正确：He works **hard**.（hard 是\"努力地\"）\n\n---"
+    }
+  ],
+  "adverb_03": [
+    {
+      "type": "rule",
+      "title": "什么是程度副词？",
+      "content": "程度副词（Degree Adverbs）用来表示**动作或特征的程度**，修饰动词、形容词或其他副词。"
+    },
+    {
+      "type": "rule",
+      "title": "常用程度副词清单",
+      "content": "**表示\"非常\"：**\n- **very**（非常）：very tall、very happy\n- **quite**（相当）：quite good、quite interesting\n- **rather**（相当）：rather cold、rather difficult\n- **fairly**（相当地）：fairly easy、fairly good\n- **pretty**（相当）：pretty good、pretty soon\n- **really**（真的）：really great、really like\n- **extremely**（极其）：extremely hot、extremely difficult\n- **exceedingly**（极其）：exceedingly good\n- **tremendously**（极大地）：tremendously important\n- **immensely**（巨大地）：immensely popular\n- **enormously**（巨大地）：enormously helpful\n\n**表示\"太、过于\"：**\n- **too**（太）：too hot、too difficult、too young\n\n**表示\"足够\"：**\n- **enough**（足够）：old enough、good enough\n  - 注意：enough 放在形容词/副词**后面**：good enough（√）、enough good（×）\n\n**表示\"几乎、差不多\"：**\n- **almost**（几乎）：almost finished、almost every day\n- **nearly**（几乎）：nearly ready、nearly midnight\n- **practically**（几乎）：practically impossible\n- **virtually**（几乎）：virtually impossible\n\n**表示\"刚刚、几乎不\"：**\n- **just**（刚刚）：just arrived、just finished\n- **barely**（几乎不）：barely enough、barely visible\n- **hardly**（几乎不）：hardly ever、hardly any\n- **scarcely**（几乎不）：scarcely enough、scarcely visible"
+    },
+    {
+      "type": "rule",
+      "title": "程度副词的位置",
+      "content": "**1. 修饰形容词：放在形容词前**\n- She is **very** tall.\n- The movie is **quite** interesting.\n\n**2. 修饰其他副词：放在副词前**\n- He runs **very** quickly.\n- She speaks English **quite** well.\n\n**3. 修饰动词：放在动词前或句末**\n- I **really** like music.\n- I like it **very much**.\n\n**4. enough 放在被修饰词后面**\n- He is old **enough** to go to school.\n- The water is warm **enough** to swim."
+    },
+    {
+      "type": "rule",
+      "title": "程度副词的语气强弱",
+      "content": "**从弱到强排列：**\nfairly < quite < rather < pretty < very < really < extremely"
+    },
+    {
+      "type": "mistake",
+      "title": "常见错误",
+      "content": "❌ 错误：He is **very likes** music.（very 不能直接修饰动词）\n✅ 正确：He **really likes** music.\n\n❌ 错误：She is **enough old** to go to school.\n✅ 正确：She is old **enough** to go to school.\n\n❌ 错误：I like it **very**.\n✅ 正确：I like it **very much**.\n\n---"
+    }
+  ],
+  "adverb_04": [
+    {
+      "type": "rule",
+      "title": "什么是频率副词？",
+      "content": "频率副词（Frequency Adverbs）用来表示**动作发生的频率**，回答\"how often\"的问题。"
+    },
+    {
+      "type": "rule",
+      "title": "常用频率副词清单",
+      "content": "常见频率表达：always 总是，usually 通常，often 经常，sometimes 有时，occasionally 偶尔，seldom/rarely 很少，hardly ever 几乎从不，never 从不。\n这些词表达的频率依语境理解，不对应固定精确百分比，也不要求各近义词之间有严格不变的数值排名。"
+    },
+    {
+      "type": "rule",
+      "title": "频率副词的位置",
+      "content": "**1. 放在 be 动词后面：**\n- He is **always** late.\n- She is **usually** happy.\n\n**2. 放在助动词后面：**\n- He has **never** been to Beijing.\n- She will **always** love you.\n\n**3. 放在实义动词前面：**\n- He **often** plays football.\n- She **usually** walks to school.\n\n**4. sometimes 可以放在句首或句末：**\n- **Sometimes** I play football.\n- I play football **sometimes**."
+    },
+    {
+      "type": "rule",
+      "title": "频率副词的提问",
+      "content": "**用 how often 提问：**\n- **How often** do you exercise?\n- I exercise **three times a week**.\n\n**用具体频率回答：**\n- every day（每天）\n- every week（每周）\n- three times a week（一周三次）\n- twice a month（一月两次）\n- once a year（一年一次）"
+    },
+    {
+      "type": "mistake",
+      "title": "常见错误",
+      "content": "### 常见用法核对\nHow often do you exercise? 用于询问锻炼频率；How many 后通常要有可数对象，不能直接替代这里的 How often。\nI am always happy. 是常见顺序，I always am happy. 在强调情境中也可能成立。\n若题目考频率副词的常规句中位置，应在题干明确要求，不把强调变体一概判错。"
+    }
+  ],
+  "article_03": [
+    {
+      "type": "rule",
+      "title": "什么是定冠词？",
+      "content": "定冠词 the 表示**特指**，双方都知道是哪一个。the 是英语中使用频率最高的词。"
+    },
+    {
+      "type": "rule",
+      "title": "定冠词 the 的用法",
+      "content": "**1. 特指前面提到过的事物：**\n- I have **a** book. **The** book is interesting.（我有一本书。这本书很有趣。）\n- There is **a** cat. **The** cat is black.（有一只猫。这只猫是黑色的。）\n\n**2. 特指双方都知道的事物：**\n- Close **the** door, please.（请关门。）—— 双方都知道是哪扇门\n- Where is **the** teacher?（老师在哪里？）—— 双方都知道是哪位老师\n\n**3. 世界上独一无二的事物：**\n- **the** sun（太阳）、**the** moon（月亮）、**the** earth（地球）\n- **the** sky（天空）、**the** world（世界）\n\n**4. 最高级前：**\n- He is **the** tallest boy in the class.（他是班里最高的男孩。）\n- This is **the** most interesting book.（这是最有趣的书。）\n\n**5. 序数词前：**\n- He is **the** first to come.（他是第一个来的。）\n- She lives on **the** second floor.（她住在二楼。）\n\n**6. 演奏乐器的常见表达：**\n- She plays **the** piano.（她弹钢琴。）\n- He plays **the** guitar.（他弹吉他。）\n\n**7. 某些专有名词前：**\n- **the** Great Wall（长城）\n- **the** United States（美国）\n- **the** Yellow River（黄河）\n- **the** Pacific Ocean（太平洋）\n\n**8. 形容词前，表示一类人：**\n- **the** rich（富人）、**the** poor（穷人）\n- **the** old（老人）、**the** young（年轻人）\n- **the** blind（盲人）、**the** deaf（聋人）\n\n**9. 用于固定搭配：**\n- in **the** morning（在早上）\n- in **the** afternoon（在下午）\n- in **the** evening（在晚上）\n- at **the** same time（同时）\n- by **the** way（顺便说一下）\n- on **the** other hand（另一方面）\n\n注意：最高级或序数词已带 my 等限定词时，不能再机械添加 the，如 my best friend、my first lesson。演奏乐器常说 play the piano，但 play piano 在一些语境也可成立，不能仅凭缺 the 就一概判错。"
+    },
+    {
+      "type": "rule",
+      "title": "不用 the 的情况",
+      "content": "**1. 泛指的复数名词前：**\n- **Dogs** are friendly.（狗是友好的。）—— 泛指所有的狗\n- **The dogs** are friendly.（这些狗很友好。）—— 特指某些狗\n\n**2. 不可数名词泛指时：**\n- **Water** is important.（水很重要。）—— 泛指水\n- **The water** in the bottle is hot.（瓶子里的水是热的。）—— 特指\n\n**3. 三餐、球类、学科前：**\n- have **breakfast**（吃早餐）、have **lunch**（吃午餐）、have **dinner**（吃晚餐）\n- play **football**（踢足球）、play **basketball**（打篮球）\n- study **math**（学数学）、study **English**（学英语）\n\n**4. 某些专有名词前：**\n- **China**（中国）、**Beijing**（北京）\n- **Mount Everest**（珠穆朗玛峰）、**Lake Baikal**（贝加尔湖）"
+    },
+    {
+      "type": "rule",
+      "title": "the 的发音",
+      "content": "- 在辅音前读 /ðə/：the book /ðə bʊk/\n- 在元音前读 /ði/：the apple /ði ˈæpl/"
+    },
+    {
+      "type": "mistake",
+      "title": "常见错误",
+      "content": "### 用法不能脱离语境\n- the 可以指前文出现的对象，也可以指双方在现场或背景中能确定的对象；I have the book. 不因首次提到 book 就必然错误。\n- 泛指狗这类动物可用 Dogs ...；指某几只明确的狗可用 The dogs ...。\n- play football 谈踢足球运动；the football match 谈某一场明确比赛。\n- play the piano 是常见演奏乐器表达，但不应无条件把 play piano 当作错误。\n判断冠词须同时看泛指/特指、词组用途和具体表达要求。"
+    }
+  ],
+  "article_04": [
+    {
+      "type": "rule",
+      "title": "什么是零冠词？",
+      "content": "零冠词是指名词前**不用任何冠词**的情况。"
+    },
+    {
+      "type": "rule",
+      "title": "不用冠词的情况",
+      "content": "**1. 泛指的复数名词：**\n- **Dogs** are friendly.（狗是友好的。）\n- **Cats** like fish.（猫喜欢鱼。）\n- **Books** are important.（书很重要。）\n\n**2. 不可数名词泛指：**\n- **Water** is important.（水很重要。）\n- **Music** makes me happy.（音乐让我开心。）\n- **Love** is beautiful.（爱是美好的。）\n\n**3. 三餐前：**\n- have **breakfast**（吃早餐）\n- have **lunch**（吃午餐）\n- have **dinner**（吃晚餐）\n- before **supper**（晚饭前）\n\n**4. 球类、棋类运动前：**\n- play **football**（踢足球）\n- play **basketball**（打篮球）\n- play **chess**（下棋）\n- play **tennis**（打网球）\n\n**5. 学科、语言前：**\n- study **math**（学数学）\n- study **English**（学英语）\n- study **Chinese**（学中文）\n- speak **French**（说法语）\n\n**6. 节日、季节、月份、星期前：**\n- **Spring** is warm.（春天很温暖。）\n- **Summer** is hot.（夏天很热。）\n- **Christmas** is coming.（圣诞节快到了。）\n- **January** is the first month.（一月是第一个月。）\n- **Monday** is the first day.（周一是第一天。）\n\n**7. 交通方式（by + 交通工具）：**\n- by **bus**（坐公交车）\n- by **bike**（骑自行车）\n- by **plane**（坐飞机）\n- by **train**（坐火车）\n- on **foot**（步行）—— 注意用 on\n\n**8. 某些固定搭配：**\n- go to **school**（去上学）\n- go to **bed**（去睡觉）\n- go to **church**（去做礼拜）\n- at **home**（在家）\n- at **night**（在晚上）\n- at **work**（在工作）\n- at **table**（在吃饭）\n\n**9. 称呼语或独一无二的职位前：**\n- They made him **captain** of the team.（他们让他当队长。）\n- He was elected **president**.（他被选为总统。）\n\n以上零冠词用法有语境范围，不表示这些名词永远不能带冠词。go to school 常指去上学，go to the school 可指前往某所已知学校建筑；普通用餐 have breakfast 与特指的 the breakfast we ordered、一次丰盛早餐 a large breakfast 要区分。"
+    },
+    {
+      "type": "rule",
+      "title": "零冠词 vs 定冠词 对比",
+      "content": "| 零冠词（泛指） | 定冠词 the（特指） |\n|--------------|------------------|\n| **Dogs** are friendly.（狗是友好的。） | **The dogs** in the park are friendly.（公园里的狗很友好。） |\n| **Water** is important.（水很重要。） | **The water** in the bottle is hot.（瓶子里的水是热的。） |\n| I play **football**.（我踢足球。） | I like **the** football match.（我喜欢那场足球赛。） |\n| She studies **math**.（她学数学。） | **The** math teacher is kind.（数学老师很和蔼。） |"
+    },
+    {
+      "type": "mistake",
+      "title": "常见错误",
+      "content": "### 避免绝对化判断\n- 表示学生上学常说 go to school；访客去某所明确学校建筑可说 go to the school，不能仅凭 the 判错。\n- 普通运动名称常用 play basketball；特指某场比赛可用 watch the basketball match。\n- 一般说 have breakfast；特指已知某顿早餐可以用 the breakfast。\n- 表示夜间的常见搭配 at night 不加 the；其他带限定修饰的语境需要另行分析。"
+    }
+  ],
+  "conjunction_02": [
+    {
+      "type": "rule",
+      "title": "什么是并列连词？",
+      "content": "并列连词（Coordinating Conjunctions）用来连接**平等的词、短语或句子**。"
+    },
+    {
+      "type": "rule",
+      "title": "常用并列连词",
+      "content": "### and（和、并且）\n- 表示并列、顺承关系\n- I like apples **and** oranges.（我喜欢苹果和橙子。）\n- He opened the door **and** went in.（他打开门走了进去。）\n- She is tall **and** thin.（她又高又瘦。）\n\n### but（但是）\n- 表示转折关系\n- I like apples, **but** I don't like bananas.（我喜欢苹果，但不喜欢香蕉。）\n- He is poor **but** happy.（他穷但快乐。）\n- The question is simple **but** important.（这个问题简单但重要。）\n\n### or（或者/否则）\n- 表示选择关系\n- Would you like tea **or** coffee?（你想喝茶还是咖啡？）\n- Hurry up, **or** you'll be late.（快点，否则你会迟到。）\n- You can go **or** stay.（你可以走或者留下。）\n\n### so（所以）\n- 表示结果关系\n- It was raining, **so** I stayed at home.（下雨了，所以我待在家里。）\n- He was tired, **so** he went to bed early.（他累了，所以早睡了。）\n\n### for（因为）\n- 表示原因（较正式）\n- I stayed at home, **for** it was raining.（我待在家里，因为在下雨。）\n\n### yet（然而）\n- 表示转折（比 but 更正式）\n- He is old **yet** active.（他年纪大了但很活跃。）"
+    },
+    {
+      "type": "rule",
+      "title": "and / but / or / so 对比",
+      "content": "| 连词 | 关系 | 例句 |\n|------|------|------|\n| and | 并列/顺承 | I like apples **and** oranges. |\n| but | 转折 | I like apples, **but** not bananas. |\n| or | 选择 | Tea **or** coffee? |\n| so | 结果 | It rained, **so** I stayed home. |"
+    },
+    {
+      "type": "tip",
+      "title": "口诀",
+      "content": "**并列连词口诀：**  \nand 和，but 转，or 选择，so 结果。"
+    },
+    {
+      "type": "mistake",
+      "title": "常见错误",
+      "content": "❌ 错误：Because he was sick, **so** he didn't come.（because 和 so 不能同时用）\n✅ 正确：Because he was sick, he didn't come. / He was sick, **so** he didn't come.\n\n❌ 错误：Although he is old, **but** he is active.（although 和 but 不能同时用）\n✅ 正确：Although he is old, he is active. / He is old, **but** he is active.\n\n---"
+    }
+  ],
+  "noun_03": [
+    {
+      "type": "rule",
+      "title": "名词复数的变化规则",
+      "content": "### 一、规则变化\n\n**1. 一般情况：直接加 -s**  \n- book → books，dog → dogs，pen → pens\n- cat → cats，bird → birds，tree → trees\n- student → students，teacher → teachers\n- apple → apples，orange → oranges，banana → bananas\n\n**2. 以 s、x、ch、sh 结尾：加 -es**  \n- bus → buses，box → boxes，watch → watches，dish → dishes\n- class → classes，glass → glasses，kiss → kisses\n- match → matches，beach → beaches，brush → brushes\n- fox → foxes，fix → fixes\n\n**3. 以辅音字母 + y 结尾：变 y 为 i 加 -es**  \n- baby → babies，city → cities，story → stories\n- body → bodies，country → countries，family → families\n- lady → ladies，library → libraries，party → parties\n- berry → berries，cherry → cherries，strawberry → strawberries\n\n**注意：元音 + y 结尾直接加 -s**  \n- boy → boys，key → keys，day → days\n- toy → toys，way → ways，monkey → monkeys\n- holiday → holidays，donkey → donkeys\n\n**4. 以 f 或 fe 结尾：变 f/fe 为 v 加 -es**  \n- knife → knives，leaf → leaves，wife → wives\n- life → lives，wolf → wolves，thief → thieves\n- calf → calves（小牛），half → halves（一半）\n- shelf → shelves（架子），loaf → loaves（一条面包）\n\n**例外：直接加 -s**  \n- roof → roofs（屋顶），chief → chiefs（首领）\n- cliff → cliffs（悬崖），gulf → gulfs（海湾）\n- belief → beliefs（信仰），proof → proofs（证据）\n\n**5. 以 o 结尾：**\n\no 结尾没有一条能套所有词的规则。小学阶段就是把下面这几组常见词记牢，遇到没列出的词查词典。\n\n**加 -es 的（小学常考就这几个）：**  \n- potato → potatoes（土豆），tomato → tomatoes（番茄）\n- hero → heroes（英雄），echo → echoes（回声）\n- mosquito → mosquitoes（蚊子），domino → dominoes（多米诺）\n\n**直接加 -s 的（多是从外语借来的词）：**  \n- photo → photos（照片），piano → pianos（钢琴）\n- radio → radios（收音机），zoo → zoos（动物园）\n- studio → studios（工作室），video → videos（视频）\n- kilo → kilos（公斤），memo → memos（备忘录）\n- taco → tacos（墨西哥卷饼），auto → autos（汽车）\n\n**两种写法都接受：**  \n- zero → zeros / zeroes（零）\n- volcano → volcanos / volcanoes（火山）\n- cargo → cargos / cargoes（货物）\n- motto → mottos / mottoes（格言）\n\n### 二、不规则变化\n\n**1. 元音变化：**  \n- man → men（男人），woman → women（女人）\n- foot → feet（脚），tooth → teeth（牙齿）\n- goose → geese（鹅），mouse → mice（老鼠）\n\n**2. 加 -en/-ren：**  \n- child → children（孩子）\n- ox → oxen（公牛）\n\n**3. 单复数同形：**  \n- sheep → sheep（绵羊），deer → deer（鹿）\n- fish → fish（鱼），shrimp → shrimp（虾）\n- Chinese → Chinese（中国人），Japanese → Japanese（日本人）\n- aircraft → aircraft（飞机），craft → craft（工艺/船）\n\n**4. 外来词复数（小学少见）：**  \n- cactus → cacti（仙人掌），focus → foci（焦点）\n- datum → data（数据），criterion → criteria（标准）"
+    },
+    {
+      "type": "example",
+      "title": "例句",
+      "content": "- I have two **books** and three **pens**.（一般加 -s）\n- There are four **boxes** on the shelf.（以 x 结尾加 -es）\n- She has five **babies**.（辅音 + y 变 i 加 -es）\n- We need six **knives**.（fe 变 v 加 -es）\n- Mom bought some **potatoes**.（potato 属于加 -es 的那组）\n- I took many **photos**.（photo 属于直接加 -s 的那组）\n- The **men** are working.（不规则：man→men）\n- I saw three **sheep**.（单复数同形）\n- The **children** are playing.（不规则：child→children）"
+    },
+    {
+      "type": "tip",
+      "title": "记忆口诀",
+      "content": "**复数变化总口诀：**  \n一般加 -s 没商量，  \ns/x/ch/sh 加 -es 忙，  \n辅音加 y 变 i 加 -es，  \nf/fe 变 v 加 -es 强，  \no 结尾别乱套，常见词记牢，拿不准就查词典。\n\n**不规则复数要一个个记，别把它们拼成一句：**  \nman → men（男人），woman → women（女人），  \nfoot → feet（脚），tooth → teeth（牙齿），  \ngoose → geese（鹅），mouse → mice（老鼠），  \nchild → children（孩子），sheep/deer/fish 单复数同形。"
+    },
+    {
+      "type": "mistake",
+      "title": "常见错误",
+      "content": "❌ 错误：I see two **bus**.（bus 以 s 结尾，要加 -es）  \n✅ 正确：I see two **buses**.\n\n❌ 错误：There are many **babys**.（baby 辅音 + y，要变 i 加 -es）  \n✅ 正确：There are many **babies**.\n\n❌ 错误：She has three **knifes**.（knife 以 fe 结尾，要变 fe 为 v 加 -es）  \n✅ 正确：She has three **knives**.\n\n❌ 错误：We need five **roofes**.（roof 是 f/fe 规则的例外，直接加 -s）  \n✅ 正确：We need five **roofs**.\n\n❌ 错误：Our **lifes** are important.（life 以 fe 结尾，变 fe 为 v 加 -es）  \n✅ 正确：Our **lives** are important.\n\n❌ 错误：I like **potatos**.（potato 要加 -es）  \n✅ 正确：I like **potatoes**.\n\n❌ 错误：She has two **womans**.（woman 不规则：woman→women）  \n✅ 正确：She has two **women**.\n\n❌ 错误：I saw five **sheeps**.（sheep 单复数同形）  \n✅ 正确：I saw five **sheep**.\n\n❌ 错误：There are three **foots**.（foot 不规则，变 foot→feet）  \n✅ 正确：There are three **feet**.\n\n---"
+    }
+  ],
+  "noun_04": [
+    {
+      "type": "rule",
+      "title": "什么是不规则复数？",
+      "content": "大多数名词变复数遵循规则（加 -s/-es），但有些名词的复数形式**不按规则变化**，需要单独记忆。这些就是\"不规则复数\"。"
+    },
+    {
+      "type": "rule",
+      "title": "一、元音变化型",
+      "content": "这类名词变复数时，内部元音发生变化：\n\n| 单数 | 复数 | 中文 | 例句 |\n|------|------|------|------|\n| man | men | 男人 | The **men** are working. |\n| woman | women | 女人 | The **women** are teachers. |\n| foot | feet | 脚 | My **feet** are big. |\n| tooth | teeth | 牙齿 | Brush your **teeth**. |\n| goose | geese | 鹅 | The **geese** are swimming. |\n| mouse | mice | 老鼠 | The **mice** are running. |\n\n**注意：**  \n- mouse 还有\"鼠标\"的意思，作\"鼠标\"解时可以用 mouses（非正式）或 mice\n- louse → lice（虱子）也属于此类"
+    },
+    {
+      "type": "rule",
+      "title": "二、加 -en/-ren 型",
+      "content": "| 单数 | 复数 | 中文 | 例句 |\n|------|------|------|------|\n| child | children | 孩子 | The **children** are playing. |\n| ox | oxen | 公牛 | The **oxen** are strong. |\n\n**注意：**  \n- child→children 是小学最常考的不规则复数\n- ox→oxen 较少见，了解即可"
+    },
+    {
+      "type": "rule",
+      "title": "三、单复数同形",
+      "content": "这类名词单数和复数形式**完全相同**，不变：\n\n**动物类：**\n| 单数 | 复数 | 中文 | 例句 |\n|------|------|------|------|\n| sheep | sheep | 绵羊 | I see three **sheep**. |\n| deer | deer | 鹿 | The **deer** are running. |\n| fish | fish | 鱼 | I caught five **fish**. |\n| shrimp | shrimp | 虾 | We ordered two **shrimp**. |\n| swine | swine | 猪 | The **swine** are dirty. |\n\n**国籍类（以 -ese 结尾）：**\n| 单数 | 复数 | 中文 | 例句 |\n|------|------|------|------|\n| Chinese | Chinese | 中国人 | Two **Chinese** are visiting. |\n| Japanese | Japanese | 日本人 | The **Japanese** are polite. |\n\n**其他：**\n| 单数 | 复数 | 中文 | 例句 |\n|------|------|------|------|\n| aircraft | aircraft | 飞机 | Five **aircraft** landed. |\n| craft | craft | 工艺/船 | Many **craft** were made. |\n| series | series | 系列 | Two **series** of books. |\n| species | species | 物种 | Many **species** of birds. |\n\n**注意：**  \n- fish 的复数也可以是 fishes（指不同种类的鱼），但小学阶段通常用 fish\n- sheep/deer/fish 是最常考的三个"
+    },
+    {
+      "type": "rule",
+      "title": "四、外来词复数",
+      "content": "一些来自拉丁语、希腊语的外来词保留原语言的复数形式（小学少见，了解即可）：\n\n| 单数 | 复数 | 来源 | 中文 |\n|------|------|------|------|\n| cactus | cacti | 拉丁语 | 仙人掌 |\n| focus | foci | 拉丁语 | 焦点 |\n| nucleus | nuclei | 拉丁语 | 细胞核 |\n| stimulus | stimuli | 拉丁语 | 刺激 |\n| datum | data | 拉丁语 | 数据 |\n| criterion | criteria | 希腊语 | 标准 |\n| phenomenon | phenomena | 希腊语 | 现象 |\n| analysis | analyses | 希腊语 | 分析 |\n| basis | bases | 希腊语 | 基础 |\n| crisis | crises | 希腊语 | 危机 |\n| thesis | theses | 希腊语 | 论文 |\n\n**注意：**  \n- 这些词在日常英语中也可以用规则复数（如 cactuses、focuses），但学术语境中更常用原语言复数\n- 小学阶段不要求掌握，认识即可"
+    },
+    {
+      "type": "rule",
+      "title": "五、特殊拼写变化",
+      "content": "有些名词复数的拼写比较特殊：\n\n| 单数 | 复数 | 说明 |\n|------|------|------|\n| penny | pence / pennies | pence 指金额，pennies 指硬币 |\n| die | dice | die（骰子）→ dice（骰子复数） |\n| person | people | person（个人）→ people（人们） |\n| police | police | 单复数同形，但谓语用复数 |\n\n**注意：**  \n- people 本身就是复数，不能说 peoples（除非指\"民族\"）\n- police 是复数名词，要说 The police **are** coming."
+    },
+    {
+      "type": "tip",
+      "title": "记忆口诀",
+      "content": "**不规则复数要一个个记，别把它们拼成一句：**  \nman → men（男人），woman → women（女人），  \nfoot → feet（脚），tooth → teeth（牙齿），  \ngoose → geese（鹅），mouse → mice（老鼠），  \nchild → children（孩子），  \nsheep/deer/fish 单复数同形。"
+    },
+    {
+      "type": "mistake",
+      "title": "常见错误",
+      "content": "❌ 错误：I saw three **sheeps**.（sheep 单复数同形）  \n✅ 正确：I saw three **sheep**.\n\n❌ 错误：There are five **womans**.（woman 不规则：woman→women）  \n✅ 正确：There are five **women**.\n\n❌ 错误：My **tooths** are white.（tooth 不规则，变 tooth→teeth）  \n✅ 正确：My **teeth** are white.\n\n❌ 错误：The **childrens** are happy.（child 不规则，变 child→children）  \n✅ 正确：The **children** are happy.\n\n❌ 错误：I caught two **fishes**.（fish 通常单复数同形）  \n✅ 正确：I caught two **fish**.（除非指不同种类：two fishes）\n\n❌ 错误：The **police is** coming.（police 是复数名词）  \n✅ 正确：The **police are** coming.\n\n---"
+    }
+  ],
+  "noun_05": [
+    {
+      "type": "rule",
+      "title": "什么是名词所有格？",
+      "content": "名词所有格表示**所属关系**，相当于中文的\"……的\"。比如：\n- Tom's book = 汤姆的书\n- the dog's tail = 狗的尾巴"
+    },
+    {
+      "type": "rule",
+      "title": "一、's 所有格（用于人和动物）",
+      "content": "**1. 单数名词：直接加 's**  \n- the boy → the **boy's** bag（男孩的包）\n- Tom → **Tom's** bike（汤姆的自行车）\n- the cat → the **cat's** tail（猫的尾巴）\n- my mother → my **mother's** friend（我妈妈的朋友）\n\n**2. 以 -s 结尾的复数名词：只加 '**  \n- the boys → the **boys'** room（男孩们的房间）\n- the students → the **students'** books（学生们的书）\n- the teachers → the **teachers'** office（教师们的办公室）\n\n**3. 不以 -s 结尾的复数名词：加 's**  \n- the children → the **children's** toys（孩子们的玩具）\n- the men → the **men's** shoes（男人们的鞋）\n- the women → the **women's** rights（妇女们的权利）\n\n**4. 以 -s 结尾的单数专有名词：加 's 或只加 ' 都可以**  \n- James → **James's** car 或 **James'** car（詹姆斯的车）\n- the boss → the **boss's** office 或 the **boss'** office（老板的办公室）\n\n**注意：**  \n- 小学阶段通常统一加 's，如 James's\n- 读音：'s 读 /ɪz/ 或 /z/，如 Tom's /tɒmz/，James's /dʒeɪmzɪz/"
+    },
+    {
+      "type": "rule",
+      "title": "二、of 所有格（用于无生命事物）",
+      "content": "of + 名词 可以表达无生命事物的所属关系，例如 the name of the book、the legs of the table、the end of the story。\n但不能据“无生命”就禁止 ’s：the table’s legs、today’s news、the Earth’s surface 等也可以成立。具体选择与表达习惯和语境有关；命题若指定改用 of，就只检查改写是否保留所属关系。"
+    },
+    {
+      "type": "rule",
+      "title": "三、双重所有格",
+      "content": "有时可以同时用 of 和 's，表示\"……中的一个\"：\n\n- a friend of my father's = 我爸爸的一个朋友\n- a book of Tom's = 汤姆的一本书\n- a novel of Mo Yan's = 莫言的一部小说\n\n**注意：**  \n- 双重所有格强调\"其中之一\"\n- a friend of my father's = 我爸爸的（多个）朋友中的一个\n- 小学阶段不要求掌握，了解即可"
+    },
+    {
+      "type": "rule",
+      "title": "四、名词性物主代词",
+      "content": "名词性物主代词 = 形容词性物主代词 + 名词，可以单独使用：\n\n| 形容词性 | 名词性 | 例句 |\n|---------|--------|------|\n| my | mine | This is **my** book. = This book is **mine**. |\n| your | yours | This is **your** pen. = This pen is **yours**. |\n| his | his | This is **his** bag. = This bag is **his**. |\n| her | hers | This is **her** hat. = This hat is **hers**. |\n| its | 通常不作独立形式讲授 | The dog eats **its** food. |\n| our | ours | This is **our** school. = This school is **ours**. |\n| their | theirs | This is **their** house. = This house is **theirs**. |\n\n**注意：**  \n- 形容词性物主代词后面必须加名词（my book）\n- 名词性物主代词后面不加名词，单独使用（mine = my book）"
+    },
+    {
+      "type": "rule",
+      "title": "五、's 所有格 vs of 所有格 对比",
+      "content": "| 类型 | 用法 | 例句 |\n|------|------|------|\n| 's 所有格 | 用于人、动物、时间、国家等有生命或拟人化事物 | Tom's book, the cat's tail, today's news, China's population |\n| of 所有格 | 用于无生命事物 | the door of the room, the name of the book |\n| 两者皆可 | 某些情况下 | the world's population = the population of the world |"
+    },
+    {
+      "type": "tip",
+      "title": "记忆技巧",
+      "content": "**'s 所有格口诀：**  \n单数直接加 's，  \n复数带 s 只加 '，  \n无生命用 of，  \n有生命用 's 最方便。\n\n**物主代词口诀：**  \n我的 my/mine，你的 your/yours，  \n他的 his/his，她的 her/hers，  \n它的 its 后通常接名词，我们的 our/ours，  \n他们的 their/theirs，单独使用不加名。"
+    },
+    {
+      "type": "mistake",
+      "title": "常见错误",
+      "content": "❌ 错误：The **boys's** room is big.（boys 以 -s 结尾，只加 '）  \n✅ 正确：The **boys'** room is big.\n\n❌ 错误：The **childrens'** toys are new.（children 不以 -s 结尾，加 's）  \n✅ 正确：The **children's** toys are new.\n\n❌ 错误：This is **my**.（my 是形容词性，后面必须加名词）  \n✅ 正确：This is **mine**.（名词性物主代词单独使用）\n\n❌ 错误：This book is **my's**.（没有 my's 这种形式）  \n✅ 正确：This book is **mine**.\n\n✅ 可成立：The **table's** legs are long. / The legs of the **table** are long.\n无生命名词不构成禁止 ’s 的充分理由，不能仅据这个规则判前一句错误。\n\n❌ 错误：**Her** is a teacher.（her 是宾格/所有格，不能作主语）  \n✅ 正确：**She** is a teacher."
+    }
+  ],
+  "numeral_02": [
+    {
+      "type": "rule",
+      "title": "基数词是什么？",
+      "content": "基数词（Cardinal Numbers）用来表示**数量**。"
+    },
+    {
+      "type": "rule",
+      "title": "基数词表",
+      "content": "### 1~12（必须逐个记忆）\n| 数字 | 英文 | 数字 | 英文 |\n|------|------|------|------|\n| 1 | one | 7 | seven |\n| 2 | two | 8 | eight |\n| 3 | three | 9 | nine |\n| 4 | four | 10 | ten |\n| 5 | five | 11 | eleven |\n| 6 | six | 12 | twelve |\n\n### 13~19（以 -teen 结尾）\n| 数字 | 英文 | 数字 | 英文 |\n|------|------|------|------|\n| 13 | thirteen | 17 | seventeen |\n| 14 | fourteen | 18 | eighteen |\n| 15 | fifteen | 19 | nineteen |\n| 16 | sixteen | | |\n\n**注意拼写：**\n- thirteen（不是 threeteen）\n- fifteen（不是 fiveteen）\n- eighteen（只有一个 t）\n\n### 20~90（以 -ty 结尾）\n| 数字 | 英文 | 数字 | 英文 |\n|------|------|------|------|\n| 20 | twenty | 60 | sixty |\n| 30 | thirty | 70 | seventy |\n| 40 | forty | 80 | eighty |\n| 50 | fifty | 90 | ninety |\n\n**注意拼写：**\n- twenty（不是 twoty）\n- thirty（不是 threety）\n- forty（不是 fourty）\n- fifty（不是 fivety）\n- eighty（只有一个 t）\n- ninety（不是 ninetly）\n\n### 21~99（十位 + 个位，用连字符）\n- 21 → twenty-one\n- 35 → thirty-five\n- 48 → forty-eight\n- 56 → fifty-six\n- 99 → ninety-nine\n\n### 百、千、万、亿\n| 数字 | 英文 |\n|------|------|\n| 100 | one hundred / a hundred |\n| 1,000 | one thousand / a thousand |\n| 10,000 | ten thousand |\n| 100,000 | one hundred thousand |\n| 1,000,000 | one million |\n| 1,000,000,000 | one billion |\n\n### 大数字的读法\n- 123 → one hundred (and) twenty-three\n- 1,234 → one thousand, two hundred (and) thirty-four\n- 12,345 → twelve thousand, three hundred (and) forty-five\n- 123,456 → one hundred (and) twenty-three thousand, four hundred (and) fifty-six\n\n**注意：** 英式英语在 hundred/thousand 后加 and，美式英语通常省略。"
+    },
+    {
+      "type": "rule",
+      "title": "基数词的用法",
+      "content": "**1. 表示数量：**\n- I have **three** books.（我有三本书。）\n- There are **fifty** students in the class.（班里有五十个学生。）\n\n**2. 表示年龄：**\n- She is **ten** years old.（她十岁。）\n- He is **twelve**.（他十二岁。）\n\n**3. 表示时间：**\n- It's **three** o'clock.（现在三点。）\n- I was born in **nineteen** ninety-nine.（我生于 1999 年。）\n\n**4. 表示电话号码：**\n- My phone number is **one** three five **two** four six eight.\n\n**5. hundred/thousand/million 的用法：**\n- 前面有具体数字时，不加 -s：\n  - **two hundred** students（两百个学生）✅\n  - ~~two hundreds students~~ ❌\n- 表示不确定的大量时，加 -s + of：\n  - **hundreds of** people（数百人）\n  - **thousands of** birds（数千只鸟）\n  - **millions of** stars（数百万颗星星）"
+    },
+    {
+      "type": "mistake",
+      "title": "常见错误",
+      "content": "❌ 错误：**two hundreds** students（有具体数字不加 -s）\n✅ 正确：**two hundred** students\n\n❌ 错误：**fourty**（拼写错误）\n✅ 正确：**forty**\n\n❌ 错误：**threeteen**（拼写错误）\n✅ 正确：**thirteen**\n\n---"
+    }
+  ],
+  "numeral_03": [
+    {
+      "type": "rule",
+      "title": "序数词是什么？",
+      "content": "序数词（Ordinal Numbers）用来表示**顺序**（第几个）。"
+    },
+    {
+      "type": "rule",
+      "title": "序数词表",
+      "content": "### 特殊变化（必须逐个记忆）\n| 基数词 | 序数词 | 缩写 |\n|--------|--------|------|\n| 1 first | 第1 | 1st |\n| 2 second | 第2 | 2nd |\n| 3 third | 第3 | 3rd |\n| 5 fifth | 第5 | 5th |\n| 8 eighth | 第8 | 8th |\n| 9 ninth | 第9 | 9th |\n| 12 twelfth | 第12 | 12th |\n\n### 一般规则：基数词 + th\n| 基数词 | 序数词 | 缩写 |\n|--------|--------|------|\n| 4 fourth | 第4 | 4th |\n| 6 sixth | 第6 | 6th |\n| 7 seventh | 第7 | 7th |\n| 10 tenth | 第10 | 10th |\n| 11 eleventh | 第11 | 11th |\n| 13 thirteenth | 第13 | 13th |\n| 14 fourteenth | 第14 | 14th |\n| 15 fifteenth | 第15 | 15th |\n| 16 sixteenth | 第16 | 16th |\n| 17 seventeenth | 第17 | 17th |\n| 18 eighteenth | 第18 | 18th |\n| 19 nineteenth | 第19 | 19th |\n\n### 十位序数词：-ty 变 -tieth\n| 基数词 | 序数词 | 缩写 |\n|--------|--------|------|\n| 20 twentieth | 第20 | 20th |\n| 30 thirtieth | 第30 | 30th |\n| 40 fortieth | 第40 | 40th |\n| 50 fiftieth | 第50 | 50th |\n| 60 sixtieth | 第60 | 60th |\n| 70 seventieth | 第70 | 70th |\n| 80 eightieth | 第80 | 80th |\n| 90 ninetieth | 第90 | 90th |\n\n### 几十几的序数词：只变个位\n| 基数词 | 序数词 | 缩写 |\n|--------|--------|------|\n| 21 twenty-first | 第21 | 21st |\n| 22 twenty-second | 第22 | 22nd |\n| 33 thirty-third | 第33 | 33rd |\n| 45 forty-fifth | 第45 | 45th |\n| 56 fifty-sixth | 第56 | 56th |\n| 99 ninety-ninth | 第99 | 99th |\n\n### 百、千、万的序数词\n| 基数词 | 序数词 | 缩写 |\n|--------|--------|------|\n| 100 hundredth | 第100 | 100th |\n| 1,000 thousandth | 第1,000 | 1,000th |\n| 1,000,000 millionth | 第1,000,000 | 1,000,000th |"
+    },
+    {
+      "type": "rule",
+      "title": "序数词的用法",
+      "content": "**1. 表示顺序（前面加 the）：**\n- He is **the first** to come.（他是第一个来的。）\n- She lives on **the second** floor.（她住在二楼。）\n- Monday is **the first** day of the week.（周一是一周的第一天。）\n\n**2. 表示日期：**\n- **May the first**（五月一日）\n- **October the first** is National Day.（十月一日是国庆节。）\n- My birthday is on **March the eighth**.（我的生日在三月八日。）\n\n**3. 表示分数（分子用基数词，分母用序数词）：**\n- **one third**（三分之一）\n- **two thirds**（三分之二）—— 分子大于1，分母加 -s\n- **three fourths**（四分之三）\n- **one fifth**（五分之一）\n\n**4. 表示\"又一、再一\"（用 a + 序数词）：**\n- Let me try **a second** time.（让我再试一次。）\n- He ate **a third** apple.（他又吃了一个苹果。）"
+    },
+    {
+      "type": "tip",
+      "title": "序数词口诀",
+      "content": "**序数词变化口诀：**  \n基变序，有规律，词尾加上 -th；  \n一二三，特殊记，词尾分别 t/d/th；  \n八去 t，九去 e，ve 要用 f 替；  \n遇到几十几，只变个位就可以。"
+    },
+    {
+      "type": "mistake",
+      "title": "常见错误",
+      "content": "❌ 错误：He is **first** to come.（序数词前加 the）\n✅ 正确：He is **the first** to come.\n\n❌ 错误：She lives on the **nineth** floor.（nine 去 e 加 th）\n✅ 正确：She lives on the **ninth** floor.\n\n❌ 错误：Two **third** of the students passed.（分子大于 1，分母要加 -s）\n✅ 正确：Two **thirds** of the students passed.（one third 分子为 1，分母不加 -s）\n\n❌ 错误：It's his **fortyeth** birthday.\n✅ 正确：It's his **fortieth** birthday.（forty 变 y 为 i 加 eth）\n\n---"
+    }
+  ],
+  "verb_02": [
+    {
+      "type": "rule",
+      "title": "be 动词是什么？",
+      "content": "be 动词是英语中最特殊的动词，有**多种形态**，表示\"是\"或描述状态。"
+    },
+    {
+      "type": "rule",
+      "title": "be 动词的形态",
+      "content": "| 时态 | 第一人称 | 第二人称 | 第三人称单数 | 复数 |\n|------|---------|---------|------------|------|\n| 一般现在时 | am | are | is | are |\n| 一般过去时 | was | were | was | were |\n| 现在分词 | being | being | being | being |\n| 过去分词 | been | been | been | been |"
+    },
+    {
+      "type": "rule",
+      "title": "be 动词的用法",
+      "content": "**1. 表示\"是\"：**\n- I **am** a student.（我是学生。）\n- She **is** a teacher.（她是老师。）\n- They **are** friends.（他们是朋友。）\n\n**2. 表示状态、特征（后面跟形容词）：**\n- I **am** happy.（我很开心。）\n- She **is** tall.（她很高。）\n- They **are** busy.（他们很忙。）\n\n**3. 表示年龄：**\n- I **am** ten years old.（我十岁。）\n- He **is** twelve.（他十二岁。）\n\n**4. 表示位置（后面跟介词短语）：**\n- The book **is** on the desk.（书在桌子上。）\n- She **is** at school.（她在学校。）\n\n**5. 构成进行时（be + 现在分词）：**\n- I **am reading** a book.（我正在看书。）\n- She **is running**.（她正在跑步。）\n\n**6. 构成被动语态（be + 过去分词）：**\n- The cake **was made** by Mom.（蛋糕是妈妈做的。）\n- English **is spoken** all over the world.（全世界都说英语。）"
+    },
+    {
+      "type": "rule",
+      "title": "be 动词的否定和疑问",
+      "content": "**否定句：在 be 后加 not**\n- I am **not** a student.\n- She is **not** (isn't) happy.\n- They are **not** (aren't) busy.\n\n**疑问句：把 be 提到句首**\n- **Are** you a student? — Yes, I am. / No, I'm not.\n- **Is** she happy? — Yes, she is. / No, she isn't."
+    },
+    {
+      "type": "tip",
+      "title": "口诀",
+      "content": "**be 动词用法口诀：**\n我用 am，你用 are，\nis 连着他她它，\n单数 is，复数 are。"
+    },
+    {
+      "type": "mistake",
+      "title": "常见错误",
+      "content": "❌ 错误：I **is** happy.\n✅ 正确：I **am** happy.\n\n❌ 错误：She **are** a teacher.\n✅ 正确：She **is** a teacher.\n\n❌ 错误：They **is** playing football.\n✅ 正确：They **are** playing football.\n\n---"
+    }
+  ],
+  "verb_06": [
+    {
+      "type": "rule",
+      "title": "情态动词是什么？",
+      "content": "情态动词（Modal Verbs）表示**能力、许可、义务、推测**等含义，不能单独做谓语，必须和动词原形一起使用。"
+    },
+    {
+      "type": "rule",
+      "title": "常用情态动词清单",
+      "content": "| 情态动词 | 主要含义 | 例句 |\n|---------|---------|------|\n| can | 能力、许可 | I **can** swim.（我会游泳。） |\n| could | 过去能力、委婉请求 | **Could** you help me?（你能帮我吗？） |\n| may | 许可、可能 | **May** I come in?（我可以进来吗？） |\n| might | 可能（比 may 更不确定） | It **might** rain.（可能会下雨。） |\n| must | 必须、一定 | You **must** finish your homework.（你必须完成作业。） |\n| should | 应该 | You **should** study hard.（你应该努力学习。） |\n| would | 愿意、过去将来 | **Would** you like some tea?（你想喝茶吗？） |\n| need | 需要 | You **needn't** worry.（你不必担心。） |\n| had better | 最好 | You **had better** go now.（你最好现在走。） |"
+    },
+    {
+      "type": "rule",
+      "title": "情态动词的用法",
+      "content": "**1. 表示能力：**\n- I **can** speak English.（我会说英语。）\n- She **can** swim very well.（她游泳游得很好。）\n- He **could** read at age 4.（他 4 岁就会读书了。）\n\n**2. 表示许可：**\n- **Can** I use your phone?（我可以用你的手机吗？）\n- **May** I come in?（我可以进来吗？）\n- You **may** go now.（你现在可以走了。）\n\n**3. 表示义务/必须：**\n- You **must** wear a seatbelt.（你必须系安全带。）\n- Students **must** be quiet in class.（学生上课必须安静。）\n- You **should** respect your teachers.（你应该尊重老师。）\n\n**4. 表示推测：**\n- He **must** be at home.（他一定在家。）\n- It **may** rain tomorrow.（明天可能会下雨。）\n- She **might** come late.（她可能会迟到。）\n\n**5. 表示建议：**\n- You **should** see a doctor.（你应该去看医生。）\n- You **had better** go to bed early.（你最好早点睡觉。）"
+    },
+    {
+      "type": "rule",
+      "title": "情态动词的特点",
+      "content": "1. **后面跟动词原形**（不加 to、不加 -s、不加 -ing）\n   - I can **swim**.（√）\n   - I can **to swim**.（×）\n   - I can **swimming**.（×）\n\n2. **没有人称变化**（第三人称单数不加 -s）\n   - He can **swim**.（√）\n   - He cans **swim**.（×）\n\n3. **否定直接加 not**\n   - can → cannot / can't\n   - must → must not / mustn't\n   - should → should not / shouldn't\n\n4. **疑问句直接提到主语前**\n   - **Can** you swim?\n   - **Must** I go now?"
+    },
+    {
+      "type": "rule",
+      "title": "must vs have to 的区别",
+      "content": "| 维度 | must | have to |\n|------|------|---------|\n| 含义 | 主观认为\"必须\" | 客观需要\"不得不\" |\n| 否定 | mustn't（禁止） | don't have to（不必） |\n| 例句 | You **must** finish it.（你必须完成。） | I **have to** go now.（我不得不走了。） |"
+    },
+    {
+      "type": "mistake",
+      "title": "常见错误",
+      "content": "❌ 错误：He **cans** swim.（情态动词无人称变化）\n✅ 正确：He **can** swim.\n\n❌ 错误：You must **to go** now.（must 后跟动词原形，不加 to）\n✅ 正确：You must **go** now.\n\n❌ 错误：**Must** I go now? — No, you **mustn't**.（否定回答要说\"不必\"，不能用 mustn't）\n✅ 正确：**Must** I go now? — No, you needn't. / — Yes, you **must**.\n\n❌ 错误：You **must not to smoke** here.（must not 后面仍接动词原形）\n✅ 正确：You **mustn't smoke** here.（mustn't 表示\"禁止\"，就是禁止吸烟标志上的说法）\n\n❌ 错误：He **musts** finish his homework.（情态动词没有人称变化）\n✅ 正确：He **must** finish his homework.\n\n**提醒：** mustn't 是\"禁止\"，don't have to / needn't 才是\"不必\"，两个意思不同，不要把同一句当成错句背。"
+    }
+  ]
+}

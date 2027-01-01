@@ -1,0 +1,405 @@
+{
+  "batch": "grammar-p2-complex-20261025-v2",
+  "phase": "P2",
+  "status": "accepted_by_assistant_self_review",
+  "authored": 70,
+  "pending": 0,
+  "accepted_published": 70,
+  "import_result": {
+    "batch": "grammar-p2-complex-20261025-v2",
+    "validated": 70,
+    "applied": 70,
+    "quarantined": 0,
+    "primary_corrected": 0,
+    "backup": "/Users/01代码/code/edu/spec-edu5_1/backend/ai_learning.db.bak_grammar_20261025_102632_547860.gz"
+  },
+  "review_result": {
+    "validated": 70,
+    "applied": 70,
+    "backup": "/Users/01代码/code/edu/spec-edu5_1/backend/ai_learning.db.bak_assistant_review_20261025_102634_104191.gz",
+    "method": "assistant_semantic_self_review"
+  },
+  "review_manifest": "autonomous-review-005-2026-10-25.json",
+  "existing_questions_unchanged": true,
+  "current_active_grammar": 1017,
+  "p2_cumulative_published": 326,
+  "p2_remaining": 143,
+  "topic_count_at_least_ten": 83,
+  "word_and_sentence_topics_all_at_least_ten": true,
+  "source_sha256": "27f4d8a59bd8b6074be8477f58b6b8cffa8af793b6eab136f3cbd90dbd486e5d",
+  "types": {
+    "choice": 56,
+    "judgment": 11,
+    "fill_blank": 3
+  },
+  "tasks": {
+    "recognition": 14,
+    "context_application": 33,
+    "error_correction": 12,
+    "transformation": 11
+  },
+  "difficulty": {
+    "1": 14,
+    "2": 45,
+    "3": 11
+  },
+  "questions": [
+    {
+      "id": "6705fea8-a44a-5b43-a5f7-6291bca37bc3",
+      "batch_item_id": "P2-257",
+      "status": "active"
+    },
+    {
+      "id": "79a33b6b-ed4d-5246-b757-24e6c84383d4",
+      "batch_item_id": "P2-258",
+      "status": "active"
+    },
+    {
+      "id": "249c5fdb-cead-56b4-86cc-1e417642ae0e",
+      "batch_item_id": "P2-259",
+      "status": "active"
+    },
+    {
+      "id": "47c757c2-c3e5-5ad6-b911-875decc68b0f",
+      "batch_item_id": "P2-260",
+      "status": "active"
+    },
+    {
+      "id": "163134c5-7ac9-50ee-ade1-4213e8417119",
+      "batch_item_id": "P2-261",
+      "status": "active"
+    },
+    {
+      "id": "23f08a90-eac7-5fbf-83d1-49305d0aff7c",
+      "batch_item_id": "P2-262",
+      "status": "active"
+    },
+    {
+      "id": "2a929a4d-9da7-52ae-a727-7516bd862e6c",
+      "batch_item_id": "P2-263",
+      "status": "active"
+    },
+    {
+      "id": "2f1fa4b0-cf01-5b3f-bb4c-be59ce468061",
+      "batch_item_id": "P2-264",
+      "status": "active"
+    },
+    {
+      "id": "961d228e-4a43-55fd-bdca-ab43d112dec2",
+      "batch_item_id": "P2-265",
+      "status": "active"
+    },
+    {
+      "id": "49dc4d47-e4ac-5ce1-802e-61d2d47df9da",
+      "batch_item_id": "P2-266",
+      "status": "active"
+    },
+    {
+      "id": "68319d47-2e3a-5a7b-803f-c4b1aba39bb9",
+      "batch_item_id": "P2-267",
+      "status": "active"
+    },
+    {
+      "id": "b8d3cc24-5951-5adf-9eac-bf61cf261369",
+      "batch_item_id": "P2-268",
+      "status": "active"
+    },
+    {
+      "id": "68e6e532-2893-5801-8780-cca21ef4aa26",
+      "batch_item_id": "P2-269",
+      "status": "active"
+    },
+    {
+      "id": "79e1e3cc-3058-5996-9224-d2ade1f858b3",
+      "batch_item_id": "P2-270",
+      "status": "active"
+    },
+    {
+      "id": "d86ac9cf-d38b-51c3-91c4-bee095df7965",
+      "batch_item_id": "P2-271",
+      "status": "active"
+    },
+    {
+      "id": "c95780bb-affa-56f9-afd5-c4f725e6781e",
+      "batch_item_id": "P2-272",
+      "status": "active"
+    },
+    {
+      "id": "89de44ea-7900-5e35-bfc0-8f120dc53e14",
+      "batch_item_id": "P2-273",
+      "status": "active"
+    },
+    {
+      "id": "79dd4e96-4f75-513c-954d-7cb65786544b",
+      "batch_item_id": "P2-274",
+      "status": "active"
+    },
+    {
+      "id": "ac7c25d3-2917-51b4-986b-38dac7d744d4",
+      "batch_item_id": "P2-275",
+      "status": "active"
+    },
+    {
+      "id": "04d5eb86-cd22-5b8b-aad8-901d3b6bb91b",
+      "batch_item_id": "P2-276",
+      "status": "active"
+    },
+    {
+      "id": "a64bc05b-5e26-5538-8401-9861d4e24d51",
+      "batch_item_id": "P2-277",
+      "status": "active"
+    },
+    {
+      "id": "9ebc751e-94a4-5836-9ca6-53143a2573fa",
+      "batch_item_id": "P2-278",
+      "status": "active"
+    },
+    {
+      "id": "db318e64-2499-53ec-8929-178f7f73d5dc",
+      "batch_item_id": "P2-279",
+      "status": "active"
+    },
+    {
+      "id": "3127d585-f1a5-5dde-bd64-79b11409c09d",
+      "batch_item_id": "P2-280",
+      "status": "active"
+    },
+    {
+      "id": "b90cc765-334a-5ab3-8d4d-df3fceef983b",
+      "batch_item_id": "P2-281",
+      "status": "active"
+    },
+    {
+      "id": "f8c919a4-e3d3-5867-8a6e-f058aa0c09b4",
+      "batch_item_id": "P2-282",
+      "status": "active"
+    },
+    {
+      "id": "c4438292-c88a-58ab-8790-dfb53477dd10",
+      "batch_item_id": "P2-283",
+      "status": "active"
+    },
+    {
+      "id": "cce4f069-92bc-51e5-aef3-f47c8c29cc7f",
+      "batch_item_id": "P2-284",
+      "status": "active"
+    },
+    {
+      "id": "b89100e5-4f96-5abf-a7f8-c4d4172e937e",
+      "batch_item_id": "P2-285",
+      "status": "active"
+    },
+    {
+      "id": "5fd3eb00-247e-5169-885f-2291d397faea",
+      "batch_item_id": "P2-286",
+      "status": "active"
+    },
+    {
+      "id": "193e7886-34ae-5082-aa7b-310a68671d65",
+      "batch_item_id": "P2-287",
+      "status": "active"
+    },
+    {
+      "id": "6ae59527-4ab0-5a57-ab77-7e319cb0842c",
+      "batch_item_id": "P2-288",
+      "status": "active"
+    },
+    {
+      "id": "dc62bf2a-2651-5df6-b34f-0da67f6dceb4",
+      "batch_item_id": "P2-289",
+      "status": "active"
+    },
+    {
+      "id": "d3250da7-796b-52fb-84e0-0db223072cd2",
+      "batch_item_id": "P2-290",
+      "status": "active"
+    },
+    {
+      "id": "a5b63514-20e0-567b-9a39-ebb7d69aa7f7",
+      "batch_item_id": "P2-291",
+      "status": "active"
+    },
+    {
+      "id": "5ba369cd-90ed-56e8-a4a3-73851c30d066",
+      "batch_item_id": "P2-292",
+      "status": "active"
+    },
+    {
+      "id": "94e68901-acaa-58a6-9c8b-b5110c5308e7",
+      "batch_item_id": "P2-293",
+      "status": "active"
+    },
+    {
+      "id": "f044a523-9b36-5f7a-803a-3ff62fce877f",
+      "batch_item_id": "P2-294",
+      "status": "active"
+    },
+    {
+      "id": "e01e4702-c19a-5c43-982c-50712b4568ed",
+      "batch_item_id": "P2-295",
+      "status": "active"
+    },
+    {
+      "id": "e8a26bf2-6c7b-5b27-997d-0e650ac99ab5",
+      "batch_item_id": "P2-296",
+      "status": "active"
+    },
+    {
+      "id": "f8b3e405-972e-536d-a4e3-0711890634ce",
+      "batch_item_id": "P2-297",
+      "status": "active"
+    },
+    {
+      "id": "973046f7-9846-52d2-b06e-26ed84dac135",
+      "batch_item_id": "P2-298",
+      "status": "active"
+    },
+    {
+      "id": "b9fe5f96-3c52-5de0-82bd-297442cb8ef1",
+      "batch_item_id": "P2-299",
+      "status": "active"
+    },
+    {
+      "id": "01d73c3b-4e3d-573f-a512-54e78a9c16d1",
+      "batch_item_id": "P2-300",
+      "status": "active"
+    },
+    {
+      "id": "301772ee-c8d9-55d0-9ba9-0ae79009fa40",
+      "batch_item_id": "P2-301",
+      "status": "active"
+    },
+    {
+      "id": "5f691e9d-c557-5c1c-9d98-2137bf33d1df",
+      "batch_item_id": "P2-302",
+      "status": "active"
+    },
+    {
+      "id": "a5b99c83-ae19-59c0-8171-1f60fc618894",
+      "batch_item_id": "P2-303",
+      "status": "active"
+    },
+    {
+      "id": "04869960-a07d-509e-ab12-557e1a14ab35",
+      "batch_item_id": "P2-304",
+      "status": "active"
+    },
+    {
+      "id": "c5359a13-1f24-51aa-abe8-32724e533b45",
+      "batch_item_id": "P2-305",
+      "status": "active"
+    },
+    {
+      "id": "5635d20b-1874-56dd-857c-e9c84c2c5460",
+      "batch_item_id": "P2-306",
+      "status": "active"
+    },
+    {
+      "id": "066b52df-37d8-5699-bce7-859034354eba",
+      "batch_item_id": "P2-307",
+      "status": "active"
+    },
+    {
+      "id": "13c79cc4-fa9d-5b31-a383-5abe7f19c17e",
+      "batch_item_id": "P2-308",
+      "status": "active"
+    },
+    {
+      "id": "89280c5c-e18d-52d9-9d6b-5ef4e62a6382",
+      "batch_item_id": "P2-309",
+      "status": "active"
+    },
+    {
+      "id": "d30e118c-91a1-5673-9f4f-31678da5fa66",
+      "batch_item_id": "P2-310",
+      "status": "active"
+    },
+    {
+      "id": "e4cb77ce-bb2f-5d6a-b2f2-9cde44464735",
+      "batch_item_id": "P2-311",
+      "status": "active"
+    },
+    {
+      "id": "6b32976d-4684-5eea-a846-1012260bc915",
+      "batch_item_id": "P2-312",
+      "status": "active"
+    },
+    {
+      "id": "0403f2f1-521c-51d4-a3e6-16f304b714b6",
+      "batch_item_id": "P2-313",
+      "status": "active"
+    },
+    {
+      "id": "9ddf2218-f8d0-51d0-916f-37169381ccfe",
+      "batch_item_id": "P2-314",
+      "status": "active"
+    },
+    {
+      "id": "e723b024-a05a-545f-bc25-b3c653db610d",
+      "batch_item_id": "P2-315",
+      "status": "active"
+    },
+    {
+      "id": "c6d0490f-8b61-5494-a40a-2ff5a22c69d8",
+      "batch_item_id": "P2-316",
+      "status": "active"
+    },
+    {
+      "id": "7c9aa0af-8e7d-5a1a-85b5-0c737d1c5742",
+      "batch_item_id": "P2-317",
+      "status": "active"
+    },
+    {
+      "id": "72f43ceb-2cbc-5168-bb2f-099329f10219",
+      "batch_item_id": "P2-318",
+      "status": "active"
+    },
+    {
+      "id": "a3362429-b8b3-5577-8ed6-ac0c4bd22090",
+      "batch_item_id": "P2-319",
+      "status": "active"
+    },
+    {
+      "id": "fda31575-b04a-58c1-af32-ee8808fa1159",
+      "batch_item_id": "P2-320",
+      "status": "active"
+    },
+    {
+      "id": "6fa1eeeb-8f23-5e70-8efc-b16f590bf988",
+      "batch_item_id": "P2-321",
+      "status": "active"
+    },
+    {
+      "id": "617fa1f8-439b-5f38-9b6e-8d92d4cccb2e",
+      "batch_item_id": "P2-322",
+      "status": "active"
+    },
+    {
+      "id": "3a1c0a46-3915-5912-b0b7-f68719f8936c",
+      "batch_item_id": "P2-323",
+      "status": "active"
+    },
+    {
+      "id": "32251e28-3cf6-5669-84b5-87e9696fe2a8",
+      "batch_item_id": "P2-324",
+      "status": "active"
+    },
+    {
+      "id": "af07e2a3-087c-555a-9590-2078468c681d",
+      "batch_item_id": "P2-325",
+      "status": "active"
+    },
+    {
+      "id": "5c06cf27-93ed-59d1-ac57-270d9430eeeb",
+      "batch_item_id": "P2-326",
+      "status": "active"
+    }
+  ],
+  "verification": {
+    "related_tests_passed": 128,
+    "complete_review_flow": "all70 isolated API flow",
+    "grading": "all56 choices including distractors, 11 balanced judgments and 3 fills with common incorrect forms",
+    "reimport_added": 0,
+    "review_reapply_added": 0
+  }
+}

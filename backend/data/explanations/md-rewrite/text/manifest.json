@@ -1,0 +1,56 @@
+[
+  {
+    "id": "c9d88f5b-ef4b-4c88-8c68-243a7fd7f967",
+    "title": "聊聊家人和朋友",
+    "summary": "本单元主题是 Friends and family：用 This is my… 和 He's/She's my… 介绍家人与朋友，分清 he 和 she。",
+    "file": "u01-friends-family.md"
+  },
+  {
+    "id": "db4ffd86-e6c4-48b8-9491-b67428e54f7e",
+    "title": "说说学校里的东西",
+    "summary": "本单元主题是 At school：用 What's this/that? 和 It's a… 说出学习用品，用 my/your 说明是谁的。",
+    "file": "u02-at-school.md"
+  },
+  {
+    "id": "52923d78-1b63-43a8-a73f-b734228e2f82",
+    "title": "买东西：食物采购",
+    "summary": "本单元主题是 Food shopping：用 I want some… 说出想要的食物（apple、carrot、egg、milk），递东西说 Here you are。",
+    "file": "u03-food-shopping.md"
+  },
+  {
+    "id": "83d4cd35-c277-4002-b7e0-70a090f629b7",
+    "title": "说说家里的东西",
+    "summary": "本单元主题是 At home：用 This is my… 认领物品，再用 … is a circle/square/triangle/rectangle 说出它的形状。",
+    "file": "u04-at-home.md"
+  },
+  {
+    "id": "17624ecc-ee0e-42a8-abe4-b9aad5e6ede2",
+    "title": "说说我的身体",
+    "summary": "本单元主题是 My body：认身体部位（face、teeth、hands、eyes、nose），用 I wash/brush + my + 部位 说每天做的事。",
+    "file": "u05-my-body.md"
+  },
+  {
+    "id": "843cd3a1-e741-4500-9467-95b8303ed396",
+    "title": "我的玩具",
+    "summary": "本单元主题是 My toys：用 I've got a… 和 This is my… 说玩具（doll、bike、ball、board game、teddy），分清 new 和 old。",
+    "file": "u06-my-toys.md"
+  },
+  {
+    "id": "9a7d676e-3274-40f2-954f-deea09a46f99",
+    "title": "空闲时间做什么",
+    "summary": "本单元主题是 Free Time：用 I can…/I can't… 说本领（swim、sing、dance、jump），用 I like + 动作 ing 说爱好。",
+    "file": "u07-free-time.md"
+  },
+  {
+    "id": "23b543c1-dba2-486e-8307-a41c49f3911b",
+    "title": "我们正玩得开心",
+    "summary": "本单元主题是 We are having fun：用 be + 动作 ing 说此刻正在做的事（playing、running、swimming），招呼别人用 Let's…。",
+    "file": "u08-having-fun.md"
+  },
+  {
+    "id": "99db552e-761c-43f9-a06e-7717dc6aa4a0",
+    "title": "搬到农场",
+    "summary": "本单元主题是 Moving to the farm：认农场动物（dog、duck、goat、horse、sheep），用 What's this?/Where's…? 问答，说动物需要 food、water、shelter。",
+    "file": "u09-farm.md"
+  }
+]

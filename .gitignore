@@ -1,0 +1,118 @@
+# Dependencies
+node_modules/
+venv/
+.venv/
+__pycache__/
+*.pyc
+
+# Build output
+dist/
+
+# Database
+*.db
+*.db.bak*
+
+# 大体积素材/中间产物（磁盘保留、不入库，仓库已用 filter-repo 剥历史 2026-09-21）
+scripts/output/
+/output/
+rawdata/
+logs/
+backend/backend.log
+
+# Environment (密钥文件，绝不入库；.example 模板保留)
+backend/.env
+.env.local
+.env.production.local
+
+# APK 构建产物（走服务器分发，不入库）
+*.apk
+releases/
+
+# IDE
+.DS_Store
+.idea/
+.vscode/
+.claude/
+.qoder/
+.specify/
+
+# Large files
+*.zip
+Redbook-Search-Comment-MCP2.0-main/
+references/
+screenshots/
+test_files/
+test_images/
+*.png
+# 例外：数字人形象等纳入版本控制的产品素材（代码 import 依赖，必须入库）
+!frontend/src/assets/digital-human/*.png
+
+# Docs (keep DEPLOY.md and PROFILE.md)
+PROFILE.html
+QWEN.md
+TEST_FLOW_PU0.md
+
+# 根目录误生成的自动导入声明文件
+/src/
+
+# 语音合成缓存
+backend/uploads/
+
+# 教材原版 PDF（体积大，本地提取用，不入版本库）
+rawdata/语文/*.pdf
+
+# 知识乐园原始资料（含大体积图片/PDF，md 内容经导入脚本入库后由 scp 同步服务器，不入 git）
+rawdata/edu/
+
+# 音效试听临时文件
+sounds-demo/
+
+# 知识卡片打印产物（A4 PDF / 手机长图，单文件数十 MB）：磁盘保留、不入库，
+# 需上服务器时用 scp 同步取代 git（代码/前端均不引用这些文件）
+deliverables/knowledge-cards/**/07-collection/*.pdf
+deliverables/knowledge-cards/**/07-collection/*.jpg
+deliverables/knowledge-cards/**/*_副本.pdf
+
+# 文档/内容生成产物（md 内容经导入脚本入库后由 scp 同步服务器，不入 git）
+# 例外：词书内容资产（标准/manifest/评审稿/QA 报告）必须可 diff、可回溯，纳入版本管理
+!docs/
+docs/*
+!docs/vocab-series/
+!docs/数学思维/
+!docs/数学思维/**
+# 例外：三科知识讲解内容（02-content md 正文 + 00-plan 台账 + 04-qa 审核单）必须可 diff、可回溯
+!docs/knowledge-explanations/
+!docs/knowledge-explanations/**
+
+# 视频入库工作区（源 mp4/抽音频/校对稿体积大，转码产物走 backend/uploads，均不入 git）
+/tmp/
+
+# 后端临时工作区（同步脚本 / 中间 json / 决策稿，随时可弃，不入库）
+/backend/tmp/
+
+# 线上运维产物（备份目录 / dist 快照 / 软链 / swap / 下载目录：磁盘保留、不入库）
+# 这些是在服务器上就地产生的，纳入版本库只会让 git status 长期挂脏
+# 并使 deploy 脚本的「有改动就提交」把运维文件错当代码提交。
+/dist
+dist.bak*
+dist.real*
+dist.backup_*
+swapfile
+download
+.git.old_*
+.bak_predeploy_*
+# 发布回滚快照（每次上线落一份 77M 级 bundle：rollback.db / rollback-code.tar / rollback-dist）
+# 只在一台机器上有意义，入库会让 30 台机器各背一份历史快照。
+/deployments/
+frontend/ocr-test.html
+
+# 知识地图计划、来源和验收台账需可追溯
+!docs/knowledge-atlas/
+!docs/knowledge-atlas/**
+
+# 学生作业私有录音与作品附件
+/backend/private_recordings/
+/backend/private_artifacts/
+
+# Generated MP3s for the interview library
+backend/data/interview_audio/

@@ -1,0 +1,281 @@
+{
+  "article_02": [
+    {
+      "type": "rule",
+      "title": "什么是不定冠词？",
+      "content": "不定冠词 a / an 表示**泛指\"一个\"**，用于首次提到某事物或不确定具体是哪一个。"
+    },
+    {
+      "type": "rule",
+      "title": "a 和 an 的选择规则",
+      "content": "**看发音，不看字母！**\n\n**用 a：后面跟辅音音素开头的词**\n- a book（一本书）\n- a cat（一只猫）\n- a dog（一只狗）\n- a university（一所大学）—— university 以辅音 /j/ 开头\n- a European（一个欧洲人）—— European 以辅音 /j/ 开头\n- a one-way street（一条单行道）—— one 以辅音 /w/ 开头\n\n**用 an：后面跟元音音素开头的词**\n- an apple（一个苹果）\n- an egg（一个鸡蛋）\n- an ice cream（一个冰淇淋）\n- an orange（一个橙子）\n- an umbrella（一把伞）\n- an hour（一个小时）—— hour 的 h 不发音，以元音 /aʊ/ 开头\n- an honest boy（一个诚实的男孩）—— honest 的 h 不发音\n- an MP3 player（一个 MP3 播放器）—— M 读作 /em/，以元音开头"
+    },
+    {
+      "type": "rule",
+      "title": "不定冠词的用法",
+      "content": "**1. 表示\"一个\"（首次提到或不确定）：**\n- I have **a** book.（我有一本书。）\n- There is **a** cat under the tree.（树下有一只猫。）\n- She is **a** teacher.（她是一名老师。）\n\n**2. 表示\"每一\"（相当于 per/every）：**\n- Take this medicine three times **a** day.（这种药每天服三次。）\n- He reads **a** book **a** week.（他一周一本书。）\n- The car runs **a** hundred miles **an** hour.（这车一小时跑一百英里。）\n\n**3. 用于固定搭配：**\n- have **a** look（看一看）\n- have **a** rest（休息一下）\n- have **a** good time（玩得开心）\n- take **a** walk（散步）\n- in **a** hurry（匆忙地）\n- as **a** result（结果）\n\n**4. 用于感叹句（What + a/an + 形容词 + 名词）：**\n- What **a** beautiful girl!（多么漂亮的女孩！）\n- What **an** interesting book!（多么有趣的书！）\n\n**5. 用于某些专有名词前：**\n- **a** Mr Smith（一位史密斯先生）\n- **the** Great Wall（长城）—— 但 the 是定冠词"
+    },
+    {
+      "type": "mistake",
+      "title": "a 和 an 的常见错误",
+      "content": "❌ 错误：**an** university（university 以辅音 /j/ 开头）\n✅ 正确：**a** university\n\n❌ 错误：**a** hour（hour 的 h 不发音，以元音开头）\n✅ 正确：**an** hour\n\n❌ 错误：**a** honest boy（honest 的 h 不发音）\n✅ 正确：**an** honest boy\n\n❌ 错误：**an** one-way street（one 以辅音 /w/ 开头）\n✅ 正确：**a** one-way street\n\n---"
+    }
+  ],
+  "complex_pattern_05": [
+    {
+      "type": "rule",
+      "title": "什么是原因状语从句？",
+      "content": "原因状语从句（Adverbial Clause of Reason）说明主句动作发生的**原因**。"
+    },
+    {
+      "type": "rule",
+      "title": "三个引导词的区别",
+      "content": "| 引导词 | 语气 | 位置 | 用法 |\n|--------|------|------|------|\n| **because** | 最强，回答 why | 常放句末，也可句首 | 直接、明确的原因 |\n| **since** | 中等 | 常放句首 | 双方都知道的原因（\"既然\"） |\n| **as** | 较弱 | 常放句首 | 附带说明原因（\"由于\"） |"
+    },
+    {
+      "type": "rule",
+      "title": "because（因为）",
+      "content": "**回答\"为什么\"的问题，语气最强。**\n\n- I stayed at home **because it was raining**.（我待在家里，因为在下雨。）\n- She was happy **because she passed the exam**.（她很开心，因为她通过了考试。）\n- **Because he was ill**, he didn't come to school.（因为他病了，他没来上学。）\n- Why are you late? — **Because I missed the bus**.（你为什么迟到？因为我错过了公交车。）"
+    },
+    {
+      "type": "rule",
+      "title": "since（既然）",
+      "content": "**说明双方都知道的、显而易见的原因。**\n\n- **Since you are here**, let's begin.（既然你来了，我们开始吧。）\n- **Since you are tired**, you can rest.（既然你累了，你可以休息。）\n- **Since it is late**, we should go home.（既然天晚了，我们该回家了。）"
+    },
+    {
+      "type": "rule",
+      "title": "as（由于）",
+      "content": "**语气最弱，通常表示附带的原因。**\n\n- **As it was raining**, we stayed at home.（由于下雨，我们待在家里。）\n- **As you don't want to go**, I won't ask you.（既然你不想去，我就不请你。）\n- We can't go out **as it is too cold**.（因为太冷，我们不能出去。）"
+    },
+    {
+      "type": "rule",
+      "title": "because of + 名词短语",
+      "content": "**because 是从属连词，后跟句子；because of 是介词短语，后跟名词。**\n\n- I stayed at home **because of the rain**.（因为下雨，我待在家。）—— because of + 名词\n- I stayed at home **because it rained**.（因为下雨，我待在家。）—— because + 从句\n\n**常用搭配：**\n- **because of the weather**（因为天气）\n- **because of his illness**（因为他生病）\n- **because of the traffic**（因为交通）"
+    },
+    {
+      "type": "rule",
+      "title": "重要规则：because 和 so 不能同时用",
+      "content": "中文可以说\"因为……所以……\"，但英语中**只能用其中一个**：\n\n❌ **Because** he was sick, **so** he didn't come.\n✅ **Because** he was sick, he didn't come.\n✅ He was sick, **so** he didn't come."
+    },
+    {
+      "type": "mistake",
+      "title": "常见错误",
+      "content": "❌ 错误：**Because** it was late, **so** we went home.\n✅ 正确：**Because** it was late, we went home. / It was late, **so** we went home.\n\n❌ 错误：I stayed home **because the rain**.（because 后要跟句子）\n✅ 正确：I stayed home **because of the rain**. / I stayed home **because it rained**.\n\n---"
+    }
+  ],
+  "future_simple_02": [
+    {
+      "type": "rule",
+      "title": "will 的用法",
+      "content": "**will** 是情态动词，后跟动词原形，无人称变化（第三人称单数不加 -s）。\n\n### 一、表示将来要发生的动作（客观描述）\n\n- It **will rain** tomorrow.（明天会下雨。）\n- He **will be** ten next month.（他下个月就十岁了。）\n- We **will have** a meeting at 3.（我们 3 点开会。）\n\n### 二、说话时临时决定要做某事\n\n- The phone is ringing. I **will answer** it.（电话响了，我去接。）\n- I **will help** you with your homework.（我来帮你做作业。）\n- Wait a moment. I **will get** my bag.（等一下，我去拿包。）\n\n### 三、表示意愿、承诺\n\n- I **will always love** you.（我会永远爱你。）\n- He **will not (won't) tell** anyone.（他不会告诉任何人。）\n- **Will** you marry me?（你愿意嫁给我吗？）\n\n### 四、表示推测\n\n- She **must be** at home. / It **will be** fine tomorrow.（明天天气会好。）\n- That **will be** Tom at the door.（按门铃的一定是汤姆。）"
+    },
+    {
+      "type": "rule",
+      "title": "will 的句式",
+      "content": "### 肯定句：主语 + will + 动词原形\n- I **will go** to Beijing.\n\n### 否定句：主语 + will not (won't) + 动词原形\n- I **won't go** to Beijing.\n\n### 一般疑问：Will + 主语 + 动词原形\n- **Will** you **go** to Beijing? — Yes, I will. / No, I won't.\n\n### 特殊疑问：疑问词 + will/won't + 主语 + 动词原形\n- **Where will** you **go**?（你会去哪里？）\n- **What will** he **say**?（他会说什么？）"
+    },
+    {
+      "type": "rule",
+      "title": "shall（第一人称用）",
+      "content": "**在正式英语中，shall 用于第一人称，表将来或征求意见：**\n- I **shall** be 18 next year.（我明年就 18 岁了。）\n- **Shall** we go now?（我们现在走好吗？）\n- **Shall** I open the window?（要我开窗吗？）\n\n**小学了解即可，日常多用 will。**"
+    },
+    {
+      "type": "mistake",
+      "title": "常见错误",
+      "content": "❌ 错误：He **will goes** to school.（will 后用动词原形）\n✅ 正确：He **will go** to school.\n\n❌ 错误：She **will to help** me.（will 后不加 to）\n✅ 正确：She **will help** me.\n\n❌ 错误：**Will** he **likes** it?（will 后用原形）\n✅ 正确：**Will** he **like** it?\n\n---"
+    }
+  ],
+  "future_simple_03": [
+    {
+      "type": "rule",
+      "title": "be going to 的用法",
+      "content": "**结构：主语 + am/is/are + going to + 动词原形**\n\n### 一、表示已经计划、打算做的事（有计划性）\n\n- I **am going to visit** my grandma this weekend.（我这周末要去看奶奶。）—— 已计划\n- She **is going to study** abroad next year.（她明年要出国留学。）—— 已有决定\n- They **are going to have** a party tomorrow.（他们明天要办派对。）—— 已安排\n\n### 二、根据迹象判断某事即将发生（有预兆）\n\n- Look at those clouds! It **is going to rain**.（看那些云！要下雨了。）\n- He looks pale. He **is going to be** sick.（他脸色苍白，要生病了。）\n- Watch out! You **are going to fall**!（小心！你要摔倒了！）"
+    },
+    {
+      "type": "rule",
+      "title": "be going to 的句式",
+      "content": "### 肯定句：主语 + be + going to + 动词原形\n- I **am going to play** football.\n\n### 否定句：主语 + be + not + going to + 动词原形\n- I **am not going to play** football.\n\n### 一般疑问：Be + 主语 + going to + 动词原形?\n- **Are** you **going to play** football? — Yes, I am. / No, I'm not.\n\n### 特殊疑问：疑问词 + be + 主语 + going to + 动词原形?\n- **What are** you **going to do**?（你打算做什么？）\n- **Where is** he **going to go**?（他要去哪里？）\n- **When are** they **going to start**?（他们什么时候开始？）"
+    },
+    {
+      "type": "rule",
+      "title": "主语与 be 的搭配",
+      "content": "| 主语 | be 动词 | 例句 |\n|------|---------|------|\n| I | am | I **am going to** read. |\n| You / We / They | are | They **are going to** play. |\n| He / She / It | is | She **is going to** sing. |"
+    },
+    {
+      "type": "mistake",
+      "title": "常见错误",
+      "content": "❌ 错误：He **is going goes** to school.（going to 后用动词原形）\n✅ 正确：He **is going to go** to school.\n\n❌ 错误：She **are going to** dance.（主语 she 用 is）\n✅ 正确：She **is going to** dance.\n\n❌ 错误：I **going to** help you.（漏了 be）\n✅ 正确：I **am going to** help you.\n\n---"
+    }
+  ],
+  "past_simple_03": [
+    {
+      "type": "rule",
+      "title": "四种变化规则",
+      "content": "### 一、一般情况：直接加 -ed\n\n| 原形 | 过去式 | 原形 | 过去式 |\n|------|--------|------|--------|\n| play | played | watch | watched |\n| like | liked | love | loved |\n| live | lived | open | opened |\n| close | closed | clean | cleaned |\n| help | helped | ask | asked |\n| want | wanted | need | needed |\n| visit | visited | listen | listened |\n| talk | talked | walk | walked |\n| work | worked | start | started |\n\n### 二、以 e 结尾：只加 -d\n\n| 原形 | 过去式 |\n|------|--------|\n| like | liked |\n| live | lived |\n| move | moved |\n| dance | danced |\n| drive | drove（不规则） |\n| use | used |\n| smile | smiled |\n| arrive | arrived |\n\n### 三、辅音 + y 结尾：变 y 为 i + ed\n\n| 原形 | 过去式 |\n|------|--------|\n| study | studied |\n| carry | carried |\n| try | tried |\n| hurry | hurried |\n| worry | worried |\n| cry | cried |\n| fly | flew（不规则） |\n| reply | replied |\n| apply | applied |\n| decide | decided |\n\n**⚠️ 元音 + y 结尾直接加 -ed：**\n- play → played（不加 i）\n- stay → stayed\n- enjoy → enjoyed\n- buy → bought（不规则）\n- say → said（不规则）\n\n### 四、重读闭音节且末尾只有一个辅音：双写 + ed\n\n| 原形 | 过去式 |\n|------|--------|\n| stop | stopped |\n| plan | planned |\n| drop | dropped |\n| clap | clapped |\n| knock | knocked |\n| rob | robbed |\n| trim | trimmed |\n| chat | chatted |\n| occur | occurred |\n| prefer | preferred |"
+    },
+    {
+      "type": "rule",
+      "title": "-ed 的三种发音",
+      "content": "| 发音 | 条件 | 例词 |\n|------|------|------|\n| /t/ | 清辅音后 | worked /wɜːkt/，stopped，helped，asked |\n| /d/ | 浊辅音或元音后 | played /pleɪd/，lived，loved，listened |\n| /ɪd/ | t 或 d 后 | wanted /ˈwɒntɪd/，needed，visited，started |"
+    },
+    {
+      "type": "mistake",
+      "title": "常见错误",
+      "content": "❌ 错误：He **stoped** the car.（stop 是闭音节，要双写 p）\n✅ 正确：He **stopped** the car.\n\n❌ 错误：She **studyed** hard.（辅音 + y 变 i 加 ed）\n✅ 正确：She **studied** hard.\n\n---"
+    }
+  ],
+  "preposition_03": [
+    {
+      "type": "rule",
+      "title": "方位介词是什么？",
+      "content": "方位介词用来表示**人或事物的位置或方向**。"
+    },
+    {
+      "type": "rule",
+      "title": "常用方位介词",
+      "content": "### in / on / at（表示位置）\n\n| 介词 | 含义 | 例句 |\n|------|------|------|\n| **in** | 在……里面（三维空间） | The book is **in** the bag.（书在包里。） |\n| **on** | 在……上面（接触表面） | The book is **on** the desk.（书在桌子上。） |\n| **at** | 在……（某个地点） | She is **at** school.（她在学校。） |\n\n### under / above（在……下面/上面）\n- **under** the table（在桌子下面）\n- **under** the tree（在树下）\n- **above** the door（在门上方）\n- **above** sea level（在海平面以上）\n\n### behind / in front of（在……后面/前面）\n- **behind** the door（在门后面）\n- **behind** the building（在建筑物后面）\n- **in front of** the house（在房子前面）\n- **in front of** the class（在全班面前）\n\n### between / among（在……之间）\n- **between** A and B（在 A 和 B 之间，两者）\n  - The park is **between** the school and the hospital.\n- **among**（在三者或以上之间）\n  - She is popular **among** her classmates.\n\n### next to / near / far from（在……旁边/附近/远离）\n- **next to** the bank（在银行旁边）\n- **near** the school（在学校附近）\n- **far from** home（离家很远）\n\n### beside / by（在……旁边）\n- **beside** the river（在河边）\n- **by** the window（在窗边）\n\n### inside / outside（在……里面/外面）\n- **inside** the box（在盒子里面）\n- **outside** the classroom（在教室外面）\n\n### 方向介词\n- **to**（到、向）：go **to** school（去学校）\n- **from**（从）：come **from** Beijing（来自北京）\n- **into**（进入）：walk **into** the room（走进房间）\n- **out of**（从……出来）：come **out of** the house（从房子里出来）\n- **through**（穿过）：walk **through** the park（穿过公园）\n- **across**（横穿）：walk **across** the road（穿过马路）\n- **along**（沿着）：walk **along** the river（沿着河走）\n- **around**（围绕）：walk **around** the lake（绕湖走）\n- **past**（经过）：walk **past** the bank（经过银行）\n- **over**（越过）：jump **over** the wall（跳过墙）"
+    },
+    {
+      "type": "tip",
+      "title": "方位介词口诀",
+      "content": "**in/on/at 位置口诀：**  \nin 在里面，on 在上，  \nat 在某地不迷茫。"
+    },
+    {
+      "type": "mistake",
+      "title": "常见错误",
+      "content": "❌ 错误：The book is **in** the desk.（书在桌面，用 on）\n✅ 正确：The book is **on** the desk.\n\n❌ 错误：She is waiting **in** the bus stop.（在某个地点用 at）\n✅ 正确：She is waiting **at** the bus stop.\n\n❌ 错误：The park is between the school **to** the hospital.（between...and...）\n✅ 正确：The park is between the school **and** the hospital.\n\n---"
+    }
+  ],
+  "present_continuous_01": [
+    {
+      "type": "rule",
+      "title": "什么是现在进行时？",
+      "content": "现在进行时（Present Continuous Tense）表示**说话时正在进行的动作**或**现阶段一直在做的事**。"
+    },
+    {
+      "type": "rule",
+      "title": "结构",
+      "content": "**主语 + be（am/is/are） + 动词的现在分词（V-ing）**\n\n- I **am reading** a book.（我正在看书。）\n- She **is singing**.（她在唱歌。）\n- They **are playing** football.（他们在踢足球。）"
+    },
+    {
+      "type": "rule",
+      "title": "一眼判断",
+      "content": "现在进行时常表示“此刻正在发生”或“现阶段正在进行”。\n\n- Look! The dog **is running**.\n- Listen! Someone **is singing**.\n- We **are learning** about plants this month."
+    },
+    {
+      "type": "rule",
+      "title": "判断四步法",
+      "content": "1. 看语境是否强调现在或现阶段。\n2. 找 now、Look!、Listen!、at the moment 等线索，但不只靠标志词。\n3. 根据主语选 am / is / are。\n4. 把实义动词变成 V-ing，再检查拼写。"
+    },
+    {
+      "type": "rule",
+      "title": "与一般现在时快速对比",
+      "content": "| 情景 | 时态 | 例句 |\n|------|------|------|\n| 平时的习惯 | 一般现在时 | She reads after school. |\n| 现在正在做 | 现在进行时 | She is reading now. |"
+    },
+    {
+      "type": "tip",
+      "title": "记忆口诀",
+      "content": "**现在正在做，be 动词不能落；主语决定 am/is/are，动词后面加 ing。**"
+    },
+    {
+      "type": "rule",
+      "title": "入门自测",
+      "content": "1. Look! The bird ___ in the sky. (flies / is flying)\n2. I ___ my homework now. (am doing / doing)\n3. They ___ football at the moment. (play / are playing)\n\n**答案：**1. is flying；2. am doing；3. are playing。\n\n---"
+    }
+  ],
+  "present_continuous_02": [
+    {
+      "type": "rule",
+      "title": "四种主要用法",
+      "content": "### 一、说话时正在进行的动作\n\n常和 **now / at the moment / Look! / Listen!** 连用。\n\n- I **am doing** my homework now.（我正在做作业。）\n- **Look!** The baby **is sleeping**.（看！宝宝正在睡觉。）\n- **Listen!** Someone **is singing**.（听！有人在唱歌。）\n- What **are** you **doing**? — I **am reading**.（你在干什么？我在看书。）\n\n### 二、现阶段一直在做的事（不一定是此刻）\n\n- I **am reading** a novel these days.（我这几天在看一本小说。）\n- He **is studying** English this term.（他这学期在学英语。）\n- She **is living** with her uncle.（她现在和叔叔住一起。）\n\n### 三、表示按计划即将发生（现在进行时表将来）\n\n常用于 come、go、leave、arrive、start、stay 等位移动词：\n\n- We **are leaving** tomorrow.（我们明天出发。）\n- He **is coming** to see us next week.（他下周来看我们。）\n- They **are moving** to Shanghai.（他们要搬去上海。）\n\n### 四、表达喜好的重复动作（常带 always，感情色彩）\n\n- He **is always losing** his keys.（他总是丢钥匙。——抱怨）\n- She **is always complaining**.（她总是在抱怨。——不满）\n- The boy **is always asking** questions.（这孩子总在问问题。）"
+    },
+    {
+      "type": "rule",
+      "title": "不能用进行时的情况",
+      "content": "**状态动词（表示状态而非动作）不能用于进行时**（详见下一节）。"
+    },
+    {
+      "type": "mistake",
+      "title": "常见错误",
+      "content": "❌ 错误：I **am knowing** him.（know 是状态动词）\n✅ 正确：I **know** him.\n\n❌ 错误：She **is wanting** some water.（want 是状态动词）\n✅ 正确：She **wants** some water.\n\n---"
+    }
+  ],
+  "present_continuous_03": [
+    {
+      "type": "rule",
+      "title": "五种变化规则",
+      "content": "### 一、一般情况：直接加 -ing\n\n- play → **playing**\n- read → **reading**\n- write → **writing**\n- sing → **singing**\n- run → **running**（但见下文双写规则）\n\n### 二、以不发音的 e 结尾：去 e 加 -ing\n\n- make → **making**\n- write → **writing**\n- come → **coming**\n- take → **taking**\n- dance → **dancing**\n- live → **living**\n- have → **having**\n- drive → **driving**\n- ride → **riding**\n- love → **loving**\n- move → **moving**\n- use → **using**\n\n**⚠️ 例外：以 -ie 结尾的动词，变 ie 为 y 加 -ing**\n- die → **dying**\n- lie → **lying**\n- tie → **tying**\n\n### 三、重读闭音节且末尾只有一个辅音字母：双写辅音 + ing\n\n**条件：** 单词是重读闭音节（辅+元+辅），且只有一个音节或重音在后。\n\n- run → **running**\n- swim → **swimming**\n- sit → **sitting**\n- stop → **stopping**\n- get → **getting**\n- put → **putting**\n- shop → **shopping**\n- plan → **planning**\n- begin → **beginning**\n- forget → **forgetting**\n- prefer → **preferring**\n\n### 四、以 -ie 结尾：变 ie 为 y + ing\n\n- die → **dying**\n- lie → **lying**\n- tie → **tying**\n\n### 五、以 -l 结尾（英式双写，美式可不双写）\n\n- travel → **travelling**（英）/ traveling（美）\n- cancel → **cancelling**（英）\n- fulfil → **fulfilling**"
+    },
+    {
+      "type": "rule",
+      "title": "常见动词的 V-ing 形式速查",
+      "content": "| 原形 | V-ing | 原形 | V-ing |\n|------|-------|------|-------|\n| be | being | have | having |\n| do | doing | go | going |\n| come | coming | take | taking |\n| make | making | write | writing |\n| read | reading | see | seeing |\n| say | saying | tell | telling |\n| give | giving | find | finding |\n| think | thinking | know | knowing |\n| want | wanting | need | needing |\n| like | liking | love | loving |\n| play | playing | watch | watching |\n| listen | listening | look | looking |\n| open | opening | close | closing |\n| run | running | swim | swimming |\n| sit | sitting | stand | standing |\n| jump | jumping | walk | walking |\n| talk | talking | sing | singing |\n| dance | dancing | draw | drawing |\n| cook | cooking | wash | washing |\n| study | studying | carry | carrying |\n| try | trying | fly | flying |\n| buy | buying | sell | selling |\n| eat | eating | drink | drinking |\n| sleep | sleeping | wake | waking |\n| begin | beginning | finish | finishing |\n| start | starting | stop | stopping |\n| leave | leaving | arrive | arriving |\n| live | living | die | dying |"
+    },
+    {
+      "type": "mistake",
+      "title": "常见错误",
+      "content": "❌ 错误：He is **runing**.（run 是闭音节，要双写 n）\n✅ 正确：He is **running**.\n\n❌ 错误：She is **makeing** a cake.（make 以不发音 e 结尾，去 e 加 ing）\n✅ 正确：She is **making** a cake.\n\n❌ 错误：The baby is **crying**.（cry 以元音+y 结尾，直接加 ing）✅ 正确\n❌ 错误：He is **dyeing** his hair.（这里 dye 变 dying 是\"染色\"，注意与\"垂死\"的 dying 同形）\n\n---"
+    }
+  ],
+  "present_simple_02": [
+    {
+      "type": "rule",
+      "title": "四种主要用法",
+      "content": "### 一、表示经常性、习惯性的动作\n\n常和**频率副词**（always/often/usually/sometimes/never）或**时间状语**（every day/once a week）连用。\n\n- I **get up** at 6 every day.（我每天 6 点起床。）\n- She **often reads** books before bed.（她经常在睡前看书。）\n- He **never smokes**.（他从不吸烟。）\n- We **go to school** from Monday to Friday.（我们周一到周五上学。）\n- Tom **plays** football every Sunday.（汤姆每个周日踢足球。）\n\n### 二、表示现在的状态、特征、能力\n\n- I **am** a student.（我是学生。）\n- She **looks** young.（她看起来年轻。）\n- He **knows** a lot.（他知道很多。）\n- Birds **fly**.（鸟会飞。）\n- Fish **swim**.（鱼会游泳。）\n\n### 三、表示客观真理、科学事实、自然现象\n\n**永远用一般现在时**，即使主句是过去时：\n\n- The sun **rises** in the east.（太阳从东方升起。）\n- Water **boils** at 100°C.（水在 100 度沸腾。）\n- The earth **moves** around the sun.（地球绕太阳转。）\n- Two and two **is** four.（二加二等于四。）\n- Light **travels** faster than sound.（光比声音传播得快。）\n\n### 四、表示按计划或安排要发生的事（将来含义）\n\n常用于时刻表、日程安排：\n\n- The train **leaves** at 8 tomorrow morning.（火车明早 8 点开。）\n- School **starts** next Monday.（学校下周一开学。）\n- The film **begins** at 7.（电影 7 点开始。）"
+    },
+    {
+      "type": "mistake",
+      "title": "常见错误",
+      "content": "❌ 错误：The sun **rose** in the east.（客观真理用一般现在时）\n✅ 正确：The sun **rises** in the east.\n\n❌ 错误：Water **boiled** at 100°C.（科学事实用一般现在时）\n✅ 正确：Water **boils** at 100°C.\n\n---"
+    }
+  ],
+  "present_simple_05": [
+    {
+      "type": "rule",
+      "title": "频率副词（最常考）",
+      "content": "按频率从高到低：\n\n| 副词 | 中文 | 频率 | 例句 |\n|------|------|------|------|\n| always | 总是 | 100% | He **always** gets up early. |\n| usually | 通常 | 90% | I **usually** walk to school. |\n| normally / generally | 通常 | 80% | She **normally** reads at night. |\n| often / frequently | 经常 | 60% | We **often** play together. |\n| sometimes | 有时 | 40% | He **sometimes** watches TV. |\n| occasionally | 偶尔 | 30% | They **occasionally** go out. |\n| seldom / rarely | 很少 | 10% | I **seldom** eat fast food. |\n| hardly ever | 几乎从不 | 5% | She **hardly ever** stays up late. |\n| never | 从不 | 0% | He **never** lies. |\n\n**位置：** 放在 be 动词/助动词后，实义动词前。\n- He is **always** late.\n- She has **never** been to Beijing.\n- I **often** read books."
+    },
+    {
+      "type": "rule",
+      "title": "时间状语短语",
+      "content": "| 时间状语 | 中文 | 例句 |\n|---------|------|------|\n| every day / week / month / year | 每… | I exercise **every day**. |\n| once a week | 一周一次 | He swims **once a week**. |\n| twice a day | 一天两次 | She brushes teeth **twice a day**. |\n| three times a week | 一周三次 | We meet **three times a week**. |\n| on Mondays | 每逢周一 | I play tennis **on Mondays**. |\n| in the morning | 在早上 | She reads **in the morning**. |\n| at night | 在晚上 | They watch TV **at night**. |\n| at weekends | 每逢周末 | He visits grandma **at weekends**. |"
+    },
+    {
+      "type": "rule",
+      "title": "用一般现在时的信号词",
+      "content": "看到以下词，基本要用一般现在时：\n- always、usually、often、sometimes、never、seldom\n- every day/week/month/year\n- on + 星期（on Sundays）\n- once / twice / three times + a day/week"
+    },
+    {
+      "type": "mistake",
+      "title": "常见错误",
+      "content": "❌ 错误：He always **is** late.（频率副词在 be 后）\n✅ 正确：He is **always** late.\n\n❌ 错误：I go to school **everyday**.（every day 分开写）\n✅ 正确：I go to school **every day**.（everyday 是形容词，如 everyday life）\n\n---"
+    }
+  ],
+  "sent_type_02": [
+    {
+      "type": "rule",
+      "title": "什么是陈述句？",
+      "content": "陈述句（Declarative Sentence）用来**陈述一个事实或表达一个观点**，语气平稳，句末用句号。陈述句有肯定和否定两种形式。"
+    },
+    {
+      "type": "rule",
+      "title": "肯定陈述句",
+      "content": "**结构：主语 + 谓语 + 其他**\n- I **like** music.（我喜欢音乐。）\n- She **is** a teacher.（她是老师。）\n- They **play** football every day.（他们每天踢足球。）\n- He **went** to school yesterday.（他昨天上学去了。）\n- We **will visit** Beijing next week.（我们下周将参观北京。）"
+    },
+    {
+      "type": "rule",
+      "title": "否定陈述句",
+      "content": "**否定构成的三种情况：**\n\n**1. be 动词/情态动词/助动词后加 not：**\n- She **is** happy. → She **is not (isn't)** happy.（她不开心。）\n- He **can** swim. → He **cannot (can't)** swim.（他不会游泳。）\n- They **have** finished. → They **have not (haven't)** finished.（他们还没完成。）\n\n**2. 实义动词前加 don't / doesn't / didn't：**\n- I **like** apples. → I **don't like** apples.（我不喜欢苹果。）\n- She **likes** music. → She **doesn't like** music.（她不喜欢音乐。）\n- He **went** home. → He **didn't go** home.（他没回家。）\n\n**注意：** 加 didn't / doesn't 后，动词要恢复原形。\n\n**3. 特殊否定词：**\n- **never**（从不）：He is **never** late.（他从不迟到。）\n- **nothing**（没有什么）：I know **nothing** about it.（我对此一无所知。）\n- **nobody**（没有人）：**Nobody** came.（没人来过。）"
+    },
+    {
+      "type": "rule",
+      "title": "陈述句的时态体现",
+      "content": "同一个句子在不同时态中，形式不同：\n- 一般现在时：I **read** books.\n- 现在进行时：I **am reading** books.\n- 一般过去时：I **read** books yesterday.\n- 一般将来时：I **will read** books tomorrow.\n- 现在完成时：I **have read** the book."
+    },
+    {
+      "type": "mistake",
+      "title": "常见错误",
+      "content": "❌ 错误：She **doesn't likes** music.（doesn't 后动词用原形）\n✅ 正确：She **doesn't like** music.\n\n❌ 错误：He **didn't went** home.（didn't 后动词用原形）\n✅ 正确：He **didn't go** home.\n\n❌ 错误：I **don't has** a book.（don't 后用动词原形）\n✅ 正确：I **don't have** a book.\n\n---"
+    }
+  ]
+}

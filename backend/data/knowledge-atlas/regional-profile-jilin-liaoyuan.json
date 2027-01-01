@@ -1,0 +1,46 @@
+{
+  "schema_version": 1,
+  "region_id": "jilin-liaoyuan",
+  "policy_region_id": "cn-jl-liaoyuan",
+  "region_name": "吉林辽源",
+  "confirmed_by_user": false,
+  "confirmed_on": null,
+  "scope": "primary",
+  "exam_profiles": {
+    "zhongkao": "liaoyuan-zhongkao-2025-2026",
+    "gaokao": "liaoyuan-gaokao-2025-2026"
+  },
+  "subjects": {
+    "ZH": {
+      "label": "辽源小学 · 语文统编（待核用书目录）",
+      "textbook_family": "pep-unified-chinese",
+      "publisher_label": "人民教育出版社",
+      "preferred_revision": "2022课标修订版",
+      "directory_status": "pending_official_catalog",
+      "note": "占位：正式用书以吉林省/辽源市当年教学用书目录为准。"
+    },
+    "MA": {
+      "label": "辽源小学 · 数学（待核用书目录）",
+      "textbook_family": "pending",
+      "publisher_label": "待核",
+      "preferred_revision": "2022课标修订版",
+      "directory_status": "pending_official_catalog",
+      "note": "占位：可先浏览全国统编/人教资料；主路径 scope 以 ExamRuleProfile 映射为准。"
+    }
+  },
+  "other_stages": {
+    "checked_on": "2026-11-30",
+    "student_map": "小学、初中、高中可切换。辽源中考执行省统考科目口径（见 liaoyuan-zhongkao-2025-2026）。",
+    "junior": {
+      "organization": "grade_volume",
+      "subjects": {
+        "MA": {
+          "status": "scope_pilot",
+          "label": "辽源初中 · 数学（考点映射试点）",
+          "note": "七年级知识点已有 scope-binding 试点：liaoyuan-zhongkao-ma-g7-pilot。"
+        }
+      }
+    }
+  },
+  "notes": "与 docs/policy-profiles 联动；教材版次冲突时内部提示，学生主路径轻量呈现后议。"
+}

@@ -1,0 +1,1165 @@
+{
+  "method": "assistant_semantic_self_review",
+  "reviewer_kind": "assistant",
+  "reviewer_name": "Codex",
+  "blind_attempt": false,
+  "same_author_and_reviewer": true,
+  "authorization": "用户于2026-10-25要求长程继续，不需要用户评审；由助手真实标注地完成语义自审与验收，不冒充教师盲审。",
+  "batches": [
+    "grammar-p2-pos-20261025-v2"
+  ],
+  "scope": "P2题位065—128共64道；自检时将两道近似旧题改为新的序数词规则辨析，并按真实步骤调整难度。",
+  "items": [
+    {
+      "id": "44e814ba-9750-5ea1-ae44-2bfc97802dda",
+      "batch_item_id": "P2-065",
+      "fingerprint": "027d7dcadd2a11f3bdd9f6a36d12da58835d87453a33efaf0754010fc1ef53b1",
+      "checked_answer": "D",
+      "checks": {
+        "context_sufficient": true,
+        "unique_answer": true,
+        "explanation_consistent": true,
+        "answer_supported": true
+      },
+      "option_reviews": {
+        "A": "这组通常直接加 s，不是每个词都需要加 es。",
+        "B": "这组辅音加 y 结尾，要变 y 为 i 再加 es。",
+        "C": "这组 o 结尾词通常直接加 s，不统一加 es。",
+        "D": "box、dish、bus 分别以 x、sh、s 结尾，复数是 boxes、dishes、buses。其他几组采用加 s 或辅音加 y 的变化。"
+      },
+      "reason": "本轮已逐题阅读并代入全部选项，核对名词数、限定范围及实际语义。box、dish、bus 分别以 x、sh、s 结尾，复数是 boxes、dishes、buses。其他几组采用加 s 或辅音加 y 的变化。"
+    },
+    {
+      "id": "23001704-c0c1-5bc5-95b3-f3554e6df86b",
+      "batch_item_id": "P2-066",
+      "fingerprint": "2f17d03d10f409f0383d9e638c82d0a7f1ae1cbeae2d84761d4394f00231708d",
+      "checked_answer": "A",
+      "checks": {
+        "context_sufficient": true,
+        "unique_answer": true,
+        "explanation_consistent": true,
+        "answer_supported": true
+      },
+      "option_reviews": {
+        "A": "toy 中 y 前为元音 o，写 toys；story 中 y 前为辅音 r，写 stories。不能仅因为词尾相同就使用同一规则。",
+        "B": "toy 中 y 前是元音 o，应保留 y 加 s。",
+        "C": "story 中 y 前是辅音 r，应变 y 为 i 后加 es。",
+        "D": "两词都变化错误，须分别判断 y 前的字母。"
+      },
+      "reason": "本轮已逐题阅读并代入全部选项，核对名词数、限定范围及实际语义。toy 中 y 前为元音 o，写 toys；story 中 y 前为辅音 r，写 stories。不能仅因为词尾相同就使用同一规则。"
+    },
+    {
+      "id": "e4e967a1-6e25-520e-848c-90c432fba769",
+      "batch_item_id": "P2-067",
+      "fingerprint": "9b24e6debb14a074dbb3596422629c7c8c4b1247e8005147d35b8a55be6802a3",
+      "checked_answer": "错误",
+      "checks": {
+        "context_sufficient": true,
+        "unique_answer": true,
+        "explanation_consistent": true,
+        "answer_supported": true
+      },
+      "option_reviews": {},
+      "reason": "本轮已逐题阅读并代入全部选项，核对名词数、限定范围及实际语义。roof 是常见例外，标准复数为 roofs。knife→knives、leaf→leaves 不代表所有 f/fe 结尾词都按同一方式变化，不能把 rooves 作为此题标准形式。"
+    },
+    {
+      "id": "ce1f5a55-c7b4-502c-9e63-6ba761d67a5b",
+      "batch_item_id": "P2-068",
+      "fingerprint": "41d3a575a3e27641827d62ddaa2728a0ce5db13df9983d882d6bfe05b617ca94",
+      "checked_answer": "B",
+      "checks": {
+        "context_sufficient": true,
+        "unique_answer": true,
+        "explanation_consistent": true,
+        "answer_supported": true
+      },
+      "option_reviews": {
+        "A": "photo 通常直接加 s，不应写 photoes。",
+        "B": "应为 three photos of ripe tomatoes。photo 加 s，tomato 加 es；o 结尾没有适用于所有词的单一规则。",
+        "C": "tomato 的常见标准复数须加 es，写 tomatoes。",
+        "D": "两词的复数规则都混淆了，不能统一处理 o 结尾词。"
+      },
+      "reason": "本轮已逐题阅读并代入全部选项，核对名词数、限定范围及实际语义。应为 three photos of ripe tomatoes。photo 加 s，tomato 加 es；o 结尾没有适用于所有词的单一规则。"
+    },
+    {
+      "id": "fc2d9bbd-b1fa-56d5-8c06-b55389b361ab",
+      "batch_item_id": "P2-069",
+      "fingerprint": "76d7436bdbd40aabb8bcb4beef3a8dc3b60b3324012e67c518d8998dc336aca0",
+      "checked_answer": "C",
+      "checks": {
+        "context_sufficient": true,
+        "unique_answer": true,
+        "explanation_consistent": true,
+        "answer_supported": true
+      },
+      "option_reviews": {
+        "A": "knife 的复数须把 fe 改成 v 再加 es，不能只加 s。",
+        "B": "box 以 x 结尾，复数写 boxes，不能少 e。",
+        "C": "knife→knives，box→boxes，key→keys，三种词尾分别判断。清单仍保留题干的所有对象和数量。",
+        "D": "key 的 y 前是元音 e，应保留 y，写 keys。"
+      },
+      "reason": "本轮已逐题阅读并代入全部选项，核对名词数、限定范围及实际语义。knife→knives，box→boxes，key→keys，三种词尾分别判断。清单仍保留题干的所有对象和数量。"
+    },
+    {
+      "id": "2e653d18-d41c-5a48-864a-8383351dd712",
+      "batch_item_id": "P2-070",
+      "fingerprint": "bf5f86c096409417cf6473fa81281ace631cb542a9f2987124752a8e4025251d",
+      "checked_answer": "D",
+      "checks": {
+        "context_sufficient": true,
+        "unique_answer": true,
+        "explanation_consistent": true,
+        "answer_supported": true
+      },
+      "option_reviews": {
+        "A": "单数 rabbit 加所有格不等于构成复数 rabbits。",
+        "B": "所有格短语本身没有陈述正在听的动作。",
+        "C": "rabbit 是所有者，ears 是被所属对象，不能颠倒。",
+        "D": "rabbit’s 中 ’s 表所属，ears 是被修饰名词，不是用 ’s 把兔子变成复数或表达动作。"
+      },
+      "reason": "本轮已逐题阅读并代入全部选项，核对名词数、限定范围及实际语义。rabbit’s 中 ’s 表所属，ears 是被修饰名词，不是用 ’s 把兔子变成复数或表达动作。"
+    },
+    {
+      "id": "5fbeaa53-97d8-5320-96cd-1a6d8bb07299",
+      "batch_item_id": "P2-071",
+      "fingerprint": "004dbe1d369ea69034f5b61766cd0f94addfa0eb28e743a78ed0471720827ce8",
+      "checked_answer": "A",
+      "checks": {
+        "context_sufficient": true,
+        "unique_answer": true,
+        "explanation_consistent": true,
+        "answer_supported": true
+      },
+      "option_reviews": {
+        "A": "六位教师是 teachers，已有 s 的复数加撇号，写 the teachers’ office。主人数目由 teachers 决定，不由 office 的数量决定。",
+        "B": "单数 teacher’s 不表示题干指定的六位教师共同使用。",
+        "C": "teachers 已以 s 结尾，所有格通常不再另加 s。",
+        "D": "把撇号放到 office 后，不能构成所需的教师们的办公室。"
+      },
+      "reason": "本轮已逐题阅读并代入全部选项，核对名词数、限定范围及实际语义。六位教师是 teachers，已有 s 的复数加撇号，写 the teachers’ office。主人数目由 teachers 决定，不由 office 的数量决定。"
+    },
+    {
+      "id": "65e566f6-28ea-5336-8bc8-f88408f4ac90",
+      "batch_item_id": "P2-072",
+      "fingerprint": "286b62ceb03397765844a86d7523d58d6d20fbd74377d24a36353673ece03198",
+      "checked_answer": "错误",
+      "checks": {
+        "context_sufficient": true,
+        "unique_answer": true,
+        "explanation_consistent": true,
+        "answer_supported": true
+      },
+      "option_reviews": {},
+      "reason": "本轮已逐题阅读并代入全部选项，核对名词数、限定范围及实际语义。children 末尾没有 s，所有格应加 ’s，写 children’s。不能先凭空添加 s 再加撇号；只在已有 s 的规则复数后单加撇号。"
+    },
+    {
+      "id": "5e146d7c-6d4c-553e-add0-537aa06ae05c",
+      "batch_item_id": "P2-073",
+      "fingerprint": "ca36f52246fc950ffe8b323bf8bb8ae03c697ce0a6883a463cf2c8c7e7f56e1e",
+      "checked_answer": "B",
+      "checks": {
+        "context_sufficient": true,
+        "unique_answer": true,
+        "explanation_consistent": true,
+        "answer_supported": true
+      },
+      "option_reviews": {
+        "A": "把名字和书在所属关系中的位置颠倒了。",
+        "B": "the name 是被所属对象，of the book 指所有者。题目限定用 of，不借此断言无生命名词一律不能使用 ’s。",
+        "C": "in 表示书中的某个名字，不等同于这本书本身的名字。",
+        "D": "两处都改成复数，改变了给定数量。"
+      },
+      "reason": "本轮已逐题阅读并代入全部选项，核对名词数、限定范围及实际语义。the name 是被所属对象，of the book 指所有者。题目限定用 of，不借此断言无生命名词一律不能使用 ’s。"
+    },
+    {
+      "id": "748aee1f-552f-59af-b6e6-103ca7eb6c69",
+      "batch_item_id": "P2-074",
+      "fingerprint": "c979dcf9ec2d9b62faae185479609f37dc81617d62b09d7f2983a456a207c990",
+      "checked_answer": "C",
+      "checks": {
+        "context_sufficient": true,
+        "unique_answer": true,
+        "explanation_consistent": true,
+        "answer_supported": true
+      },
+      "option_reviews": {
+        "A": "把两个短语的所有者和物品数量都颠倒。",
+        "B": "忽略了 girl/girls 和 bicycle/bicycles 的单复数区别。",
+        "C": "girl’s 对应一个所有者，bicycles 为多个物品；girls’ 对应多个所有者，bicycle 为一个物品。要分别读词尾与撇号位置。",
+        "D": "多个物品也可属于一个人，物品数量不决定主人数量。"
+      },
+      "reason": "本轮已逐题阅读并代入全部选项，核对名词数、限定范围及实际语义。girl’s 对应一个所有者，bicycles 为多个物品；girls’ 对应多个所有者，bicycle 为一个物品。要分别读词尾与撇号位置。"
+    },
+    {
+      "id": "030fdc9a-2f8d-5a3d-9561-ca617bc68d7b",
+      "batch_item_id": "P2-075",
+      "fingerprint": "c7908e7177fd2a5f1f7521b4d9497e4638f8cd3a33eccfd2e86b45e27c98eaf3",
+      "checked_answer": "D",
+      "checks": {
+        "context_sufficient": true,
+        "unique_answer": true,
+        "explanation_consistent": true,
+        "answer_supported": true
+      },
+      "option_reviews": {
+        "A": "这个问题问第十二把的位置，不是总数。",
+        "B": "twelve 给数量，没有提供颜色信息。",
+        "C": "twelve 不提供所有者信息，不能回答属于谁。",
+        "D": "twelve 是基数词，表示十二把的数量，对应 How many。表示第十二的位置需要序数词 twelfth。"
+      },
+      "reason": "本轮已逐题阅读并代入全部选项，核对名词数、限定范围及实际语义。twelve 是基数词，表示十二把的数量，对应 How many。表示第十二的位置需要序数词 twelfth。"
+    },
+    {
+      "id": "25d8b8f4-36c0-5ef1-b6c0-b2f81b49c371",
+      "batch_item_id": "P2-076",
+      "fingerprint": "4d320c1fc08947fbe4621505ae778cdee7ee6a94cf89132899514ec01cf5a3cc",
+      "checked_answer": "A",
+      "checks": {
+        "context_sufficient": true,
+        "unique_answer": true,
+        "explanation_consistent": true,
+        "answer_supported": true
+      },
+      "option_reviews": {
+        "A": "精确三百人用 three hundred pupils。hundreds of pupils 仅表不确定的大量，不能满足确切人数要求。",
+        "B": "hundred 前有具体数字 three，不加复数 s。",
+        "C": "该具体数量结构直接接名词，不加 of。",
+        "D": "hundreds of 给约略数量级，不能精确表示300。"
+      },
+      "reason": "本轮已逐题阅读并代入全部选项，核对名词数、限定范围及实际语义。精确三百人用 three hundred pupils。hundreds of pupils 仅表不确定的大量，不能满足确切人数要求。"
+    },
+    {
+      "id": "dba1b4a5-7d2b-5646-be2b-7329fb3fd997",
+      "batch_item_id": "P2-077",
+      "fingerprint": "609b2b6de8462d1bd81f863d4caf515abe05af794315c675dd366bdb2a8d00a1",
+      "checked_answer": "B",
+      "checks": {
+        "context_sufficient": true,
+        "unique_answer": true,
+        "explanation_consistent": true,
+        "answer_supported": true
+      },
+      "option_reviews": {
+        "A": "十位数有特殊拼写，不能机械用 four 加 ty。",
+        "B": "forty 表40且没有 u。fourth 为第四，fourteen 为14，都不能在保持数量的前提下代替 forty。",
+        "C": "fourth 表第四，不表示四十这一数量。",
+        "D": "fourteen 是14，forty 才是40。"
+      },
+      "reason": "本轮已逐题阅读并代入全部选项，核对名词数、限定范围及实际语义。forty 表40且没有 u。fourth 为第四，fourteen 为14，都不能在保持数量的前提下代替 forty。"
+    },
+    {
+      "id": "440c735a-099a-577f-977b-da47b893c146",
+      "batch_item_id": "P2-078",
+      "fingerprint": "97da60b87f2d6580dde96d0a9aa6db27d656aa96716721ae7c0154aaef37cb13",
+      "checked_answer": "C",
+      "checks": {
+        "context_sufficient": true,
+        "unique_answer": true,
+        "explanation_consistent": true,
+        "answer_supported": true
+      },
+      "option_reviews": {
+        "A": "thirteen 为13，不能作为三十几的十位词。",
+        "B": "forty-three 是43，不是30加4。",
+        "C": "30加4等于34，三十是 thirty，个位四是 four，按常用拼写组成 thirty-four；不能混淆 teen 和 ty。",
+        "D": "forty 是40，不是个位4，不能这样组合34。"
+      },
+      "reason": "本轮已逐题阅读并代入全部选项，核对名词数、限定范围及实际语义。30加4等于34，三十是 thirty，个位四是 four，按常用拼写组成 thirty-four；不能混淆 teen 和 ty。"
+    },
+    {
+      "id": "ea2e74e2-be76-584c-89fc-776e7842ff20",
+      "batch_item_id": "P2-079",
+      "fingerprint": "113368a38bcdfb6b3226e6ea9d507e26547573bd32be3a9737b3235ed18e3205",
+      "checked_answer": "fifteen",
+      "checks": {
+        "context_sufficient": true,
+        "unique_answer": true,
+        "explanation_consistent": true,
+        "answer_supported": true
+      },
+      "option_reviews": {},
+      "reason": "本轮已逐题阅读并代入全部选项，核对名词数、限定范围及实际语义。10加5等于15，英文写 fifteen。fifty 是50，fifteenth 是第十五，均不是题目要求的人数基数词。"
+    },
+    {
+      "id": "063fae73-b5f1-5428-ab04-919071c7d25b",
+      "batch_item_id": "P2-080",
+      "fingerprint": "0bf5b70223c8856dc903f4a96dc57a47be5c7fb8e20345b058332934dc157cdb",
+      "checked_answer": "D",
+      "checks": {
+        "context_sufficient": true,
+        "unique_answer": true,
+        "explanation_consistent": true,
+        "answer_supported": true
+      },
+      "option_reviews": {
+        "A": "第三的位置不能确定整个队伍的总人数。",
+        "B": "third 不提供同伴数量，只给出排队次序。",
+        "C": "原句在谈队中位置，不是年龄数量。",
+        "D": "third 是序数词，the third person 指排第三的人，不能据此推断全队人数、朋友数量或年龄。"
+      },
+      "reason": "本轮已逐题阅读并代入全部选项，核对名词数、限定范围及实际语义。third 是序数词，the third person 指排第三的人，不能据此推断全队人数、朋友数量或年龄。"
+    },
+    {
+      "id": "807a18ea-1685-5a70-90df-eabf944315e5",
+      "batch_item_id": "P2-081",
+      "fingerprint": "141341a7124f3b20665fbcb5414b541deb10932f17717b7da296ed35724ed05d",
+      "checked_answer": "A",
+      "checks": {
+        "context_sufficient": true,
+        "unique_answer": true,
+        "explanation_consistent": true,
+        "answer_supported": true
+      },
+      "option_reviews": {
+        "A": "第二十写 twentieth，词尾 ty 变为 tieth。要区分基数 twenty、第二十 twentieth 和第二十一 twenty-first。",
+        "B": "twenty 的序数词不是直接在 y 后加 th，应写 twentieth。",
+        "C": "twenty-first 是第二十一，改变了题目给定的第二十位置。",
+        "D": "twenty 是数量二十的基数词，不是第二十的序数词。"
+      },
+      "reason": "本轮已逐题阅读并代入全部选项，核对名词数、限定范围及实际语义。第二十写 twentieth，词尾 ty 变为 tieth。要区分基数 twenty、第二十 twentieth 和第二十一 twenty-first。"
+    },
+    {
+      "id": "da683574-213d-5494-848d-7eaa866b6e9c",
+      "batch_item_id": "P2-082",
+      "fingerprint": "75ad25a0407cb09ecdcefd1705da46a71295d1f13fe63254436cc5c55ef2933e",
+      "checked_answer": "错误",
+      "checks": {
+        "context_sufficient": true,
+        "unique_answer": true,
+        "explanation_consistent": true,
+        "answer_supported": true
+      },
+      "option_reviews": {},
+      "reason": "本轮已逐题阅读并代入全部选项，核对名词数、限定范围及实际语义。11、12、13 的序数缩写分别是11th、12th、13th，是不能只按个位决定后缀的常见情况。21st、22nd 等写法不能机械推广到11和12。"
+    },
+    {
+      "id": "f20e0708-0be3-5fd4-8014-0d6a046f0e3e",
+      "batch_item_id": "P2-083",
+      "fingerprint": "4f11eb8f1afee0fbd4f2a249f4bf4395ae423c90f4778040f36de429b621d4bf",
+      "checked_answer": "B",
+      "checks": {
+        "context_sufficient": true,
+        "unique_answer": true,
+        "explanation_consistent": true,
+        "answer_supported": true
+      },
+      "option_reviews": {
+        "A": "通常保留 twenty，只把个位 two 改为 second。",
+        "B": "twenty-two 变为序数时保留 twenty，把 two 变为 second，得到 the twenty-second work。总数与位置不可混淆。",
+        "C": "这表示二十二件作品的总数，不是第二十二件的位置。",
+        "D": "twenty-third 是第二十三，改变了给定位置。"
+      },
+      "reason": "本轮已逐题阅读并代入全部选项，核对名词数、限定范围及实际语义。twenty-two 变为序数时保留 twenty，把 two 变为 second，得到 the twenty-second work。总数与位置不可混淆。"
+    },
+    {
+      "id": "a41326cc-fed2-52a1-b6c5-9439a467f978",
+      "batch_item_id": "P2-084",
+      "fingerprint": "ccef2cdc768e50b546192a8ea3f6ba5b6bb74a8d0dbcd0e6c207a664dc1e757e",
+      "checked_answer": "C",
+      "checks": {
+        "context_sufficient": true,
+        "unique_answer": true,
+        "explanation_consistent": true,
+        "answer_supported": true
+      },
+      "option_reviews": {
+        "A": "分子 two 大于1，分母 fifth 要用复数 fifths。",
+        "B": "把分子和分母的词形与顺序混淆了。",
+        "C": "五等份取两份为 two fifths：two 是分子，fifths 是分母的序数词复数形式。不能遗漏 s。",
+        "D": "这个短语表示五秒，不是五等份中取两份。"
+      },
+      "reason": "本轮已逐题阅读并代入全部选项，核对名词数、限定范围及实际语义。五等份取两份为 two fifths：two 是分子，fifths 是分母的序数词复数形式。不能遗漏 s。"
+    },
+    {
+      "id": "92ec5b7e-30ee-5656-92d1-a37793e16e10",
+      "batch_item_id": "P2-085",
+      "fingerprint": "ab026686165408ef4aa3598de51ff5a441844bf46dfdcd39445f3415da7e2e60",
+      "checked_answer": "D",
+      "checks": {
+        "context_sufficient": true,
+        "unique_answer": true,
+        "explanation_consistent": true,
+        "answer_supported": true
+      },
+      "option_reviews": {
+        "A": "cups 与 plates 都没有完整主谓结构，不是从句。",
+        "B": "两个词是物品名称，不是时间状语。",
+        "C": "cups 与 plates 是不同名词，不是一个动词的词形。",
+        "D": "and 将 cups 和 plates 两个同等名词连为所需物品，连接对象不必都是完整句子。"
+      },
+      "reason": "本轮已逐题阅读并代入全部选项，核对名词数、限定范围及实际语义。and 将 cups 和 plates 两个同等名词连为所需物品，连接对象不必都是完整句子。"
+    },
+    {
+      "id": "4eda558a-8694-56a7-9a18-bac52c70a360",
+      "batch_item_id": "P2-086",
+      "fingerprint": "803d40f1baacce6e2b019868e5572d67b1d3cf48eea287f266c0e5c336d6658a",
+      "checked_answer": "A",
+      "checks": {
+        "context_sufficient": true,
+        "unique_answer": true,
+        "explanation_consistent": true,
+        "answer_supported": true
+      },
+      "option_reviews": {
+        "A": "small 与 heavy 形成预期反差，but 突出转折，不能改释为因果、二选一或时间顺序。",
+        "B": "句子不说明小导致重，只突出了两特征的反差。",
+        "C": "这里同时陈述两特征，没有提供选择。",
+        "D": "but 不给出两个变化的先后时间。"
+      },
+      "reason": "本轮已逐题阅读并代入全部选项，核对名词数、限定范围及实际语义。small 与 heavy 形成预期反差，but 突出转折，不能改释为因果、二选一或时间顺序。"
+    },
+    {
+      "id": "fb5699b5-bdbb-5ce5-a68e-44d337f2f4f6",
+      "batch_item_id": "P2-087",
+      "fingerprint": "91b15a0197d60cfb057635df53e38069816580daa96c79f76604ef594f29c9f3",
+      "checked_answer": "错误",
+      "checks": {
+        "context_sufficient": true,
+        "unique_answer": true,
+        "explanation_consistent": true,
+        "answer_supported": true
+      },
+      "option_reviews": {},
+      "reason": "本轮已逐题阅读并代入全部选项，核对名词数、限定范围及实际语义。or 在这条提醒中可表示否则：扶住栏杆，否则可能跌倒。它除了表达选择，也可在祈使句后提示不照做的后果。"
+    },
+    {
+      "id": "dd1598a0-21e0-57db-93c5-44eb285deeea",
+      "batch_item_id": "P2-088",
+      "fingerprint": "874e58f164ff11bda20994c853cd2cc598ac686d756e427ba9d5c45eec37c7be",
+      "checked_answer": "B",
+      "checks": {
+        "context_sufficient": true,
+        "unique_answer": true,
+        "explanation_consistent": true,
+        "answer_supported": true
+      },
+      "option_reviews": {
+        "A": "这部分在 so 前给出原因，不是 so 引出的结果。",
+        "B": "so 前的电池没电是原因，so 后的手电不亮是结果。理解连接词要保留原句事件及方向。",
+        "C": "原句没有说明购买新手电，不能添加事件。",
+        "D": "原句叙述过去情况，不是在预测明天。"
+      },
+      "reason": "本轮已逐题阅读并代入全部选项，核对名词数、限定范围及实际语义。so 前的电池没电是原因，so 后的手电不亮是结果。理解连接词要保留原句事件及方向。"
+    },
+    {
+      "id": "dc477ed5-c3a1-577c-a0d4-15485bfa8fd9",
+      "batch_item_id": "P2-089",
+      "fingerprint": "80e3fc7a8d0220af2ffb837fb8a4810c84fb0e428c9d2fc8c0cd94381508a70c",
+      "checked_answer": "C",
+      "checks": {
+        "context_sufficient": true,
+        "unique_answer": true,
+        "explanation_consistent": true,
+        "answer_supported": true
+      },
+      "option_reviews": {
+        "A": "and 把两项并列为要选的内容，不保留只能选一项的限制。",
+        "B": "neither...nor 表示两项都不选，改变允许选一项的规则。",
+        "C": "题干明确要求二选一，or 与此条件配合表达备选。and、neither...nor、before 分别改变成并列、全否定或先后过程。",
+        "D": "before 引入先后次序，暗示两项都进行，改变限制。"
+      },
+      "reason": "本轮已逐题阅读并代入全部选项，核对名词数、限定范围及实际语义。题干明确要求二选一，or 与此条件配合表达备选。and、neither...nor、before 分别改变成并列、全否定或先后过程。"
+    },
+    {
+      "id": "c96dd080-2ad8-5379-bf46-3e4c7106cfe6",
+      "batch_item_id": "P2-090",
+      "fingerprint": "94a0a2ea24e98b96e8f7138a14de46c351a5cefcfdf633a60451335c3efa8a8a",
+      "checked_answer": "D",
+      "checks": {
+        "context_sufficient": true,
+        "unique_answer": true,
+        "explanation_consistent": true,
+        "answer_supported": true
+      },
+      "option_reviews": {
+        "A": "am 与 is 是现在式，不是过去式。",
+        "B": "being 与 been 是分词，不是一般过去式。",
+        "C": "are 是现在式，be 是原形，两者都不是过去式。",
+        "D": "was/were 是 be 的过去式。am/is/are 是现在式，being/been 是分词，be 是原形。"
+      },
+      "reason": "本轮已逐题阅读并代入全部选项，核对名词数、限定范围及实际语义。was/were 是 be 的过去式。am/is/are 是现在式，being/been 是分词，be 是原形。"
+    },
+    {
+      "id": "c2ea7366-bab1-5320-bc1d-03ba5ced98ff",
+      "batch_item_id": "P2-091",
+      "fingerprint": "f83aee55e3c0803ac3fa9ee8a63463b28b62a4a927e5609b8edae8084614998a",
+      "checked_answer": "A",
+      "checks": {
+        "context_sufficient": true,
+        "unique_answer": true,
+        "explanation_consistent": true,
+        "answer_supported": true
+      },
+      "option_reviews": {
+        "A": "The key 是单数主语，to the two cupboards 修饰 key，不改变其数；现在的位置用 is on the hook。",
+        "B": "核心主语是单数 key，不能因 cupboards 为复数就选 are。",
+        "C": "am 与 I 搭配，不与名词 key 搭配。",
+        "D": "此处需要有限形式 is，单独 being 不能构成完整谓语。"
+      },
+      "reason": "本轮已逐题阅读并代入全部选项，核对名词数、限定范围及实际语义。The key 是单数主语，to the two cupboards 修饰 key，不改变其数；现在的位置用 is on the hook。"
+    },
+    {
+      "id": "ed28c645-0b15-5573-9f9b-b503a97849f9",
+      "batch_item_id": "P2-092",
+      "fingerprint": "29cef123244f6487803fcaccd0bc2e5490bd50060dcf8c59dc20bb1dd0758205",
+      "checked_answer": "B",
+      "checks": {
+        "context_sufficient": true,
+        "unique_answer": true,
+        "explanation_consistent": true,
+        "answer_supported": true
+      },
+      "option_reviews": {
+        "A": "comfortable 是形容词，删去 be 后不能直接构成动作谓语。",
+        "B": "句中已有 are，否定直接用 are not。comfortable 是形容词，不能在删除 be 后直接充当动作谓语。",
+        "C": "没有去掉多余助动词，am 也不搭配复数主语。",
+        "D": "含 be 的否定不一律加 do not，而是直接在 be 后加 not。"
+      },
+      "reason": "本轮已逐题阅读并代入全部选项，核对名词数、限定范围及实际语义。句中已有 are，否定直接用 are not。comfortable 是形容词，不能在删除 be 后直接充当动作谓语。"
+    },
+    {
+      "id": "c04258b4-b224-5bf0-ac41-c3e2ff3f4d12",
+      "batch_item_id": "P2-093",
+      "fingerprint": "cb74d61a2d6bb8075f1430b488aec7f0e327c329fa8e7187b4af00e611fbccad",
+      "checked_answer": "are",
+      "checks": {
+        "context_sufficient": true,
+        "unique_answer": true,
+        "explanation_consistent": true,
+        "answer_supported": true
+      },
+      "option_reviews": {},
+      "reason": "本轮已逐题阅读并代入全部选项，核对名词数、限定范围及实际语义。主语从 I 改为 we 后，be 从 am 改为 are，得到 We are ready.。不能保留 am，也不能任意选第三人称单数形式 is。"
+    },
+    {
+      "id": "0a6002a4-ea28-525f-a5c3-5bf9c2673b8c",
+      "batch_item_id": "P2-094",
+      "fingerprint": "420700f998d3756927c4aface5dc90d3e9a1386fbc8540e4cfb1e3050fea021f",
+      "checked_answer": "C",
+      "checks": {
+        "context_sufficient": true,
+        "unique_answer": true,
+        "explanation_consistent": true,
+        "answer_supported": true
+      },
+      "option_reviews": {
+        "A": "walls 是复数，过去式要用 were，不能用 was。",
+        "B": "they 是复数，现在式要用 are，不能用 is。",
+        "C": "walls 与 they 都为复数，last year 用 were，now 用 are。两个空须分别核对时间，且都要匹配复数主语。",
+        "D": "把过去与现在的形式颠倒，违反 last year 和 now 的时间关系。"
+      },
+      "reason": "本轮已逐题阅读并代入全部选项，核对名词数、限定范围及实际语义。walls 与 they 都为复数，last year 用 were，now 用 are。两个空须分别核对时间，且都要匹配复数主语。"
+    },
+    {
+      "id": "fc1b0cd3-7c78-5b0c-9c28-5f8bad81b7fe",
+      "batch_item_id": "P2-095",
+      "fingerprint": "ff6864adad7e2cbe8f771c46f75036b0f1107c5e932fca0b57336a05c6caebdf",
+      "checked_answer": "D",
+      "checks": {
+        "context_sufficient": true,
+        "unique_answer": true,
+        "explanation_consistent": true,
+        "answer_supported": true
+      },
+      "option_reviews": {
+        "A": "can 表能力，不表示昨天已经完成全部故事。",
+        "B": "能力不等于 must 表达的必须或即时命令。",
+        "C": "can 的肯定能力表达不能解释为禁止。",
+        "D": "题干明确介绍技能，can read 表有阅读能力，不是完成体、义务或禁止。"
+      },
+      "reason": "本轮已逐题阅读并代入全部选项，核对名词数、限定范围及实际语义。题干明确介绍技能，can read 表有阅读能力，不是完成体、义务或禁止。"
+    },
+    {
+      "id": "fa865be3-5ec0-5f0c-938f-3cdeee3cf450",
+      "batch_item_id": "P2-096",
+      "fingerprint": "d31d61ff84574d8f7cf86adb8e00062f642c634c7f69fefefa9e02ed864ef678",
+      "checked_answer": "A",
+      "checks": {
+        "context_sufficient": true,
+        "unique_answer": true,
+        "explanation_consistent": true,
+        "answer_supported": true
+      },
+      "option_reviews": {
+        "A": "mustn’t touch 表禁止触碰。don’t have to touch 才是不必碰，不能把禁止与无义务混淆。",
+        "B": "这把禁止误当为不必做，改变标牌含义。",
+        "C": "mustn’t 为禁止，不能解释为肯定必须。",
+        "D": "标牌没有说明许可在过去与今天发生了改变。"
+      },
+      "reason": "本轮已逐题阅读并代入全部选项，核对名词数、限定范围及实际语义。mustn’t touch 表禁止触碰。don’t have to touch 才是不必碰，不能把禁止与无义务混淆。"
+    },
+    {
+      "id": "a60a833a-1e2c-5af3-82ff-f5a2b86a873d",
+      "batch_item_id": "P2-097",
+      "fingerprint": "d10cfeeff8e2870174c9257b2285a8fecf5e1ee96794554ac7fa2d35019c3b2d",
+      "checked_answer": "正确",
+      "checks": {
+        "context_sufficient": true,
+        "unique_answer": true,
+        "explanation_consistent": true,
+        "answer_supported": true
+      },
+      "option_reviews": {},
+      "reason": "本轮已逐题阅读并代入全部选项，核对名词数、限定范围及实际语义。can 本身不加第三人称单数词尾，其后的 play 也保持原形。因此 She can play ... 成立，cans 与 can plays 都不符合此处核心情态动词结构。"
+    },
+    {
+      "id": "1e82b02f-3cc4-5329-b5e8-ce7b306f2fb5",
+      "batch_item_id": "P2-098",
+      "fingerprint": "215298dc8f6940295a022fe95bfec5ec420a44d4f9d5cae665795e60ad582ec5",
+      "checked_answer": "B",
+      "checks": {
+        "context_sufficient": true,
+        "unique_answer": true,
+        "explanation_consistent": true,
+        "answer_supported": true
+      },
+      "option_reviews": {
+        "A": "mustn’t 是禁止自带，题目只要求说明不必自带。",
+        "B": "已有足够用品，回答 No, you needn’t. 表无须自带。mustn’t 会额外表达禁止，改变指定意图。",
+        "C": "must 表必须，与 No 及指定的不必含义相反。",
+        "D": "did 不对应本句的必须与不必，也未保留活动安排的情境。"
+      },
+      "reason": "本轮已逐题阅读并代入全部选项，核对名词数、限定范围及实际语义。已有足够用品，回答 No, you needn’t. 表无须自带。mustn’t 会额外表达禁止，改变指定意图。"
+    },
+    {
+      "id": "b15a276f-febf-5260-8627-7f1fcfc4bf79",
+      "batch_item_id": "P2-099",
+      "fingerprint": "9fcdde0f68fdd44306c0186bac09397997293f0daf8b5bfaf37bac281af73227",
+      "checked_answer": "C",
+      "checks": {
+        "context_sufficient": true,
+        "unique_answer": true,
+        "explanation_consistent": true,
+        "answer_supported": true
+      },
+      "option_reviews": {
+        "A": "已有 can 时不另用 Does 引导这个疑问句。",
+        "B": "can 后保留原形 sort，不能加 s。",
+        "C": "将 can 放在主语前，sort 保持原形。祈使句虽有相同动作，却把能力询问变成了命令。",
+        "D": "这是命令分卡片，不是在询问是否具有该能力。"
+      },
+      "reason": "本轮已逐题阅读并代入全部选项，核对名词数、限定范围及实际语义。将 can 放在主语前，sort 保持原形。祈使句虽有相同动作，却把能力询问变成了命令。"
+    },
+    {
+      "id": "3b9fe7ec-aaa3-54b4-b0f0-3d510bfe6d99",
+      "batch_item_id": "P2-100",
+      "fingerprint": "b601851647bfd573faab179d30e9d227d5ca58952fe5c306bac3e5d6a64556a1",
+      "checked_answer": "D",
+      "checks": {
+        "context_sufficient": true,
+        "unique_answer": true,
+        "explanation_consistent": true,
+        "answer_supported": true
+      },
+      "option_reviews": {
+        "A": "very 不提供钟点或发生时间。",
+        "B": "very 修饰 spicy，不表示多久喝一次。",
+        "C": "very 不表示位置，句子也没有该地点信息。",
+        "D": "very 在 spicy 前加强辣的程度；时间、位置和频率是另外的信息维度，不能混同。"
+      },
+      "reason": "本轮已逐题阅读并代入全部选项，核对名词数、限定范围及实际语义。very 在 spicy 前加强辣的程度；时间、位置和频率是另外的信息维度，不能混同。"
+    },
+    {
+      "id": "43bc2e94-c5c8-565b-87d9-7c9edae3215d",
+      "batch_item_id": "P2-101",
+      "fingerprint": "2e884c6597025d24aef66e9195d95d60660c8d023030c5a8d86fde4d1c00322c",
+      "checked_answer": "A",
+      "checks": {
+        "context_sufficient": true,
+        "unique_answer": true,
+        "explanation_consistent": true,
+        "answer_supported": true
+      },
+      "option_reviews": {
+        "A": "low enough 表低到孩子可以够到。enough 后置于 low，不因 very 常前置就采取同样词序。",
+        "B": "enough 修饰形容词 low 时在后，不写 enough low。",
+        "C": "enough 已可作副词，此处没有 enoughly 这种需要的形式。",
+        "D": "不能把 too 与 enough 按该顺序堆叠成足够低的短语。"
+      },
+      "reason": "本轮已逐题阅读并代入全部选项，核对名词数、限定范围及实际语义。low enough 表低到孩子可以够到。enough 后置于 low，不因 very 常前置就采取同样词序。"
+    },
+    {
+      "id": "e61facd9-cc8a-5566-9396-8fd9304a2b4c",
+      "batch_item_id": "P2-102",
+      "fingerprint": "615940ebb83d5b1dfafa7d1108d2ef0a435d4922a2b95bdfb2612158b69bfac6",
+      "checked_answer": "错误",
+      "checks": {
+        "context_sufficient": true,
+        "unique_answer": true,
+        "explanation_consistent": true,
+        "answer_supported": true
+      },
+      "option_reviews": {},
+      "reason": "本轮已逐题阅读并代入全部选项，核对名词数、限定范围及实际语义。该位置可用 very much 表非常喜欢，不能单独把 very 放在宾语后。也可说 I really like this story.，但不能按这个建议只删 much。"
+    },
+    {
+      "id": "d4eb62c9-df0e-5a38-a7ed-b5ec102a63c4",
+      "batch_item_id": "P2-103",
+      "fingerprint": "5ebb8dfabd7371d4831ba388b7d8806d45941460cb28be2a74a5f781b32b7372",
+      "checked_answer": "B",
+      "checks": {
+        "context_sufficient": true,
+        "unique_answer": true,
+        "explanation_consistent": true,
+        "answer_supported": true
+      },
+      "option_reviews": {
+        "A": "too...for me to lift 已表达过重导致我无法举起的障碍。",
+        "B": "too heavy for me to lift 表重量超出我能举起的范围，不只是 very heavy 的程度加强，也不说明次数。",
+        "C": "heavy 与过重结构不能解释为轻。",
+        "D": "句子谈重量程度，不涉及每日变化次数。"
+      },
+      "reason": "本轮已逐题阅读并代入全部选项，核对名词数、限定范围及实际语义。too heavy for me to lift 表重量超出我能举起的范围，不只是 very heavy 的程度加强，也不说明次数。"
+    },
+    {
+      "id": "7217f98c-774a-52e9-befb-1e25145b8bcb",
+      "batch_item_id": "P2-104",
+      "fingerprint": "a1df55f4001106c483c08e421080db026a984fd47044a3915a6dbffbedc676af",
+      "checked_answer": "C",
+      "checks": {
+        "context_sufficient": true,
+        "unique_answer": true,
+        "explanation_consistent": true,
+        "answer_supported": true
+      },
+      "option_reviews": {
+        "A": "quite 不是职业名词，clearly 也不是时间表达。",
+        "B": "句子没有两词所修饰的人数或地点，而是在谈说话方式。",
+        "C": "clearly 修饰 speaks，说明怎样说；quite 再修饰 clearly，说明清楚的程度。两者修饰层级不同，都不是频率。",
+        "D": "此处不表达频率，不能改释成重复次数。"
+      },
+      "reason": "本轮已逐题阅读并代入全部选项，核对名词数、限定范围及实际语义。clearly 修饰 speaks，说明怎样说；quite 再修饰 clearly，说明清楚的程度。两者修饰层级不同，都不是频率。"
+    },
+    {
+      "id": "81b731d2-1c38-5389-a200-0ae430a03a58",
+      "batch_item_id": "P2-105",
+      "fingerprint": "796dda8c3a7906cc18b6c059571e621d009017abd990a84c286009535cc7a7ce",
+      "checked_answer": "D",
+      "checks": {
+        "context_sufficient": true,
+        "unique_answer": true,
+        "explanation_consistent": true,
+        "answer_supported": true
+      },
+      "option_reviews": {
+        "A": "当前情境中的 the 指双方明确的那扇门，不是任意一扇。",
+        "B": "the 不给数量，更不能推断超过十扇。",
+        "C": "the 是限定词，不是名词复数词尾。",
+        "D": "双方在现场可以确定指哪扇门，the door 即可特指，即使前文没有先说过 a door 也不自动错误。"
+      },
+      "reason": "本轮已逐题阅读并代入全部选项，核对名词数、限定范围及实际语义。双方在现场可以确定指哪扇门，the door 即可特指，即使前文没有先说过 a door 也不自动错误。"
+    },
+    {
+      "id": "94e7b7fa-4e4b-5734-80df-22dce56eafd2",
+      "batch_item_id": "P2-106",
+      "fingerprint": "099e77a6cc0f0c71e8b73f9e521fd3af05e58fad1b232e54dc463a95d9f4059f",
+      "checked_answer": "A",
+      "checks": {
+        "context_sufficient": true,
+        "unique_answer": true,
+        "explanation_consistent": true,
+        "answer_supported": true
+      },
+      "option_reviews": {
+        "A": "先用 a shell 引入一枚贝壳，第二句明确继续指同一枚，使用 The shell，既符合特指也满足单数名词的限定。",
+        "B": "题干明确继续谈同一枚，不能重新引入不确定的另一枚。",
+        "C": "shell 以辅音音素开头不能接 an，且此处需要特指。",
+        "D": "单数可数名词 shell 在此不能无任何限定词直接作主语。"
+      },
+      "reason": "本轮已逐题阅读并代入全部选项，核对名词数、限定范围及实际语义。先用 a shell 引入一枚贝壳，第二句明确继续指同一枚，使用 The shell，既符合特指也满足单数名词的限定。"
+    },
+    {
+      "id": "3dda5f19-e26a-5244-8102-92e54d00275c",
+      "batch_item_id": "P2-107",
+      "fingerprint": "8141b3ca854a15381917305cc2eb062615c624f7cdaedb005c89901bf6efedf5",
+      "checked_answer": "错误",
+      "checks": {
+        "context_sufficient": true,
+        "unique_answer": true,
+        "explanation_consistent": true,
+        "answer_supported": true
+      },
+      "option_reviews": {},
+      "reason": "本轮已逐题阅读并代入全部选项，核对名词数、限定范围及实际语义。the 不仅用于再次提及，也可指现场双方都能确定的对象。题干中的门可以由共同情境确定，首次说出 the door 也可成立，不能把先说 a 当成必要条件。"
+    },
+    {
+      "id": "ef995c6d-e188-579f-b6bf-c2e5aee67526",
+      "batch_item_id": "P2-108",
+      "fingerprint": "a57f74f050359fdf7c6a8de46cdf386921ce1207f29f990c943ba87cde5b9670",
+      "checked_answer": "B",
+      "checks": {
+        "context_sufficient": true,
+        "unique_answer": true,
+        "explanation_consistent": true,
+        "answer_supported": true
+      },
+      "option_reviews": {
+        "A": "sun 以辅音音素开头，不能用 an，而且这里指熟知的太阳。",
+        "B": "日常说法用 the sun 指熟知的太阳。其他项或首音素不匹配，或与单数 sun 的数不匹配。",
+        "C": "sun 在此为单数，many 不能直接修饰该单数形式。",
+        "D": "these 为复数指示词，不能配此处单数 sun。"
+      },
+      "reason": "本轮已逐题阅读并代入全部选项，核对名词数、限定范围及实际语义。日常说法用 the sun 指熟知的太阳。其他项或首音素不匹配，或与单数 sun 的数不匹配。"
+    },
+    {
+      "id": "552df667-e3d8-5e27-958c-cb6cd6205862",
+      "batch_item_id": "P2-109",
+      "fingerprint": "d843b031ca3a896119ebb7e4ac5c8bf29966ca00eaf250fa519601ed090ce48d",
+      "checked_answer": "C",
+      "checks": {
+        "context_sufficient": true,
+        "unique_answer": true,
+        "explanation_consistent": true,
+        "answer_supported": true
+      },
+      "option_reviews": {
+        "A": "把泛指与特指的限定安排颠倒，第二句应指那瓶里的具体水。",
+        "B": "water 此处为不可数资源，泛谈时不直接用 a water。",
+        "C": "泛谈作为资源的水时用 Water；the water in that bottle 由明确瓶子限定为特定一份水。不能把不可数名词误解为任何语境都不能带 the。",
+        "D": "water 不以元音音素开头，两处也都不是这种单数可数用法。"
+      },
+      "reason": "本轮已逐题阅读并代入全部选项，核对名词数、限定范围及实际语义。泛谈作为资源的水时用 Water；the water in that bottle 由明确瓶子限定为特定一份水。不能把不可数名词误解为任何语境都不能带 the。"
+    },
+    {
+      "id": "c8dcc78b-0fa8-5378-abc0-73cdbea30473",
+      "batch_item_id": "P2-110",
+      "fingerprint": "22f90f587359f45bffad82b2f45124796d18ba6140eb4a5bc97aed0c6b9a759a",
+      "checked_answer": "D",
+      "checks": {
+        "context_sufficient": true,
+        "unique_answer": true,
+        "explanation_consistent": true,
+        "answer_supported": true
+      },
+      "option_reviews": {
+        "A": "零冠词是没有冠词，不是删去名词。",
+        "B": "冠词省略不要求把这项棋类名称改为复数。",
+        "C": "零冠词针对特定名词位置，不支配整句所有名词。",
+        "D": "chess 前零冠词即不加 a/an/the，仍保留名词 chess；这不要求全句所有名词都采用同样处理。"
+      },
+      "reason": "本轮已逐题阅读并代入全部选项，核对名词数、限定范围及实际语义。chess 前零冠词即不加 a/an/the，仍保留名词 chess；这不要求全句所有名词都采用同样处理。"
+    },
+    {
+      "id": "8383edf8-0f1e-5f89-9809-4aae43753550",
+      "batch_item_id": "P2-111",
+      "fingerprint": "de5400181abac0da223309e6fa117372b77b6b9465fd3be2f64c53bf3f3f81bc",
+      "checked_answer": "A",
+      "checks": {
+        "context_sufficient": true,
+        "unique_answer": true,
+        "explanation_consistent": true,
+        "answer_supported": true
+      },
+      "option_reviews": {
+        "A": "题干限定出行方式，常见表达为 by bike，不加冠词且 bike 用单数；不要把 by 后的交通方式与某一具体物体的位置关系混同。",
+        "B": "by the bike 可谈在某辆车旁边，不是此处所需的交通方式惯用表达。",
+        "C": "这里表示方式时通常用 by bike，不用 a bike。",
+        "D": "表示这种交通方式的常见短语用单数 bike，不因反复乘车而变复数。"
+      },
+      "reason": "本轮已逐题阅读并代入全部选项，核对名词数、限定范围及实际语义。题干限定出行方式，常见表达为 by bike，不加冠词且 bike 用单数；不要把 by 后的交通方式与某一具体物体的位置关系混同。"
+    },
+    {
+      "id": "0003f78e-e6b1-5af9-9677-d27130a9231f",
+      "batch_item_id": "P2-112",
+      "fingerprint": "91aea3042058cbaf6560d770c3530a69103f8187a26d0614213b3661b43761d3",
+      "checked_answer": "错误",
+      "checks": {
+        "context_sufficient": true,
+        "unique_answer": true,
+        "explanation_consistent": true,
+        "answer_supported": true
+      },
+      "option_reviews": {},
+      "reason": "本轮已逐题阅读并代入全部选项，核对名词数、限定范围及实际语义。go to school 通常表示去上学，而去某一所明确学校建筑参加会议可说 go to the school。应区分活动用途与特定地点，不能把零冠词惯用语推广成永远禁用 the。"
+    },
+    {
+      "id": "90ac3a32-3509-56fa-906c-c87ef1b76fc7",
+      "batch_item_id": "P2-113",
+      "fingerprint": "e2dfc7bc9bcff7911457e25d90c96092ed4c9a604f4b1e642d9e353da578b680",
+      "checked_answer": "B",
+      "checks": {
+        "context_sufficient": true,
+        "unique_answer": true,
+        "explanation_consistent": true,
+        "answer_supported": true
+      },
+      "option_reviews": {
+        "A": "a bed 只引入一张床，不是题目指定的常见睡觉短语。",
+        "B": "go to bed 是表示去睡觉的常见搭配。题目明确指定活动用途，不能用走向某张或多张床的物理位置表达替代。",
+        "C": "the beds 指多张具体床，改变了活动用途和数量。",
+        "D": "bedding 是寝具，不能构成这里表示去睡觉的固定短语。"
+      },
+      "reason": "本轮已逐题阅读并代入全部选项，核对名词数、限定范围及实际语义。go to bed 是表示去睡觉的常见搭配。题目明确指定活动用途，不能用走向某张或多张床的物理位置表达替代。"
+    },
+    {
+      "id": "0ee5bc33-00e8-5f68-ae8f-06450e931ecf",
+      "batch_item_id": "P2-114",
+      "fingerprint": "bd5bab0bb85b10a7bafe8bb2bd54942db44761c96ab82e1c4281adcdeb084705",
+      "checked_answer": "C",
+      "checks": {
+        "context_sufficient": true,
+        "unique_answer": true,
+        "explanation_consistent": true,
+        "answer_supported": true
+      },
+      "option_reviews": {
+        "A": "前句为运动名称通常不加 the，后句单数 match 需要限定且已明确那场。",
+        "B": "basketball 作运动名称不是此处可直接加 a 的单个物品用法。",
+        "C": "play basketball 谈从事运动，basketball 前零冠词；the basketball match 的核心名词为 match，指双方确定的那场比赛，不能因含球类词就把整个短语的冠词删掉。",
+        "D": "match 前的 basketball 以辅音音素开头，不能用 an，且题干明确特指。"
+      },
+      "reason": "本轮已逐题阅读并代入全部选项，核对名词数、限定范围及实际语义。play basketball 谈从事运动，basketball 前零冠词；the basketball match 的核心名词为 match，指双方确定的那场比赛，不能因含球类词就把整个短语的冠词删掉。"
+    },
+    {
+      "id": "b1c49a72-0ac2-5d0c-a02d-f4f0b218099f",
+      "batch_item_id": "P2-115",
+      "fingerprint": "b49d06c6d901bfda7ba1b2f0800dc7084f2c6260cfbdad200ba034fa0c9e02bb",
+      "checked_answer": "D",
+      "checks": {
+        "context_sufficient": true,
+        "unique_answer": true,
+        "explanation_consistent": true,
+        "answer_supported": true
+      },
+      "option_reviews": {
+        "A": "这组是普通加 s 的规则变化。",
+        "B": "这组按常见词尾加 es，是规则复数。",
+        "C": "这组元音加 y 保留 y 再加 s，是规则变化。",
+        "D": "man→men、child→children 不能直接通过加 s/es 得到，属于不规则复数；其他三组可由常见规则处理。"
+      },
+      "reason": "本轮已逐题阅读并代入全部选项，核对名词数、限定范围及实际语义。man→men、child→children 不能直接通过加 s/es 得到，属于不规则复数；其他三组可由常见规则处理。"
+    },
+    {
+      "id": "d30f8ed6-a3d1-5f32-927d-e442082d7886",
+      "batch_item_id": "P2-116",
+      "fingerprint": "148d4007b357bc928b43a72593b425c81fe32caa35b523ab5ebaa827991c4fab",
+      "checked_answer": "A",
+      "checks": {
+        "context_sufficient": true,
+        "unique_answer": true,
+        "explanation_consistent": true,
+        "answer_supported": true
+      },
+      "option_reviews": {
+        "A": "both 指两只脚，foot 的不规则复数是 feet；既不保留单数 foot，也不把 feet 再复数化为 feets。",
+        "B": "foot 表脚的常见复数为 feet，不是简单加 s。",
+        "C": "both 表两只，这里需要 foot 的复数形式。",
+        "D": "feet 已是复数，不能再添加 s。"
+      },
+      "reason": "本轮已逐题阅读并代入全部选项，核对名词数、限定范围及实际语义。both 指两只脚，foot 的不规则复数是 feet；既不保留单数 foot，也不把 feet 再复数化为 feets。"
+    },
+    {
+      "id": "9a1c638f-5cab-5fb0-8121-f2a5bb00e4f8",
+      "batch_item_id": "P2-117",
+      "fingerprint": "5479c1548d75b1d3795041fb74f7a486f5b7420a44ff8059f2c53a4846a818cf",
+      "checked_answer": "B",
+      "checks": {
+        "context_sufficient": true,
+        "unique_answer": true,
+        "explanation_consistent": true,
+        "answer_supported": true
+      },
+      "option_reviews": {
+        "A": "fishes 是存在的形式，不能把常用 fish 误当成排除所有其他用法。",
+        "B": "本节常教 one fish / two fish，但也要保留 fishes 在不同种类等语境中的用法。考查单复数同形不能变成禁止其他确实存在的形式。",
+        "C": "fish 常用于不止一条鱼的复数场景，不能反向绝对化。",
+        "D": "fishs 不是这里常见的标准复数拼写。"
+      },
+      "reason": "本轮已逐题阅读并代入全部选项，核对名词数、限定范围及实际语义。本节常教 one fish / two fish，但也要保留 fishes 在不同种类等语境中的用法。考查单复数同形不能变成禁止其他确实存在的形式。"
+    },
+    {
+      "id": "40b8a210-80d9-5564-9adf-a116a29ae1f2",
+      "batch_item_id": "P2-118",
+      "fingerprint": "0f4b96ba6db37d72c8ab03ddd14a0c965dc9d921c6d21a8384420699a8d398f9",
+      "checked_answer": "children",
+      "checks": {
+        "context_sufficient": true,
+        "unique_answer": true,
+        "explanation_consistent": true,
+        "answer_supported": true
+      },
+      "option_reviews": {},
+      "reason": "本轮已逐题阅读并代入全部选项，核对名词数、限定范围及实际语义。一人加两人共三名孩子，child 的复数是 children。不能写 childs 或 childrens，children 本身已经表示复数。"
+    },
+    {
+      "id": "74c2af69-15ee-5557-a1e3-33fff2aff67b",
+      "batch_item_id": "P2-119",
+      "fingerprint": "eb9532250e4a97da774fbc7534201fd65bafcfb3b20b41a8bd33e495f5f3b5e9",
+      "checked_answer": "C",
+      "checks": {
+        "context_sufficient": true,
+        "unique_answer": true,
+        "explanation_consistent": true,
+        "answer_supported": true
+      },
+      "option_reviews": {
+        "A": "tiredly 是方式副词，不符合题目要求的 look 作系动词说明状态。",
+        "B": "tire 是动词原形，不能在此直接作状态形容词。",
+        "C": "looks tired 描述 Grace 看起来疲倦。题干指定 look 为系动词，要用形容词补充主语状态，而非用副词描述看这一动作。",
+        "D": "tiredness 是抽象名词，不是此处常用的状态形容词。"
+      },
+      "reason": "本轮已逐题阅读并代入全部选项，核对名词数、限定范围及实际语义。looks tired 描述 Grace 看起来疲倦。题干指定 look 为系动词，要用形容词补充主语状态，而非用副词描述看这一动作。"
+    },
+    {
+      "id": "47cc0b88-df23-56b2-8500-e2d267b76552",
+      "batch_item_id": "P2-120",
+      "fingerprint": "434329ed27197c2b9c5016d92203bb6b5d9ba588177e3c6d176c2d602c0849ca",
+      "checked_answer": "D",
+      "checks": {
+        "context_sufficient": true,
+        "unique_answer": true,
+        "explanation_consistent": true,
+        "answer_supported": true
+      },
+      "option_reviews": {
+        "A": "把感受与引起感受的特征调换，不符合题目指定意思。",
+        "B": "bore 是动词原形，不能直接在 feel 后作所需的感受形容词。",
+        "C": "后半句需要说明故事的特征，用 boring 而非原形 bore。",
+        "D": "按给定意思，人的感受用 bored，故事让人无聊的特征用 boring。不是说任何人物都不能被描述为 boring，而是本题已限定其表达的感受。"
+      },
+      "reason": "本轮已逐题阅读并代入全部选项，核对名词数、限定范围及实际语义。按给定意思，人的感受用 bored，故事让人无聊的特征用 boring。不是说任何人物都不能被描述为 boring，而是本题已限定其表达的感受。"
+    },
+    {
+      "id": "71ce27f8-61aa-5d85-baaa-bcd4d150a2f5",
+      "batch_item_id": "P2-121",
+      "fingerprint": "be31f7cc72d70f24a3f01a3dc50ea105c341f3908a18e1ab57e5fe186e733cad",
+      "checked_answer": "A",
+      "checks": {
+        "context_sufficient": true,
+        "unique_answer": true,
+        "explanation_consistent": true,
+        "answer_supported": true
+      },
+      "option_reviews": {
+        "A": "根据80与50可知A比B长，故用 A is longer than B。除了形容词形式，还须保持比较对象及方向一致。",
+        "B": "80厘米长于50厘米，shorter 把比较方向颠倒。",
+        "C": "把50厘米的B说成比80厘米的A长，与数据不符。",
+        "D": "than 前需要比较级 longer，不能保留原级 long。"
+      },
+      "reason": "本轮已逐题阅读并代入全部选项，核对名词数、限定范围及实际语义。根据80与50可知A比B长，故用 A is longer than B。除了形容词形式，还须保持比较对象及方向一致。"
+    },
+    {
+      "id": "617eae9e-84df-5750-861d-22dad70b05ee",
+      "batch_item_id": "P2-122",
+      "fingerprint": "387569001beadb9e27df924012d9b09614ff8b2318dca4bb38ed850be6e624e8",
+      "checked_answer": "B",
+      "checks": {
+        "context_sufficient": true,
+        "unique_answer": true,
+        "explanation_consistent": true,
+        "answer_supported": true
+      },
+      "option_reviews": {
+        "A": "interesting 的常见比较级不是机械加 er 的 interestinger。",
+        "B": "加 er 是部分形容词的规则，interesting 等多音节词常用 more。不能把一种构词方式推广为全部形容词的强制变化。",
+        "C": "不能同时堆叠 more 和不成立的 er 形式。",
+        "D": "形容词比较级正可用于 than 前表达两者比较。"
+      },
+      "reason": "本轮已逐题阅读并代入全部选项，核对名词数、限定范围及实际语义。加 er 是部分形容词的规则，interesting 等多音节词常用 more。不能把一种构词方式推广为全部形容词的强制变化。"
+    },
+    {
+      "id": "63e0059b-4953-5853-b559-3e96603b080c",
+      "batch_item_id": "P2-123",
+      "fingerprint": "1e6654ed9ca12430e07ef153a95b8297f992e548a0d95471419b6b4f609c093e",
+      "checked_answer": "C",
+      "checks": {
+        "context_sufficient": true,
+        "unique_answer": true,
+        "explanation_consistent": true,
+        "answer_supported": true
+      },
+      "option_reviews": {
+        "A": "35米为三者中最高，不是最矮。",
+        "B": "题干只提供三座的数据，不能扩大为世界全部高塔。",
+        "C": "35米超过20与28米，B是这三座中最高者。of the three towers 保留范围，不能根据有限数据推成全世界最高。",
+        "D": "than 前需要比较级 taller，不能直接用原级 tall。"
+      },
+      "reason": "本轮已逐题阅读并代入全部选项，核对名词数、限定范围及实际语义。35米超过20与28米，B是这三座中最高者。of the three towers 保留范围，不能根据有限数据推成全世界最高。"
+    },
+    {
+      "id": "e1dede34-0b99-570c-88d8-addce6485894",
+      "batch_item_id": "P2-124",
+      "fingerprint": "2987ade669b2ebd1c669b8f8e2cfc12104da00fd4c6fb3822912fce53c6154dc",
+      "checked_answer": "错误",
+      "checks": {
+        "context_sufficient": true,
+        "unique_answer": true,
+        "explanation_consistent": true,
+        "answer_supported": true
+      },
+      "option_reviews": {},
+      "reason": "本轮已逐题阅读并代入全部选项，核对名词数、限定范围及实际语义。my 已充当限定词，my best friend 是成立的表达，不再叠加 the。最高级前通常用 the 不等于所有结构都必须机械添加它。"
+    },
+    {
+      "id": "343faa16-be4c-5098-aee6-4428fd708fbc",
+      "batch_item_id": "P2-125",
+      "fingerprint": "891113303965fc03ca0fa5c1956ddc7bc704ca3556179fe6ce3910700c5fd4a4",
+      "checked_answer": "D",
+      "checks": {
+        "context_sufficient": true,
+        "unique_answer": true,
+        "explanation_consistent": true,
+        "answer_supported": true
+      },
+      "option_reviews": {
+        "A": "hardly works 表示几乎不学习或工作，与投入很多努力相反。",
+        "B": "不能把两个含义不同的词按该方式堆叠来表示努力。",
+        "C": "该表达缺少必要补足，不能陈述题目要求的努力复习。",
+        "D": "works hard 表示付出努力；hardly works 表示几乎不做。不能把 hardly 当作 hard 的普通方式副词替代。"
+      },
+      "reason": "本轮已逐题阅读并代入全部选项，核对名词数、限定范围及实际语义。works hard 表示付出努力；hardly works 表示几乎不做。不能把 hardly 当作 hard 的普通方式副词替代。"
+    },
+    {
+      "id": "4b859f1d-55d4-5797-bdb3-9b1b777a5bae",
+      "batch_item_id": "P2-126",
+      "fingerprint": "778cafb2e4ceadf116381f976394b7ff8597163c5d997be12b9f088094e39310",
+      "checked_answer": "A",
+      "checks": {
+        "context_sufficient": true,
+        "unique_answer": true,
+        "explanation_consistent": true,
+        "answer_supported": true
+      },
+      "option_reviews": {
+        "A": "fast 可直接修饰 runs，不加 ly。副词词形和位置都有不同类型，不能由常见的形容词加 ly 推导成普遍必要条件。",
+        "B": "fast、hard、early 等副词并不全以 ly 结尾。",
+        "C": "删谓语会破坏句子，且 fast 在这里本就可作副词。",
+        "D": "副词位置不是只能前置，runs fast 是常见可成立的结构。"
+      },
+      "reason": "本轮已逐题阅读并代入全部选项，核对名词数、限定范围及实际语义。fast 可直接修饰 runs，不加 ly。副词词形和位置都有不同类型，不能由常见的形容词加 ly 推导成普遍必要条件。"
+    },
+    {
+      "id": "990b9389-266e-59b5-af81-8d7c2491df8a",
+      "batch_item_id": "P2-127",
+      "fingerprint": "84634b4bd43e2fe2c962b0b195b41b056e44a2f689da94f782e1132939f99985",
+      "checked_answer": "B",
+      "checks": {
+        "context_sufficient": true,
+        "unique_answer": true,
+        "explanation_consistent": true,
+        "answer_supported": true
+      },
+      "option_reviews": {
+        "A": "how long 问每次停留时长，不是每月来几次。",
+        "B": "Twice a month 是重复次数与时间单位的组合，回答 how often。时长、物品数量和距离属于不同维度。",
+        "C": "该问题问今天借书数量，不能用每月两次直接回答。",
+        "D": "how far 问距离，不是来访频率。"
+      },
+      "reason": "本轮已逐题阅读并代入全部选项，核对名词数、限定范围及实际语义。Twice a month 是重复次数与时间单位的组合，回答 how often。时长、物品数量和距离属于不同维度。"
+    },
+    {
+      "id": "023034f3-75c8-5cb4-b063-925aaad48f02",
+      "batch_item_id": "P2-128",
+      "fingerprint": "11c18a9ecdf6d908aca363c2ea5f81c66cc9e11159cefc67a5869d2d90204bc1",
+      "checked_answer": "错误",
+      "checks": {
+        "context_sufficient": true,
+        "unique_answer": true,
+        "explanation_consistent": true,
+        "answer_supported": true
+      },
+      "option_reviews": {},
+      "reason": "本轮已逐题阅读并代入全部选项，核对名词数、限定范围及实际语义。often 表示经常，频率随语境理解，没有固定精确的60%换算。原句无法单独推出每10晚恰读6晚，示意图中的百分比不应当成语法定义。"
+    }
+  ]
+}

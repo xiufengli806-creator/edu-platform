@@ -1,0 +1,793 @@
+{
+  "review_method": "assistant_content_revision",
+  "changes": [
+    {
+      "code": "sent_component_03",
+      "expected_sections": [
+        {
+          "type": "rule",
+          "title": "什么是谓语？",
+          "content": "谓语（Predicate）说明主语**做什么**或**是什么**，必须由动词或动词短语构成。"
+        },
+        {
+          "type": "rule",
+          "title": "谓语的构成",
+          "content": "**1. 实义动词做谓语：**\n- I **run** every day.（我每天跑步。）\n- She **reads** books.（她看书。）\n- He **went** to school.（他去上学了。）\n\n**2. be 动词做谓语：**\n- I **am** a student.（我是学生。）\n- She **is** happy.（她很开心。）\n- They **were** late.（他们迟到了。）\n\n**3. 助动词/情态动词 + 实义动词构成谓语：**\n- He **is running**.（他正在跑。）—— 现在进行时\n- She **can swim**.（她会游泳。）—— 情态动词\n- I **have finished**.（我已经完成了。）—— 现在完成时\n- They **don't like** fish.（他们不喜欢鱼。）—— 否定"
+        },
+        {
+          "type": "rule",
+          "title": "谓语的核心规则",
+          "content": "> 说明：有的语法书把“predicate”理解为主语后的整个部分。本套小学语法为了方便拆句，主要用“谓语/谓语动词”指动词核心或完整动词组。\n\n**1. 谓语必须和主语在人称、数上一致：**\n- He **likes** music.（第三人称单数加 -s）\n- They **like** music.（复数不加 -s）\n\n**2. 每个句子必须有谓语：**\n- ✅ I like apples.\n- ❌ I apples.（缺少谓语）\n\n**3. 先按“分句”寻找谓语核心：**\n- 简单句通常有一组谓语核心：He **likes** music.\n- 同一个主语可以有并列谓语：He **opened** the door and **went** in.\n- 含有多个分句的句子可以有多组主谓：He **came** in, and I **stood** up.\n- ❌ He **is likes** music.（不能把 is 和 likes 直接叠在一起）"
+        },
+        {
+          "type": "rule",
+          "title": "怎样找完整谓语",
+          "content": "1. 先找实义动词、be 动词或系动词。\n2. 再看它前面是否有助动词或情态动词。\n3. 否定句中的 not 要和动词结构一起理解。\n\n| 句子 | 完整谓语 | 动词核心 |\n|------|------------|----------|\n| She reads every day. | reads | reads |\n| She is reading now. | is reading | reading |\n| She can read English. | can read | read |\n| She does not like fish. | does not like | like |"
+        },
+        {
+          "type": "rule",
+          "title": "谓语判断练习",
+          "content": "1. The children **are playing** in the playground.\n2. My sister **can swim** very well.\n3. Tom **opened** the window and **looked** outside.\n\n**答案：**are playing；can swim；opened 和 looked 是并列谓语。"
+        },
+        {
+          "type": "mistake",
+          "title": "常见错误",
+          "content": "❌ 错误：She **like** music.（第三人称单数要加 -s）\n✅ 正确：She **likes** music.\n\n❌ 错误：He **is like** music.（be 动词和实义动词不能并列）\n✅ 正确：He **likes** music.\n\n---"
+        }
+      ],
+      "revised_sections": [
+        {
+          "type": "rule",
+          "title": "什么是谓语？",
+          "content": "谓语（Predicate）说明主语**做什么**或**是什么**，必须由动词或动词短语构成。"
+        },
+        {
+          "type": "rule",
+          "title": "谓语的构成",
+          "content": "**1. 实义动词做谓语：**\n- I **run** every day.（我每天跑步。）\n- She **reads** books.（她看书。）\n- He **went** to school.（他去上学了。）\n\n**2. be 动词做谓语：**\n- I **am** a student.（我是学生。）\n- She **is** happy.（她很开心。）\n- They **were** late.（他们迟到了。）\n\n**3. 助动词/情态动词 + 实义动词构成谓语：**\n- He **is running**.（他正在跑。）—— 现在进行时\n- She **can swim**.（她会游泳。）—— 情态动词\n- I **have finished**.（我已经完成了。）—— 现在完成时\n- They **don't like** fish.（他们不喜欢鱼。）—— 否定"
+        },
+        {
+          "type": "rule",
+          "title": "谓语的核心规则",
+          "content": "> 说明：有的语法书把“predicate”理解为主语后的整个部分。本套小学语法为了方便拆句，主要用“谓语/谓语动词”指动词核心或完整动词组。\n\n**1. 谓语必须和主语在人称、数上一致：**\n- He **likes** music.（第三人称单数加 -s）\n- They **like** music.（复数不加 -s）\n\n**2. 规范完整陈述句通常需要谓语；对话短答、标题和祝福可省略：**\n- ✅ I like apples.\n- ❌ I apples.（缺少谓语）\n\n**3. 先按“分句”寻找谓语核心：**\n- 简单句通常有一组谓语核心：He **likes** music.\n- 同一个主语可以有并列谓语：He **opened** the door and **went** in.\n- 含有多个分句的句子可以有多组主谓：He **came** in, and I **stood** up.\n- ❌ He **is likes** music.（不能把 is 和 likes 直接叠在一起）"
+        },
+        {
+          "type": "rule",
+          "title": "怎样找完整谓语",
+          "content": "1. 先找实义动词、be 动词或系动词。\n2. 再看它前面是否有助动词或情态动词。\n3. 否定句中的 not 要和动词结构一起理解。\n\n| 句子 | 完整谓语 | 动词核心 |\n|------|------------|----------|\n| She reads every day. | reads | reads |\n| She is reading now. | is reading | reading |\n| She can read English. | can read | read |\n| She does not like fish. | does not like | like |"
+        },
+        {
+          "type": "rule",
+          "title": "谓语判断练习",
+          "content": "1. The children **are playing** in the playground.\n2. My sister **can swim** very well.\n3. Tom **opened** the window and **looked** outside.\n\n**答案：**are playing；can swim；opened 和 looked 是并列谓语。"
+        },
+        {
+          "type": "mistake",
+          "title": "常见错误",
+          "content": "He likes music. 表示他喜欢音乐，不能按同一意思写成 He is likes music.。\nbe可与分词等共同组成谓语，如 He is reading.；不要把该错误解释为be和实义动词词形永远不能共现。\nHe is like his father. 中like是介词表达像，也不能与He likes music.混同。"
+        }
+      ],
+      "reason": "限定完整句要求，纠正be与实义词形绝对不能共现的解释。"
+    },
+    {
+      "code": "sent_component_04",
+      "expected_sections": [
+        {
+          "type": "rule",
+          "title": "什么是宾语？",
+          "content": "宾语（Object）是**动作的承受者**，回答\"动词 + 谁/什么\"的问题，通常放在及物动词或介词后面。"
+        },
+        {
+          "type": "rule",
+          "title": "宾语的三种位置",
+          "content": "**1. 动词宾语（放在及物动词后）：**\n- I like **apples**.（我喜欢苹果。）\n- She reads **books**.（她看书。）\n- He helps **me**.（他帮我。）\n\n**2. 介词宾语（放在介词后）：**\n- The book is on **the desk**.（书在桌子上。）\n- I go to **school**.（我去学校。）\n- She is waiting for **him**.（她在等他。）\n\n**3. 双宾语（间接宾语 + 直接宾语）：**\n- He gave **me** **a book**.（他给了我一本书。）\n- She told **him** **a story**.（她给他讲了个故事。）"
+        },
+        {
+          "type": "rule",
+          "title": "哪些词可以做宾语",
+          "content": "**1. 名词做宾语：**\n- I like **music**.（我喜欢音乐。）\n- She reads **books**.（她看书。）\n\n**2. 代词宾格做宾语：**\n- I like **him**.（我喜欢他。）\n- She gave **me** a gift.（她给了我一份礼物。）\n- They know **us**.（他们认识我们。）\n\n**3. 动名词做宾语：**\n- I enjoy **reading**.（我喜欢阅读。）\n- She finished **doing** homework.（她完成了作业。）\n\n**4. 不定式做宾语：**\n- I want **to go**.（我想去。）\n- She likes **to read**.（她喜欢阅读。）"
+        },
+        {
+          "type": "rule",
+          "title": "及物动词 vs 不及物动词",
+          "content": "| 类型 | 定义 | 例子 |\n|------|------|------|\n| 及物动词（vt.） | 后面必须加宾语 | like、eat、read、give、make |\n| 不及物动词（vi.） | 后面不加宾语 | run、sleep、arrive、happen |\n\n- ✅ I **eat** an apple.（eat 是及物动词，必须加宾语）\n- ✅ I **run** every day.（run 是不及物动词，不需要宾语）\n- ❌ I run every day **a book**.（run 不能带宾语）"
+        },
+        {
+          "type": "rule",
+          "title": "宾语识别三步法",
+          "content": "1. 先找谓语动词或介词。\n2. 向后问“谁/什么”。\n3. 检查答案是不是动作的对象，或是不是放在介词后。\n\n- Amy reads **English books**. → reads 什么？→ English books。\n- Tom is talking to **his teacher**. → to 谁？→ his teacher。"
+        },
+        {
+          "type": "rule",
+          "title": "双宾语的两种说法",
+          "content": "- Dad gave **me** **a bike**.\n- Dad gave **a bike** **to me**.\n- Mom bought **me** **a hat**.\n- Mom bought **a hat** **for me**.\n\nme 是间接宾语，a bike / a hat 是直接宾语。使用 to 还是 for 要跟动词搭配。"
+        },
+        {
+          "type": "rule",
+          "title": "宾语判断练习",
+          "content": "1. Lucy showed **us** **her new picture**.\n2. The cat is sleeping under **the chair**.\n3. I enjoy **reading stories**.\n\n**答案：**1. us 是间接宾语，her new picture 是直接宾语；2. the chair 是介词宾语；3. reading stories 是动词宾语。"
+        },
+        {
+          "type": "mistake",
+          "title": "常见错误",
+          "content": "❌ 错误：I like **he**.（he 是主格，不能做宾语）\n✅ 正确：I like **him**.\n\n❌ 错误：She gave **I** a book.（I 是主格）\n✅ 正确：She gave **me** a book.\n\n---"
+        }
+      ],
+      "revised_sections": [
+        {
+          "type": "rule",
+          "title": "什么是宾语？",
+          "content": "宾语是动词涉及的对象或介词的补足内容，不一定是物理动作的受害者。可问动词/介词涉及谁或什么，结合实际结构判断。"
+        },
+        {
+          "type": "rule",
+          "title": "宾语的三种位置",
+          "content": "**1. 动词宾语（放在及物动词后）：**\n- I like **apples**.（我喜欢苹果。）\n- She reads **books**.（她看书。）\n- He helps **me**.（他帮我。）\n\n**2. 介词宾语（放在介词后）：**\n- The book is on **the desk**.（书在桌子上。）\n- I go to **school**.（我去学校。）\n- She is waiting for **him**.（她在等他。）\n\n**3. 双宾语（间接宾语 + 直接宾语）：**\n- He gave **me** **a book**.（他给了我一本书。）\n- She told **him** **a story**.（她给他讲了个故事。）"
+        },
+        {
+          "type": "rule",
+          "title": "哪些词可以做宾语",
+          "content": "**1. 名词做宾语：**\n- I like **music**.（我喜欢音乐。）\n- She reads **books**.（她看书。）\n\n**2. 代词宾格做宾语：**\n- I like **him**.（我喜欢他。）\n- She gave **me** a gift.（她给了我一份礼物。）\n- They know **us**.（他们认识我们。）\n\n**3. 动名词做宾语：**\n- I enjoy **reading**.（我喜欢阅读。）\n- She finished **doing** homework.（她完成了作业。）\n\n**4. 不定式做宾语：**\n- I want **to go**.（我想去。）\n- She likes **to read**.（她喜欢阅读。）"
+        },
+        {
+          "type": "rule",
+          "title": "及物动词 vs 不及物动词",
+          "content": "及物和不及物应按本句用法分析，不把一个词条固定为永远一种。\nI read a book. 中a book是动词宾语；I read every evening. 中没有明示的读物宾语。\nShe runs a shop. 中a shop是runs的宾语；She runs in the park. 中in the park是地点短语。\n名词在介词后可作介词宾语，但整段介词短语不因此都变为前面动词的直接宾语。"
+        },
+        {
+          "type": "rule",
+          "title": "宾语识别三步法",
+          "content": "1. 先找谓语动词或介词。\n2. 向后问“谁/什么”。\n3. 检查答案是不是动作的对象，或是不是放在介词后。\n\n- Amy reads **English books**. → reads 什么？→ English books。\n- Tom is talking to **his teacher**. → to 谁？→ his teacher。"
+        },
+        {
+          "type": "rule",
+          "title": "双宾语的两种说法",
+          "content": "Dad gave me a bike. 中me为间接宾语，a bike为直接宾语。改写为 Dad gave a bike to me. 后，a bike仍是动词直接宾语，me在to后作介词宾语。\nMom bought me a hat. 可改写为 Mom bought a hat for me.。\n两种表达可保持给予/受益关系，但表面结构不同。to或for取决于具体动词及意思，不能互换或把任意动词都套进双宾语。"
+        },
+        {
+          "type": "rule",
+          "title": "宾语判断练习",
+          "content": "1. Lucy showed **us** **her new picture**.\n2. The cat is sleeping under **the chair**.\n3. I enjoy **reading stories**.\n\n**答案：**1. us 是间接宾语，her new picture 是直接宾语；2. the chair 是介词宾语；3. reading stories 是动词宾语。"
+        },
+        {
+          "type": "mistake",
+          "title": "常见错误",
+          "content": "❌ 错误：I like **he**.（he 是主格，不能做宾语）\n✅ 正确：I like **him**.\n\n❌ 错误：She gave **I** a book.（I 是主格）\n✅ 正确：She gave **me** a book.\n\n---"
+        }
+      ],
+      "reason": "区分宾语对象与动作承受，按具体用法判断及物性及介词宾语。"
+    },
+    {
+      "code": "sent_component_05",
+      "expected_sections": [
+        {
+          "type": "rule",
+          "title": "什么是表语？",
+          "content": "表语（Predicative）放在**系动词后面**，说明主语是什么或怎么样。"
+        },
+        {
+          "type": "rule",
+          "title": "系动词 + 表语 结构",
+          "content": "**常用系动词：**\n- be 动词（am/is/are/was/were）\n- 感官动词（look/sound/smell/taste/feel）\n- 变化动词（become/get/turn/grow）\n- 保持动词（keep/stay/remain）\n\n**表语的位置：系动词后面**\n- She **is** a student.（a student 是表语）\n- He **looks** tired.（tired 是表语）\n- The food **tastes** delicious.（delicious 是表语）"
+        },
+        {
+          "type": "rule",
+          "title": "哪些词可以做表语",
+          "content": "**1. 名词做表语：**\n- He is **a teacher**.（他是老师。）\n- She became **a doctor**.（她成了医生。）\n\n**2. 形容词做表语（最常见）：**\n- I am **happy**.（我很开心。）\n- She looks **beautiful**.（她看起来很美。）\n- The weather is **cold**.（天气很冷。）\n\n**3. 介词短语做表语：**\n- He is **at home**.（他在家。）\n- The book is **on the desk**.（书在桌上。）\n\n**4. 代词做表语：**\n- It is **me**.（是我。）\n- That is **yours**.（那是你的。）"
+        },
+        {
+          "type": "rule",
+          "title": "表语 vs 宾语 区别",
+          "content": "| 对比 | 表语 | 宾语 |\n|------|------|------|\n| 前面的动词 | 系动词（be/look/sound） | 及物动词（like/eat/read） |\n| 作用 | 说明主语\"是什么/怎样\" | 动作的\"对象\" |\n| 例句 | She is **a teacher**.（teacher 说明 She） | She likes **music**.（music 是 likes 的对象） |"
+        },
+        {
+          "type": "rule",
+          "title": "表语判断三步法",
+          "content": "1. 找到 be、look、sound、smell、taste、feel、become、get 等系动词。\n2. 看后面的内容是否在说明主语。\n3. 尝试理解为“主语 = 表语”或“主语呈现某种状态”。\n\n- Amy is **my sister**. → Amy = my sister。\n- The soup tastes **good**. → good 说明 soup 的状态。\n- The keys are **on the desk**. → on the desk 说明 keys 在哪里。"
+        },
+        {
+          "type": "rule",
+          "title": "表语判断练习",
+          "content": "1. The sky became **dark**.\n2. My dream is **to be a doctor**.\n3. The flowers smell **sweet**.\n\n**答案：**dark、to be a doctor、sweet 都是表语。"
+        },
+        {
+          "type": "mistake",
+          "title": "常见错误",
+          "content": "❌ 错误：She looks **beautifully**.（beautifully 是副词，不能做表语）\n✅ 正确：She looks **beautiful**.（表语用形容词）\n\n❌ 错误：The food smells **well**.（well 是副词）\n✅ 正确：The food smells **good**.（表语用形容词）\n\n---"
+        }
+      ],
+      "revised_sections": [
+        {
+          "type": "rule",
+          "title": "什么是表语？",
+          "content": "表语（Predicative）放在**系动词后面**，说明主语是什么或怎么样。"
+        },
+        {
+          "type": "rule",
+          "title": "系动词 + 表语 结构",
+          "content": "**常用系动词：**\n- be 动词（am/is/are/was/were）\n- 感官动词（look/sound/smell/taste/feel）\n- 变化动词（become/get/turn/grow）\n- 保持动词（keep/stay/remain）\n\n**表语的位置：系动词后面**\n- She **is** a student.（a student 是表语）\n- He **looks** tired.（tired 是表语）\n- The food **tastes** delicious.（delicious 是表语）"
+        },
+        {
+          "type": "rule",
+          "title": "哪些词可以做表语",
+          "content": "**1. 名词做表语：**\n- He is **a teacher**.（他是老师。）\n- She became **a doctor**.（她成了医生。）\n\n**2. 形容词做表语（最常见）：**\n- I am **happy**.（我很开心。）\n- She looks **beautiful**.（她看起来很美。）\n- The weather is **cold**.（天气很冷。）\n\n**3. 介词短语做表语：**\n- He is **at home**.（他在家。）\n- The book is **on the desk**.（书在桌上。）\n\n**4. 代词做表语：**\n- It is **me**.（是我。）\n- That is **yours**.（那是你的。）"
+        },
+        {
+          "type": "rule",
+          "title": "表语 vs 宾语 区别",
+          "content": "| 对比 | 表语 | 宾语 |\n|------|------|------|\n| 前面的动词 | 系动词（be/look/sound） | 及物动词（like/eat/read） |\n| 作用 | 说明主语\"是什么/怎样\" | 动作的\"对象\" |\n| 例句 | She is **a teacher**.（teacher 说明 She） | She likes **music**.（music 是 likes 的对象） |"
+        },
+        {
+          "type": "rule",
+          "title": "表语判断三步法",
+          "content": "1. 找到 be、look、sound、smell、taste、feel、become、get 等系动词。\n2. 看后面的内容是否在说明主语。\n3. 尝试理解为“主语 = 表语”或“主语呈现某种状态”。\n\n- Amy is **my sister**. → Amy = my sister。\n- The soup tastes **good**. → good 说明 soup 的状态。\n- The keys are **on the desk**. → on the desk 说明 keys 在哪里。"
+        },
+        {
+          "type": "rule",
+          "title": "表语判断练习",
+          "content": "1. The sky became **dark**.\n2. My dream is **to be a doctor**.\n3. The flowers smell **sweet**.\n\n**答案：**dark、to be a doctor、sweet 都是表语。"
+        },
+        {
+          "type": "mistake",
+          "title": "常见错误",
+          "content": "She looks beautiful. 用形容词描述主语外貌；若说 She looks at the painting carefully. 则look表示看这一动作，可由副词carefully修饰。\nwell不仅可作副词，也可作表示健康的形容词：She looks well. 可以成立。不能仅凭well的拼写断定它永远不能作表语。"
+        }
+      ],
+      "reason": "补上well健康形容词用法，避免只凭词形误判表语。"
+    },
+    {
+      "code": "sent_component_06",
+      "expected_sections": [
+        {
+          "type": "rule",
+          "title": "什么是定语？",
+          "content": "定语（Attributive）用来**修饰名词或代词**，说明是什么样的人或物。回答\"什么样的？\"\"哪一个？\"\"多少？\"的问题。"
+        },
+        {
+          "type": "rule",
+          "title": "定语的位置",
+          "content": "**1. 单个形容词做定语：放在名词前（中文一致）**\n- a **tall** boy（一个高个男孩）\n- a **beautiful** flower（一朵漂亮的花）\n- the **red** apple（那个红苹果）\n\n**2. 代词/冠词/物主代词做定语：放在名词前**\n- **my** book（我的书）\n- **this** pen（这支笔）\n- **some** water（一些水）\n\n**3. 数词做定语：放在名词前**\n- **three** cats（三只猫）\n- the **first** day（第一天）\n\n**4. 名词做定语：放在名词前（表示类别/材料等）**\n- a **Chinese** teacher（中文老师）\n- a **stone** house（石头房子）\n- **apple** juice（苹果汁）\n\n**5. 介词短语/定语从句做后置定语：放在名词后（中文不同！）**\n- the book **on the desk**（桌子上的书）—— 后置\n- the girl **in red**（穿红衣服的女孩）—— 后置\n- the man **who is talking**（正在说话的那个男人）—— 从句做定语"
+        },
+        {
+          "type": "rule",
+          "title": "多个定语的排列顺序",
+          "content": "**口诀：限定词 → 形容词（描绘 → 大小 → 形状 → 新旧 → 颜色 → 国籍/材料 → 用途）→ 名词**\n\n例句：\n- a **beautiful small old round brown Chinese wooden dining** table\n  （一张漂亮的、小的、旧的、圆的、棕色的、中国的、木制的餐桌）\n\n**小学常考的简化版：**\n- **my**（限定词）+ **beautiful**（描绘）+ **small**（大小）+ **red**（颜色）+ **dress**（名词）\n- a（限定词）+ big（大小）+ new（新旧）+ English（国籍）+ book（名词）"
+        },
+        {
+          "type": "rule",
+          "title": "定语 vs 表语",
+          "content": "| 对比 | 定语 | 表语 |\n|------|------|------|\n| 修饰对象 | 修饰名词/代词 | 说明主语 |\n| 位置 | 名词前/后 | 系动词后 |\n| 例句 | the **tall** boy（高个男孩） | The boy is **tall**.（男孩很高。） |"
+        },
+        {
+          "type": "rule",
+          "title": "怎样找定语",
+          "content": "1. 先圈出名词或代词。\n2. 问“哪一个、谁的、多少、什么样的”。\n3. 在名词前后找回答这些问题的词或短语。\n\n> 提醒：冠词、物主代词和指示词常帮助限定名词。在更精细的语法中，它们可以叫“限定词”；小学拆句时，可先把它们理解为名词小组中的限定成分。"
+        },
+        {
+          "type": "rule",
+          "title": "定语判断练习",
+          "content": "1. my **new** schoolbag\n2. the boy **in a blue coat**\n3. **three** lovely cats\n\n**答案：**new；in a blue coat；three 和 lovely。"
+        },
+        {
+          "type": "mistake",
+          "title": "常见错误",
+          "content": "❌ 错误：a **car red**（单个形容词定语放在名词前）\n✅ 正确：a **red car**\n\n❌ 错误：the **book interesting**（单个形容词定语放在名词前）\n✅ 正确：the **interesting book**\n\n---"
+        }
+      ],
+      "revised_sections": [
+        {
+          "type": "rule",
+          "title": "什么是定语？",
+          "content": "定语（Attributive）用来**修饰名词或代词**，说明是什么样的人或物。回答\"什么样的？\"\"哪一个？\"\"多少？\"的问题。"
+        },
+        {
+          "type": "rule",
+          "title": "定语的位置",
+          "content": "**1. 普通单个形容词常放名词前；也有后置等特定结构，不能绝对化**\n- a **tall** boy（一个高个男孩）\n- a **beautiful** flower（一朵漂亮的花）\n- the **red** apple（那个红苹果）\n\n**2. 代词/冠词/物主代词做定语：放在名词前**\n- **my** book（我的书）\n- **this** pen（这支笔）\n- **some** water（一些水）\n\n**3. 数词做定语：放在名词前**\n- **three** cats（三只猫）\n- the **first** day（第一天）\n\n**4. 名词做定语：放在名词前（表示类别/材料等）**\n- a **school** bus（校车）\n- a **stone** house（石头房子）\n- **apple** juice（苹果汁）\n\n**5. 介词短语/定语从句做后置定语：放在名词后（中文不同！）**\n- the book **on the desk**（桌子上的书）—— 后置\n- the girl **in red**（穿红衣服的女孩）—— 后置\n- the man **who is talking**（正在说话的那个男人）—— 从句做定语"
+        },
+        {
+          "type": "rule",
+          "title": "多个定语的排列顺序",
+          "content": "常见的多重修饰次序可先掌握：限定词 + 大小 + 颜色 + 名词，如 a big red ball。\n这不是所有形容词在所有语境都不能调整的死顺序；词组化和强调也会影响排列。小学阶段不堆砌过多长定语。\n名词后的介词短语也能修饰名词，如 the book on the top shelf；不能因为位于名词后就一律判为状语。"
+        },
+        {
+          "type": "rule",
+          "title": "定语 vs 表语",
+          "content": "| 对比 | 定语 | 表语 |\n|------|------|------|\n| 修饰对象 | 修饰名词/代词 | 说明主语 |\n| 位置 | 名词前/后 | 系动词后 |\n| 例句 | the **tall** boy（高个男孩） | The boy is **tall**.（男孩很高。） |"
+        },
+        {
+          "type": "rule",
+          "title": "怎样找定语",
+          "content": "1. 先圈出名词或代词。\n2. 问“哪一个、谁的、多少、什么样的”。\n3. 在名词前后找回答这些问题的词或短语。\n\n> 提醒：冠词、物主代词和指示词常帮助限定名词。在更精细的语法中，它们可以叫“限定词”；小学拆句时，可先把它们理解为名词小组中的限定成分。"
+        },
+        {
+          "type": "rule",
+          "title": "定语判断练习",
+          "content": "1. my **new** schoolbag\n2. the boy **in a blue coat**\n3. **three** lovely cats\n\n**答案：**new；in a blue coat；three 和 lovely。"
+        },
+        {
+          "type": "mistake",
+          "title": "常见错误",
+          "content": "❌ 错误：a **car red**（单个形容词定语放在名词前）\n✅ 正确：a **red car**\n\n❌ 错误：the **book interesting**（单个形容词定语放在名词前）\n✅ 正确：the **interesting book**\n\n---"
+        }
+      ],
+      "reason": "纠正Chinese词性示例及修饰语位置/排序绝对化。"
+    },
+    {
+      "code": "sent_component_07",
+      "expected_sections": [
+        {
+          "type": "rule",
+          "title": "什么是状语？",
+          "content": "状语（Adverbial）用来**修饰动词、形容词或其他副词**，说明动作发生的时间、地点、方式、程度、频率等。"
+        },
+        {
+          "type": "rule",
+          "title": "状语的分类",
+          "content": "| 类型 | 回答的问题 | 例子 |\n|------|-----------|------|\n| 时间状语 | 什么时候？ | **yesterday**、**in the morning**、**at 8 o'clock** |\n| 地点状语 | 在哪里？ | **here**、**at school**、**in the park** |\n| 方式状语 | 怎么做？ | **quickly**、**carefully**、**by bus** |\n| 程度状语 | 什么程度？ | **very**、**quite**、**too**、**almost** |\n| 频率状语 | 多久一次？ | **always**、**often**、**never** |"
+        },
+        {
+          "type": "rule",
+          "title": "哪些词/短语可以做状语",
+          "content": "**1. 副词做状语：**\n- He runs **fast**.（他跑得快。）—— 方式状语\n- She **always** smiles.（她总是微笑。）—— 频率状语\n- I **very much** like music.（我非常喜欢音乐。）—— 程度状语\n\n**2. 介词短语做状语：**\n- I was born **in Beijing**.（我出生在北京。）—— 地点\n- She goes to school **by bus**.（她坐公交车去学校。）—— 方式\n- He arrived **at 8 o'clock**.（他 8 点到达。）—— 时间\n- We study English **every day**.（我们每天学英语。）—— 时间\n\n**3. 从句做状语：**\n- I will go **if it is sunny**.（如果天晴我就去。）—— 条件状语从句\n- He was reading **when I came in**.（我进来时他在看书。）—— 时间状语从句"
+        },
+        {
+          "type": "rule",
+          "title": "状语的位置",
+          "content": "**1. 方式/程度/频率状语：放在动词前或后**\n- She sings **beautifully**.（句末）\n- He **often** plays football.（动词前）\n- She is **very** tall.（形容词前）\n\n**2. 时间/地点状语：通常放在句末或句首**\n- I met him **at school yesterday**.（地点 + 时间）\n- **Yesterday**, I met him.（句首强调时间）\n- She is reading **in the library**.（句末）\n\n**3. 多个状语的顺序：程度 → 方式 → 地点 → 时间**\n- He works **very hard at school every day**.\n\n> 这是小学阶段好用的常见顺序，不是永远不能改变的硬规定。为了强调，时间或地点状语也可以移到句首。"
+        },
+        {
+          "type": "rule",
+          "title": "状语 vs 定语",
+          "content": "| 对比 | 状语 | 定语 |\n|------|------|------|\n| 修饰对象 | 动词/形容词/副词 | 名词/代词 |\n| 例子 | He runs **fast**.（修饰 runs） | the **fast** car（修饰 car） |"
+        },
+        {
+          "type": "rule",
+          "title": "删除测试：帮助识别状语",
+          "content": "状语常是补充动作的时间、地点、方式等信息。暂时去掉它，句子的核心骨架往往仍然完整。\n\n- Tom reads books **quietly in the library after school**.\n- 去掉状语：Tom reads books.\n\n> 删除测试只是学习工具，不是绝对标准。有些地点或方式信息在具体语境中非常重要。"
+        },
+        {
+          "type": "rule",
+          "title": "状语判断练习",
+          "content": "1. We have English **on Monday**.\n2. The children are playing **happily** **on the playground**.\n3. She **often** helps her mother.\n\n**答案：**on Monday 是时间状语；happily 是方式状语，on the playground 是地点状语；often 是频率状语。"
+        },
+        {
+          "type": "mistake",
+          "title": "常见错误",
+          "content": "❌ 错误：He **yesterday** went to school.（时间状语通常不在主语和谓语之间）\n✅ 正确：He went to school **yesterday**. / **Yesterday**, he went to school.\n\n❌ 错误：I like it **very**.（very 不能单独放在句末修饰动词）\n✅ 正确：I like it **very much**.\n\n---"
+        }
+      ],
+      "revised_sections": [
+        {
+          "type": "rule",
+          "title": "什么是状语？",
+          "content": "状语（Adverbial）用来**修饰动词、形容词或其他副词**，说明动作发生的时间、地点、方式、程度、频率等。"
+        },
+        {
+          "type": "rule",
+          "title": "状语的分类",
+          "content": "| 类型 | 回答的问题 | 例子 |\n|------|-----------|------|\n| 时间状语 | 什么时候？ | **yesterday**、**in the morning**、**at 8 o'clock** |\n| 地点状语 | 在哪里？ | **here**、**at school**、**in the park** |\n| 方式状语 | 怎么做？ | **quickly**、**carefully**、**by bus** |\n| 程度状语 | 什么程度？ | **very**、**quite**、**too**、**almost** |\n| 频率状语 | 多久一次？ | **always**、**often**、**never** |"
+        },
+        {
+          "type": "rule",
+          "title": "哪些词/短语可以做状语",
+          "content": "副词、介词短语、名词短语和从句都可作状语。\n副词：She sings quietly.（方式）；She often smiles.（频率）。\n介词短语：We met in the park.（地点）；They travelled by bus.（方式）。\n名词短语：We study every day.（时间）；every day不是介词短语，因为其中没有介词。\n从句：If it rains, we will stay in.（条件）。\n按它在句中提供的信息和修饰作用判断，不只看词数或拼写。"
+        },
+        {
+          "type": "rule",
+          "title": "状语的位置",
+          "content": "**1. 方式/程度/频率状语：放在动词前或后**\n- She sings **beautifully**.（句末）\n- He **often** plays football.（动词前）\n- She is **very** tall.（形容词前）\n\n**2. 时间/地点状语：通常放在句末或句首**\n- I met him **at school yesterday**.（地点 + 时间）\n- **Yesterday**, I met him.（句首强调时间）\n- She is reading **in the library**.（句末）\n\n**3. 多个状语的顺序：程度 → 方式 → 地点 → 时间**\n- He works **very hard at school every day**.\n\n> 这是小学阶段好用的常见顺序，不是永远不能改变的硬规定。为了强调，时间或地点状语也可以移到句首。"
+        },
+        {
+          "type": "rule",
+          "title": "状语 vs 定语",
+          "content": "| 对比 | 状语 | 定语 |\n|------|------|------|\n| 修饰对象 | 动词/形容词/副词 | 名词/代词 |\n| 例子 | He runs **fast**.（修饰 runs） | the **fast** car（修饰 car） |"
+        },
+        {
+          "type": "rule",
+          "title": "删除测试：帮助识别状语",
+          "content": "状语常是补充动作的时间、地点、方式等信息。暂时去掉它，句子的核心骨架往往仍然完整。\n\n- Tom reads books **quietly in the library after school**.\n- 去掉状语：Tom reads books.\n\n> 删除测试只是学习工具，不是绝对标准。有些地点或方式信息在具体语境中非常重要。"
+        },
+        {
+          "type": "rule",
+          "title": "状语判断练习",
+          "content": "1. We have English **on Monday**.\n2. The children are playing **happily** **on the playground**.\n3. She **often** helps her mother.\n\n**答案：**on Monday 是时间状语；happily 是方式状语，on the playground 是地点状语；often 是频率状语。"
+        },
+        {
+          "type": "mistake",
+          "title": "常见错误",
+          "content": "He went to school yesterday. 与 Yesterday, he went to school. 都是常见表达。主语与谓语之间放时间状语在某些语境中也可能成立，不能仅按中间位置一概判错。\nI like it very much. 可表达非常喜欢；不能在这个位置只用very。位置判断还应结合具体副词及明确语域要求。"
+        }
+      ],
+      "reason": "把every day归为名词短语，移除中间时间状语的绝对禁令。"
+    },
+    {
+      "code": "sent_component_08",
+      "expected_sections": [
+        {
+          "type": "rule",
+          "title": "什么是补语？",
+          "content": "补语（Complement）用来**补充说明宾语或主语**，把意思说完整。小学主要学\"宾语补足语\"。"
+        },
+        {
+          "type": "rule",
+          "title": "宾语补足语",
+          "content": "**宾补补充说明宾语：宾语 + 宾补 = \"宾语怎么样/做什么/是什么\"**\n\n### 哪些词可以做宾补\n\n**1. 形容词做宾补：**\n- We call him **smart**.（我们说他聪明。）\n- The news made me **happy**.（这个消息让我开心。）\n- Please keep the room **clean**.（请保持房间干净。）\n\n**2. 名词做宾补：**\n- We call him **Tom**.（我们叫他汤姆。）\n- They made him **captain**.（他们让他当队长。）\n- I think her **a good friend**.（我认为她是好朋友。）\n\n**3. 动词原形做宾补（使役动词/感官动词）：**\n- Let me **go**.（让我走。）\n- I saw her **dance**.（我看见她跳舞了。）\n- He made me **cry**.（他让我哭了。）\n- Please help me **carry** the box.（请帮我搬箱子。）\n\n**4. 不定式做宾补（want/ask/tell/allow）：**\n- I want you **to come**.（我想让你来。）\n- She asked him **to help**.（她请他帮忙。）\n- Mom told me **to study** hard.（妈妈告诉我努力学习。）\n- The teacher allows us **to discuss**.（老师允许我们讨论。）\n\n**5. 介词短语做宾补：**\n- I found the key **under the mat**.（我发现钥匙在垫子下面。）"
+        },
+        {
+          "type": "rule",
+          "title": "宾补 vs 双宾语",
+          "content": "| 对比 | 双宾语 | 宾补 |\n|------|--------|------|\n| 结构 | 动词 + 人 + 物 | 动词 + 宾语 + 补充说明 |\n| 例句 | He gave **me** **a book**. | We call him **Tom**. |\n| 判断 | 两个宾语是不同东西 | 宾补和宾语是同一事物或说明关系 |\n\n**判断方法：**\n- \"He gave **me** **a book**.\"：me ≠ a book，这是双宾语\n- \"We call **him** **Tom**.\"：him = Tom，这是宾补（Tom 补充说明 him）\n- \"I saw **her** **dance**.\"：her = 跳舞的人，这是宾补（dance 说明 her 做了什么）"
+        },
+        {
+          "type": "rule",
+          "title": "主动 vs 被动（感官/使役动词）",
+          "content": "**主动：let/make/see/hear + 宾语 + 动词原形**\n- Let him **go**. / I saw her **dance**.\n\n**被动：be made/seen/heard + 宾语 + to do（要加 to）**\n- He was made **to work** 12 hours.（他被迫工作 12 小时。）\n- She was seen **to enter** the room.（有人看见她进了房间。）"
+        },
+        {
+          "type": "rule",
+          "title": "主语补足语和表语",
+          "content": "有些语法书会把系动词后补充说明主语的内容叫“主语补足语”。本套小学语法统一把它称为**表语**：\n\n- Tom is **a student**.\n- The soup tastes **good**.\n\n因此，小学阶段说“补语”时，重点指**宾语补足语**。"
+        },
+        {
+          "type": "rule",
+          "title": "补语判断三步法",
+          "content": "1. 先找宾语。\n2. 看宾语后是否还有一个成分。\n3. 判断这个成分是否在说明宾语“是什么、怎么样、做什么”。\n\n- We call **the dog** **Coco**. → the dog = Coco。\n- Please keep **the door** **open**. → open 说明 the door 的状态。\n- Mom told **me** **to wait**. → to wait 说明 me 要做什么。"
+        },
+        {
+          "type": "rule",
+          "title": "补语判断练习",
+          "content": "1. We painted the wall **white**.\n2. The teacher asked us **to read aloud**.\n3. Dad bought me **a bike**.\n\n**答案：**1. white 是宾补；2. to read aloud 是宾补；3. me 和 a bike 是双宾语，不是宾补。"
+        },
+        {
+          "type": "mistake",
+          "title": "常见错误",
+          "content": "❌ 错误：I want you **come**.（want sb. 后跟 to do）\n✅ 正确：I want you **to come**.\n\n❌ 错误：Let him **to go**.（let sb. 后跟动词原形，不加 to）\n✅ 正确：Let him **go**.\n\n❌ 错误：He made me **to cry**.（make sb. 后跟动词原形，不加 to）\n✅ 正确：He made me **cry**."
+        }
+      ],
+      "revised_sections": [
+        {
+          "type": "rule",
+          "title": "什么是补语？",
+          "content": "补语（Complement）用来**补充说明宾语或主语**，把意思说完整。小学主要学\"宾语补足语\"。"
+        },
+        {
+          "type": "rule",
+          "title": "宾语补足语",
+          "content": "**宾补补充说明宾语：宾语 + 宾补 = \"宾语怎么样/做什么/是什么\"**\n\n### 哪些词可以做宾补\n\n**1. 形容词做宾补：**\n- We call him **smart**.（我们说他聪明。）\n- The news made me **happy**.（这个消息让我开心。）\n- Please keep the room **clean**.（请保持房间干净。）\n\n**2. 名词做宾补：**\n- We call him **Tom**.（我们叫他汤姆。）\n- They made him **captain**.（他们让他当队长。）\n- I think her **a good friend**.（我认为她是好朋友。）\n\n**3. 动词原形做宾补（使役动词/感官动词）：**\n- Let me **go**.（让我走。）\n- I saw her **dance**.（我看见她跳舞了。）\n- He made me **cry**.（他让我哭了。）\n- Please help me **carry** the box.（请帮我搬箱子。）\n\n**4. 不定式做宾补（want/ask/tell/allow）：**\n- I want you **to come**.（我想让你来。）\n- She asked him **to help**.（她请他帮忙。）\n- Mom told me **to study** hard.（妈妈告诉我努力学习。）\n- The teacher allows us **to discuss**.（老师允许我们讨论。）\n\n**5. 介词短语做宾补：**\n- We considered the plan **of great value**.（我们认为该计划很有价值。说明plan的特征；本节识读即可。）"
+        },
+        {
+          "type": "rule",
+          "title": "宾补 vs 双宾语",
+          "content": "| 对比 | 双宾语 | 宾补 |\n|------|--------|------|\n| 结构 | 动词 + 人 + 物 | 动词 + 宾语 + 补充说明 |\n| 例句 | He gave **me** **a book**. | We call him **Tom**. |\n| 判断 | 两个宾语是不同东西 | 宾补和宾语是同一事物或说明关系 |\n\n**判断方法：**\n- \"He gave **me** **a book**.\"：me ≠ a book，这是双宾语\n- \"We call **him** **Tom**.\"：him = Tom，这是宾补（Tom 补充说明 him）\n- \"I saw **her** **dance**.\"：her = 跳舞的人，这是宾补（dance 说明 her 做了什么）"
+        },
+        {
+          "type": "rule",
+          "title": "主动 vs 被动（感官/使役动词）",
+          "content": "主动常见结构：make/see/hear + 宾语 + 动词原形。\nHe made me work. / I saw her enter the room.\n对应常见被动：主语 + be made/seen/heard + to do。\nI was made to work. / She was seen to enter the room.\n被动公式中不再额外插入一个原来的宾语。不要把此规则无差别套给let、have、help；如was let go不因缺to就错误。"
+        },
+        {
+          "type": "rule",
+          "title": "主语补足语和表语",
+          "content": "有些语法书会把系动词后补充说明主语的内容叫“主语补足语”。本套小学语法统一把它称为**表语**：\n\n- Tom is **a student**.\n- The soup tastes **good**.\n\n因此，小学阶段说“补语”时，重点指**宾语补足语**。"
+        },
+        {
+          "type": "rule",
+          "title": "补语判断三步法",
+          "content": "1. 先找宾语。\n2. 看宾语后是否还有一个成分。\n3. 判断这个成分是否在说明宾语“是什么、怎么样、做什么”。\n\n- We call **the dog** **Coco**. → the dog = Coco。\n- Please keep **the door** **open**. → open 说明 the door 的状态。\n- Mom told **me** **to wait**. → to wait 说明 me 要做什么。"
+        },
+        {
+          "type": "rule",
+          "title": "补语判断练习",
+          "content": "1. We painted the wall **white**.\n2. The teacher asked us **to read aloud**.\n3. Dad bought me **a bike**.\n\n**答案：**1. white 是宾补；2. to read aloud 是宾补；3. me 和 a bike 是双宾语，不是宾补。"
+        },
+        {
+          "type": "mistake",
+          "title": "常见错误",
+          "content": "❌ 错误：I want you **come**.（want sb. 后跟 to do）\n✅ 正确：I want you **to come**.\n\n❌ 错误：Let him **to go**.（let sb. 后跟动词原形，不加 to）\n✅ 正确：Let him **go**.\n\n❌ 错误：He made me **to cry**.（make sb. 后跟动词原形，不加 to）\n✅ 正确：He made me **cry**."
+        }
+      ],
+      "reason": "修正被动公式多加宾语的问题，限定不同动词的变换范围。"
+    },
+    {
+      "code": "basic_pattern_02",
+      "expected_sections": [
+        {
+          "type": "rule",
+          "title": "什么是主谓结构？",
+          "content": "**主语 + 不及物动词**。不及物动词后面不需要宾语，句子意思就完整了。"
+        },
+        {
+          "type": "rule",
+          "title": "常用不及物动词清单",
+          "content": "| 动词 | 含义 | 例句 |\n|------|------|------|\n| run | 跑 | The children **run** in the park. |\n| walk | 走 | She **walks** to school. |\n| swim | 游泳 | Fish **swim** in water. |\n| sleep | 睡觉 | The baby **sleeps**. |\n| cry | 哭 | The baby **cried**. |\n| laugh | 笑 | They **laugh** happily. |\n| arrive | 到达 | He **arrived** late. |\n| happen | 发生 | Accidents **happen**. |\n| exist | 存在 | Dinosaurs **existed** long ago. |\n| rise | 升起 | The sun **rises** in the east. |\n| fall | 落下/摔倒 | Leaves **fall** in autumn. |\n| come | 来 | She **came** early. |\n| go | 去 | They **go** to school. |\n| work | 工作 | He **works** hard. |\n| play | 玩 | Children **play** outside. |"
+        },
+        {
+          "type": "rule",
+          "title": "SV 句型可以加状语",
+          "content": "虽然不及物动词后面不能加宾语，但可以加状语（时间/地点/方式等）：\n- He runs **fast**.（fast 是方式状语，不是宾语）\n- The baby is sleeping **quietly**.（quietly 是状语）\n- They arrived **at school** **on time**.（地点状语 + 时间状语）\n- She walks **to school** **every day**.（方向状语 + 时间状语）"
+        },
+        {
+          "type": "rule",
+          "title": "如何区分状语和宾语",
+          "content": "**宾语回答\"什么/谁\"，状语回答\"怎样/何时/何地\"：**\n- He runs **fast**.（fast 是状语——他怎么跑？跑得快）\n- I eat **an apple**.（an apple 是宾语——我吃什么？苹果）"
+        },
+        {
+          "type": "mistake",
+          "title": "常见错误",
+          "content": "❌ 错误：He **arrived** the school.（arrive 是不及物动词，不能直接加宾语）\n✅ 正确：He **arrived at** the school.（必须加介词 at）\n\n❌ 错误：She **listened** music.（listen 是不及物动词）\n✅ 正确：She **listened to** music.（必须加介词 to）\n\n---"
+        }
+      ],
+      "revised_sections": [
+        {
+          "type": "rule",
+          "title": "什么是主谓结构？",
+          "content": "**主语 + 不及物动词**。不及物动词后面不需要宾语，句子意思就完整了。"
+        },
+        {
+          "type": "rule",
+          "title": "常用不及物动词清单",
+          "content": "| 动词 | 含义 | 例句 |\n|------|------|------|\n| run | 跑 | The children **run** in the park. |\n| walk | 走 | She **walks** to school. |\n| swim | 游泳 | Fish **swim** in water. |\n| sleep | 睡觉 | The baby **sleeps**. |\n| cry | 哭 | The baby **cried**. |\n| laugh | 笑 | They **laugh** happily. |\n| arrive | 到达 | He **arrived** late. |\n| happen | 发生 | Accidents **happen**. |\n| exist | 存在 | Dinosaurs **existed** long ago. |\n| rise | 升起 | The sun **rises** in the east. |\n| fall | 落下/摔倒 | Leaves **fall** in autumn. |\n| come | 来 | She **came** early. |\n| go | 去 | They **go** to school. |\n| work | 工作 | He **works** hard. |\n| play | 玩 | Children **play** outside. |\n\n表格只展示这些例句中的不及物用法，不是说run、walk、play等拼写永远不能带宾语。要按具体意义和结构判断，如run a shop表示经营商店。"
+        },
+        {
+          "type": "rule",
+          "title": "SV 句型可以加状语",
+          "content": "SV结构在本句中不带动词宾语，但可增加时间、地点或方式状语。\nThe baby slept quietly. 中quietly是方式状语。\nThe visitors arrived at the station on time. 中at the station和on time分别补充地点与时间。\n地点短语里有名词station，不代表station就是arrived的直接宾语。"
+        },
+        {
+          "type": "rule",
+          "title": "如何区分状语和宾语",
+          "content": "**宾语回答\"什么/谁\"，状语回答\"怎样/何时/何地\"：**\n- He runs **fast**.（fast 是状语——他怎么跑？跑得快）\n- I eat **an apple**.（an apple 是宾语——我吃什么？苹果）"
+        },
+        {
+          "type": "mistake",
+          "title": "常见错误",
+          "content": "❌ 错误：He **arrived** the school.（arrive 是不及物动词，不能直接加宾语）\n✅ 正确：He **arrived at** the school.（必须加介词 at）\n\n❌ 错误：She **listened** music.（listen 是不及物动词）\n✅ 正确：She **listened to** music.（必须加介词 to）\n\n---"
+        }
+      ],
+      "reason": "区分具体不及物用法与固定词条分类。"
+    },
+    {
+      "code": "basic_pattern_03",
+      "expected_sections": [
+        {
+          "type": "rule",
+          "title": "什么是主谓宾结构？",
+          "content": "**主语 + 及物动词 + 宾语**。及物动词后面必须跟宾语，句子意思才完整。"
+        },
+        {
+          "type": "rule",
+          "title": "常用及物动词清单",
+          "content": "**动作类：**\n- eat（吃）、drink（喝）、read（读）、write（写）、draw（画）\n- play（玩）、make（做）、buy（买）、sell（卖）、open（打开）\n- close（关）、clean（打扫）、wash（洗）、cook（烹饪）、carry（搬）\n- throw（扔）、catch（接）、push（推）、pull（拉）、lift（举）\n\n**心理/感官类：**\n- like（喜欢）、love（爱）、hate（讨厌）、want（想要）、need（需要）\n- know（知道）、think（认为）、understand（理解）、remember（记得）、forget（忘记）\n- see（看见）、hear（听见）、watch（观看）、feel（感觉）\n- hope（希望）、wish（希望）、believe（相信）、choose（选择）\n\n**其他：**\n- have（有）、take（拿）、give（给）、show（展示）、bring（带来）\n- find（找到）、lose（丢失）、help（帮助）、teach（教）、learn（学）"
+        },
+        {
+          "type": "rule",
+          "title": "SVO 句型的扩展",
+          "content": "**1. 宾语前加定语：**\n- I like **beautiful flowers**.（形容词做定语）\n- She reads **interesting storybooks**.（多个定语）\n\n**2. 宾语后加状语：**\n- I eat apples **every day**.（时间状语）\n- She reads books **in the library**.（地点状语）\n- He plays basketball **well**.（方式状语）\n\n**3. 用代词做宾语：**\n- I like **it**.（it 代替前面提到的事物）\n- She helped **me**.（me 是宾格）\n- They know **him**.（him 是宾格）"
+        },
+        {
+          "type": "rule",
+          "title": "如何判断及物 vs 不及物",
+          "content": "**提问法：** 能不能问\"动词 + 什么/谁？\"\n- I eat ___. → \"你吃什么？\" → an apple ✅（eat 是及物动词）\n- He runs ___. → \"他跑什么？\" → 问不出来 ❌（run 是不及物动词）\n\n**注意：** 有些动词既可及物也可不及物，意义不同：\n- The bell **rang**.（不及物——铃响了）\n- He **rang** the bell.（及物——他按了铃）\n- The glass **broke**.（不及物——杯子碎了）\n- He **broke** the glass.（及物——他打碎了杯子）"
+        },
+        {
+          "type": "mistake",
+          "title": "常见错误",
+          "content": "❌ 错误：I **very like** music.（very 不能直接修饰动词）\n✅ 正确：I **like music very much**. / I **really like** music.\n\n❌ 错误：She **listened music**.（listen 后必须加 to）\n✅ 正确：She **listened to music**.\n\n---"
+        }
+      ],
+      "revised_sections": [
+        {
+          "type": "rule",
+          "title": "什么是主谓宾结构？",
+          "content": "主谓宾结构为主语 + 在本句中带宾语的动词 + 宾语。不能据一个词条某次作及物动词，就推断它在所有语境都必须显式带宾语。"
+        },
+        {
+          "type": "rule",
+          "title": "常用及物动词清单",
+          "content": "**动作类：**\n- eat（吃）、drink（喝）、read（读）、write（写）、draw（画）\n- play（玩）、make（做）、buy（买）、sell（卖）、open（打开）\n- close（关）、clean（打扫）、wash（洗）、cook（烹饪）、carry（搬）\n- throw（扔）、catch（接）、push（推）、pull（拉）、lift（举）\n\n**心理/感官类：**\n- like（喜欢）、love（爱）、hate（讨厌）、want（想要）、need（需要）\n- know（知道）、think（认为）、understand（理解）、remember（记得）、forget（忘记）\n- see（看见）、hear（听见）、watch（观看）、feel（感觉）\n- hope（希望）、wish（希望）、believe（相信）、choose（选择）\n\n**其他：**\n- have（有）、take（拿）、give（给）、show（展示）、bring（带来）\n- find（找到）、lose（丢失）、help（帮助）、teach（教）、learn（学）\n\n以上是常见可用于及物结构的词，不是它们在所有场合的唯一用法。"
+        },
+        {
+          "type": "rule",
+          "title": "SVO 句型的扩展",
+          "content": "**1. 宾语前加定语：**\n- I like **beautiful flowers**.（形容词做定语）\n- She reads **interesting storybooks**.（多个定语）\n\n**2. 宾语后加状语：**\n- I eat apples **every day**.（时间状语）\n- She reads books **in the library**.（地点状语）\n- He plays basketball **well**.（方式状语）\n\n**3. 用代词做宾语：**\n- I like **it**.（it 代替前面提到的事物）\n- She helped **me**.（me 是宾格）\n- They know **him**.（him 是宾格）"
+        },
+        {
+          "type": "rule",
+          "title": "如何判断及物 vs 不及物",
+          "content": "看本句动词是否直接带宾语，而不是问某个动词拼写永远属于哪一类。\nThe bell rang. 是不及物用法；He rang the bell. 直接带宾语the bell。\nThe glass broke. 与He broke the glass. 同理。\nShe runs a shop. 中run可直接带宾语，不能说run任何时候都不及物。"
+        },
+        {
+          "type": "mistake",
+          "title": "常见错误",
+          "content": "❌ 错误：I **very like** music.（very 不能直接修饰动词）\n✅ 正确：I **like music very much**. / I **really like** music.\n\n❌ 错误：She **listened music**.（listen 后必须加 to）\n✅ 正确：She **listened to music**.\n\n---"
+        }
+      ],
+      "reason": "纠正及物词条必带宾语和run只能不及物的断言。"
+    },
+    {
+      "code": "basic_pattern_04",
+      "expected_sections": [
+        {
+          "type": "rule",
+          "title": "什么是主系表结构？",
+          "content": "**主语 + 系动词 + 表语**。系动词连接主语和表语，说明主语\"是什么\"或\"怎么样\"。"
+        },
+        {
+          "type": "rule",
+          "title": "系动词分类",
+          "content": "| 类别 | 系动词 | 例句 |\n|------|--------|------|\n| be 动词 | am、is、are、was、were | She **is** a teacher. |\n| 感官 | look、sound、smell、taste、feel | It **smells** good. |\n| 变化 | become、get、turn、grow | He **became** a doctor. |\n| 保持 | keep、stay、remain | Please **keep** quiet. |\n| 证明 | prove（结果是） | The news **proved** true. |"
+        },
+        {
+          "type": "rule",
+          "title": "表语的类型",
+          "content": "**1. 名词做表语（说明身份/职业）：**\n- He is **a student**.（他是学生。）\n- She became **a teacher**.（她成了老师。）\n- They are **my friends**.（他们是我的朋友。）\n\n**2. 形容词做表语（说明特征/状态）：**\n- The weather is **cold**.（天气很冷。）\n- She looks **beautiful**.（她看起来很美。）\n- The food tastes **delicious**.（食物尝起来很美味。）\n- I feel **happy**.（我感到开心。）\n\n**3. 介词短语做表语（说明位置/状态）：**\n- The book is **on the desk**.（书在桌上。）\n- He is **at school**.（他在学校。）\n- She is **in good health**.（她很健康。）\n\n**4. 代词做表语：**\n- This is **mine**.（这是我的。）\n- It's **me**.（是我。）\n\n**5. 数词做表语：**\n- He is **ten years old**.（他十岁。）\n- We are **forty** in our class.（我们班有四十人。）"
+        },
+        {
+          "type": "rule",
+          "title": "SVP 的否定和疑问",
+          "content": "**否定：系动词后加 not**\n- She **is not** (isn't) happy.（她不开心。）\n- It **doesn't look** good.（看起来不太好。）—— look 做实义动词时用 doesn't\n\n**疑问：系动词提到主语前**\n- **Is** she happy? → Yes, she is. / No, she isn't.\n- **Does** it look good? → Yes, it does. / No, it doesn't."
+        },
+        {
+          "type": "rule",
+          "title": "SVP vs SVO 判断",
+          "content": "**关键：系动词后跟形容词做表语，实义动词后跟名词做宾语**\n- She **is** beautiful.（beautiful 是形容词 → 表语 → SVP）\n- She **likes** music.（music 是名词 → 宾语 → SVO）\n- He **looks** tired.（tired 是形容词 → 表语 → SVP）\n- He **looks at** the picture.（the picture 是宾语 → SVO）"
+        },
+        {
+          "type": "mistake",
+          "title": "常见错误",
+          "content": "❌ 错误：She looks **beautifully**.（系动词后用形容词，不用副词）\n✅ 正确：She looks **beautiful**.\n\n❌ 错误：The food tastes **well**.（taste 是系动词，后用形容词）\n✅ 正确：The food tastes **good**.\n\n---"
+        }
+      ],
+      "revised_sections": [
+        {
+          "type": "rule",
+          "title": "什么是主系表结构？",
+          "content": "**主语 + 系动词 + 表语**。系动词连接主语和表语，说明主语\"是什么\"或\"怎么样\"。"
+        },
+        {
+          "type": "rule",
+          "title": "系动词分类",
+          "content": "| 类别 | 系动词 | 例句 |\n|------|--------|------|\n| be 动词 | am、is、are、was、were | She **is** a teacher. |\n| 感官 | look、sound、smell、taste、feel | It **smells** good. |\n| 变化 | become、get、turn、grow | He **became** a doctor. |\n| 保持 | keep、stay、remain | Please **keep** quiet. |\n| 证明 | prove（结果是） | The news **proved** true. |"
+        },
+        {
+          "type": "rule",
+          "title": "表语的类型",
+          "content": "**1. 名词做表语（说明身份/职业）：**\n- He is **a student**.（他是学生。）\n- She became **a teacher**.（她成了老师。）\n- They are **my friends**.（他们是我的朋友。）\n\n**2. 形容词做表语（说明特征/状态）：**\n- The weather is **cold**.（天气很冷。）\n- She looks **beautiful**.（她看起来很美。）\n- The food tastes **delicious**.（食物尝起来很美味。）\n- I feel **happy**.（我感到开心。）\n\n**3. 介词短语做表语（说明位置/状态）：**\n- The book is **on the desk**.（书在桌上。）\n- He is **at school**.（他在学校。）\n- She is **in good health**.（她很健康。）\n\n**4. 代词做表语：**\n- This is **mine**.（这是我的。）\n- It's **me**.（是我。）\n\n**5. 数词做表语：**\n- He is **ten years old**.（他十岁。）\n- We are **forty** in our class.（我们班有四十人。）"
+        },
+        {
+          "type": "rule",
+          "title": "SVP 的否定和疑问",
+          "content": "be系动词句：否定在be后加not，疑问提前be。She is not happy. / Is she happy?\n非be的普通系动词句：通常借助do/does/did形成否定和疑问，并把原动词恢复原形。It does not look good. / Does it look good?\nlook在这两个例句仍作系动词，并非用了does就变成“看”的动作词。不能把所有系动词都直接提前或直接后接not。"
+        },
+        {
+          "type": "rule",
+          "title": "SVP vs SVO 判断",
+          "content": "判断SVP或SVO要看动词在本句中的作用与后续关系，不只看后面词的词性。\nShe is a teacher. 中a teacher是说明主语身份的名词表语，按SVP分析。\nShe admires a teacher. 中a teacher是admire的对象，按SVO分析。\nHe looks tired. 中tired说明主语状态；He looks at the picture. 中look表达看这一动作。"
+        },
+        {
+          "type": "mistake",
+          "title": "常见错误",
+          "content": "The soup tastes good. 中good说明汤的味道；不能在该意义下机械用方式副词替代。\n但well也有健康形容词意义，She looks well. 可以成立，不可仅据well常作副词就全部判错。\n本课程把be后的位置或状态短语也作为表语识读，题目采用同一约定，不跨用其他语法体系制造唯一答案。"
+        }
+      ],
+      "reason": "修正非be系动词否定疑问规则与按词性猜表语的错误捷径。"
+    },
+    {
+      "code": "basic_pattern_05",
+      "expected_sections": [
+        {
+          "type": "rule",
+          "title": "什么是双宾语结构？",
+          "content": "**主语 + 动词 + 间接宾语（人）+ 直接宾语（物）**。有些动词可以带两个宾语：一个指\"人\"，一个指\"物\"。"
+        },
+        {
+          "type": "rule",
+          "title": "常用双宾动词清单",
+          "content": "**直接结构：动词 + 人 + 物**\n| 动词 | 例句 |\n|------|------|\n| give（给） | He gave **me** **a book**. |\n| tell（告诉） | She told **him** **a story**. |\n| show（展示） | Please show **me** **your ID**. |\n| send（发送） | I sent **her** **a letter**. |\n| teach（教） | He teaches **us** **English**. |\n| buy（买） | Mom bought **me** **a gift**. |\n| make（做） | She made **him** **a cake**. |\n| bring（带来） | Please bring **me** **some water**. |\n| pass（递） | Can you pass **me** **the salt**? |\n| lend（借出） | He lent **her** **his pen**. |\n| offer（提供） | They offered **us** **a drink**. |\n| write（写） | She wrote **him** **a letter**. |\n| read（读） | Dad read **me** **a story**. |\n\n**变体：动词 + 物 + to/for + 人**\n\n有些双宾动词可以改写为\"to/for\"结构：\n- He gave me a book. = He gave a book **to** me.\n- She told him a story. = She told a story **to** him.\n- Please show me your ID. = Please show your ID **to** me.\n- I sent her a letter. = I sent a letter **to** her.\n\n**用 to 的动词：** give、tell、show、send、write、bring、pass、lend、offer、read\n**用 for 的动词：** buy、make、get、cook、find、order\n\n- Mom bought me a gift. = Mom bought a gift **for** me.\n- She made him a cake. = She made a cake **for** him."
+        },
+        {
+          "type": "rule",
+          "title": "如何区分双宾语和宾补",
+          "content": "| 对比 | 双宾语 | 宾补 |\n|------|--------|------|\n| 两个宾语关系 | 不同事物（人 ≠ 物） | 同一事物或说明关系 |\n| 例句 | He gave **me** **a book**. | We call him **Tom**. |\n| 判断 | me ≠ a book | him = Tom |"
+        },
+        {
+          "type": "mistake",
+          "title": "常见错误",
+          "content": "❌ 错误：He gave **a book me**.（人前物后，或用 to）\n✅ 正确：He gave **me a book**. / He gave **a book to me**.\n\n❌ 错误：She told **a story him**.\n✅ 正确：She told **him a story**. / She told **a story to him**.\n\n---"
+        }
+      ],
+      "revised_sections": [
+        {
+          "type": "rule",
+          "title": "什么是双宾语结构？",
+          "content": "双宾语常见结构为主语 + 动词 + 间接宾语（接受者或受益者）+ 直接宾语（给予或涉及的事物）。接受者也可为动物，不把“人+物”口诀当作词义硬限制。"
+        },
+        {
+          "type": "rule",
+          "title": "常用双宾动词清单",
+          "content": "**直接结构：动词 + 人 + 物**\n| 动词 | 例句 |\n|------|------|\n| give（给） | He gave **me** **a book**. |\n| tell（告诉） | She told **him** **a story**. |\n| show（展示） | Please show **me** **your ID**. |\n| send（发送） | I sent **her** **a letter**. |\n| teach（教） | He teaches **us** **English**. |\n| buy（买） | Mom bought **me** **a gift**. |\n| make（做） | She made **him** **a cake**. |\n| bring（带来） | Please bring **me** **some water**. |\n| pass（递） | Can you pass **me** **the salt**? |\n| lend（借出） | He lent **her** **his pen**. |\n| offer（提供） | They offered **us** **a drink**. |\n| write（写） | She wrote **him** **a letter**. |\n| read（读） | Dad read **me** **a story**. |\n\n**变体：动词 + 物 + to/for + 人**\n\n有些双宾动词可以改写为\"to/for\"结构：\n- He gave me a book. = He gave a book **to** me.\n- She told him a story. = She told a story **to** him.\n- Please show me your ID. = Please show your ID **to** me.\n- I sent her a letter. = I sent a letter **to** her.\n\n**用 to 的动词：** give、tell、show、send、write、bring、pass、lend、offer、read\n**用 for 的动词：** buy、make、get、cook、find、order\n\n- Mom bought me a gift. = Mom bought a gift **for** me.\n- She made him a cake. = She made a cake **for** him.\n\n注意搭配限制：不是任何中文含“给”的动词都能用双宾结构。explain通常说explain the rule to me，不按本课程标准写explain me the rule。改成to/for结构后，人物名词在介词后作介词宾语，表面句法结构与直接双宾不同。"
+        },
+        {
+          "type": "rule",
+          "title": "如何区分双宾语和宾补",
+          "content": "| 对比 | 双宾语 | 宾补 |\n|------|--------|------|\n| 两个宾语关系 | 不同事物（人 ≠ 物） | 同一事物或说明关系 |\n| 例句 | He gave **me** **a book**. | We call him **Tom**. |\n| 判断 | me ≠ a book | him = Tom |"
+        },
+        {
+          "type": "mistake",
+          "title": "常见错误",
+          "content": "❌ 错误：He gave **a book me**.（人前物后，或用 to）\n✅ 正确：He gave **me a book**. / He gave **a book to me**.\n\n❌ 错误：She told **a story him**.\n✅ 正确：She told **him a story**. / She told **a story to him**.\n\n---"
+        }
+      ],
+      "reason": "把人/物限定为便记标签，补充搭配和to/for改写边界。"
+    },
+    {
+      "code": "basic_pattern_06",
+      "expected_sections": [
+        {
+          "type": "rule",
+          "title": "什么是宾补结构？",
+          "content": "**主语 + 动词 + 宾语 + 宾补**。宾补用来补充说明宾语\"是什么\"\"做什么\"\"怎么样\"。宾语和宾补之间有\"等号关系\"或\"主谓关系\"。"
+        },
+        {
+          "type": "rule",
+          "title": "判断方法",
+          "content": "**宾语 = 宾补**（等号关系）或**宾补说明宾语的动作**（主谓关系）：\n- We call **him** **Tom**. → him = Tom ✅（等号）\n- I saw **her** **dance**. → she danced ✅（主谓关系）\n- The news made **me** **happy**. → I am happy ✅（等号）"
+        },
+        {
+          "type": "rule",
+          "title": "宾补的五种类型",
+          "content": "**1. 形容词做宾补（说明宾语怎么样）：**\n- We found the room **clean**.（我们发现房间很干净。）\n- The music makes me **relaxed**.（音乐让我放松。）\n- Please keep the door **open**.（请保持门开着。）\n- I think the movie **interesting**.（我觉得电影很有趣。）\n- He painted the wall **white**.（他把墙刷成白色。）\n\n**2. 名词做宾补（说明宾语是什么）：**\n- We call him **Tom**.（我们叫他汤姆。）\n- They elected him **monitor**.（他们选他当班长。）\n- I think her **a good friend**.（我认为她是好朋友。）\n- He made his son **a soldier**.（他把儿子培养成军人。）\n\n**3. 动词原形做宾补（感官动词/使役动词后）：**\n- I saw her **dance**.（我看见她跳舞了。）\n- I heard him **sing**.（我听见他唱歌了。）\n- Let me **go**.（让我走。）\n- He made me **cry**.（他让我哭了。）\n- Please help me **carry** the box.（请帮我搬箱子。）\n\n**4. to do 不定式做宾补（want/ask/tell/allow/would like）：**\n- I want you **to come**.（我想让你来。）\n- She asked him **to help**.（她请他帮忙。）\n- The teacher told us **to be quiet**.（老师告诉我们安静。）\n- Mom allowed me **to watch TV**.（妈妈允许我看电视。）\n- I would like you **to meet** my friends.（我想让你见见我的朋友。）\n\n**5. 介词短语做宾补：**\n- I found the key **under the mat**.（我发现钥匙在垫子下面。）"
+        },
+        {
+          "type": "rule",
+          "title": "使役动词 vs 感官动词 vs 其他动词",
+          "content": "| 动词类型 | 宾补形式 | 例句 |\n|---------|---------|------|\n| 使役（let/make/have） | 动词原形 | Let him **go**. / She made me **cry**. |\n| 感官（see/hear/watch/feel） | 动词原形或 -ing | I saw her **dance**（全过程）/ I saw her **dancing**（正在进行） |\n| 其他（want/ask/tell/allow） | to do | I want him **to go**. |"
+        },
+        {
+          "type": "rule",
+          "title": "主动变被动的特殊规则",
+          "content": "**使役/感官动词的被动语态，宾补要加 to：**\n- 主动：He made me **work** 12 hours. → 被动：I was made **to work** 12 hours.\n- 主动：I saw her **enter** the room. → 被动：She was seen **to enter** the room."
+        },
+        {
+          "type": "mistake",
+          "title": "常见错误",
+          "content": "❌ 错误：I want you **come**.（want sb. 后必须加 to do）\n✅ 正确：I want you **to come**.\n\n❌ 错误：Let him **to go**.（let 后接动词原形，不加 to）\n✅ 正确：Let him **go**.\n\n❌ 错误：I saw her **dances**.（感官动词后接动词原形或 -ing）\n✅ 正确：I saw her **dance**.（全过程）/ I saw her **dancing**.（正在进行）"
+        }
+      ],
+      "revised_sections": [
+        {
+          "type": "rule",
+          "title": "什么是宾补结构？",
+          "content": "**主语 + 动词 + 宾语 + 宾补**。宾补用来补充说明宾语\"是什么\"\"做什么\"\"怎么样\"。宾语和宾补之间有\"等号关系\"或\"主谓关系\"。"
+        },
+        {
+          "type": "rule",
+          "title": "判断方法",
+          "content": "**宾语 = 宾补**（等号关系）或**宾补说明宾语的动作**（主谓关系）：\n- We call **him** **Tom**. → him = Tom ✅（等号）\n- I saw **her** **dance**. → she danced ✅（主谓关系）\n- The news made **me** **happy**. → I am happy ✅（等号）"
+        },
+        {
+          "type": "rule",
+          "title": "宾补的五种类型",
+          "content": "**1. 形容词做宾补（说明宾语怎么样）：**\n- We found the room **clean**.（我们发现房间很干净。）\n- The music makes me **relaxed**.（音乐让我放松。）\n- Please keep the door **open**.（请保持门开着。）\n- I think the movie **interesting**.（我觉得电影很有趣。）\n- He painted the wall **white**.（他把墙刷成白色。）\n\n**2. 名词做宾补（说明宾语是什么）：**\n- We call him **Tom**.（我们叫他汤姆。）\n- They elected him **monitor**.（他们选他当班长。）\n- I think her **a good friend**.（我认为她是好朋友。）\n- He made his son **a soldier**.（他把儿子培养成军人。）\n\n**3. 动词原形做宾补（感官动词/使役动词后）：**\n- I saw her **dance**.（我看见她跳舞了。）\n- I heard him **sing**.（我听见他唱歌了。）\n- Let me **go**.（让我走。）\n- He made me **cry**.（他让我哭了。）\n- Please help me **carry** the box.（请帮我搬箱子。）\n\n**4. to do 不定式做宾补（want/ask/tell/allow/would like）：**\n- I want you **to come**.（我想让你来。）\n- She asked him **to help**.（她请他帮忙。）\n- The teacher told us **to be quiet**.（老师告诉我们安静。）\n- Mom allowed me **to watch TV**.（妈妈允许我看电视。）\n- I would like you **to meet** my friends.（我想让你见见我的朋友。）\n\n**5. 介词短语做宾补：**\n- We considered the plan **of great value**.（我们认为计划很有价值。识读即可，考试优先使用清楚的形容词/名词宾补。）"
+        },
+        {
+          "type": "rule",
+          "title": "使役动词 vs 感官动词 vs 其他动词",
+          "content": "| 动词类型 | 宾补形式 | 例句 |\n|---------|---------|------|\n| 使役（let/make/have） | 动词原形 | Let him **go**. / She made me **cry**. |\n| 感官（see/hear/watch/feel） | 动词原形或 -ing | I saw her **dance**（全过程）/ I saw her **dancing**（正在进行） |\n| 其他（want/ask/tell/allow） | to do | I want him **to go**. |\n\nhelp somebody do 与help somebody to do均可，不能在无其他限制时把其中一项设为唯一正确。make/let等动词还应按具体结构区分。"
+        },
+        {
+          "type": "rule",
+          "title": "主动变被动的特殊规则",
+          "content": "对make以及see/hear的常见主动原形宾补，可识读相应被动to do结构：He made me wait. → I was made to wait.；They saw her enter. → She was seen to enter.\n不能扩展成所有使役/感官/帮助动词在任何被动中都必须加to。let常见was let go；have、help等另有结构限制。\n若要出句型转换题，应明确选择哪一类常见结构，并保留动作关系。"
+        },
+        {
+          "type": "mistake",
+          "title": "常见错误",
+          "content": "❌ 错误：I want you **come**.（want sb. 后必须加 to do）\n✅ 正确：I want you **to come**.\n\n❌ 错误：Let him **to go**.（let 后接动词原形，不加 to）\n✅ 正确：Let him **go**.\n\n❌ 错误：I saw her **dances**.（感官动词后接动词原形或 -ing）\n✅ 正确：I saw her **dance**.（全过程）/ I saw her **dancing**.（正在进行）"
+        }
+      ],
+      "reason": "移除歧义位置宾补示例，补help双形式及被动转换例外。"
+    }
+  ]
+}

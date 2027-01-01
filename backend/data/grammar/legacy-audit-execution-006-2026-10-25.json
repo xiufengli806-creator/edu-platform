@@ -1,0 +1,24 @@
+{
+  "scope": "additional frozen baseline duplicate repairs",
+  "reviewed": 4,
+  "revised": 4,
+  "duplicate_groups_resolved": 3,
+  "revision_result": {
+    "validated": 4,
+    "applied": 4,
+    "backup": "/Users/01代码/code/edu/spec-edu5_1/backend/ai_learning.db.bak_legacy_revise_20261025_112850_743159.gz",
+    "mode": "revise"
+  },
+  "review_result": {
+    "validated": 4,
+    "applied": 4,
+    "backup": "/Users/01代码/code/edu/spec-edu5_1/backend/ai_learning.db.bak_legacy_review_20261025_112852_340542.gz",
+    "mode": "review"
+  },
+  "review_manifest": "legacy-review-006-2026-10-25.json",
+  "revision_manifest": "legacy-revisions-006-2026-10-25.json",
+  "current_active": 1160,
+  "coverage": 116,
+  "review_reapply_added": 0,
+  "revision_reapply_added": 0
+}

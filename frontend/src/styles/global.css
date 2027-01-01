@@ -1,0 +1,856 @@
+/**
+ * Global styles — 「墨纸学堂」
+ * CSS 变量为唯一视觉真相源；Element Plus 主色由此驱动。
+ */
+
+:root {
+  /* Brand */
+  --color-primary: #0f766e;
+  --color-primary-light: #14b8a6;
+  --color-primary-dark: #115e59;
+  --color-accent: #c45c26;
+  --color-accent-light: #d47845;
+  --color-accent-dark: #a34a1e;
+
+  --color-success: #16a34a;
+  --color-warning: #d97706;
+  --color-danger: #dc2626;
+  --color-info: #0284c7;
+
+  /* Surfaces — Console default */
+  --bg-primary: #ffffff;
+  --bg-page: #f5f6f8;
+  --bg-secondary: #eef1f4;
+  --bg-tertiary: #dce2e8;
+  --bg-sidebar: #15202b;
+  --bg-sidebar-hover: rgba(15, 118, 110, 0.18);
+  --bg-sidebar-active: #0f766e;
+  --bg-elevated: #ffffff;
+  --bg-muted: #f7f8fa;
+
+  --text-primary: #15202b;
+  --text-secondary: #3d4a57;
+  --text-tertiary: #5c6b7a;
+  --text-inverse: #ffffff;
+  --text-on-sidebar: rgba(255, 255, 255, 0.72);
+  --text-on-sidebar-active: #ffffff;
+
+  --border-light: #e8ecf0;
+  --border-base: #dce2e8;
+  --border-dark: #b8c2cc;
+
+  /* Typography */
+  --font-family-display: "Noto Serif SC", "Songti SC", "SimSun", serif;
+  --font-family-sans: "Noto Sans SC", "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", sans-serif;
+  --font-family-mono: ui-monospace, SFMono-Regular, "SF Mono", Menlo, Consolas, monospace;
+  --font-size-xs: 0.75rem;
+  --font-size-sm: 0.875rem;
+  --font-size-base: 0.9375rem;
+  --font-size-lg: 1.125rem;
+  --font-size-xl: 1.25rem;
+  --font-size-2xl: 1.5rem;
+  --font-size-3xl: 1.875rem;
+
+  /* Spacing */
+  --spacing-1: 0.25rem;
+  --spacing-2: 0.5rem;
+  --spacing-3: 0.75rem;
+  --spacing-4: 1rem;
+  --spacing-5: 1.25rem;
+  --spacing-6: 1.5rem;
+  --spacing-8: 2rem;
+
+  /* Radius — slightly sharper for console density */
+  --radius-sm: 0.25rem;
+  --radius-base: 0.375rem;
+  --radius-md: 0.625rem;
+  --radius-lg: 0.875rem;
+  --radius-xl: 1.125rem;
+  --radius-2xl: 1.375rem;
+  --radius-full: 9999px;
+
+  --shadow-sm: 0 1px 3px 0 rgb(21 32 43 / 0.04), 0 1px 2px -1px rgb(21 32 43 / 0.03);
+  --shadow-base: 0 2px 6px 0 rgb(21 32 43 / 0.06), 0 1px 3px -1px rgb(21 32 43 / 0.04);
+  --shadow-md: 0 4px 12px -2px rgb(21 32 43 / 0.08), 0 2px 4px -2px rgb(21 32 43 / 0.04);
+
+  --transition-fast: 150ms cubic-bezier(0.4, 0, 0.2, 1);
+  --transition-normal: 200ms cubic-bezier(0.4, 0, 0.2, 1);
+  --transition-slow: 300ms cubic-bezier(0.4, 0, 0.2, 1);
+
+  /* Interaction and responsive contracts */
+  --control-height: 36px;
+  --control-height-sm: 32px;
+  --touch-target: 44px;
+  --page-gutter: 24px;
+  --section-gap: 16px;
+  --surface-highlight: rgba(255, 255, 255, 0.72);
+  --surface-outline: color-mix(in srgb, var(--border-base) 76%, transparent);
+  --paper-dot: color-mix(in srgb, var(--text-primary) 5%, transparent);
+
+  --header-height: 56px;
+  --sidebar-width: 240px;
+  --container-max-width: 1280px;
+
+  /* Element Plus theme bridge */
+  --el-color-primary: #0f766e;
+  --el-color-primary-light-3: #3d9a93;
+  --el-color-primary-light-5: #6bb3ad;
+  --el-color-primary-light-7: #99ccc8;
+  --el-color-primary-light-8: #b3d9d6;
+  --el-color-primary-light-9: #e6f3f2;
+  --el-color-primary-dark-2: #0c5e58;
+
+  --el-color-success: #16a34a;
+  --el-color-warning: #d97706;
+  --el-color-danger: #dc2626;
+  --el-color-info: #5c6b7a;
+
+  --el-border-radius-base: 6px;
+  --el-font-family: var(--font-family-sans);
+}
+
+/* Learn mode — warmer paper surface + terracotta accent for interactive chrome */
+html[data-ui='learn'] {
+  --bg-page: #f5f3f0;
+  --bg-secondary: #f7f3ee;
+  --bg-tertiary: #ede6dc;
+  --bg-muted: #faf7f2;
+  --bg-sidebar: #1c2730;
+  --bg-sidebar-hover: rgba(196, 92, 38, 0.2);
+  --bg-sidebar-active: #c45c26;
+
+  --color-primary: #c45c26;
+  --color-primary-light: #d47845;
+  --color-primary-dark: #a34a1e;
+
+  --border-light: #ede6dc;
+  --border-base: #d9cfc2;
+  --border-dark: #c4b5a5;
+
+  --radius-lg: 1rem;
+  --radius-xl: 1.25rem;
+  --radius-2xl: 1.5rem;
+
+  --el-color-primary: #c45c26;
+  --el-color-primary-light-3: #d17c52;
+  --el-color-primary-light-5: #de9c7e;
+  --el-color-primary-light-7: #ebbbaa;
+  --el-color-primary-light-8: #f2d1c5;
+  --el-color-primary-light-9: #faf0eb;
+  --el-color-primary-dark-2: #9d4a1e;
+}
+
+/* ============================================================
+   学科主题令牌（学生乐园首页）
+   每个学科一套场景语汇：base=主题主色，mist=低对比背景色雾，
+   line=纹样/分割细线，illustration=内联 SVG 图案描边色，
+   on-surface=落在 base 面上的前景（标题/按钮文字）。
+   页面根节点用 data-subject 选择器注入；组件只消费 var(--subject-*)。
+   对比度：on-surface 对 base 均达 WCAG AA；正文区仍走中性面。
+   ============================================================ */
+html {
+  /* 中性回退（未标注学科的页面不改变现有观感） */
+  --subject-base: var(--color-primary);
+  --subject-mist: color-mix(in srgb, var(--color-primary) 14%, transparent);
+  --subject-line: color-mix(in srgb, var(--color-primary) 20%, transparent);
+  --subject-illustration: var(--color-primary);
+  --subject-on-surface: #ffffff;
+}
+
+/* 英语乐园：口语出发站 */
+[data-subject='english'] {
+  --subject-base: #2b6cb0;
+  --subject-mist: rgba(43, 108, 176, 0.16);
+  --subject-line: rgba(43, 108, 176, 0.22);
+  --subject-illustration: #2b6cb0;
+  --subject-on-surface: #ffffff;
+}
+
+/* 识字乐园：纸上字工坊（印章朱红主题，温暖书卷气） */
+[data-subject='literacy'] {
+  --subject-base: #d0493a;
+  --subject-mist: rgba(208, 73, 58, 0.14);
+  --subject-line: rgba(208, 73, 58, 0.22);
+  --subject-illustration: #c0402f;
+  --subject-on-surface: #ffffff;
+}
+
+/* 数学乐园：思维实验室 */
+[data-subject='math'] {
+  --subject-base: #4f46e5;
+  --subject-mist: rgba(79, 70, 229, 0.15);
+  --subject-line: rgba(79, 70, 229, 0.2);
+  --subject-illustration: #4f46e5;
+  --subject-on-surface: #ffffff;
+}
+
+/* 知识乐园：探索地图 */
+[data-subject='knowledge'] {
+  --subject-base: #0f9d76;
+  --subject-mist: rgba(15, 157, 118, 0.15);
+  --subject-line: rgba(15, 157, 118, 0.22);
+  --subject-illustration: #0f9d76;
+  --subject-on-surface: #ffffff;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  font-size: 16px;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+body {
+  margin: 0;
+  font-family: var(--font-family-sans);
+  font-size: var(--font-size-base);
+  line-height: 1.55;
+  color: var(--text-primary);
+  background-color: var(--bg-page);
+  background-image:
+    radial-gradient(circle at 1px 1px, var(--paper-dot) 0.75px, transparent 0),
+    radial-gradient(90% 70% at 100% 0%, color-mix(in srgb, var(--color-primary) 5%, transparent), transparent 68%);
+  background-size: 18px 18px, 100% 100%;
+  background-attachment: fixed;
+  min-width: 320px;
+}
+
+html[data-ui='learn'] body {
+  --paper-dot: color-mix(in srgb, var(--color-accent) 6%, transparent);
+  background-image:
+    radial-gradient(circle at 1px 1px, var(--paper-dot) 0.75px, transparent 0),
+    linear-gradient(120deg, color-mix(in srgb, #fff8ef 64%, transparent), transparent 44%),
+    radial-gradient(90% 70% at 100% 0%, color-mix(in srgb, var(--color-accent) 6%, transparent), transparent 68%);
+  background-size: 18px 18px, 100% 100%, 100% 100%;
+}
+
+button,
+input,
+textarea,
+select {
+  font: inherit;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  margin: 0;
+  font-family: var(--font-family-display);
+  font-weight: 600;
+  line-height: 1.3;
+  letter-spacing: 0.01em;
+}
+
+h1 { font-size: var(--font-size-2xl); }
+h2 { font-size: var(--font-size-xl); }
+h3 { font-size: var(--font-size-lg); }
+h4 { font-size: var(--font-size-base); }
+
+p {
+  margin: 0 0 var(--spacing-4);
+}
+
+a {
+  color: var(--color-primary);
+  text-decoration: none;
+  transition: color var(--transition-fast);
+}
+
+a:hover {
+  color: var(--color-primary-dark);
+}
+
+:focus-visible {
+  outline: 2px solid var(--color-primary);
+  outline-offset: 2px;
+}
+
+#app {
+  min-height: 100vh;
+}
+
+::selection {
+  background: color-mix(in srgb, var(--color-primary) 28%, transparent);
+}
+
+/* 数学思维馆：纸上实验室。只在模块根节点生效，不改变平台其它页面。 */
+.thinking-page {
+  width: min(760px, 100%);
+  min-height: 100%;
+  margin: 0 auto;
+  padding: 0 clamp(4px, 2vw, 18px);
+  color: #20243c;
+  background-image: radial-gradient(rgba(37, 42, 71, .12) .65px, transparent .65px);
+  background-size: 9px 9px;
+}
+
+.thinking-eyebrow {
+  color: #3846a8;
+  font-size: 10px;
+  font-weight: 800;
+  letter-spacing: .12em;
+}
+
+.thinking-reveal {
+  animation: thinking-reveal .55s cubic-bezier(.22, 1, .36, 1) both;
+}
+
+.thinking-delay-1 { animation-delay: .08s; }
+.thinking-delay-2 { animation-delay: .16s; }
+.thinking-delay-3 { animation-delay: .24s; }
+
+@keyframes thinking-reveal {
+  from { opacity: 0; transform: translateY(12px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .thinking-reveal { animation: none; }
+}
+
+/* Layout helpers */
+.container {
+  width: 100%;
+  max-width: var(--container-max-width);
+  margin: 0 auto;
+  padding: 0 var(--spacing-4);
+}
+
+.page-container {
+  width: 100%;
+  max-width: var(--container-max-width);
+  margin: 0 auto;
+  padding: var(--page-gutter);
+}
+
+/* 学习首页公共节奏；移动端会在下方使用移动令牌进一步收紧。 */
+.learning-home {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  margin: 0 auto;
+  padding: 4px 0 16px;
+}
+
+.card {
+  background: var(--bg-primary);
+  border: 1px solid var(--border-light);
+  border-radius: var(--radius-lg);
+  box-shadow: var(--shadow-sm);
+  padding: var(--spacing-5);
+}
+
+.ui-section-title {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin: 0;
+  font-family: var(--font-family-display);
+  font-size: 17px;
+  font-weight: 700;
+  color: var(--text-primary);
+}
+
+.ui-section-title::after {
+  height: 1px;
+  min-width: 32px;
+  flex: 1;
+  background: linear-gradient(90deg, var(--border-base), transparent);
+  content: '';
+}
+
+.status-success { color: var(--color-success); }
+.status-warning { color: var(--color-warning); }
+.status-danger { color: var(--color-danger); }
+.status-info { color: var(--color-info); }
+
+.difficulty-1 { color: var(--color-success); }
+.difficulty-2 { color: #4ade80; }
+.difficulty-3 { color: var(--color-warning); }
+.difficulty-4 { color: #b45309; }
+.difficulty-5 { color: var(--color-danger); }
+
+.score-excellent { color: var(--color-success); }
+.score-good { color: #4ade80; }
+.score-average { color: var(--color-warning); }
+.score-pass { color: #fcd34d; }
+.score-fail { color: var(--color-danger); }
+
+.loading-spinner {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 200px;
+}
+
+.empty-state {
+  text-align: center;
+  padding: var(--spacing-8);
+  color: var(--text-tertiary);
+}
+
+.empty-state-icon {
+  font-size: 48px;
+  margin-bottom: var(--spacing-4);
+}
+
+.empty-state-text {
+  font-size: var(--font-size-lg);
+  margin-bottom: var(--spacing-2);
+}
+
+.empty-state-hint {
+  font-size: var(--font-size-sm);
+}
+
+.fade-enter-active,
+.fade-leave-active {
+  transition: opacity var(--transition-normal);
+}
+
+.fade-enter-from,
+.fade-leave-to {
+  opacity: 0;
+}
+
+.slide-enter-active,
+.slide-leave-active {
+  transition: transform var(--transition-normal);
+}
+
+.slide-enter-from {
+  transform: translateX(-20px);
+}
+
+.slide-leave-to {
+  transform: translateX(20px);
+}
+
+/* Element Plus contract: controls, tables, dialogs and pagination */
+.el-button {
+  min-height: var(--control-height);
+  border-radius: var(--radius-base);
+  font-weight: 500;
+}
+
+.el-button--small {
+  min-height: var(--control-height-sm);
+}
+
+.el-button + .el-button {
+  margin-left: 8px;
+}
+
+.el-input__wrapper,
+.el-select__wrapper {
+  min-height: var(--control-height);
+  border-radius: var(--radius-base);
+}
+
+.el-table {
+  --el-table-header-bg-color: var(--bg-muted);
+  --el-table-row-hover-bg-color: color-mix(in srgb, var(--color-primary) 6%, var(--bg-primary));
+  color: var(--text-primary);
+}
+
+.el-table th.el-table__cell {
+  min-height: 40px;
+  padding: 8px 0;
+  color: var(--text-secondary);
+  font-weight: 600;
+}
+
+.el-table td.el-table__cell {
+  min-height: 52px;
+  padding: 10px 0;
+  transition: background-color 80ms ease;
+}
+
+.el-pagination {
+  gap: 4px;
+}
+
+.el-dialog {
+  max-width: calc(100vw - 32px);
+  border-radius: var(--radius-lg);
+}
+
+.el-dialog__header {
+  padding-bottom: 14px;
+  border-bottom: 1px solid var(--border-light);
+}
+
+.el-dialog__footer {
+  padding-top: 14px;
+  border-top: 1px solid var(--border-light);
+}
+
+.el-dialog__footer .el-button + .el-button,
+.el-message-box__btns .el-button + .el-button {
+  margin-left: 8px;
+}
+
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: var(--bg-secondary);
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--border-dark);
+  border-radius: var(--radius-full);
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: var(--text-tertiary);
+}
+
+@media print {
+  body {
+    background: white;
+  }
+
+  .no-print {
+    display: none !important;
+  }
+}
+
+@media (max-width: 768px) {
+  html,
+  body {
+    overflow-x: hidden;
+  }
+
+  .el-button:not(.el-button--small):not(.el-button--text):not(.is-text):not(.is-link) {
+    min-height: var(--touch-target);
+  }
+
+  /* 审计 F12：small 与 text 按钮在触屏上同样要够 44px（此前只抬高了非 small 按钮） */
+  .el-button--small {
+    min-height: var(--touch-target);
+    padding-top: 8px;
+    padding-bottom: 8px;
+  }
+
+  .el-button--small.is-circle,
+  .el-button--small.is-text {
+    min-width: var(--touch-target);
+  }
+
+  /* 分页箭头与页码也是触摸目标；
+     必须带 body 前缀：Element Plus 用 .el-pagination .btn-prev（0,2,0）定义 32px，
+     且它的样式表会在 HMR 时被重新注入到 global.css 之后，同特异性下会被反压（审计 F12） */
+  body .el-pagination .btn-prev,
+  body .el-pagination .btn-next,
+  body .el-pagination .el-pager li {
+    min-width: var(--touch-target);
+    height: var(--touch-target);
+    line-height: var(--touch-target);
+  }
+
+  .el-dialog {
+    width: 92% !important;
+    max-width: 92% !important;
+  }
+
+  .el-message-box {
+    width: 88% !important;
+    max-width: 88% !important;
+  }
+
+  .el-drawer.rtl,
+  .el-drawer.ltr {
+    width: 85% !important;
+  }
+
+  .el-pagination {
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+
+  .el-form--label-right .el-form-item,
+  .el-form--label-left .el-form-item {
+    flex-direction: column;
+  }
+
+  .el-form--label-right .el-form-item .el-form-item__label,
+  .el-form--label-left .el-form-item .el-form-item__label {
+    justify-content: flex-start;
+    width: 100% !important;
+    margin-bottom: 4px;
+  }
+
+  .el-message {
+    min-width: auto !important;
+    max-width: 88% !important;
+  }
+
+  ::-webkit-scrollbar {
+    width: 0;
+    height: 0;
+  }
+
+  :root {
+    --page-gutter: 12px;
+    --section-gap: 12px;
+    --mobile-page-gutter: 14px;
+    --mobile-section-gap: 14px;
+    --mobile-card-radius: 18px;
+    --mobile-icon-size: 40px;
+  }
+
+  /* 移动端公共页面骨架：页面只决定内容，不再各自定义边距与分段节奏。 */
+  .mobile-page,
+  .learning-home {
+    width: 100%;
+    max-width: 560px;
+    margin: 0 auto;
+  }
+
+  .learning-home {
+    display: flex;
+    flex-direction: column;
+    gap: var(--mobile-section-gap);
+    padding: 0 0 8px;
+  }
+
+  /* 学科首页辅助入口使用紧凑双列，统计与工具同页切换。 */
+  .mobile-main .learning-home .tile-grid--list {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 0 12px;
+    padding: 2px 12px;
+  }
+  .mobile-main .learning-home .tile-grid--list .tile { min-height: 58px; gap: 8px; }
+  .mobile-main .learning-home .tile-grid--list .tile-chip { width: 32px; height: 32px; }
+  .mobile-main .learning-home .tile-grid--list .tile-title { font-size: 13px; white-space: normal; line-height: 18px; }
+  .mobile-main .learning-home .tile-grid--list .tile-desc { display: none; }
+  .mobile-main .learning-home .tile-grid--list .tile:nth-child(2n) { border-left: 0; }
+  .mobile-main .learning-home .tile-grid--list .tile-tag { position: static; font-size: 9px; padding: 0 4px; }
+  .mobile-main .learning-home .section-panel .learning-hub-section__header { display: none; }
+
+  .mobile-section-title {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    margin: 0 0 10px;
+    color: var(--text-primary);
+    font-family: var(--font-family-display);
+    font-size: 15px;
+    font-weight: 700;
+    line-height: 22px;
+  }
+
+  .mobile-section-title::before {
+    width: 3px;
+    height: 14px;
+    border-radius: var(--radius-full);
+    background: var(--subject-base, var(--color-primary));
+    content: '';
+  }
+
+  .page-container {
+    padding: var(--page-gutter);
+  }
+
+  .el-dialog {
+    width: calc(100vw - 24px) !important;
+    max-width: calc(100vw - 24px) !important;
+    margin: 12px auto;
+  }
+
+  .el-pagination .el-pagination__sizes,
+  .el-pagination .el-pagination__jump {
+    display: none;
+  }
+}
+
+@media (min-width: 769px) and (max-width: 1024px) {
+  :root {
+    --page-gutter: 16px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    scroll-behavior: auto !important;
+    animation-duration: 1ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 1ms !important;
+  }
+}
+
+@media (max-width: 768px) {
+  .hide-on-mobile {
+    display: none !important;
+  }
+}
+
+@media (min-width: 769px) {
+  .show-on-mobile {
+    display: none !important;
+  }
+}
+
+/* ============================================================
+   逐题即时判分状态（答题反馈层 P2）
+   乐园单元测验 / 乐园关卡 / 阅读闯关 / 英语练习 由「整卷提交」改为
+   「选一题 → 确认本题 → 后端单题判分 → 立刻出反馈」。
+   各页面 scoped 样式里 .option.active 的优先级更高，这里用 !important 压过选中态。
+   ============================================================ */
+.qj-right {
+  border-color: var(--color-success) !important;
+  background: rgba(22, 163, 74, 0.12) !important;
+  color: var(--color-success) !important;
+}
+.qj-wrong {
+  border-color: var(--color-danger) !important;
+  background: rgba(220, 38, 38, 0.10) !important;
+  color: var(--color-danger) !important;
+}
+/* 答错时把正确项标出来（虚线框，避免和学生已选的错项混淆） */
+.qj-reveal {
+  border-color: var(--color-success) !important;
+  border-style: dashed !important;
+}
+/* 判完本题后锁住选项：不让改答案，也不让重复触发音效 */
+.qj-locked .qj-right,
+.qj-locked .qj-wrong,
+.qj-locked .qj-reveal,
+.qj-locked {
+  cursor: default;
+}
+.qj-lock {
+  pointer-events: none;
+  opacity: 0.92;
+}
+.qj-fb {
+  margin-top: 14px;
+  padding: 10px 12px;
+  border-radius: 12px;
+  font-size: 14px;
+  line-height: 1.6;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+.qj-fb.ok {
+  background: rgba(22, 163, 74, 0.10);
+  color: var(--color-success);
+}
+.qj-fb.no {
+  background: rgba(220, 38, 38, 0.08);
+  color: var(--color-danger);
+}
+.qj-fb-head {
+  font-weight: 700;
+}
+.qj-fb-ans {
+  color: var(--text-primary);
+}
+.qj-fb-ans b {
+  color: var(--color-success);
+}
+.qj-fb-explain {
+  color: var(--text-secondary);
+  font-size: 13px;
+  display: -webkit-box;
+  -webkit-line-clamp: 3;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+.qj-hint {
+  margin-top: 12px;
+  font-size: 12px;
+  color: var(--text-tertiary);
+  text-align: center;
+}
+
+/* ============================================================
+   统一返回键（全局顶栏 + 页内返回上一级共用）
+   .app-back        带文字的胶囊返回键（如「← 书架」）
+   .app-back--icon  纯图标返回键（顶栏用，正方形）
+   给足底色、描边与点击区，保证一眼可见、单手能点
+   ============================================================ */
+.app-back {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  height: 40px;
+  min-width: 40px;
+  padding: 0 14px;
+  background: var(--bg-tertiary);
+  border: 1.5px solid var(--border-dark);
+  border-radius: 999px;
+  color: var(--text-primary);
+  font-family: inherit;
+  font-size: 15px;
+  font-weight: 600;
+  line-height: 1;
+  cursor: pointer;
+  -webkit-tap-highlight-color: transparent;
+  transition: background 0.15s ease, border-color 0.15s ease, transform 0.12s ease;
+}
+.app-back .el-icon {
+  font-size: 20px;
+}
+.app-back:hover {
+  background: color-mix(in srgb, var(--color-primary) 14%, var(--bg-primary));
+  border-color: var(--color-primary);
+}
+.app-back:active {
+  transform: scale(0.95);
+  background: color-mix(in srgb, var(--color-primary) 24%, var(--bg-primary));
+}
+.app-back--icon {
+  padding: 0;
+}
+
+@media (max-width: 768px) {
+  .app-back {
+    height: 44px;
+    min-width: 44px;
+    font-size: 16px;
+  }
+  .app-back .el-icon {
+    font-size: 24px;
+  }
+}
+
+
+/* P1-3 表格行操作收拢：更多菜单间距与危险项语义色
+   （dropdown-menu 渲染在 body 层，scoped 样式不生效，统一放全局） */
+.row-more {
+  margin-left: 8px;
+  vertical-align: middle;
+}
+.el-dropdown-menu__item.danger-item {
+  color: var(--color-danger);
+}
+.el-dropdown-menu__item.danger-item:hover,
+.el-dropdown-menu__item.danger-item:focus {
+  color: var(--color-danger);
+  background: color-mix(in srgb, var(--color-danger) 8%, var(--bg-primary));
+}
+
+/* 小屏（≤360px）分页收敛：Element Plus 默认 7 个页码 + 前后翻在 320px 会撑出横向滚动
+   （实测听写首页 13 页时 main scrollWidth=336）；只允许换行，不压缩尺寸（F12）。 */
+@media (max-width: 360px) {
+  .el-pagination {
+    flex-wrap: wrap;
+    justify-content: center;
+    row-gap: 4px;
+  }
+  .el-pagination .el-pager {
+    flex-wrap: wrap;
+    height: auto;
+  }
+}

@@ -1,0 +1,73 @@
+{
+  "date": "2026-10-25",
+  "scope": "source-revisions-007、008、009补充核对",
+  "access_note": "部分Cambridge直达页面返回403，实际可见证据为官方站点搜索摘要；未声称完整抓取或全文逐段比对。题目复核记录仍为同一助手自审。",
+  "checks": [
+    {
+      "rule": "宾语从句时态后移非一律强制",
+      "url": "https://learnenglish.britishcouncil.org/free-resources/grammar/b1-b2/reported-speech-statements",
+      "access": "搜索结果摘要",
+      "finding": "仍然真实的信息可保留现在时，也可后移。"
+    },
+    {
+      "rule": "wh主语问句",
+      "url": "https://dictionary.cambridge.org/grammar/british-grammar/wh-questions",
+      "access": "搜索结果摘要",
+      "finding": "疑问词自身作主语时，不按宾语问句添加助动词。"
+    },
+    {
+      "rule": "so that可表示结果",
+      "url": "https://dictionary.cambridge.org/uk/grammar/british-grammar/so-that...",
+      "access": "搜索结果摘要",
+      "finding": "so that除目的外可表示with the result that。"
+    },
+    {
+      "rule": "before先后关系",
+      "url": "https://dictionary.cambridge.org/grammar/british-grammar/by-until",
+      "access": "搜索结果摘要",
+      "finding": "before表示早于被提及的时间或事件。"
+    },
+    {
+      "rule": "限制性状语前置",
+      "url": "https://learnenglish.britishcouncil.org/free-resources/grammar/c1/inversion-after-negative-adverbials",
+      "access": "搜索结果摘要",
+      "finding": "否定状语置首后改变主语与助动词的正常次序。"
+    },
+    {
+      "rule": "状态/动作词义区别",
+      "url": "https://learnenglish.britishcouncil.org/free-resources/grammar/b1-b2/stative-verbs",
+      "access": "搜索结果摘要",
+      "finding": "部分词在状态与动作意义中采用不同形式，应按语境分析。"
+    },
+    {
+      "rule": "不规则三态",
+      "url": "https://dictionary.cambridge.org/grammar/british-grammar/irregular-verbs",
+      "access": "搜索结果摘要",
+      "finding": "beat—beat—beaten与come—came—come显示不同同形位置。"
+    },
+    {
+      "rule": "过去状态是否已结束",
+      "url": "https://learnenglish.britishcouncil.org/free-resources/grammar/english-grammar-reference/past-simple?hc_location=ufi&page=1",
+      "access": "搜索结果摘要",
+      "finding": "说话者可只回顾一个状态的过去片段，不必由过去式单独断言整个状态现在终止。"
+    },
+    {
+      "rule": "完成与否定持续",
+      "url": "https://learnenglish.britishcouncil.org/free-resources/grammar/english-grammar-reference/present-perfect?page=1",
+      "access": "搜索结果摘要",
+      "finding": "否定经历可配for时段，例如一段时间没见；完成式不与同次已结束过去定位直接搭配。"
+    },
+    {
+      "rule": "already非唯一完成",
+      "url": "https://dictionary.cambridge.org/us/grammar/british-grammar/present-perfect-i-have-worked",
+      "access": "搜索结果摘要",
+      "finding": "不同英语变体中already/yet也常配一般过去，不以关键词一概判错。"
+    },
+    {
+      "rule": "by与反身代词",
+      "url": "https://dictionary.cambridge.org/grammar/british-grammar/how-to",
+      "access": "搜索结果摘要",
+      "finding": "by可引出被动执行者；by加反身代词也有独自的含义，需结合语境。"
+    }
+  ]
+}

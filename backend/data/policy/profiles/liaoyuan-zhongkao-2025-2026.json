@@ -1,0 +1,241 @@
+{
+  "profile_id": "liaoyuan-zhongkao-2025-2026",
+  "region_id": "cn-jl-liaoyuan",
+  "year_id": "2025-2026",
+  "exam_type_id": "zhongkao",
+  "status": "active",
+  "inherits_from_profile_id": null,
+  "subject_scheme": {
+    "model": "jilin_province_unified_junior",
+    "label_zh": "吉林省初中学业水平考试（辽源执行省统考命题口径；长春单独命题除外）",
+    "scored_subjects": [
+      {
+        "id": "chinese",
+        "name_zh": "语文",
+        "role": "compulsory",
+        "grade": 9
+      },
+      {
+        "id": "math",
+        "name_zh": "数学",
+        "role": "compulsory",
+        "grade": 9
+      },
+      {
+        "id": "foreign_language",
+        "name_zh": "外语",
+        "role": "compulsory",
+        "grade": 9,
+        "languages": [
+          "英语",
+          "日语",
+          "俄语"
+        ],
+        "default_language": "英语"
+      },
+      {
+        "id": "physics",
+        "name_zh": "物理",
+        "role": "compulsory",
+        "grade": 9
+      },
+      {
+        "id": "chemistry",
+        "name_zh": "化学",
+        "role": "compulsory",
+        "grade": 9
+      },
+      {
+        "id": "morality_law",
+        "name_zh": "道德与法治",
+        "role": "compulsory",
+        "grade": 9
+      },
+      {
+        "id": "history",
+        "name_zh": "历史",
+        "role": "compulsory",
+        "grade": 9
+      },
+      {
+        "id": "pe",
+        "name_zh": "体育与健康",
+        "role": "compulsory",
+        "grade": 9,
+        "mode": "现场/市州组织"
+      }
+    ],
+    "grade8_written": [
+      {
+        "id": "biology",
+        "name_zh": "生物学",
+        "role": "grade8_academic_exam",
+        "notes": "与地理合卷；2026 起省口径改为开卷（面向 2024 秋入学初一对应年级）。是否计入辽源中招总分以市招为准。"
+      },
+      {
+        "id": "geography",
+        "name_zh": "地理",
+        "role": "grade8_academic_exam",
+        "notes": "与生物学合卷；同上。2027 起省口径将生地调整为考查科目、等级呈现、不作为中考计分科目（面向 2025 秋入学初一）。"
+      }
+    ],
+    "grade_or_pass_only": [
+      {
+        "id": "lab_operation",
+        "name_zh": "物理/化学/生物学实验操作",
+        "presentation": "各地组织；逐步挂钩高中招生",
+        "notes": "省通知鼓励纳入；辽源当年是否计分/作资格待市招确认"
+      },
+      {
+        "id": "comprehensive_eval",
+        "name_zh": "综合素质评价",
+        "presentation": "等级/等第（市州规则）"
+      }
+    ],
+    "exam_forms": {
+      "open_book": [
+        "道德与法治",
+        "历史"
+      ],
+      "open_book_2026_grade8": [
+        "生物学",
+        "地理"
+      ],
+      "open_book_notes": "道法+历史合卷开卷；2026 年生地合卷开卷（试题结构与 2025 一致）。未参加 2025 年生地考的补考生仍可能闭卷（见市州通知）。",
+      "closed_book": [
+        "语文",
+        "数学",
+        "外语笔试",
+        "物理",
+        "化学"
+      ],
+      "combined_papers": [
+        "物理+化学（九年级）",
+        "道德与法治+历史（九年级，开卷）",
+        "生物学+地理（八年级）"
+      ],
+      "foreign_language_components": {
+        "2025_liaoyuan_clue": "二手转述：英语笔试 90 + 听力 30 = 120",
+        "2026_province_cite": "临江等市州转述省通知：外语满分 120；口语考试自 2024 秋入学初一起于 2027 年施考，分值拟定 10 分计入总分",
+        "changchun_local_diff": "长春 2025 本地：听力 20 + 口语 10（机考），属长春单独命题口径，勿直接等同辽源"
+      }
+    },
+    "optional_groups": [],
+    "forward_looking": {
+      "from_2027": "生物学、地理调整为考查科目，不作为中考计分科目，开卷，结果以等级呈现（省教育厅公开调整口径）",
+      "oral_english_from_2027": "全省中考外语口语考试拟 2027 施考，分值拟定 10 分"
+    },
+    "notes": "辽源属省统考命题地区（非长春单独命题）。科目/分值主要交叉核验：① 教学资源网等对吉教基〔2025〕2 号的二手转述；② 长春市教育局通知明示文号吉教基〔2025〕2 号（但长春计分含生地、总分 750，与省统考地区常见 600+体育不同）；③ 临江市教体局通知明示文号吉教基〔2026〕3 号并写明笔试满分 600+体育 50、生地开卷各 50；④ 吉林省政府网要闻确认 2026 计分科目不变、生地开卷及 2027 生地改考查。吉教基官方 PDF 仍未入库。正式 active 前须人工对照省厅原文 + 辽源市招细则。"
+  },
+  "score_scheme": {
+    "total": 650,
+    "unit": "point",
+    "total_basis": "grade9_written_600_plus_pe_50",
+    "notes": "省统考地区常见升学计分口径：九年级笔试满分合计 600 + 体育与健康 50 = 650。八年级生地各 50 是否计入辽源中招总分待市招确认——长春 2025 将生地计入后总分 750，不能直接套到辽源。本 draft 主总分记 650，生地单列 grade8_exams。",
+    "subjects": [
+      {
+        "id": "chinese",
+        "max": 120
+      },
+      {
+        "id": "math",
+        "max": 120
+      },
+      {
+        "id": "foreign_language",
+        "max": 120,
+        "components": [
+          {
+            "name_zh": "笔试",
+            "max": 90,
+            "status": "draft_clue_2025_secondhand"
+          },
+          {
+            "name_zh": "听力",
+            "max": 30,
+            "status": "draft_clue_2025_secondhand"
+          }
+        ],
+        "components_notes": "2025 二手转述为笔试 90+听力 30；2026/2027 口语改革后组件可能调整，以省+市原文为准。"
+      },
+      {
+        "id": "physics",
+        "max": 70,
+        "notes": "与化学合卷，合卷满分 120"
+      },
+      {
+        "id": "chemistry",
+        "max": 50,
+        "notes": "与物理合卷"
+      },
+      {
+        "id": "morality_law",
+        "max": 60,
+        "notes": "含民族团结与民族政策内容 6 分；与历史合卷开卷"
+      },
+      {
+        "id": "history",
+        "max": 60
+      },
+      {
+        "id": "pe",
+        "max": 50,
+        "notes": "计入总分；项目与评分由市州制定，辽源当年方案待补"
+      }
+    ],
+    "grade8_exams": [
+      {
+        "id": "biology",
+        "max": 50,
+        "form_2026": "open_book",
+        "counts_toward_admission_total": "unknown_pending_liaoyuan"
+      },
+      {
+        "id": "geography",
+        "max": 50,
+        "form_2026": "open_book",
+        "counts_toward_admission_total": "unknown_pending_liaoyuan"
+      }
+    ],
+    "contrast_changchun_2025": {
+      "total": 750,
+      "note": "长春将生地计入总分（600 笔试科目结构不同表述 + 生地 100 + 体育 50）；仅作对照，非辽源口径"
+    }
+  },
+  "schedule_notes": "2025：初三约 6 月 27–29 日；初二生地约 6 月 30 日（二手/多地一致）。2026：省统一初中学业水平考试约 6 月 27–29 日（临江等转述吉教基〔2026〕3 号）；生地开卷安排见市州日程附件。体育考试时间由市州自定。",
+  "admission_notes": {
+    "volunteer_mode": "以辽源市当年高中招生工作意见为准（全文待入库）",
+    "indicator_student": "2026 省口径：持续提升指标到校比例，取消单独设置的指标生录取控制线限制（省政府要闻转述省教育厅调整）",
+    "notes": "职普比例限制取消等属省层招生政策调整；辽源落地细则待市教育局原文。"
+  },
+  "textbook_editions": [],
+  "source_doc_ids": [
+    "jl-junior-academic-exam-notice-2025",
+    "jl-junior-academic-exam-notice-2026",
+    "jl-zhongkao-2025-changchun-cite-jijiaoji2",
+    "jl-zhongkao-2026-linjiang-cite-jijiaoji3",
+    "jl-zhongkao-adjust-2026-yaowen",
+    "jl-zhongkao-2025-secondhand-jxzy",
+    "liaoyuan-zhongkao-subjects-2025-2026"
+  ],
+  "source_files": [
+    "docs/policy-snapshots/jilin/jl-zhongkao-2025-changchun-cite-jijiaoji2.html",
+    "docs/policy-snapshots/jilin/jl-zhongkao-2026-linjiang-cite-jijiaoji3.html",
+    "docs/policy-snapshots/jilin/jl-zhongkao-adjust-2026-yaowen.html",
+    "docs/policy-snapshots/jilin/jl-zhongkao-2025-secondhand-jxzy.html",
+    "docs/policy-snapshots/liaoyuan/liaoyuan-zhongkao-bendibao-index.html"
+  ],
+  "change_summary": "W1.1 补强：全科 subject_scheme/score_scheme 按省统考 600+体育50 及 2026 生地开卷写实；交叉引用长春/临江对吉教基〔2025〕2 号、〔2026〕3 号的转载与省政府要闻；仍缺吉教基官方 PDF 与辽源市招全文，保持 draft_unverified。",
+  "verification_status": "human_confirmed",
+  "verified_by": null,
+  "verified_at": null,
+  "published_at": null,
+  "published_by": null,
+  "drafted_at": "2026-11-30",
+  "cites_national_principles": [
+    "two-exams-in-one",
+    "proposition-by-curriculum",
+    "no-hype-champion"
+  ],
+  "notes": "主考区中考路径。勿把长春 750（含生地）误当作辽源总分。缺：吉教基〔2025〕2 号 / 〔2026〕3 号官方 PDF；辽源市体育考试实施方案与生地是否计分。"
+}

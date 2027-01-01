@@ -1,0 +1,371 @@
+{
+  "schema_version": 1,
+  "pilot": {
+    "profile_id": "liaoyuan-zhongkao-2025-2026",
+    "subject": "MA",
+    "grade": 7,
+    "note": "一科一考区试点：辽源中考 × 七年级数学"
+  },
+  "bindings": [
+    {
+      "binding_id": "ly-zk-ma-MA-J-7A-L01",
+      "profile_id": "liaoyuan-zhongkao-2025-2026",
+      "knowledge_point_id": "0111cae7-1947-57a2-8697-f455665f4b18",
+      "knowledge_point_code": "MA-J-7A-L01",
+      "knowledge_point_name": "生活 观察",
+      "edition_id": null,
+      "subject": "MA",
+      "grade": 7,
+      "scope_tag": "in_curriculum_not_exam",
+      "demand_level": "unspecified",
+      "evidence_doc_ids": [
+        "liaoyuan-zhongkao-2025-2026"
+      ],
+      "evidence_note": "试点映射：按初中数学课标主干知识点标 required；活动课标 in_curriculum_not_exam。待对照考试说明后 confirmed。",
+      "mapping_status": "candidate",
+      "updated_at": "2026-11-30"
+    },
+    {
+      "binding_id": "ly-zk-ma-MA-J-7A-L02",
+      "profile_id": "liaoyuan-zhongkao-2025-2026",
+      "knowledge_point_id": "89386d5d-53e2-56f1-9521-6493778c013f",
+      "knowledge_point_code": "MA-J-7A-L02",
+      "knowledge_point_name": "活动 思考",
+      "edition_id": null,
+      "subject": "MA",
+      "grade": 7,
+      "scope_tag": "in_curriculum_not_exam",
+      "demand_level": "unspecified",
+      "evidence_doc_ids": [
+        "liaoyuan-zhongkao-2025-2026"
+      ],
+      "evidence_note": "试点映射：按初中数学课标主干知识点标 required；活动课标 in_curriculum_not_exam。待对照考试说明后 confirmed。",
+      "mapping_status": "candidate",
+      "updated_at": "2026-11-30"
+    },
+    {
+      "binding_id": "ly-zk-ma-MA-J-7A-L03",
+      "profile_id": "liaoyuan-zhongkao-2025-2026",
+      "knowledge_point_id": "b6b17324-2a86-5e00-ab7e-a4970f90831e",
+      "knowledge_point_code": "MA-J-7A-L03",
+      "knowledge_point_name": "交流 表达",
+      "edition_id": null,
+      "subject": "MA",
+      "grade": 7,
+      "scope_tag": "in_curriculum_not_exam",
+      "demand_level": "unspecified",
+      "evidence_doc_ids": [
+        "liaoyuan-zhongkao-2025-2026"
+      ],
+      "evidence_note": "试点映射：按初中数学课标主干知识点标 required；活动课标 in_curriculum_not_exam。待对照考试说明后 confirmed。",
+      "mapping_status": "candidate",
+      "updated_at": "2026-11-30"
+    },
+    {
+      "binding_id": "ly-zk-ma-MA-J-7A-L04",
+      "profile_id": "liaoyuan-zhongkao-2025-2026",
+      "knowledge_point_id": "21261fae-86c7-5185-8c72-4e2a89108516",
+      "knowledge_point_code": "MA-J-7A-L04",
+      "knowledge_point_name": "正数与负数",
+      "edition_id": null,
+      "subject": "MA",
+      "grade": 7,
+      "scope_tag": "required",
+      "demand_level": "unspecified",
+      "evidence_doc_ids": [
+        "liaoyuan-zhongkao-2025-2026"
+      ],
+      "evidence_note": "试点映射：按初中数学课标主干知识点标 required；活动课标 in_curriculum_not_exam。待对照考试说明后 confirmed。",
+      "mapping_status": "candidate",
+      "updated_at": "2026-11-30"
+    },
+    {
+      "binding_id": "ly-zk-ma-MA-J-7A-L05",
+      "profile_id": "liaoyuan-zhongkao-2025-2026",
+      "knowledge_point_id": "90e77e4c-84d1-5ed1-968a-c1b72648bb01",
+      "knowledge_point_code": "MA-J-7A-L05",
+      "knowledge_point_name": "数轴",
+      "edition_id": null,
+      "subject": "MA",
+      "grade": 7,
+      "scope_tag": "required",
+      "demand_level": "unspecified",
+      "evidence_doc_ids": [
+        "liaoyuan-zhongkao-2025-2026"
+      ],
+      "evidence_note": "试点映射：按初中数学课标主干知识点标 required；活动课标 in_curriculum_not_exam。待对照考试说明后 confirmed。",
+      "mapping_status": "candidate",
+      "updated_at": "2026-11-30"
+    },
+    {
+      "binding_id": "ly-zk-ma-MA-J-7A-L06",
+      "profile_id": "liaoyuan-zhongkao-2025-2026",
+      "knowledge_point_id": "8cd5fc56-4532-587e-8d98-b9a791d82bcb",
+      "knowledge_point_code": "MA-J-7A-L06",
+      "knowledge_point_name": "绝对值与相反数",
+      "edition_id": null,
+      "subject": "MA",
+      "grade": 7,
+      "scope_tag": "required",
+      "demand_level": "unspecified",
+      "evidence_doc_ids": [
+        "liaoyuan-zhongkao-2025-2026"
+      ],
+      "evidence_note": "试点映射：按初中数学课标主干知识点标 required；活动课标 in_curriculum_not_exam。待对照考试说明后 confirmed。",
+      "mapping_status": "candidate",
+      "updated_at": "2026-11-30"
+    },
+    {
+      "binding_id": "ly-zk-ma-MA-J-7A-L07",
+      "profile_id": "liaoyuan-zhongkao-2025-2026",
+      "knowledge_point_id": "ff0578c9-a992-51b8-9d1f-34c8b699b8ce",
+      "knowledge_point_code": "MA-J-7A-L07",
+      "knowledge_point_name": "有理数的加法与减法",
+      "edition_id": null,
+      "subject": "MA",
+      "grade": 7,
+      "scope_tag": "required",
+      "demand_level": "unspecified",
+      "evidence_doc_ids": [
+        "liaoyuan-zhongkao-2025-2026"
+      ],
+      "evidence_note": "试点映射：按初中数学课标主干知识点标 required；活动课标 in_curriculum_not_exam。待对照考试说明后 confirmed。",
+      "mapping_status": "candidate",
+      "updated_at": "2026-11-30"
+    },
+    {
+      "binding_id": "ly-zk-ma-MA-J-7A-L08",
+      "profile_id": "liaoyuan-zhongkao-2025-2026",
+      "knowledge_point_id": "37fde9ce-16c4-5723-b758-05bbb28b6e86",
+      "knowledge_point_code": "MA-J-7A-L08",
+      "knowledge_point_name": "有理数的乘法与除法",
+      "edition_id": null,
+      "subject": "MA",
+      "grade": 7,
+      "scope_tag": "required",
+      "demand_level": "unspecified",
+      "evidence_doc_ids": [
+        "liaoyuan-zhongkao-2025-2026"
+      ],
+      "evidence_note": "试点映射：按初中数学课标主干知识点标 required；活动课标 in_curriculum_not_exam。待对照考试说明后 confirmed。",
+      "mapping_status": "candidate",
+      "updated_at": "2026-11-30"
+    },
+    {
+      "binding_id": "ly-zk-ma-MA-J-7A-L09",
+      "profile_id": "liaoyuan-zhongkao-2025-2026",
+      "knowledge_point_id": "6e7d87fb-89eb-58af-af1c-ecdf34d8e88f",
+      "knowledge_point_code": "MA-J-7A-L09",
+      "knowledge_point_name": "有理数的乘方",
+      "edition_id": null,
+      "subject": "MA",
+      "grade": 7,
+      "scope_tag": "unknown",
+      "demand_level": "unspecified",
+      "evidence_doc_ids": [
+        "liaoyuan-zhongkao-2025-2026"
+      ],
+      "evidence_note": "试点映射：按初中数学课标主干知识点标 required；活动课标 in_curriculum_not_exam。待对照考试说明后 confirmed。",
+      "mapping_status": "candidate",
+      "updated_at": "2026-11-30"
+    },
+    {
+      "binding_id": "ly-zk-ma-MA-J-7A-L10",
+      "profile_id": "liaoyuan-zhongkao-2025-2026",
+      "knowledge_point_id": "34aa2efb-1c4a-5ef8-b61e-23e3317455d3",
+      "knowledge_point_code": "MA-J-7A-L10",
+      "knowledge_point_name": "有理数的混合运算",
+      "edition_id": null,
+      "subject": "MA",
+      "grade": 7,
+      "scope_tag": "unknown",
+      "demand_level": "unspecified",
+      "evidence_doc_ids": [
+        "liaoyuan-zhongkao-2025-2026"
+      ],
+      "evidence_note": "试点映射：按初中数学课标主干知识点标 required；活动课标 in_curriculum_not_exam。待对照考试说明后 confirmed。",
+      "mapping_status": "candidate",
+      "updated_at": "2026-11-30"
+    },
+    {
+      "binding_id": "ly-zk-ma-MA-J-7A-L11",
+      "profile_id": "liaoyuan-zhongkao-2025-2026",
+      "knowledge_point_id": "841b3bc5-8677-5df4-bc2f-533102399c8b",
+      "knowledge_point_code": "MA-J-7A-L11",
+      "knowledge_point_name": "字母表示数",
+      "edition_id": null,
+      "subject": "MA",
+      "grade": 7,
+      "scope_tag": "required",
+      "demand_level": "unspecified",
+      "evidence_doc_ids": [
+        "liaoyuan-zhongkao-2025-2026"
+      ],
+      "evidence_note": "试点映射：按初中数学课标主干知识点标 required；活动课标 in_curriculum_not_exam。待对照考试说明后 confirmed。",
+      "mapping_status": "candidate",
+      "updated_at": "2026-11-30"
+    },
+    {
+      "binding_id": "ly-zk-ma-MA-J-7A-L12",
+      "profile_id": "liaoyuan-zhongkao-2025-2026",
+      "knowledge_point_id": "1fbb8e03-7a93-5378-aa39-e2261b95755f",
+      "knowledge_point_code": "MA-J-7A-L12",
+      "knowledge_point_name": "代数式的概念",
+      "edition_id": null,
+      "subject": "MA",
+      "grade": 7,
+      "scope_tag": "required",
+      "demand_level": "unspecified",
+      "evidence_doc_ids": [
+        "liaoyuan-zhongkao-2025-2026"
+      ],
+      "evidence_note": "试点映射：按初中数学课标主干知识点标 required；活动课标 in_curriculum_not_exam。待对照考试说明后 confirmed。",
+      "mapping_status": "candidate",
+      "updated_at": "2026-11-30"
+    },
+    {
+      "binding_id": "ly-zk-ma-MA-J-7A-L13",
+      "profile_id": "liaoyuan-zhongkao-2025-2026",
+      "knowledge_point_id": "6702294d-07b1-5119-82d3-d2d894670ec0",
+      "knowledge_point_code": "MA-J-7A-L13",
+      "knowledge_point_name": "整式的加减",
+      "edition_id": null,
+      "subject": "MA",
+      "grade": 7,
+      "scope_tag": "required",
+      "demand_level": "unspecified",
+      "evidence_doc_ids": [
+        "liaoyuan-zhongkao-2025-2026"
+      ],
+      "evidence_note": "试点映射：按初中数学课标主干知识点标 required；活动课标 in_curriculum_not_exam。待对照考试说明后 confirmed。",
+      "mapping_status": "candidate",
+      "updated_at": "2026-11-30"
+    },
+    {
+      "binding_id": "ly-zk-ma-MA-J-7A-L14",
+      "profile_id": "liaoyuan-zhongkao-2025-2026",
+      "knowledge_point_id": "d8350b70-3cab-5fe8-ad3f-24f3ee9ad40f",
+      "knowledge_point_code": "MA-J-7A-L14",
+      "knowledge_point_name": "等式与方程",
+      "edition_id": null,
+      "subject": "MA",
+      "grade": 7,
+      "scope_tag": "required",
+      "demand_level": "unspecified",
+      "evidence_doc_ids": [
+        "liaoyuan-zhongkao-2025-2026"
+      ],
+      "evidence_note": "试点映射：按初中数学课标主干知识点标 required；活动课标 in_curriculum_not_exam。待对照考试说明后 confirmed。",
+      "mapping_status": "candidate",
+      "updated_at": "2026-11-30"
+    },
+    {
+      "binding_id": "ly-zk-ma-MA-J-7A-L15",
+      "profile_id": "liaoyuan-zhongkao-2025-2026",
+      "knowledge_point_id": "0fd333e7-df09-5e7b-81f4-c6bf14fa1969",
+      "knowledge_point_code": "MA-J-7A-L15",
+      "knowledge_point_name": "一元一次方程及其解法",
+      "edition_id": null,
+      "subject": "MA",
+      "grade": 7,
+      "scope_tag": "required",
+      "demand_level": "unspecified",
+      "evidence_doc_ids": [
+        "liaoyuan-zhongkao-2025-2026"
+      ],
+      "evidence_note": "试点映射：按初中数学课标主干知识点标 required；活动课标 in_curriculum_not_exam。待对照考试说明后 confirmed。",
+      "mapping_status": "candidate",
+      "updated_at": "2026-11-30"
+    },
+    {
+      "binding_id": "ly-zk-ma-MA-J-7A-L16",
+      "profile_id": "liaoyuan-zhongkao-2025-2026",
+      "knowledge_point_id": "eeec9693-cc08-5776-8200-dc587aee0e9c",
+      "knowledge_point_code": "MA-J-7A-L16",
+      "knowledge_point_name": "用一元一次方程解决问题",
+      "edition_id": null,
+      "subject": "MA",
+      "grade": 7,
+      "scope_tag": "required",
+      "demand_level": "unspecified",
+      "evidence_doc_ids": [
+        "liaoyuan-zhongkao-2025-2026"
+      ],
+      "evidence_note": "试点映射：按初中数学课标主干知识点标 required；活动课标 in_curriculum_not_exam。待对照考试说明后 confirmed。",
+      "mapping_status": "candidate",
+      "updated_at": "2026-11-30"
+    },
+    {
+      "binding_id": "ly-zk-ma-MA-J-7A-L17",
+      "profile_id": "liaoyuan-zhongkao-2025-2026",
+      "knowledge_point_id": "cb91ccdc-9725-5ce7-bc46-bc18072ef419",
+      "knowledge_point_code": "MA-J-7A-L17",
+      "knowledge_point_name": "观察 抽象",
+      "edition_id": null,
+      "subject": "MA",
+      "grade": 7,
+      "scope_tag": "in_curriculum_not_exam",
+      "demand_level": "unspecified",
+      "evidence_doc_ids": [
+        "liaoyuan-zhongkao-2025-2026"
+      ],
+      "evidence_note": "试点映射：按初中数学课标主干知识点标 required；活动课标 in_curriculum_not_exam。待对照考试说明后 confirmed。",
+      "mapping_status": "candidate",
+      "updated_at": "2026-11-30"
+    },
+    {
+      "binding_id": "ly-zk-ma-MA-J-7A-L18",
+      "profile_id": "liaoyuan-zhongkao-2025-2026",
+      "knowledge_point_id": "b0523e7d-fb4a-565f-9082-aac0b1ff272f",
+      "knowledge_point_code": "MA-J-7A-L18",
+      "knowledge_point_name": "运动 想象",
+      "edition_id": null,
+      "subject": "MA",
+      "grade": 7,
+      "scope_tag": "in_curriculum_not_exam",
+      "demand_level": "unspecified",
+      "evidence_doc_ids": [
+        "liaoyuan-zhongkao-2025-2026"
+      ],
+      "evidence_note": "试点映射：按初中数学课标主干知识点标 required；活动课标 in_curriculum_not_exam。待对照考试说明后 confirmed。",
+      "mapping_status": "candidate",
+      "updated_at": "2026-11-30"
+    },
+    {
+      "binding_id": "ly-zk-ma-MA-J-7A-L19",
+      "profile_id": "liaoyuan-zhongkao-2025-2026",
+      "knowledge_point_id": "11f828bd-5652-5205-8a38-5c7522785186",
+      "knowledge_point_code": "MA-J-7A-L19",
+      "knowledge_point_name": "转化 表达",
+      "edition_id": null,
+      "subject": "MA",
+      "grade": 7,
+      "scope_tag": "in_curriculum_not_exam",
+      "demand_level": "unspecified",
+      "evidence_doc_ids": [
+        "liaoyuan-zhongkao-2025-2026"
+      ],
+      "evidence_note": "试点映射：按初中数学课标主干知识点标 required；活动课标 in_curriculum_not_exam。待对照考试说明后 confirmed。",
+      "mapping_status": "candidate",
+      "updated_at": "2026-11-30"
+    },
+    {
+      "binding_id": "ly-zk-ma-MA-J-7A-L20",
+      "profile_id": "liaoyuan-zhongkao-2025-2026",
+      "knowledge_point_id": "0d75ff98-ddc3-51ec-8acd-6c5b157b99d6",
+      "knowledge_point_code": "MA-J-7A-L20",
+      "knowledge_point_name": "直线、射线、线段",
+      "edition_id": null,
+      "subject": "MA",
+      "grade": 7,
+      "scope_tag": "required",
+      "demand_level": "unspecified",
+      "evidence_doc_ids": [
+        "liaoyuan-zhongkao-2025-2026"
+      ],
+      "evidence_note": "试点映射：按初中数学课标主干知识点标 required；活动课标 in_curriculum_not_exam。待对照考试说明后 confirmed。",
+      "mapping_status": "candidate",
+      "updated_at": "2026-11-30"
+    }
+  ]
+}

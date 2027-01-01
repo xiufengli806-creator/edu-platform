@@ -1,0 +1,1741 @@
+{
+  "generated_at": "2026-10-27T10:25:00",
+  "source": "inventory-coverage.json",
+  "total": 270,
+  "batch_size": 18,
+  "batch_count": 16,
+  "batches": [
+    {
+      "batch": "EN-B01",
+      "dimension": "vocabulary",
+      "count": 18,
+      "items": [
+        {
+          "id": "3755730e-10b0-4ac6-b855-aba6aaa93cd4",
+          "code": "EN-025AEFA0",
+          "name": "U1·餐厅相关",
+          "unit": "U01"
+        },
+        {
+          "id": "0ad7eecf-b1f5-4faa-b0ea-3e34e78a7a6c",
+          "code": "EN-0F689199",
+          "name": "U1·教室环境",
+          "unit": "U01"
+        },
+        {
+          "id": "25bcdc9a-b802-4bf7-98f6-c07148a3a3db",
+          "code": "EN-195C18E0",
+          "name": "U1·马戏团与俄罗斯相关",
+          "unit": "U01"
+        },
+        {
+          "id": "86aa47a5-8dec-432b-a65d-f87fad4341fe",
+          "code": "EN-38FA347F",
+          "name": "U1·look at her ...等短语",
+          "unit": "U01"
+        },
+        {
+          "id": "e46d5fa6-16d5-4b9d-aa9f-3f8ed9b0e661",
+          "code": "EN-3B47F527",
+          "name": "U1·食物描述",
+          "unit": "U01"
+        },
+        {
+          "id": "1acf6225-a0c9-4337-a644-df2c4ace49fb",
+          "code": "EN-3F202AA3",
+          "name": "U1·日常作息",
+          "unit": "U01"
+        },
+        {
+          "id": "b0a8b057-018f-448c-99e9-e6236f66ec88",
+          "code": "EN-4FAF0542",
+          "name": "U1·餐具",
+          "unit": "U01"
+        },
+        {
+          "id": "83fdb404-9471-4bff-b6fc-3446d84edc13",
+          "code": "EN-56CCAFFB",
+          "name": "U1·乡村环境",
+          "unit": "U01"
+        },
+        {
+          "id": "27102ee9-7d2e-4a0d-a05e-8537f28515ea",
+          "code": "EN-84A89F47",
+          "name": "U1·Can I have t...等短语",
+          "unit": "U01"
+        },
+        {
+          "id": "f786962f-d611-4b0e-936e-ddd7bfe1ad8d",
+          "code": "EN-8BCEAA95",
+          "name": "U1·时间表达",
+          "unit": "U01"
+        },
+        {
+          "id": "81a3afda-dd60-48be-8be7-adc23371a023",
+          "code": "EN-8EA70CDC",
+          "name": "U1·What time is...等短语",
+          "unit": "U01"
+        },
+        {
+          "id": "7d9f134b-817f-484e-9286-7fb12c64ba8f",
+          "code": "EN-A351D2A7",
+          "name": "U1·教室物品与人物",
+          "unit": "U01"
+        },
+        {
+          "id": "3defc64e-e355-4d26-8245-8c33197bbbac",
+          "code": "EN-B96EAE47",
+          "name": "U1·in the class...等短语",
+          "unit": "U01"
+        },
+        {
+          "id": "380a306b-8b17-472a-bbc5-6ba1c0afe763",
+          "code": "EN-E2BA189B",
+          "name": "U1·农场动物",
+          "unit": "U01"
+        },
+        {
+          "id": "d3c117d1-485c-4020-bc9f-9ba3eddfed9e",
+          "code": "EN-E58C3FD0",
+          "name": "U1·跨学科与文学词汇",
+          "unit": "U01"
+        },
+        {
+          "id": "6c629d50-d993-4d10-af89-c7f254a9942f",
+          "code": "EN-1AD3A8D3",
+          "name": "U2·家庭成员",
+          "unit": "U02"
+        },
+        {
+          "id": "50fbfc77-bd14-4327-b154-5ffa3c4d2c39",
+          "code": "EN-22D397ED",
+          "name": "U2·my family等短语",
+          "unit": "U02"
+        },
+        {
+          "id": "946c0391-a31c-46c1-a2e3-ef28c735f10a",
+          "code": "EN-378B9FC6",
+          "name": "U2·have a party等短语",
+          "unit": "U02"
+        }
+      ]
+    },
+    {
+      "batch": "EN-B02",
+      "dimension": "vocabulary",
+      "count": 18,
+      "items": [
+        {
+          "id": "605c898d-5223-4742-8ded-16e7df6aaa48",
+          "code": "EN-4D2DB59F",
+          "name": "U2·We got here ...等短语",
+          "unit": "U02"
+        },
+        {
+          "id": "b31b5092-89f0-433c-b06b-972cde12c428",
+          "code": "EN-4E16661C",
+          "name": "U2·生日派对",
+          "unit": "U02"
+        },
+        {
+          "id": "c52911ab-88d0-44f6-a37a-a74714134668",
+          "code": "EN-5AEAE7C8",
+          "name": "U2·房屋物品",
+          "unit": "U02"
+        },
+        {
+          "id": "6531d3a1-a62e-4790-bdcc-c580559438c4",
+          "code": "EN-63FC8360",
+          "name": "U2·过去时时间词与澳大利亚",
+          "unit": "U02"
+        },
+        {
+          "id": "dab21de3-35d0-4b08-bb2f-e14d56c974da",
+          "code": "EN-773CDF92",
+          "name": "U2·食物与烹饪",
+          "unit": "U02"
+        },
+        {
+          "id": "f321d907-b3c8-4342-9cc2-1ddb47d346f8",
+          "code": "EN-9BEE48FD",
+          "name": "U2·食物与动作",
+          "unit": "U02"
+        },
+        {
+          "id": "31679885-f2a8-4445-a498-48e201bd1512",
+          "code": "EN-AAD189C8",
+          "name": "U2·派对",
+          "unit": "U02"
+        },
+        {
+          "id": "14044ff0-23bc-411b-8c72-1f791c604c8d",
+          "code": "EN-D0C4A4D7",
+          "name": "U2·职业词汇",
+          "unit": "U02"
+        },
+        {
+          "id": "de187b9a-702d-4b51-acef-2494b07501a4",
+          "code": "EN-EDDE5AC6",
+          "name": "U2·环境保护",
+          "unit": "U02"
+        },
+        {
+          "id": "d2b122cf-aaa6-49c3-9ef2-52d8aafb7227",
+          "code": "EN-F2DC97EF",
+          "name": "U2·动物",
+          "unit": "U02"
+        },
+        {
+          "id": "422fc37d-5345-4461-be2c-0ac36483dc98",
+          "code": "EN-F436A747",
+          "name": "U2·have a party等短语",
+          "unit": "U02"
+        },
+        {
+          "id": "9e7a252b-f78e-47ff-b623-d6226633a227",
+          "code": "EN-FD2C34C4",
+          "name": "U2·能力相关词汇",
+          "unit": "U02"
+        },
+        {
+          "id": "86e5224d-d7e8-4a34-9db6-7fd13d3cca0a",
+          "code": "EN-11AB7CA1",
+          "name": "U3·房间与家具",
+          "unit": "U03"
+        },
+        {
+          "id": "4b46ae6d-771f-4ea9-9c5e-170aedc8bac9",
+          "code": "EN-4A16B09F",
+          "name": "U3·职业",
+          "unit": "U03"
+        },
+        {
+          "id": "4e1664bd-b09c-4f97-98ae-2ab91918633d",
+          "code": "EN-66596776",
+          "name": "U3·家居用品",
+          "unit": "U03"
+        },
+        {
+          "id": "1da0741d-49aa-4d1a-b2aa-5866994ef21a",
+          "code": "EN-790D1E7F",
+          "name": "U3·庆祝",
+          "unit": "U03"
+        },
+        {
+          "id": "5b913c0e-6c15-465e-aa5e-413c393fae9b",
+          "code": "EN-79FA5892",
+          "name": "U3·动作与比赛",
+          "unit": "U03"
+        },
+        {
+          "id": "0587cbce-bed3-42d2-be79-e1473f6ae42e",
+          "code": "EN-9826C0A7",
+          "name": "U3·形容词",
+          "unit": "U03"
+        }
+      ]
+    },
+    {
+      "batch": "EN-B03",
+      "dimension": "vocabulary",
+      "count": 18,
+      "items": [
+        {
+          "id": "0c04db7b-7920-4717-9d76-ff727ad0d113",
+          "code": "EN-A08C2575",
+          "name": "U3·celebrate Ca...等短语",
+          "unit": "U03"
+        },
+        {
+          "id": "a0bec190-ceb9-4d42-967f-96d94709758c",
+          "code": "EN-AABD2AC1",
+          "name": "U3·work in a ho...等短语",
+          "unit": "U03"
+        },
+        {
+          "id": "8c150814-972d-4cdf-9a0e-fd83c9789010",
+          "code": "EN-AE3ADF1A",
+          "name": "U3·庆祝活动",
+          "unit": "U03"
+        },
+        {
+          "id": "020f0695-f3c1-4238-b4db-c0e953bcb0c2",
+          "code": "EN-D470099B",
+          "name": "U3·现在完成时动词",
+          "unit": "U03"
+        },
+        {
+          "id": "3943309c-b318-4717-addb-77b66d22b9b2",
+          "code": "EN-E72B5CE1",
+          "name": "U3·in the bedroom等短语",
+          "unit": "U03"
+        },
+        {
+          "id": "b5e190bd-fa86-4ce6-94c8-df99a6223f92",
+          "code": "EN-F8016675",
+          "name": "U3·外貌描述",
+          "unit": "U03"
+        },
+        {
+          "id": "ae392a2b-5da8-42f6-b024-3501979fc5c8",
+          "code": "EN-F8AE47B1",
+          "name": "U3·We've won ou...等短语",
+          "unit": "U03"
+        },
+        {
+          "id": "e1ba5609-f67c-4e66-8f93-94a126473b1e",
+          "code": "EN-177E1273",
+          "name": "U4·like chocolate等短语",
+          "unit": "U04"
+        },
+        {
+          "id": "07a4d054-e386-4c63-805e-8cd254ce786d",
+          "code": "EN-19CA47E9",
+          "name": "U4·日常动词",
+          "unit": "U04"
+        },
+        {
+          "id": "3ec7287d-e7bb-4ad4-95fb-9c31c78e46c0",
+          "code": "EN-269FBC54",
+          "name": "U4·食物与饮料",
+          "unit": "U04"
+        },
+        {
+          "id": "e50eb899-0150-4ee9-8f1d-144e581b8b78",
+          "code": "EN-31D65FE3",
+          "name": "U4·家庭成员扩展",
+          "unit": "U04"
+        },
+        {
+          "id": "8b3c108e-08b9-41ac-bbdd-e697d3d62cb0",
+          "code": "EN-339D90D8",
+          "name": "U4·prepare lunch等短语",
+          "unit": "U04"
+        },
+        {
+          "id": "73edc1fe-58a5-4929-86d6-2d6cdc4f1fb6",
+          "code": "EN-374FCF9B",
+          "name": "U4·用餐词汇",
+          "unit": "U04"
+        },
+        {
+          "id": "c6caa9f8-52f7-4f56-81b8-6aa6d6a23a94",
+          "code": "EN-453806AE",
+          "name": "U4·自然特征",
+          "unit": "U04"
+        },
+        {
+          "id": "f243bcda-c2ca-4be6-bced-b11b29ccd62f",
+          "code": "EN-71BC4221",
+          "name": "U4·in the jungle等短语",
+          "unit": "U04"
+        },
+        {
+          "id": "7b0e08d1-1062-4f3b-ba8b-aab498cc1358",
+          "code": "EN-99F7D2FD",
+          "name": "U4·家用电器",
+          "unit": "U04"
+        },
+        {
+          "id": "833d5f07-0149-45d3-89e1-e5de2dcc4470",
+          "code": "EN-E6B89D62",
+          "name": "U4·冬季活动",
+          "unit": "U04"
+        },
+        {
+          "id": "b9fa8dca-17cb-4b6a-b117-279a53e88fdf",
+          "code": "EN-EF3C1D9F",
+          "name": "U4·形容词与动作",
+          "unit": "U04"
+        }
+      ]
+    },
+    {
+      "batch": "EN-B04",
+      "dimension": "vocabulary",
+      "count": 18,
+      "items": [
+        {
+          "id": "1c23abc9-1179-4ea7-a303-31ed588de156",
+          "code": "EN-F416FE76",
+          "name": "U4·形容词及比较级",
+          "unit": "U04"
+        },
+        {
+          "id": "9ea77c1a-4540-4111-99aa-97b294e6319f",
+          "code": "EN-F47AA5EC",
+          "name": "U4·a family photo等短语",
+          "unit": "U04"
+        },
+        {
+          "id": "5699fa59-fb28-470f-bc08-054fd8088040",
+          "code": "EN-1A1C498B",
+          "name": "U5·地理",
+          "unit": "U05"
+        },
+        {
+          "id": "2da9c95d-00ab-474c-aae4-58956c6852f4",
+          "code": "EN-40949C34",
+          "name": "U5·play football等短语",
+          "unit": "U05"
+        },
+        {
+          "id": "c25b4ca4-9a5c-4a90-9766-2679e91949de",
+          "code": "EN-56F4A605",
+          "name": "U5·电影制作",
+          "unit": "U05"
+        },
+        {
+          "id": "e555120f-d328-4322-89f0-78f2e0d8dc68",
+          "code": "EN-6C320F39",
+          "name": "U5·have breakfast等短语",
+          "unit": "U05"
+        },
+        {
+          "id": "2274f3f4-296d-417d-975f-e51effc700bf",
+          "code": "EN-7DBF64AA",
+          "name": "U5·运动与游戏",
+          "unit": "U05"
+        },
+        {
+          "id": "52b8b2fb-7cc3-4b2f-8b4d-97f42d7c6667",
+          "code": "EN-80C8C5D3",
+          "name": "U5·水果蔬菜",
+          "unit": "U05"
+        },
+        {
+          "id": "c6ce92c8-1b4e-48d6-99fd-545b7ae79582",
+          "code": "EN-99E0272C",
+          "name": "U5·饮料",
+          "unit": "U05"
+        },
+        {
+          "id": "1fda96df-8b12-407d-bb21-25160fad13eb",
+          "code": "EN-B1B3FF85",
+          "name": "U5·日常活动",
+          "unit": "U05"
+        },
+        {
+          "id": "e2c5958f-dc3e-43b5-950a-ebc5f777c59a",
+          "code": "EN-B3C8E226",
+          "name": "U5·make all day...等短语",
+          "unit": "U05"
+        },
+        {
+          "id": "d94a8b51-bdaa-4d09-961a-2144fda26a82",
+          "code": "EN-DC27B8CD",
+          "name": "U5·材料",
+          "unit": "U05"
+        },
+        {
+          "id": "2ea97842-030e-4bff-bf46-645c79f5d2ae",
+          "code": "EN-F7297295",
+          "name": "U5·气候带",
+          "unit": "U05"
+        },
+        {
+          "id": "7e577de3-fa54-4c87-85d6-da60d7a1eb2a",
+          "code": "EN-F89FE90E",
+          "name": "U5·食物",
+          "unit": "U05"
+        },
+        {
+          "id": "6e346d8b-7aa5-4a06-be1e-5b1bb361df67",
+          "code": "EN-FB36A0E6",
+          "name": "U5·an imaginary...等短语",
+          "unit": "U05"
+        },
+        {
+          "id": "6f356cbf-fd88-4e7e-9fc0-42ec60f25ac6",
+          "code": "EN-12966861",
+          "name": "U6·学校科目",
+          "unit": "U06"
+        },
+        {
+          "id": "aa66d22e-d28d-4f2a-8b72-b8d95b31df17",
+          "code": "EN-16E0B46F",
+          "name": "U6·学校活动与用品",
+          "unit": "U06"
+        },
+        {
+          "id": "ca7b7da7-ff9a-468b-b058-7e3743c31583",
+          "code": "EN-2859FDB7",
+          "name": "U6·by bus等短语",
+          "unit": "U06"
+        }
+      ]
+    },
+    {
+      "batch": "EN-B05",
+      "dimension": "vocabulary",
+      "count": 18,
+      "items": [
+        {
+          "id": "c4347a35-348d-42cc-b2c4-ccee09fc70da",
+          "code": "EN-28C6CE60",
+          "name": "U6·职业",
+          "unit": "U06"
+        },
+        {
+          "id": "9542344f-00ea-45c6-a811-071e1787aa38",
+          "code": "EN-2AE18388",
+          "name": "U6·do our proje...等短语",
+          "unit": "U06"
+        },
+        {
+          "id": "3fda6d44-7c17-423e-9400-baa15f1c80cd",
+          "code": "EN-312CBB73",
+          "name": "U6·星期",
+          "unit": "U06"
+        },
+        {
+          "id": "4e535483-1cba-40e2-bbaf-ec6c6a82fe2a",
+          "code": "EN-31512FEB",
+          "name": "U6·交通工具",
+          "unit": "U06"
+        },
+        {
+          "id": "cf059512-9ca0-486d-9795-cd297628dcbf",
+          "code": "EN-602DCDC3",
+          "name": "U6·学校科目",
+          "unit": "U06"
+        },
+        {
+          "id": "b55cffc5-72f9-4028-8568-e60ce3fa9677",
+          "code": "EN-8166B044",
+          "name": "U6·工作场所与机器人",
+          "unit": "U06"
+        },
+        {
+          "id": "494e6adc-11b2-4ec9-b44b-614900f89d11",
+          "code": "EN-9F181738",
+          "name": "U6·日常活动",
+          "unit": "U06"
+        },
+        {
+          "id": "c0756d0d-6824-4b21-bc5a-e868409cd0ba",
+          "code": "EN-BDA28A15",
+          "name": "U6·the person w...等短语",
+          "unit": "U06"
+        },
+        {
+          "id": "a2e96a5a-b61b-471c-bc4f-cfc9823ad30f",
+          "code": "EN-BF293CC5",
+          "name": "U6·形容词",
+          "unit": "U06"
+        },
+        {
+          "id": "7f750856-91a9-4735-a635-0cef52836231",
+          "code": "EN-D6C1A2F8",
+          "name": "U6·时间表达",
+          "unit": "U06"
+        },
+        {
+          "id": "80dfdf7d-ecbc-4adb-b423-85bbc242dd4b",
+          "code": "EN-E482C42A",
+          "name": "U6·旅行相关",
+          "unit": "U06"
+        },
+        {
+          "id": "b974ef47-31ac-405b-a4fd-b096fe6bda21",
+          "code": "EN-E4899D8B",
+          "name": "U6·at 7 o'clock等短语",
+          "unit": "U06"
+        },
+        {
+          "id": "9f679455-934a-4665-9641-1a1f4060c6f0",
+          "code": "EN-00E86599",
+          "name": "U7·It's sunny.等短语",
+          "unit": "U07"
+        },
+        {
+          "id": "7adb58b8-0e08-4b80-9a21-84cc828fb6a3",
+          "code": "EN-0569F4E0",
+          "name": "U7·常见动物",
+          "unit": "U07"
+        },
+        {
+          "id": "5011c0f8-f962-40d6-881b-4639fd94206c",
+          "code": "EN-09FD144D",
+          "name": "U7·月份",
+          "unit": "U07"
+        },
+        {
+          "id": "b1416ebd-50f8-4ad4-8f54-0930c2344c43",
+          "code": "EN-1219948B",
+          "name": "U7·when I grow up等短语",
+          "unit": "U07"
+        },
+        {
+          "id": "6c65b288-7543-4205-a920-e110af353032",
+          "code": "EN-1EBF4193",
+          "name": "U7·野生动物",
+          "unit": "U07"
+        },
+        {
+          "id": "c8d1c63f-f9df-46ed-a559-e2790df4b656",
+          "code": "EN-4BD0A607",
+          "name": "U7·季节",
+          "unit": "U07"
+        }
+      ]
+    },
+    {
+      "batch": "EN-B06",
+      "dimension": "vocabulary",
+      "count": 18,
+      "items": [
+        {
+          "id": "e1210928-779e-46f5-b558-1a92d8fcaffa",
+          "code": "EN-5625C34C",
+          "name": "U7·俱乐部活动与旅行",
+          "unit": "U07"
+        },
+        {
+          "id": "f82286f2-3d60-4871-913a-167d514f97a5",
+          "code": "EN-6A718102",
+          "name": "U7·天气",
+          "unit": "U07"
+        },
+        {
+          "id": "7967329b-2cc4-46b4-972e-1e899cb434b5",
+          "code": "EN-6EE6D5D3",
+          "name": "U7·a big elephant等短语",
+          "unit": "U07"
+        },
+        {
+          "id": "881aa09d-7237-4042-942e-6b221417c2c4",
+          "code": "EN-8C34F883",
+          "name": "U7·身体部位",
+          "unit": "U07"
+        },
+        {
+          "id": "ccd09d9f-d6e9-4030-97c8-da77be0dc913",
+          "code": "EN-AD2BC549",
+          "name": "U7·an old gate等短语",
+          "unit": "U07"
+        },
+        {
+          "id": "6a889ebd-6af7-4407-bad5-72966b620585",
+          "code": "EN-BFBD9EA9",
+          "name": "U7·过去物品",
+          "unit": "U07"
+        },
+        {
+          "id": "af4ac631-03a5-4832-866b-762387c29c07",
+          "code": "EN-DAACEB84",
+          "name": "U7·职业",
+          "unit": "U07"
+        },
+        {
+          "id": "677668a5-0562-4a7a-b03f-073a47453e40",
+          "code": "EN-E41F8D9F",
+          "name": "U7·太空",
+          "unit": "U07"
+        },
+        {
+          "id": "fcb98027-f6cf-4b20-9e4e-21cc81ad7247",
+          "code": "EN-1DD2488F",
+          "name": "U8·go into space等短语",
+          "unit": "U08"
+        },
+        {
+          "id": "d067bc0d-620c-4933-9156-c57e8771a0c1",
+          "code": "EN-1F4055FE",
+          "name": "U8·城镇地点",
+          "unit": "U08"
+        },
+        {
+          "id": "dd459cd5-b226-4722-8e13-5f3804de77cc",
+          "code": "EN-2D8C280E",
+          "name": "U8·过去时不规则动词",
+          "unit": "U08"
+        },
+        {
+          "id": "03f6f5ec-deb5-4578-a573-8a320a624141",
+          "code": "EN-42F08426",
+          "name": "U8·天气与活动",
+          "unit": "U08"
+        },
+        {
+          "id": "1396c532-9d90-4f4c-a90f-aa83dc41437d",
+          "code": "EN-5C7F101F",
+          "name": "U8·交通工具",
+          "unit": "U08"
+        },
+        {
+          "id": "3dcb600d-05a9-4d27-a099-a20f1e2bb252",
+          "code": "EN-6557A9C6",
+          "name": "U8·城镇设施",
+          "unit": "U08"
+        },
+        {
+          "id": "329cc00a-6a57-4f25-a799-ace686a6d256",
+          "code": "EN-94C4BB5E",
+          "name": "U8·方位词汇",
+          "unit": "U08"
+        },
+        {
+          "id": "92b687a8-8d0c-4dd5-bd73-dce31a337d0c",
+          "code": "EN-963C147A",
+          "name": "U8·did a lot of...等短语",
+          "unit": "U08"
+        },
+        {
+          "id": "19ff0596-6cf2-46d5-902e-7ed49fdbdb8a",
+          "code": "EN-9B1EFB2B",
+          "name": "U8·take my umbr...等短语",
+          "unit": "U08"
+        },
+        {
+          "id": "7fd3f7a7-b053-40ee-b976-a10f761f1886",
+          "code": "EN-B9630D4F",
+          "name": "U8·太空",
+          "unit": "U08"
+        }
+      ]
+    },
+    {
+      "batch": "EN-B07",
+      "dimension": "vocabulary",
+      "count": 17,
+      "items": [
+        {
+          "id": "d757f8d3-6bdc-4599-9ae2-d9792acdf2f1",
+          "code": "EN-D13B92F0",
+          "name": "U8·城镇地点",
+          "unit": "U08"
+        },
+        {
+          "id": "f7d0f3d6-7fd3-4830-803d-1ceb12d100e7",
+          "code": "EN-D8D09A5F",
+          "name": "U8·时间短语",
+          "unit": "U08"
+        },
+        {
+          "id": "7e0d8739-bbde-463d-9458-c3d31f99d531",
+          "code": "EN-D91A56A4",
+          "name": "U8·next to the ...等短语",
+          "unit": "U08"
+        },
+        {
+          "id": "192dc8de-03c8-4843-a625-20b650d4c2b0",
+          "code": "EN-DA23B3E1",
+          "name": "U8·太空设备",
+          "unit": "U08"
+        },
+        {
+          "id": "117810bb-dfc9-4a57-8a8e-aa87efbc34ef",
+          "code": "EN-11A7472E",
+          "name": "U9·冒险与世界",
+          "unit": "U09"
+        },
+        {
+          "id": "f7208b77-6d29-4fe5-945d-af83d3ecf8f1",
+          "code": "EN-1CDA8F20",
+          "name": "U9·形容词",
+          "unit": "U09"
+        },
+        {
+          "id": "2024ed26-2650-4088-aaf3-706edff8623d",
+          "code": "EN-5944F021",
+          "name": "U9·She's really...等短语",
+          "unit": "U09"
+        },
+        {
+          "id": "6660aa96-2f4b-49dd-9e95-f6a4b37d4e7d",
+          "code": "EN-602B47C2",
+          "name": "U9·put on your hat等短语",
+          "unit": "U09"
+        },
+        {
+          "id": "00ba5d2b-ef9a-4a5f-bf5b-7108b2701db1",
+          "code": "EN-6F2BE849",
+          "name": "U9·厨房用品与感官动词",
+          "unit": "U09"
+        },
+        {
+          "id": "f9aec917-bf87-4fa9-bc2b-d72a26074168",
+          "code": "EN-8344EEF7",
+          "name": "U9·食物",
+          "unit": "U09"
+        },
+        {
+          "id": "76a379fe-ed45-41d9-9866-00762bb3ade2",
+          "code": "EN-8E0548BF",
+          "name": "U9·this huge ol...等短语",
+          "unit": "U09"
+        },
+        {
+          "id": "925e7dc5-e34b-4b6c-9842-e3a1f812f455",
+          "code": "EN-ABECF185",
+          "name": "U9·情感和观点形容词",
+          "unit": "U09"
+        },
+        {
+          "id": "51a434af-370b-4fa1-81ec-3a0c9c11ac59",
+          "code": "EN-B7F23557",
+          "name": "U9·衣物",
+          "unit": "U09"
+        },
+        {
+          "id": "c4133f3e-a991-4394-b410-42ff5ccc13b5",
+          "code": "EN-CB30C3BB",
+          "name": "U9·海滩与自然景观",
+          "unit": "U09"
+        },
+        {
+          "id": "23813362-f9b8-4799-b460-234aaec981d6",
+          "code": "EN-D945F6B4",
+          "name": "U9·情感形容词",
+          "unit": "U09"
+        },
+        {
+          "id": "8e400653-1989-4f6b-951e-c84cd518d3ee",
+          "code": "EN-E39969E3",
+          "name": "U9·have somethi...等短语",
+          "unit": "U09"
+        },
+        {
+          "id": "31216bae-4a8d-406a-916f-8085136653b8",
+          "code": "EN-F36E8247",
+          "name": "U9·墨西哥与假期",
+          "unit": "U09"
+        }
+      ]
+    },
+    {
+      "batch": "EN-B08",
+      "dimension": "grammar",
+      "count": 18,
+      "items": [
+        {
+          "id": "f5f736d0-b847-4013-9d2b-fcc579d29306",
+          "code": "EN-15F0A2A5",
+          "name": "U1·现在进行时表示将来",
+          "unit": "U01"
+        },
+        {
+          "id": "4a598a1d-146f-4e9b-9f2b-b4467c02d83e",
+          "code": "EN-1A4ED03A",
+          "name": "U1·现在进行时",
+          "unit": "U01"
+        },
+        {
+          "id": "268d8ede-5e75-411c-9f72-84de83b1d031",
+          "code": "EN-88127CE4",
+          "name": "U1·情态动词 have to / must",
+          "unit": "U01"
+        },
+        {
+          "id": "f595c9f1-33fb-4251-a565-5272a9bd3511",
+          "code": "EN-9B0B3751",
+          "name": "U1·礼貌请求",
+          "unit": "U01"
+        },
+        {
+          "id": "71926b5a-df1d-491c-9e16-340b4b5f54d4",
+          "code": "EN-E1721051",
+          "name": "U1·食物描述",
+          "unit": "U01"
+        },
+        {
+          "id": "1924ac1f-1fd0-4adf-b458-7e935b0df49f",
+          "code": "EN-F992469D",
+          "name": "U1·物主代词",
+          "unit": "U01"
+        },
+        {
+          "id": "41037525-cff4-4980-a92c-222efc47372c",
+          "code": "EN-15D9B945",
+          "name": "U2·too和enough",
+          "unit": "U02"
+        },
+        {
+          "id": "42d73e30-c91a-4855-903e-39a5e1cce22b",
+          "code": "EN-1DCAF31E",
+          "name": "U2·能力表达 can/can't",
+          "unit": "U02"
+        },
+        {
+          "id": "69c8cabd-1b33-491f-bc5f-e2bf4393d121",
+          "code": "EN-2580193C",
+          "name": "U2·过去式规则动词",
+          "unit": "U02"
+        },
+        {
+          "id": "9308c2ca-b54c-4ad0-883e-777594e93c78",
+          "code": "EN-546780CD",
+          "name": "U2·询问人物",
+          "unit": "U02"
+        },
+        {
+          "id": "80220f56-5d7c-4565-b95b-6a73e45577de",
+          "code": "EN-931E2A12",
+          "name": "U2·现在完成时",
+          "unit": "U02"
+        },
+        {
+          "id": "79c8ca64-68f1-4cfe-ae14-e5c97210de46",
+          "code": "EN-AF7884EA",
+          "name": "U2·一般现在时",
+          "unit": "U02"
+        },
+        {
+          "id": "2b1f654a-9769-47e4-aaa6-5c55f1731dd0",
+          "code": "EN-CFE31F2F",
+          "name": "U2·already和yet",
+          "unit": "U02"
+        },
+        {
+          "id": "0ba279dc-a5eb-44cf-a14a-bbbd11406216",
+          "code": "EN-D210BA9B",
+          "name": "U2·过去时",
+          "unit": "U02"
+        },
+        {
+          "id": "55be2437-f9a5-4d58-8f18-c497def54a4b",
+          "code": "EN-044F8EBF",
+          "name": "U3·不规则动词过去分词",
+          "unit": "U03"
+        },
+        {
+          "id": "42d0ced6-bb6e-412a-a024-a469577b061d",
+          "code": "EN-6FEF5BFC",
+          "name": "U3·现在进行时",
+          "unit": "U03"
+        },
+        {
+          "id": "cb27224b-70c7-48d4-b36b-5025895f0b05",
+          "code": "EN-73E221E1",
+          "name": "U3·现在完成时",
+          "unit": "U03"
+        },
+        {
+          "id": "5b7c0190-c73d-4dd6-a95a-7141b38b6374",
+          "code": "EN-85B4AF75",
+          "name": "U3·形容词位置",
+          "unit": "U03"
+        }
+      ]
+    },
+    {
+      "batch": "EN-B09",
+      "dimension": "grammar",
+      "count": 18,
+      "items": [
+        {
+          "id": "74ecd53d-505a-4c8d-a734-84327445cb5d",
+          "code": "EN-9A1EF1E2",
+          "name": "U3·There be句型",
+          "unit": "U03"
+        },
+        {
+          "id": "66c8a26e-0490-40f8-8daa-efd5fa80a454",
+          "code": "EN-C1CD5078",
+          "name": "U3·现在完成时",
+          "unit": "U03"
+        },
+        {
+          "id": "4e3d2352-d501-4267-a97f-9e1dc088358d",
+          "code": "EN-CD239232",
+          "name": "U3·一般现在时",
+          "unit": "U03"
+        },
+        {
+          "id": "ff9d7793-d93b-4fcc-9a13-22e196405eb6",
+          "code": "EN-D648C48F",
+          "name": "U3·不规则动词过去分词",
+          "unit": "U03"
+        },
+        {
+          "id": "94ccd0e9-d739-42c9-b7a5-89f3fec28414",
+          "code": "EN-26C50088",
+          "name": "U4·方式副词",
+          "unit": "U04"
+        },
+        {
+          "id": "1f76d2ba-472a-46f6-8f40-c6139f121161",
+          "code": "EN-48C49395",
+          "name": "U4·过去进行时",
+          "unit": "U04"
+        },
+        {
+          "id": "7d39e0b9-91aa-44db-bc8c-13e72ec77ce1",
+          "code": "EN-5720CDB7",
+          "name": "U4·可数与不可数名词",
+          "unit": "U04"
+        },
+        {
+          "id": "ec020417-3e5e-4c08-8588-43aa750ea013",
+          "code": "EN-7CCA8D87",
+          "name": "U4·形容词比较级",
+          "unit": "U04"
+        },
+        {
+          "id": "a122b14d-995f-41f9-808d-dd7b1ece6657",
+          "code": "EN-8FBDD2FB",
+          "name": "U4·like表达喜好",
+          "unit": "U04"
+        },
+        {
+          "id": "2a009dbd-1e44-4d70-b106-5d36974cd87a",
+          "code": "EN-9E4657CB",
+          "name": "U4·感叹句",
+          "unit": "U04"
+        },
+        {
+          "id": "2b9d808d-31e1-42fd-a503-adbb8e44e182",
+          "code": "EN-C67D8EFC",
+          "name": "U4·will将来时",
+          "unit": "U04"
+        },
+        {
+          "id": "2a86ce37-56ea-49a9-bc75-f44c29e2c60a",
+          "code": "EN-C9B3275F",
+          "name": "U4·名词性物主代词",
+          "unit": "U04"
+        },
+        {
+          "id": "ca841c34-57ac-4062-8298-74f3a1f14524",
+          "code": "EN-008D5D4C",
+          "name": "U5·be made of",
+          "unit": "U05"
+        },
+        {
+          "id": "29acb62b-9a50-491f-ab9b-38be341f4753",
+          "code": "EN-0BAAB82F",
+          "name": "U5·because和so",
+          "unit": "U05"
+        },
+        {
+          "id": "e1d1229e-2fad-449d-87a7-2187b97fbef4",
+          "code": "EN-3A515F65",
+          "name": "U5·现在进行时",
+          "unit": "U05"
+        },
+        {
+          "id": "8bb57743-2fe3-48d4-b9f7-9e059c28c49a",
+          "code": "EN-7281E8E7",
+          "name": "U5·建议表达",
+          "unit": "U05"
+        },
+        {
+          "id": "01abf6e7-ad17-47f9-87c9-71abc7e41933",
+          "code": "EN-7F3392CF",
+          "name": "U5·形容词比较级",
+          "unit": "U05"
+        },
+        {
+          "id": "68a07410-39dc-460d-b817-d92e79a6e6cc",
+          "code": "EN-A80B3273",
+          "name": "U5·可数与不可数名词",
+          "unit": "U05"
+        }
+      ]
+    },
+    {
+      "batch": "EN-B10",
+      "dimension": "grammar",
+      "count": 18,
+      "items": [
+        {
+          "id": "326f52db-6a85-493b-8b50-777850ad3a2f",
+          "code": "EN-A87D75F1",
+          "name": "U5·some和any",
+          "unit": "U05"
+        },
+        {
+          "id": "5423ee8f-82a0-4e26-927e-69632b098006",
+          "code": "EN-F148C481",
+          "name": "U5·like + 动名词",
+          "unit": "U05"
+        },
+        {
+          "id": "7b8eac82-919b-488d-9881-4185c581dea4",
+          "code": "EN-107A757E",
+          "name": "U6·How疑问句",
+          "unit": "U06"
+        },
+        {
+          "id": "ae31dcaf-c833-4903-97d5-9459360467f8",
+          "code": "EN-1712EB64",
+          "name": "U6·be good at",
+          "unit": "U06"
+        },
+        {
+          "id": "c8394199-0126-4c10-8160-2fb1e9808151",
+          "code": "EN-93901E45",
+          "name": "U6·be going to表示将来",
+          "unit": "U06"
+        },
+        {
+          "id": "5b859a06-e4e0-4d24-ba21-8ebf2c36488c",
+          "code": "EN-9A648526",
+          "name": "U6·should/shouldn't",
+          "unit": "U06"
+        },
+        {
+          "id": "edbdafba-5659-459a-ba3b-04c761b2f337",
+          "code": "EN-9DD403AC",
+          "name": "U6·现在进行时表示将来",
+          "unit": "U06"
+        },
+        {
+          "id": "918a107e-582c-45cf-99e2-205e6d8d81f9",
+          "code": "EN-D15EAC4F",
+          "name": "U6·定语从句",
+          "unit": "U06"
+        },
+        {
+          "id": "4b35845f-7108-4bf8-a46b-58e783f4e8ac",
+          "code": "EN-DD107E3E",
+          "name": "U6·时间介词 at, in, on",
+          "unit": "U06"
+        },
+        {
+          "id": "f580b724-3401-4214-a091-51fce038361c",
+          "code": "EN-EF103FBD",
+          "name": "U6·反意疑问句",
+          "unit": "U06"
+        },
+        {
+          "id": "a6360d42-9ef2-4acf-91a1-b44da0ed55ba",
+          "code": "EN-110A500C",
+          "name": "U7·be going to将来时",
+          "unit": "U07"
+        },
+        {
+          "id": "46a59df9-b42b-4f30-b068-0794d460483c",
+          "code": "EN-1957C8CD",
+          "name": "U7·描述天气",
+          "unit": "U07"
+        },
+        {
+          "id": "aec1cd7d-7320-4e73-915d-45d59733bf61",
+          "code": "EN-1CAE6C76",
+          "name": "U7·形容词描述动物",
+          "unit": "U07"
+        },
+        {
+          "id": "06ae487f-f423-433f-a25e-fc7f9ff1415a",
+          "code": "EN-3AAA9501",
+          "name": "U7·have/has表示拥有",
+          "unit": "U07"
+        },
+        {
+          "id": "8ce59aee-84ba-42b5-b540-66c3e67e1053",
+          "code": "EN-3B355CCF",
+          "name": "U7·现在完成时 with ever/never",
+          "unit": "U07"
+        },
+        {
+          "id": "4efd2b76-3d2f-473f-beca-cd75488a754e",
+          "code": "EN-51C62E6A",
+          "name": "U7·询问和描述天气",
+          "unit": "U07"
+        },
+        {
+          "id": "4885b557-e8c0-4ba2-ab25-e6ed824037f1",
+          "code": "EN-C43E6CDA",
+          "name": "U7·零条件句",
+          "unit": "U07"
+        },
+        {
+          "id": "16ab9a5a-a4b6-4a04-b4b0-2a1d4cb05cf2",
+          "code": "EN-CA44137A",
+          "name": "U7·when引导的时间状语从句",
+          "unit": "U07"
+        }
+      ]
+    },
+    {
+      "batch": "EN-B11",
+      "dimension": "grammar",
+      "count": 16,
+      "items": [
+        {
+          "id": "82d2c15d-d62b-48b2-8bb8-6cfad8db367e",
+          "code": "EN-101F9018",
+          "name": "U8·be going to将来时",
+          "unit": "U08"
+        },
+        {
+          "id": "becef383-5916-4c25-befe-a142b2f26a8c",
+          "code": "EN-198E0E5F",
+          "name": "U8·祈使句（用于指路和指示）",
+          "unit": "U08"
+        },
+        {
+          "id": "b78ff6d2-a554-47a3-9459-5fdd9cf92b59",
+          "code": "EN-53198D1A",
+          "name": "U8·过去时不规则动词",
+          "unit": "U08"
+        },
+        {
+          "id": "551e7a17-82b8-4981-9308-2a810f17dd1c",
+          "code": "EN-6AC6382E",
+          "name": "U8·方位介词",
+          "unit": "U08"
+        },
+        {
+          "id": "f1afaac9-3e9b-4eaf-93a6-944ba753b1ab",
+          "code": "EN-78175CBD",
+          "name": "U8·过去时疑问句和否定句",
+          "unit": "U08"
+        },
+        {
+          "id": "83a3b75c-caac-4440-9362-91b4d29a8138",
+          "code": "EN-A033BB34",
+          "name": "U8·过去进行时with when",
+          "unit": "U08"
+        },
+        {
+          "id": "83080a53-dc97-47fd-a161-6b9989d6666a",
+          "code": "EN-BEC5D4CD",
+          "name": "U8·运动介词",
+          "unit": "U08"
+        },
+        {
+          "id": "0129d2fd-f39c-4f37-8bdf-8c6aa9fbdf13",
+          "code": "EN-FABC136A",
+          "name": "U8·will将来时",
+          "unit": "U08"
+        },
+        {
+          "id": "2c7f1a89-6e17-4b47-8c0a-fb4cc40c01ea",
+          "code": "EN-0BF8AA99",
+          "name": "U9·多音节形容词最高级",
+          "unit": "U09"
+        },
+        {
+          "id": "2e4f3855-6ca0-49b6-81e6-1a381d90698e",
+          "code": "EN-0F699FAE",
+          "name": "U9·形容词比较",
+          "unit": "U09"
+        },
+        {
+          "id": "023eea45-bc0d-4622-a3f4-5bda32f45ef1",
+          "code": "EN-27545F9C",
+          "name": "U9·感官动词",
+          "unit": "U09"
+        },
+        {
+          "id": "542e7ddf-2880-4fa5-b7a4-4d0909228577",
+          "code": "EN-465B441C",
+          "name": "U9·like/enjoy + doing",
+          "unit": "U09"
+        },
+        {
+          "id": "8b7dc00c-d1e5-4fe6-8c6a-3d24b1cc5364",
+          "code": "EN-5C3B6C7A",
+          "name": "U9·祈使句",
+          "unit": "U09"
+        },
+        {
+          "id": "36630355-f13f-4ae9-9618-bdccadb17e34",
+          "code": "EN-6799E1FF",
+          "name": "U9·before/after/when从句",
+          "unit": "U09"
+        },
+        {
+          "id": "6e551e46-5391-4623-93d0-27f7b44b94b5",
+          "code": "EN-84356D93",
+          "name": "U9·make somebody + 形容词",
+          "unit": "U09"
+        },
+        {
+          "id": "eb282e71-aa95-4e4d-9ac0-45ebc8fbc61c",
+          "code": "EN-A9EECB6C",
+          "name": "U9·多音节形容词比较级",
+          "unit": "U09"
+        }
+      ]
+    },
+    {
+      "batch": "EN-B12",
+      "dimension": "pattern",
+      "count": 18,
+      "items": [
+        {
+          "id": "28387eea-8788-4df5-b078-9c83f491b150",
+          "code": "EN-DLG-PHONE",
+          "name": "打电话·电话交际句型",
+          "unit": "PHONE"
+        },
+        {
+          "id": "e989224e-0863-49f6-9ead-1df8724237bc",
+          "code": "EN-51901E12",
+          "name": "U1·What time is it? 现在几点？",
+          "unit": "U01"
+        },
+        {
+          "id": "933ced50-4235-4426-874a-4fdf5c28296b",
+          "code": "EN-C8F6B2F8",
+          "name": "U1·Table for two, please",
+          "unit": "U01"
+        },
+        {
+          "id": "7191d27a-c6c7-4cc8-9376-264e06344d61",
+          "code": "EN-C95E2D6D",
+          "name": "U1·What are you doing? 你在...",
+          "unit": "U01"
+        },
+        {
+          "id": "f1f4ea60-fdad-4a81-9f10-a7fe45453e6a",
+          "code": "EN-1E1D547C",
+          "name": "U2·Who's this/that? 这是/那是谁？",
+          "unit": "U02"
+        },
+        {
+          "id": "225fcb87-f691-4909-824a-152d8021baa7",
+          "code": "EN-780BC474",
+          "name": "U2·I've already blown up ...",
+          "unit": "U02"
+        },
+        {
+          "id": "38a4ad83-4d74-4932-9e29-84a99e655803",
+          "code": "EN-8D9139CE",
+          "name": "U2·We got here a week ago",
+          "unit": "U02"
+        },
+        {
+          "id": "600f3a80-00b2-43d7-a625-1a32b9edbcd1",
+          "code": "EN-D34B9CD4",
+          "name": "U2·Happy birthday! 生日快乐！",
+          "unit": "U02"
+        },
+        {
+          "id": "af97e432-52b7-4b27-8b1f-20cde97c4c84",
+          "code": "EN-24B23F07",
+          "name": "U3·This is my house",
+          "unit": "U03"
+        },
+        {
+          "id": "fcf0cd50-133d-4571-a546-0708ab4613f5",
+          "code": "EN-5350ACEE",
+          "name": "U3·Let's celebrate Carniv...",
+          "unit": "U03"
+        },
+        {
+          "id": "017a27e7-8f50-4086-ba81-594c194b9de2",
+          "code": "EN-66E39E64",
+          "name": "U3·We've won our match! 我...",
+          "unit": "U03"
+        },
+        {
+          "id": "c4109ad1-27dd-4f7d-abb5-1bf65d058fdc",
+          "code": "EN-F06905CC",
+          "name": "U3·She's a doctor",
+          "unit": "U03"
+        },
+        {
+          "id": "76287d2d-d75c-4064-b3b3-7af34740e769",
+          "code": "EN-0519D84B",
+          "name": "U4·There's a waterfall in...",
+          "unit": "U04"
+        },
+        {
+          "id": "fcd86ab8-ecc0-43a1-abc0-d58a6fa776d2",
+          "code": "EN-60E25482",
+          "name": "U4·I like",
+          "unit": "U04"
+        },
+        {
+          "id": "529eadda-0bb4-4c0f-ab7c-dba06e44c9ea",
+          "code": "EN-9BD74DAD",
+          "name": "U4·This is a family photo",
+          "unit": "U04"
+        },
+        {
+          "id": "b8476e58-bd5e-4513-a6ed-068de9817550",
+          "code": "EN-9CE4E950",
+          "name": "U4·What were you doing? 你...",
+          "unit": "U04"
+        },
+        {
+          "id": "132fa364-4636-4ec8-8c13-aeaf68c6c588",
+          "code": "EN-1C5DC587",
+          "name": "U5·Let's play football",
+          "unit": "U05"
+        },
+        {
+          "id": "6af80a12-6d98-4cea-b63c-25b31f30100b",
+          "code": "EN-57DD76E8",
+          "name": "U5·The equator is an imag...",
+          "unit": "U05"
+        }
+      ]
+    },
+    {
+      "batch": "EN-B13",
+      "dimension": "pattern",
+      "count": 18,
+      "items": [
+        {
+          "id": "d4588b54-f32c-4a8c-b544-fc469e6f819e",
+          "code": "EN-88288C0A",
+          "name": "U5·What are the wings mad...",
+          "unit": "U05"
+        },
+        {
+          "id": "dce964b8-9698-4870-9ae4-bc7ad14baa2c",
+          "code": "EN-CB1605B1",
+          "name": "U5·I'm hungry",
+          "unit": "U05"
+        },
+        {
+          "id": "a6462b3d-7e71-493d-b091-72e5e9a45286",
+          "code": "EN-350FBB1E",
+          "name": "U6·How do you get to scho...",
+          "unit": "U06"
+        },
+        {
+          "id": "8b033b23-b5f9-4780-958e-d30d7970c78a",
+          "code": "EN-3B7C303B",
+          "name": "U6·My favorite subject is...",
+          "unit": "U06"
+        },
+        {
+          "id": "fb355bbf-6e4f-455a-8272-966b70149757",
+          "code": "EN-B47879E4",
+          "name": "U6·A mechanic is the pers...",
+          "unit": "U06"
+        },
+        {
+          "id": "1d929994-bbe5-4c36-a35e-e0e98fc2d6fd",
+          "code": "EN-C80959DF",
+          "name": "U6·What time is it? / Wha...",
+          "unit": "U06"
+        },
+        {
+          "id": "576d8f19-f837-4464-b1bc-c021bf764882",
+          "code": "EN-32B7641C",
+          "name": "U7·This is a dog",
+          "unit": "U07"
+        },
+        {
+          "id": "e0aca298-c848-4433-a3e5-7f2b59256a24",
+          "code": "EN-8B4457A9",
+          "name": "U7·This is an old gate",
+          "unit": "U07"
+        },
+        {
+          "id": "34ac6eb2-0b33-49bf-bef4-cb728a371da3",
+          "code": "EN-90E3FF4D",
+          "name": "U7·When I grow up, I want...",
+          "unit": "U07"
+        },
+        {
+          "id": "f572918a-d79e-4c89-b426-5ea9dd4600b1",
+          "code": "EN-B4042B32",
+          "name": "U7·What's the weather lik...",
+          "unit": "U07"
+        },
+        {
+          "id": "42976891-e4a6-4e3b-bac1-ffcac0ff9d5d",
+          "code": "EN-5E286AA1",
+          "name": "U8·Where's the library? 图...",
+          "unit": "U08"
+        },
+        {
+          "id": "e074312e-7c24-424c-968d-2f22d6c07f77",
+          "code": "EN-B67FF834",
+          "name": "U8·Astronauts will explor...",
+          "unit": "U08"
+        },
+        {
+          "id": "62154a9c-0a0a-4e86-a3e6-4c4ad314aa81",
+          "code": "EN-EABFCD54",
+          "name": "U8·What did you do yester...",
+          "unit": "U08"
+        },
+        {
+          "id": "f9c7a8d2-8df7-4977-b0a9-027bb8b4bd97",
+          "code": "EN-F71490F2",
+          "name": "U8·It isn't going to rain",
+          "unit": "U08"
+        },
+        {
+          "id": "ef3986ef-d4c1-4392-9a6c-8a0d69e9f052",
+          "code": "EN-046EF1C9",
+          "name": "U9·Let's have something t...",
+          "unit": "U09"
+        },
+        {
+          "id": "5f60bde2-41d8-4db6-ba93-936b7b8f9e2d",
+          "code": "EN-3A8851BE",
+          "name": "U9·Look at this T-shirt",
+          "unit": "U09"
+        },
+        {
+          "id": "251b747e-fa86-4d4a-a11c-884666dc0691",
+          "code": "EN-6460ADFD",
+          "name": "U9·She's really surprised",
+          "unit": "U09"
+        },
+        {
+          "id": "562a7038-4992-445e-9fa6-e1b27b47602c",
+          "code": "EN-7362DE4F",
+          "name": "U9·Before I gave her my u...",
+          "unit": "U09"
+        }
+      ]
+    },
+    {
+      "batch": "EN-B14",
+      "dimension": "text",
+      "count": 18,
+      "items": [
+        {
+          "id": "ad5d93b6-565e-4430-9a01-43b7dcc0d095",
+          "code": "EN-PU1-T-U00",
+          "name": "Hello Unit - 听力对话",
+          "unit": "U00"
+        },
+        {
+          "id": "45ff2081-c710-4ad7-acbb-cc754bffd1cb",
+          "code": "EN-PU2-T-U00",
+          "name": "Hello Unit - 听力对话",
+          "unit": "U00"
+        },
+        {
+          "id": "c1460260-c802-4936-97cb-f898af15007e",
+          "code": "EN-PU1-T-U01",
+          "name": "U1 听力对话",
+          "unit": "U01"
+        },
+        {
+          "id": "da4dee8c-8393-4284-89d4-9e4ca19eb40e",
+          "code": "EN-PU2-T-U01",
+          "name": "U1 听力对话",
+          "unit": "U01"
+        },
+        {
+          "id": "cd563ce2-8130-47b9-afd8-362761180309",
+          "code": "EN-PU3-T-U01",
+          "name": "U1 听力对话",
+          "unit": "U01"
+        },
+        {
+          "id": "b11d1f67-7971-4f9d-87a0-a2f65e403f53",
+          "code": "EN-PU1-T-U02",
+          "name": "U2 听力对话",
+          "unit": "U02"
+        },
+        {
+          "id": "0612c398-fa52-4bf6-bb2f-b0db4608a032",
+          "code": "EN-PU2-T-U02",
+          "name": "U2 听力对话",
+          "unit": "U02"
+        },
+        {
+          "id": "2142c692-e128-4c2b-b4a6-2d6bcf02f8fb",
+          "code": "EN-PU3-T-U02",
+          "name": "U2 听力对话",
+          "unit": "U02"
+        },
+        {
+          "id": "8460c03f-f230-49f5-9416-ed532ec31580",
+          "code": "EN-PU1-T-U03",
+          "name": "U3 听力对话",
+          "unit": "U03"
+        },
+        {
+          "id": "c3131ff1-6c1a-49a3-8907-edcef2d5b2c6",
+          "code": "EN-PU2-T-U03",
+          "name": "U3 听力对话",
+          "unit": "U03"
+        },
+        {
+          "id": "af8b97a6-ac1c-471c-a6d6-7874ad87bb94",
+          "code": "EN-PU3-T-U03",
+          "name": "U3 听力对话",
+          "unit": "U03"
+        },
+        {
+          "id": "be7825f3-bb11-4e8f-b31e-f765a1668a7c",
+          "code": "EN-PU1-T-U04",
+          "name": "U4 听力对话",
+          "unit": "U04"
+        },
+        {
+          "id": "a10bff5f-ec09-4550-8c49-a74ae4b230c7",
+          "code": "EN-PU2-T-U04",
+          "name": "U4 听力对话",
+          "unit": "U04"
+        },
+        {
+          "id": "3c367fd9-48f5-455b-ad59-550b7824ef42",
+          "code": "EN-PU3-T-U04",
+          "name": "U4 听力对话",
+          "unit": "U04"
+        },
+        {
+          "id": "37f56e70-b6c7-44bd-9293-f35a97c199df",
+          "code": "EN-PU1-T-U05",
+          "name": "U5 听力对话",
+          "unit": "U05"
+        },
+        {
+          "id": "e37e3ced-e4f1-4608-a601-ca7841fa271d",
+          "code": "EN-PU2-T-U05",
+          "name": "U5 听力对话",
+          "unit": "U05"
+        },
+        {
+          "id": "c58ce7db-1f3a-48ad-b271-d8c07287d999",
+          "code": "EN-PU3-T-U05",
+          "name": "U5 听力对话",
+          "unit": "U05"
+        },
+        {
+          "id": "ee39ad3b-17d3-45c3-856d-f20ea15a9b8a",
+          "code": "EN-PU1-T-U06",
+          "name": "U6 听力对话",
+          "unit": "U06"
+        }
+      ]
+    },
+    {
+      "batch": "EN-B15",
+      "dimension": "text",
+      "count": 12,
+      "items": [
+        {
+          "id": "759995c1-76ab-40b6-b0fa-4356ec75786b",
+          "code": "EN-PU2-T-U06",
+          "name": "U6 听力对话",
+          "unit": "U06"
+        },
+        {
+          "id": "7e1e5d9d-d317-4bdf-b398-06ad610a491a",
+          "code": "EN-PU3-T-U06",
+          "name": "U6 听力对话",
+          "unit": "U06"
+        },
+        {
+          "id": "741cb04c-57b4-434e-8c8c-7366eaa9de8d",
+          "code": "EN-PU1-T-U07",
+          "name": "U7 听力对话",
+          "unit": "U07"
+        },
+        {
+          "id": "a01d5f6b-df60-414b-ba96-4de362f06adc",
+          "code": "EN-PU2-T-U07",
+          "name": "U7 听力对话",
+          "unit": "U07"
+        },
+        {
+          "id": "3034066a-d7eb-4dec-9c54-16543e5a98b4",
+          "code": "EN-PU3-T-U07",
+          "name": "U7 听力对话",
+          "unit": "U07"
+        },
+        {
+          "id": "4915d54b-c63b-414f-8f0b-3b844b3f408c",
+          "code": "EN-PU1-T-U08",
+          "name": "U8 听力对话",
+          "unit": "U08"
+        },
+        {
+          "id": "b295dcd4-184e-4040-a751-17785003f66f",
+          "code": "EN-PU2-T-U08",
+          "name": "U8 听力对话",
+          "unit": "U08"
+        },
+        {
+          "id": "fd57750c-1dfb-4adf-916d-d234e6bbd083",
+          "code": "EN-PU3-T-U08",
+          "name": "U8 听力对话",
+          "unit": "U08"
+        },
+        {
+          "id": "69a1ecdf-2bfa-4460-8513-b31b40f06b64",
+          "code": "EN-PU1-T-U09",
+          "name": "U9 听力对话",
+          "unit": "U09"
+        },
+        {
+          "id": "e129ae96-0753-4609-af89-933b2f6f868c",
+          "code": "EN-PU2-T-U09",
+          "name": "U9 听力对话",
+          "unit": "U09"
+        },
+        {
+          "id": "df956384-bb9f-453b-9a84-d3ff48b550f2",
+          "code": "EN-PU3-T-U09",
+          "name": "U9 听力对话",
+          "unit": "U09"
+        },
+        {
+          "id": "d3180287-319d-4029-ab63-3b2296e6a2b2",
+          "code": "EN-PU2-T-U10",
+          "name": "U10 听力对话",
+          "unit": "U10"
+        }
+      ]
+    },
+    {
+      "batch": "EN-B16",
+      "dimension": "listening",
+      "count": 9,
+      "items": [
+        {
+          "id": "04f1e870-ff9e-4321-98ee-5343b1ba571c",
+          "code": "LST",
+          "name": "英语听力",
+          "unit": null
+        },
+        {
+          "id": "64c4f0ab-5e58-4cfb-b566-d296bdc0e17b",
+          "code": "LST-QT-dialogue",
+          "name": "对话理解",
+          "unit": null
+        },
+        {
+          "id": "4a1a3907-2c4a-41b5-98ce-00bdcf8a05d2",
+          "code": "LST-QT-passage",
+          "name": "短文理解",
+          "unit": null
+        },
+        {
+          "id": "f9fb56fb-b5fb-4709-90c4-ad8c05514973",
+          "code": "LST-QT-sentence",
+          "name": "听句理解",
+          "unit": null
+        },
+        {
+          "id": "84d182a8-de0d-4039-9948-4eb396fadc0d",
+          "code": "LST-QT-word",
+          "name": "听词辨析",
+          "unit": null
+        },
+        {
+          "id": "945086de-c3dc-4764-8210-826b3734c64d",
+          "code": "LST-SK-detail",
+          "name": "捕捉细节",
+          "unit": null
+        },
+        {
+          "id": "9ce0b88d-b9bd-4e23-a82b-fdac3367af30",
+          "code": "LST-SK-infer",
+          "name": "推断主旨",
+          "unit": null
+        },
+        {
+          "id": "27bec83a-a282-48af-a2a9-d859c7d13dd8",
+          "code": "LST-SK-phonetics",
+          "name": "语音辨析",
+          "unit": null
+        },
+        {
+          "id": "85671a98-2ac3-4be7-9d0c-7fe264412ef9",
+          "code": "LST-SK-response",
+          "name": "情景应答",
+          "unit": null
+        }
+      ]
+    }
+  ]
+}

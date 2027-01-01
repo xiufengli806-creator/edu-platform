@@ -1,0 +1,23 @@
+{
+  "knowledge_point_code": "ZH-ATLAS-2011-1B-O01",
+  "title": "口语交际·听故事讲故事",
+  "scope": "人教历史一年级下册，课堂听评任务",
+  "student_task": "听同伴讲一个短故事，再按发生顺序讲给没听过的同学。",
+  "criteria": [
+    {
+      "id": "delivery",
+      "look_for": "说清主要人物、发生的事和结果。",
+      "label": "表达是否清楚"
+    },
+    {
+      "id": "meaning_or_response",
+      "look_for": "事件顺序与听到的故事相符，同伴听后能复述主要经过。",
+      "label": "是否表现出理解或回应"
+    },
+    {
+      "id": "retry",
+      "label": "再次表现",
+      "look_for": "重做时能指出上次反馈涉及的停顿、用语或回应，并实际尝试调整。"
+    }
+  ]
+}

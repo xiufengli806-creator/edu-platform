@@ -1,0 +1,4377 @@
+{
+  "schema_version": 1,
+  "scope": {
+    "profile_id": "liaoyuan-gaokao-2025-2026",
+    "label_zh": "辽源高考 × 高中全科（库内主干）",
+    "subjects_included": [
+      "BI",
+      "CH",
+      "EN",
+      "GE",
+      "HI",
+      "MA",
+      "PH",
+      "PO",
+      "ZH"
+    ],
+    "notes": [
+      "MA：sujiao-senior-mathematics / MA-S-* / 必修·选必 level。",
+      "ZH：pep-unified-chinese 高中册 / ZH-S-* / 必修·选择性必修。",
+      "EN/PH/CH/HI/BI/PO/GE：P3 高中骨架 *-SR-*。",
+      "P2 2026-11-30: 语数英分层抽检 confirmed；中考 EN Power Up 壳从 required 降级。",
+      "P2 2026-11-30: 语数英分层抽检 confirmed；中考 EN Power Up 壳从 required 降级。"
+    ]
+  },
+  "bindings": [
+    {
+      "binding_id": "ly-gk-all-BI-SR-G10-U3564",
+      "profile_id": "liaoyuan-gaokao-2025-2026",
+      "knowledge_point_id": "881770b8-357a-463d-b0be-e7a3e6ded7dd",
+      "knowledge_point_code": "BI-SR-G10-U3564",
+      "knowledge_point_name": "分子与细胞",
+      "edition_id": null,
+      "subject": "BI",
+      "grade": 10,
+      "scope_tag": "required",
+      "demand_level": "unspecified",
+      "evidence_doc_ids": [
+        "liaoyuan-gaokao-2025-2026"
+      ],
+      "evidence_note": "启发式映射：高中语数主干 + P3 外语/首选再选骨架（*-SR-*）；mapping_status=candidate，待对照考试说明 confirmed。",
+      "mapping_status": "candidate",
+      "updated_at": "2026-11-30"
+    },
+    {
+      "binding_id": "ly-gk-all-BI-SR-G10-U3564-T01",
+      "profile_id": "liaoyuan-gaokao-2025-2026",
+      "knowledge_point_id": "282a2668-951d-4951-9607-28d854efd1cc",
+      "knowledge_point_code": "BI-SR-G10-U3564-T01",
+      "knowledge_point_name": "细胞的分子组成",
+      "edition_id": null,
+      "subject": "BI",
+      "grade": 10,
+      "scope_tag": "required",
+      "demand_level": "unspecified",
+      "evidence_doc_ids": [
+        "liaoyuan-gaokao-2025-2026"
+      ],
+      "evidence_note": "启发式映射：高中语数主干 + P3 外语/首选再选骨架（*-SR-*）；mapping_status=candidate，待对照考试说明 confirmed。",
+      "mapping_status": "candidate",
+      "updated_at": "2026-11-30"
+    },
+    {
+      "binding_id": "ly-gk-all-BI-SR-G10-U3564-T02",
+      "profile_id": "liaoyuan-gaokao-2025-2026",
+      "knowledge_point_id": "060fc815-e512-486d-9090-8b962af047a4",
+      "knowledge_point_code": "BI-SR-G10-U3564-T02",
+      "knowledge_point_name": "细胞结构",
+      "edition_id": null,
+      "subject": "BI",
+      "grade": 10,
+      "scope_tag": "required",
+      "demand_level": "unspecified",
+      "evidence_doc_ids": [
+        "liaoyuan-gaokao-2025-2026"
+      ],
+      "evidence_note": "启发式映射：高中语数主干 + P3 外语/首选再选骨架（*-SR-*）；mapping_status=candidate，待对照考试说明 confirmed。",
+      "mapping_status": "candidate",
+      "updated_at": "2026-11-30"
+    },
+    {
+      "binding_id": "ly-gk-all-BI-SR-G10-U3564-T03",
+      "profile_id": "liaoyuan-gaokao-2025-2026",
+      "knowledge_point_id": "2699a610-4bc8-4b7d-bbca-6b870873394e",
+      "knowledge_point_code": "BI-SR-G10-U3564-T03",
+      "knowledge_point_name": "物质输入输出",
+      "edition_id": null,
+      "subject": "BI",
+      "grade": 10,
+      "scope_tag": "required",
+      "demand_level": "unspecified",
+      "evidence_doc_ids": [
+        "liaoyuan-gaokao-2025-2026"
+      ],
+      "evidence_note": "启发式映射：高中语数主干 + P3 外语/首选再选骨架（*-SR-*）；mapping_status=candidate，待对照考试说明 confirmed。",
+      "mapping_status": "candidate",
+      "updated_at": "2026-11-30"
+    },
+    {
+      "binding_id": "ly-gk-all-BI-SR-G10-U3564-T04",
+      "profile_id": "liaoyuan-gaokao-2025-2026",
+      "knowledge_point_id": "fa65f00a-16b2-4206-89f5-4280bef64cc3",
+      "knowledge_point_code": "BI-SR-G10-U3564-T04",
+      "knowledge_point_name": "细胞能量",
+      "edition_id": null,
+      "subject": "BI",
+      "grade": 10,
+      "scope_tag": "required",
+      "demand_level": "unspecified",
+      "evidence_doc_ids": [
+        "liaoyuan-gaokao-2025-2026"
+      ],
+      "evidence_note": "启发式映射：高中语数主干 + P3 外语/首选再选骨架（*-SR-*）；mapping_status=candidate，待对照考试说明 confirmed。",
+      "mapping_status": "candidate",
+      "updated_at": "2026-11-30"
+    },
+    {
+      "binding_id": "ly-gk-all-BI-SR-G11-U2484",
+      "profile_id": "liaoyuan-gaokao-2025-2026",
+      "knowledge_point_id": "d7480dcf-05ee-4913-9fc2-7c268a11837e",
+      "knowledge_point_code": "BI-SR-G11-U2484",
+      "knowledge_point_name": "遗传与进化",
+      "edition_id": null,
+      "subject": "BI",
+      "grade": 11,
+      "scope_tag": "required",
+      "demand_level": "unspecified",
+      "evidence_doc_ids": [
+        "liaoyuan-gaokao-2025-2026"
+      ],
+      "evidence_note": "启发式映射：高中语数主干 + P3 外语/首选再选骨架（*-SR-*）；mapping_status=candidate，待对照考试说明 confirmed。",
+      "mapping_status": "candidate",
+      "updated_at": "2026-11-30"
+    },
+    {
+      "binding_id": "ly-gk-all-BI-SR-G11-U2484-T01",
+      "profile_id": "liaoyuan-gaokao-2025-2026",
+      "knowledge_point_id": "77985072-f17f-433c-afa2-c50d6c9d47b7",
+      "knowledge_point_code": "BI-SR-G11-U2484-T01",
+      "knowledge_point_name": "减数分裂",
+      "edition_id": null,
+      "subject": "BI",
+      "grade": 11,
+      "scope_tag": "required",
+      "demand_level": "unspecified",
+      "evidence_doc_ids": [
+        "liaoyuan-gaokao-2025-2026"
+      ],
+      "evidence_note": "启发式映射：高中语数主干 + P3 外语/首选再选骨架（*-SR-*）；mapping_status=candidate，待对照考试说明 confirmed。",
+      "mapping_status": "candidate",
+      "updated_at": "2026-11-30"
+    },
+    {
+      "binding_id": "ly-gk-all-BI-SR-G11-U2484-T02",
+      "profile_id": "liaoyuan-gaokao-2025-2026",
+      "knowledge_point_id": "95674597-fde4-4728-be39-5f18c29342ae",
+      "knowledge_point_code": "BI-SR-G11-U2484-T02",
+      "knowledge_point_name": "孟德尔定律",
+      "edition_id": null,
+      "subject": "BI",
+      "grade": 11,
+      "scope_tag": "required",
+      "demand_level": "unspecified",
+      "evidence_doc_ids": [
+        "liaoyuan-gaokao-2025-2026"
+      ],
+      "evidence_note": "启发式映射：高中语数主干 + P3 外语/首选再选骨架（*-SR-*）；mapping_status=candidate，待对照考试说明 confirmed。",
+      "mapping_status": "candidate",
+      "updated_at": "2026-11-30"
+    },
+    {
+      "binding_id": "ly-gk-all-BI-SR-G11-U2484-T03",
+      "profile_id": "liaoyuan-gaokao-2025-2026",
+      "knowledge_point_id": "d0af6ef8-0d7f-4b6f-b512-e3a6e0824513",
+      "knowledge_point_code": "BI-SR-G11-U2484-T03",
+      "knowledge_point_name": "DNA与基因",
+      "edition_id": null,
+      "subject": "BI",
+      "grade": 11,
+      "scope_tag": "required",
+      "demand_level": "unspecified",
+      "evidence_doc_ids": [
+        "liaoyuan-gaokao-2025-2026"
+      ],
+      "evidence_note": "启发式映射：高中语数主干 + P3 外语/首选再选骨架（*-SR-*）；mapping_status=candidate，待对照考试说明 confirmed。",
+      "mapping_status": "candidate",
+      "updated_at": "2026-11-30"
+    },
+    {
+      "binding_id": "ly-gk-all-BI-SR-G11-U2484-T04",
+      "profile_id": "liaoyuan-gaokao-2025-2026",
+      "knowledge_point_id": "eb37c062-cbb2-4f6c-84b5-8667bafe412d",
+      "knowledge_point_code": "BI-SR-G11-U2484-T04",
+      "knowledge_point_name": "进化",
+      "edition_id": null,
+      "subject": "BI",
+      "grade": 11,
+      "scope_tag": "required",
+      "demand_level": "unspecified",
+      "evidence_doc_ids": [
+        "liaoyuan-gaokao-2025-2026"
+      ],
+      "evidence_note": "启发式映射：高中语数主干 + P3 外语/首选再选骨架（*-SR-*）；mapping_status=candidate，待对照考试说明 confirmed。",
+      "mapping_status": "candidate",
+      "updated_at": "2026-11-30"
+    },
+    {
+      "binding_id": "ly-gk-all-BI-SR-G12-U2986",
+      "profile_id": "liaoyuan-gaokao-2025-2026",
+      "knowledge_point_id": "fc3f4208-8955-41a6-8892-489c4f5df582",
+      "knowledge_point_code": "BI-SR-G12-U2986",
+      "knowledge_point_name": "稳态与环境",
+      "edition_id": null,
+      "subject": "BI",
+      "grade": 12,
+      "scope_tag": "required",
+      "demand_level": "unspecified",
+      "evidence_doc_ids": [
+        "liaoyuan-gaokao-2025-2026"
+      ],
+      "evidence_note": "启发式映射：高中语数主干 + P3 外语/首选再选骨架（*-SR-*）；mapping_status=candidate，待对照考试说明 confirmed。",
+      "mapping_status": "candidate",
+      "updated_at": "2026-11-30"
+    },
+    {
+      "binding_id": "ly-gk-all-BI-SR-G12-U2986-T01",
+      "profile_id": "liaoyuan-gaokao-2025-2026",
+      "knowledge_point_id": "9a6e583e-8bd2-4f4b-a02f-81a32b42adb9",
+      "knowledge_point_code": "BI-SR-G12-U2986-T01",
+      "knowledge_point_name": "内环境稳态",
+      "edition_id": null,
+      "subject": "BI",
+      "grade": 12,
+      "scope_tag": "required",
+      "demand_level": "unspecified",
+      "evidence_doc_ids": [
+        "liaoyuan-gaokao-2025-2026"
+      ],
+      "evidence_note": "启发式映射：高中语数主干 + P3 外语/首选再选骨架（*-SR-*）；mapping_status=candidate，待对照考试说明 confirmed。",
+      "mapping_status": "candidate",
+      "updated_at": "2026-11-30"
+    },
+    {
+      "binding_id": "ly-gk-all-BI-SR-G12-U2986-T02",
+      "profile_id": "liaoyuan-gaokao-2025-2026",
+      "knowledge_point_id": "0174c274-eca7-4895-a65d-a0cf7e0763c2",
+      "knowledge_point_code": "BI-SR-G12-U2986-T02",
+      "knowledge_point_name": "神经调节",
+      "edition_id": null,
+      "subject": "BI",
+      "grade": 12,
+      "scope_tag": "required",
+      "demand_level": "unspecified",
+      "evidence_doc_ids": [
+        "liaoyuan-gaokao-2025-2026"
+      ],
+      "evidence_note": "启发式映射：高中语数主干 + P3 外语/首选再选骨架（*-SR-*）；mapping_status=candidate，待对照考试说明 confirmed。",
+      "mapping_status": "candidate",
+      "updated_at": "2026-11-30"
+    },
+    {
+      "binding_id": "ly-gk-all-BI-SR-G12-U2986-T03",
+      "profile_id": "liaoyuan-gaokao-2025-2026",
+      "knowledge_point_id": "95515e3d-2bf2-4005-b1b7-b3449b3027bd",
+      "knowledge_point_code": "BI-SR-G12-U2986-T03",
+      "knowledge_point_name": "免疫",
+      "edition_id": null,
+      "subject": "BI",
+      "grade": 12,
+      "scope_tag": "required",
+      "demand_level": "unspecified",
+      "evidence_doc_ids": [
+        "liaoyuan-gaokao-2025-2026"
+      ],
+      "evidence_note": "启发式映射：高中语数主干 + P3 外语/首选再选骨架（*-SR-*）；mapping_status=candidate，待对照考试说明 confirmed。",
+      "mapping_status": "candidate",
+      "updated_at": "2026-11-30"
+    },
+    {
+      "binding_id": "ly-gk-all-BI-SR-G12-U2986-T04",
+      "profile_id": "liaoyuan-gaokao-2025-2026",
+      "knowledge_point_id": "f0cadf84-f600-4fe8-b055-e12e89d160bf",
+      "knowledge_point_code": "BI-SR-G12-U2986-T04",
+      "knowledge_point_name": "生态",
+      "edition_id": null,
+      "subject": "BI",
+      "grade": 12,
+      "scope_tag": "required",
+      "demand_level": "unspecified",
+      "evidence_doc_ids": [
+        "liaoyuan-gaokao-2025-2026"
+      ],
+      "evidence_note": "启发式映射：高中语数主干 + P3 外语/首选再选骨架（*-SR-*）；mapping_status=candidate，待对照考试说明 confirmed。",
+      "mapping_status": "candidate",
+      "updated_at": "2026-11-30"
+    },
+    {
+      "binding_id": "ly-gk-all-CH-SR-G10-U1569",
+      "profile_id": "liaoyuan-gaokao-2025-2026",
+      "knowledge_point_id": "8c03b939-a0ff-4b6d-88a0-8e29ef2f428f",
+      "knowledge_point_code": "CH-SR-G10-U1569",
+      "knowledge_point_name": "必修化学",
+      "edition_id": null,
+      "subject": "CH",
+      "grade": 10,
+      "scope_tag": "required",
+      "demand_level": "unspecified",
+      "evidence_doc_ids": [
+        "liaoyuan-gaokao-2025-2026"
+      ],
+      "evidence_note": "启发式映射：高中语数主干 + P3 外语/首选再选骨架（*-SR-*）；mapping_status=candidate，待对照考试说明 confirmed。",
+      "mapping_status": "candidate",
+      "updated_at": "2026-11-30"
+    },
+    {
+      "binding_id": "ly-gk-all-CH-SR-G10-U1569-T01",
+      "profile_id": "liaoyuan-gaokao-2025-2026",
+      "knowledge_point_id": "0cee7f6e-c1be-4847-83b4-d453bf445390",
+      "knowledge_point_code": "CH-SR-G10-U1569-T01",
+      "knowledge_point_name": "物质分类",
+      "edition_id": null,
+      "subject": "CH",
+      "grade": 10,
+      "scope_tag": "required",
+      "demand_level": "unspecified",
+      "evidence_doc_ids": [
+        "liaoyuan-gaokao-2025-2026"
+      ],
+      "evidence_note": "启发式映射：高中语数主干 + P3 外语/首选再选骨架（*-SR-*）；mapping_status=candidate，待对照考试说明 confirmed。",
+      "mapping_status": "candidate",
+      "updated_at": "2026-11-30"
+    },
+    {
+      "binding_id": "ly-gk-all-CH-SR-G10-U1569-T02",
+      "profile_id": "liaoyuan-gaokao-2025-2026",
+      "knowledge_point_id": "916256da-bf38-4ecb-91d5-32e57209072d",
+      "knowledge_point_code": "CH-SR-G10-U1569-T02",
+      "knowledge_point_name": "离子反应",
+      "edition_id": null,
+      "subject": "CH",
+      "grade": 10,
+      "scope_tag": "required",
+      "demand_level": "unspecified",
+      "evidence_doc_ids": [
+        "liaoyuan-gaokao-2025-2026"
+      ],
+      "evidence_note": "启发式映射：高中语数主干 + P3 外语/首选再选骨架（*-SR-*）；mapping_status=candidate，待对照考试说明 confirmed。",
+      "mapping_status": "candidate",
+      "updated_at": "2026-11-30"
+    },
+    {
+      "binding_id": "ly-gk-all-CH-SR-G10-U1569-T03",
+      "profile_id": "liaoyuan-gaokao-2025-2026",
+      "knowledge_point_id": "ba370d0e-ecc4-4662-9283-df3bf6a27fa0",
+      "knowledge_point_code": "CH-SR-G10-U1569-T03",
+      "knowledge_point_name": "氧化还原",
+      "edition_id": null,
+      "subject": "CH",
+      "grade": 10,
+      "scope_tag": "required",
+      "demand_level": "unspecified",
+      "evidence_doc_ids": [
+        "liaoyuan-gaokao-2025-2026"
+      ],
+      "evidence_note": "启发式映射：高中语数主干 + P3 外语/首选再选骨架（*-SR-*）；mapping_status=candidate，待对照考试说明 confirmed。",
+      "mapping_status": "candidate",
+      "updated_at": "2026-11-30"
+    },
+    {
+      "binding_id": "ly-gk-all-CH-SR-G10-U1569-T04",
+      "profile_id": "liaoyuan-gaokao-2025-2026",
+      "knowledge_point_id": "21fc6b30-b0b5-413d-91e0-bb2cd082690c",
+      "knowledge_point_code": "CH-SR-G10-U1569-T04",
+      "knowledge_point_name": "物质的量",
+      "edition_id": null,
+      "subject": "CH",
+      "grade": 10,
+      "scope_tag": "required",
+      "demand_level": "unspecified",
+      "evidence_doc_ids": [
+        "liaoyuan-gaokao-2025-2026"
+      ],
+      "evidence_note": "启发式映射：高中语数主干 + P3 外语/首选再选骨架（*-SR-*）；mapping_status=candidate，待对照考试说明 confirmed。",
+      "mapping_status": "candidate",
+      "updated_at": "2026-11-30"
+    },
+    {
+      "binding_id": "ly-gk-all-CH-SR-G11-U2924",
+      "profile_id": "liaoyuan-gaokao-2025-2026",
+      "knowledge_point_id": "12e7eaea-fda0-42aa-97ad-0eac2f4b7499",
+      "knowledge_point_code": "CH-SR-G11-U2924",
+      "knowledge_point_name": "元素化合物",
+      "edition_id": null,
+      "subject": "CH",
+      "grade": 11,
+      "scope_tag": "required",
+      "demand_level": "unspecified",
+      "evidence_doc_ids": [
+        "liaoyuan-gaokao-2025-2026"
+      ],
+      "evidence_note": "启发式映射：高中语数主干 + P3 外语/首选再选骨架（*-SR-*）；mapping_status=candidate，待对照考试说明 confirmed。",
+      "mapping_status": "candidate",
+      "updated_at": "2026-11-30"
+    },
+    {
+      "binding_id": "ly-gk-all-CH-SR-G11-U2924-T01",
+      "profile_id": "liaoyuan-gaokao-2025-2026",
+      "knowledge_point_id": "b97cbb1b-5ca2-4f63-ab60-000101c6cb94",
+      "knowledge_point_code": "CH-SR-G11-U2924-T01",
+      "knowledge_point_name": "钠与氯",
+      "edition_id": null,
+      "subject": "CH",
+      "grade": 11,
+      "scope_tag": "required",
+      "demand_level": "unspecified",
+      "evidence_doc_ids": [
+        "liaoyuan-gaokao-2025-2026"
+      ],
+      "evidence_note": "启发式映射：高中语数主干 + P3 外语/首选再选骨架（*-SR-*）；mapping_status=candidate，待对照考试说明 confirmed。",
+      "mapping_status": "candidate",
+      "updated_at": "2026-11-30"
+    },
+    {
+      "binding_id": "ly-gk-all-CH-SR-G11-U2924-T02",
+      "profile_id": "liaoyuan-gaokao-2025-2026",
+      "knowledge_point_id": "ced73ac5-ecb0-4ef0-b5a8-cf2b276ac43c",
+      "knowledge_point_code": "CH-SR-G11-U2924-T02",
+      "knowledge_point_name": "硫氮",
+      "edition_id": null,
+      "subject": "CH",
+      "grade": 11,
+      "scope_tag": "required",
+      "demand_level": "unspecified",
+      "evidence_doc_ids": [
+        "liaoyuan-gaokao-2025-2026"
+      ],
+      "evidence_note": "启发式映射：高中语数主干 + P3 外语/首选再选骨架（*-SR-*）；mapping_status=candidate，待对照考试说明 confirmed。",
+      "mapping_status": "candidate",
+      "updated_at": "2026-11-30"
+    },
+    {
+      "binding_id": "ly-gk-all-CH-SR-G11-U2924-T03",
+      "profile_id": "liaoyuan-gaokao-2025-2026",
+      "knowledge_point_id": "871aa44f-aa9d-4feb-8399-ac15c9cedf1d",
+      "knowledge_point_code": "CH-SR-G11-U2924-T03",
+      "knowledge_point_name": "金属材料",
+      "edition_id": null,
+      "subject": "CH",
+      "grade": 11,
+      "scope_tag": "required",
+      "demand_level": "unspecified",
+      "evidence_doc_ids": [
+        "liaoyuan-gaokao-2025-2026"
+      ],
+      "evidence_note": "启发式映射：高中语数主干 + P3 外语/首选再选骨架（*-SR-*）；mapping_status=candidate，待对照考试说明 confirmed。",
+      "mapping_status": "candidate",
+      "updated_at": "2026-11-30"
+    },
+    {
+      "binding_id": "ly-gk-all-CH-SR-G12-U6248",
+      "profile_id": "liaoyuan-gaokao-2025-2026",
+      "knowledge_point_id": "91c111e6-5262-48f8-a79a-24854475d05b",
+      "knowledge_point_code": "CH-SR-G12-U6248",
+      "knowledge_point_name": "有机与结构",
+      "edition_id": null,
+      "subject": "CH",
+      "grade": 12,
+      "scope_tag": "required",
+      "demand_level": "unspecified",
+      "evidence_doc_ids": [
+        "liaoyuan-gaokao-2025-2026"
+      ],
+      "evidence_note": "启发式映射：高中语数主干 + P3 外语/首选再选骨架（*-SR-*）；mapping_status=candidate，待对照考试说明 confirmed。",
+      "mapping_status": "candidate",
+      "updated_at": "2026-11-30"
+    },
+    {
+      "binding_id": "ly-gk-all-CH-SR-G12-U6248-T01",
+      "profile_id": "liaoyuan-gaokao-2025-2026",
+      "knowledge_point_id": "edd44692-9f8b-4678-aaaa-832fbc799453",
+      "knowledge_point_code": "CH-SR-G12-U6248-T01",
+      "knowledge_point_name": "烃",
+      "edition_id": null,
+      "subject": "CH",
+      "grade": 12,
+      "scope_tag": "required",
+      "demand_level": "unspecified",
+      "evidence_doc_ids": [
+        "liaoyuan-gaokao-2025-2026"
+      ],
+      "evidence_note": "启发式映射：高中语数主干 + P3 外语/首选再选骨架（*-SR-*）；mapping_status=candidate，待对照考试说明 confirmed。",
+      "mapping_status": "candidate",
+      "updated_at": "2026-11-30"
+    },
+    {
+      "binding_id": "ly-gk-all-CH-SR-G12-U6248-T02",
+      "profile_id": "liaoyuan-gaokao-2025-2026",
+      "knowledge_point_id": "85ed0bf4-9846-4d6a-b13d-971e11fcb192",
+      "knowledge_point_code": "CH-SR-G12-U6248-T02",
+      "knowledge_point_name": "烃的衍生物",
+      "edition_id": null,
+      "subject": "CH",
+      "grade": 12,
+      "scope_tag": "required",
+      "demand_level": "unspecified",
+      "evidence_doc_ids": [
+        "liaoyuan-gaokao-2025-2026"
+      ],
+      "evidence_note": "启发式映射：高中语数主干 + P3 外语/首选再选骨架（*-SR-*）；mapping_status=candidate，待对照考试说明 confirmed。",
+      "mapping_status": "candidate",
+      "updated_at": "2026-11-30"
+    },
+    {
+      "binding_id": "ly-gk-all-CH-SR-G12-U6248-T03",
+      "profile_id": "liaoyuan-gaokao-2025-2026",
+      "knowledge_point_id": "b505c90a-208b-498d-96f6-2caab0058071",
+      "knowledge_point_code": "CH-SR-G12-U6248-T03",
+      "knowledge_point_name": "化学平衡",
+      "edition_id": null,
+      "subject": "CH",
+      "grade": 12,
+      "scope_tag": "required",
+      "demand_level": "unspecified",
+      "evidence_doc_ids": [
+        "liaoyuan-gaokao-2025-2026"
+      ],
+      "evidence_note": "启发式映射：高中语数主干 + P3 外语/首选再选骨架（*-SR-*）；mapping_status=candidate，待对照考试说明 confirmed。",
+      "mapping_status": "candidate",
+      "updated_at": "2026-11-30"
+    },
+    {
+      "binding_id": "ly-gk-all-EN-SR-G10-U8904",
+      "profile_id": "liaoyuan-gaokao-2025-2026",
+      "knowledge_point_id": "eb705abc-84a0-4401-aba8-054803793bce",
+      "knowledge_point_code": "EN-SR-G10-U8904",
+      "knowledge_point_name": "高中英语必修",
+      "edition_id": null,
+      "subject": "EN",
+      "grade": 10,
+      "scope_tag": "required",
+      "demand_level": "unspecified",
+      "evidence_doc_ids": [
+        "liaoyuan-gaokao-2025-2026"
+      ],
+      "evidence_note": "启发式映射：高中语数主干 + P3 外语/首选再选骨架（*-SR-*）；mapping_status=candidate，待对照考试说明 confirmed。",
+      "mapping_status": "candidate",
+      "updated_at": "2026-11-30"
+    },
+    {
+      "binding_id": "ly-gk-all-EN-SR-G10-U8904-T01",
+      "profile_id": "liaoyuan-gaokao-2025-2026",
+      "knowledge_point_id": "810622c4-4d79-4fae-86b9-c2163b9bfa93",
+      "knowledge_point_code": "EN-SR-G10-U8904-T01",
+      "knowledge_point_name": "读后续写入门",
+      "edition_id": null,
+      "subject": "EN",
+      "grade": 10,
+      "scope_tag": "required",
+      "demand_level": "unspecified",
+      "evidence_doc_ids": [
+        "liaoyuan-gaokao-2025-2026"
+      ],
+      "evidence_note": "启发式映射：高中语数主干 + P3 外语/首选再选骨架（*-SR-*）；mapping_status=candidate，待对照考试说明 confirmed。",
+      "mapping_status": "candidate",
+      "updated_at": "2026-11-30"
+    },
+    {
+      "binding_id": "ly-gk-all-EN-SR-G10-U8904-T02",
+      "profile_id": "liaoyuan-gaokao-2025-2026",
+      "knowledge_point_id": "d8d21486-259c-4857-aec5-224eaea57cb7",
+      "knowledge_point_code": "EN-SR-G10-U8904-T02",
+      "knowledge_point_name": "应用文写作",
+      "edition_id": null,
+      "subject": "EN",
+      "grade": 10,
+      "scope_tag": "required",
+      "demand_level": "unspecified",
+      "evidence_doc_ids": [
+        "liaoyuan-gaokao-2025-2026"
+      ],
+      "evidence_note": "启发式映射：高中语数主干 + P3 外语/首选再选骨架（*-SR-*）；mapping_status=candidate，待对照考试说明 confirmed。",
+      "mapping_status": "candidate",
+      "updated_at": "2026-11-30"
+    },
+    {
+      "binding_id": "ly-gk-all-EN-SR-G10-U8904-T03",
+      "profile_id": "liaoyuan-gaokao-2025-2026",
+      "knowledge_point_id": "9ed50130-9055-4f06-92ad-6f7753d3f1e1",
+      "knowledge_point_code": "EN-SR-G10-U8904-T03",
+      "knowledge_point_name": "语法填空策略",
+      "edition_id": null,
+      "subject": "EN",
+      "grade": 10,
+      "scope_tag": "required",
+      "demand_level": "unspecified",
+      "evidence_doc_ids": [
+        "liaoyuan-gaokao-2025-2026"
+      ],
+      "evidence_note": "启发式映射：高中语数主干 + P3 外语/首选再选骨架（*-SR-*）；mapping_status=candidate，待对照考试说明 confirmed。",
+      "mapping_status": "candidate",
+      "updated_at": "2026-11-30"
+    },
+    {
+      "binding_id": "ly-gk-all-EN-SR-G11-U0044",
+      "profile_id": "liaoyuan-gaokao-2025-2026",
+      "knowledge_point_id": "b89c23d6-8419-4011-bb2b-3193fdf98ad9",
+      "knowledge_point_code": "EN-SR-G11-U0044",
+      "knowledge_point_name": "高中英语进阶",
+      "edition_id": null,
+      "subject": "EN",
+      "grade": 11,
+      "scope_tag": "required",
+      "demand_level": "unspecified",
+      "evidence_doc_ids": [
+        "liaoyuan-gaokao-2025-2026"
+      ],
+      "evidence_note": "启发式映射：高中语数主干 + P3 外语/首选再选骨架（*-SR-*）；mapping_status=candidate，待对照考试说明 confirmed。",
+      "mapping_status": "candidate",
+      "updated_at": "2026-11-30"
+    },
+    {
+      "binding_id": "ly-gk-all-EN-SR-G11-U0044-T01",
+      "profile_id": "liaoyuan-gaokao-2025-2026",
+      "knowledge_point_id": "d39cc8ed-107b-4d03-ace2-7edb7ebcc6f9",
+      "knowledge_point_code": "EN-SR-G11-U0044-T01",
+      "knowledge_point_name": "完形逻辑",
+      "edition_id": null,
+      "subject": "EN",
+      "grade": 11,
+      "scope_tag": "required",
+      "demand_level": "unspecified",
+      "evidence_doc_ids": [
+        "liaoyuan-gaokao-2025-2026"
+      ],
+      "evidence_note": "启发式映射：高中语数主干 + P3 外语/首选再选骨架（*-SR-*）；mapping_status=candidate，待对照考试说明 confirmed。",
+      "mapping_status": "candidate",
+      "updated_at": "2026-11-30"
+    },
+    {
+      "binding_id": "ly-gk-all-EN-SR-G11-U0044-T02",
+      "profile_id": "liaoyuan-gaokao-2025-2026",
+      "knowledge_point_id": "c41777b3-bb58-41cf-b769-454eb3fd3f82",
+      "knowledge_point_code": "EN-SR-G11-U0044-T02",
+      "knowledge_point_name": "阅读七选五",
+      "edition_id": null,
+      "subject": "EN",
+      "grade": 11,
+      "scope_tag": "required",
+      "demand_level": "unspecified",
+      "evidence_doc_ids": [
+        "liaoyuan-gaokao-2025-2026"
+      ],
+      "evidence_note": "启发式映射：高中语数主干 + P3 外语/首选再选骨架（*-SR-*）；mapping_status=candidate，待对照考试说明 confirmed。",
+      "mapping_status": "candidate",
+      "updated_at": "2026-11-30"
+    },
+    {
+      "binding_id": "ly-gk-all-EN-SR-G11-U0044-T03",
+      "profile_id": "liaoyuan-gaokao-2025-2026",
+      "knowledge_point_id": "88e9bada-e97a-4d06-9071-a1eef741c271",
+      "knowledge_point_code": "EN-SR-G11-U0044-T03",
+      "knowledge_point_name": "听力场景",
+      "edition_id": null,
+      "subject": "EN",
+      "grade": 11,
+      "scope_tag": "required",
+      "demand_level": "unspecified",
+      "evidence_doc_ids": [
+        "liaoyuan-gaokao-2025-2026"
+      ],
+      "evidence_note": "启发式映射：高中语数主干 + P3 外语/首选再选骨架（*-SR-*）；mapping_status=candidate，待对照考试说明 confirmed。",
+      "mapping_status": "candidate",
+      "updated_at": "2026-11-30"
+    },
+    {
+      "binding_id": "ly-gk-all-EN-SR-G12-U0001",
+      "profile_id": "liaoyuan-gaokao-2025-2026",
+      "knowledge_point_id": "142c68b5-df55-4778-9e34-daa12d6ae9f2",
+      "knowledge_point_code": "EN-SR-G12-U0001",
+      "knowledge_point_name": "高考英语综合",
+      "edition_id": null,
+      "subject": "EN",
+      "grade": 12,
+      "scope_tag": "required",
+      "demand_level": "unspecified",
+      "evidence_doc_ids": [
+        "liaoyuan-gaokao-2025-2026"
+      ],
+      "evidence_note": "启发式映射：高中语数主干 + P3 外语/首选再选骨架（*-SR-*）；mapping_status=candidate，待对照考试说明 confirmed。",
+      "mapping_status": "candidate",
+      "updated_at": "2026-11-30"
+    },
+    {
+      "binding_id": "ly-gk-all-EN-SR-G12-U0001-T01",
+      "profile_id": "liaoyuan-gaokao-2025-2026",
+      "knowledge_point_id": "387f0c51-0131-4ced-94f3-f0e3372d16ce",
+      "knowledge_point_code": "EN-SR-G12-U0001-T01",
+      "knowledge_point_name": "读后续写进阶",
+      "edition_id": null,
+      "subject": "EN",
+      "grade": 12,
+      "scope_tag": "required",
+      "demand_level": "unspecified",
+      "evidence_doc_ids": [
+        "liaoyuan-gaokao-2025-2026"
+      ],
+      "evidence_note": "启发式映射：高中语数主干 + P3 外语/首选再选骨架（*-SR-*）；mapping_status=candidate，待对照考试说明 confirmed。",
+      "mapping_status": "candidate",
+      "updated_at": "2026-11-30"
+    },
+    {
+      "binding_id": "ly-gk-all-EN-SR-G12-U0001-T02",
+      "profile_id": "liaoyuan-gaokao-2025-2026",
+      "knowledge_point_id": "4c972b8e-35c5-422e-8055-2bcfc00e1605",
+      "knowledge_point_code": "EN-SR-G12-U0001-T02",
+      "knowledge_point_name": "读后续写主题库",
+      "edition_id": null,
+      "subject": "EN",
+      "grade": 12,
+      "scope_tag": "required",
+      "demand_level": "unspecified",
+      "evidence_doc_ids": [
+        "liaoyuan-gaokao-2025-2026"
+      ],
+      "evidence_note": "启发式映射：高中语数主干 + P3 外语/首选再选骨架（*-SR-*）；mapping_status=candidate，待对照考试说明 confirmed。",
+      "mapping_status": "candidate",
+      "updated_at": "2026-11-30"
+    },
+    {
+      "binding_id": "ly-gk-all-EN-SR-G12-U0001-T03",
+      "profile_id": "liaoyuan-gaokao-2025-2026",
+      "knowledge_point_id": "dbb06942-5c75-4bfb-9be5-c1510aabc9db",
+      "knowledge_point_code": "EN-SR-G12-U0001-T03",
+      "knowledge_point_name": "真题题型综合",
+      "edition_id": null,
+      "subject": "EN",
+      "grade": 12,
+      "scope_tag": "required",
+      "demand_level": "unspecified",
+      "evidence_doc_ids": [
+        "liaoyuan-gaokao-2025-2026"
+      ],
+      "evidence_note": "启发式映射：高中语数主干 + P3 外语/首选再选骨架（*-SR-*）；mapping_status=candidate，待对照考试说明 confirmed。",
+      "mapping_status": "candidate",
+      "updated_at": "2026-11-30"
+    },
+    {
+      "binding_id": "ly-gk-all-GE-SR-G10-U3651",
+      "profile_id": "liaoyuan-gaokao-2025-2026",
+      "knowledge_point_id": "ac781eab-9f13-4c77-93e1-255ab22ff0bd",
+      "knowledge_point_code": "GE-SR-G10-U3651",
+      "knowledge_point_name": "自然地理",
+      "edition_id": null,
+      "subject": "GE",
+      "grade": 10,
+      "scope_tag": "required",
+      "demand_level": "unspecified",
+      "evidence_doc_ids": [
+        "liaoyuan-gaokao-2025-2026"
+      ],
+      "evidence_note": "启发式映射：高中语数主干 + P3 外语/首选再选骨架（*-SR-*）；mapping_status=candidate，待对照考试说明 confirmed。",
+      "mapping_status": "candidate",
+      "updated_at": "2026-11-30"
+    },
+    {
+      "binding_id": "ly-gk-all-GE-SR-G10-U3651-T01",
+      "profile_id": "liaoyuan-gaokao-2025-2026",
+      "knowledge_point_id": "e30064d6-03dd-4315-871f-cc60a6ee1d55",
+      "knowledge_point_code": "GE-SR-G10-U3651-T01",
+      "knowledge_point_name": "地球运动",
+      "edition_id": null,
+      "subject": "GE",
+      "grade": 10,
+      "scope_tag": "required",
+      "demand_level": "unspecified",
+      "evidence_doc_ids": [
+        "liaoyuan-gaokao-2025-2026"
+      ],
+      "evidence_note": "启发式映射：高中语数主干 + P3 外语/首选再选骨架（*-SR-*）；mapping_status=candidate，待对照考试说明 confirmed。",
+      "mapping_status": "candidate",
+      "updated_at": "2026-11-30"
+    },
+    {
+      "binding_id": "ly-gk-all-GE-SR-G10-U3651-T02",
+      "profile_id": "liaoyuan-gaokao-2025-2026",
+      "knowledge_point_id": "cc973284-a29c-47f1-aa32-8554db27cc2a",
+      "knowledge_point_code": "GE-SR-G10-U3651-T02",
+      "knowledge_point_name": "大气",
+      "edition_id": null,
+      "subject": "GE",
+      "grade": 10,
+      "scope_tag": "required",
+      "demand_level": "unspecified",
+      "evidence_doc_ids": [
+        "liaoyuan-gaokao-2025-2026"
+      ],
+      "evidence_note": "启发式映射：高中语数主干 + P3 外语/首选再选骨架（*-SR-*）；mapping_status=candidate，待对照考试说明 confirmed。",
+      "mapping_status": "candidate",
+      "updated_at": "2026-11-30"
+    },
+    {
+      "binding_id": "ly-gk-all-GE-SR-G10-U3651-T03",
+      "profile_id": "liaoyuan-gaokao-2025-2026",
+      "knowledge_point_id": "e7770934-4f0c-4fb2-993a-cfd2ebcd20e7",
+      "knowledge_point_code": "GE-SR-G10-U3651-T03",
+      "knowledge_point_name": "水循环",
+      "edition_id": null,
+      "subject": "GE",
+      "grade": 10,
+      "scope_tag": "required",
+      "demand_level": "unspecified",
+      "evidence_doc_ids": [
+        "liaoyuan-gaokao-2025-2026"
+      ],
+      "evidence_note": "启发式映射：高中语数主干 + P3 外语/首选再选骨架（*-SR-*）；mapping_status=candidate，待对照考试说明 confirmed。",
+      "mapping_status": "candidate",
+      "updated_at": "2026-11-30"
+    },
+    {
+      "binding_id": "ly-gk-all-GE-SR-G10-U3651-T04",
+      "profile_id": "liaoyuan-gaokao-2025-2026",
+      "knowledge_point_id": "e129eb5e-ddc2-4a35-81b8-fdbecc59f1df",
+      "knowledge_point_code": "GE-SR-G10-U3651-T04",
+      "knowledge_point_name": "地貌",
+      "edition_id": null,
+      "subject": "GE",
+      "grade": 10,
+      "scope_tag": "required",
+      "demand_level": "unspecified",
+      "evidence_doc_ids": [
+        "liaoyuan-gaokao-2025-2026"
+      ],
+      "evidence_note": "启发式映射：高中语数主干 + P3 外语/首选再选骨架（*-SR-*）；mapping_status=candidate，待对照考试说明 confirmed。",
+      "mapping_status": "candidate",
+      "updated_at": "2026-11-30"
+    },
+    {
+      "binding_id": "ly-gk-all-GE-SR-G11-U8621",
+      "profile_id": "liaoyuan-gaokao-2025-2026",
+      "knowledge_point_id": "cc013dd6-8c42-4e8b-a82b-fdaab6728b36",
+      "knowledge_point_code": "GE-SR-G11-U8621",
+      "knowledge_point_name": "人文地理",
+      "edition_id": null,
+      "subject": "GE",
+      "grade": 11,
+      "scope_tag": "required",
+      "demand_level": "unspecified",
+      "evidence_doc_ids": [
+        "liaoyuan-gaokao-2025-2026"
+      ],
+      "evidence_note": "启发式映射：高中语数主干 + P3 外语/首选再选骨架（*-SR-*）；mapping_status=candidate，待对照考试说明 confirmed。",
+      "mapping_status": "candidate",
+      "updated_at": "2026-11-30"
+    },
+    {
+      "binding_id": "ly-gk-all-GE-SR-G11-U8621-T01",
+      "profile_id": "liaoyuan-gaokao-2025-2026",
+      "knowledge_point_id": "230954f6-9a53-4ba9-83c1-c21efa822673",
+      "knowledge_point_code": "GE-SR-G11-U8621-T01",
+      "knowledge_point_name": "人口",
+      "edition_id": null,
+      "subject": "GE",
+      "grade": 11,
+      "scope_tag": "required",
+      "demand_level": "unspecified",
+      "evidence_doc_ids": [
+        "liaoyuan-gaokao-2025-2026"
+      ],
+      "evidence_note": "启发式映射：高中语数主干 + P3 外语/首选再选骨架（*-SR-*）；mapping_status=candidate，待对照考试说明 confirmed。",
+      "mapping_status": "candidate",
+      "updated_at": "2026-11-30"
+    },
+    {
+      "binding_id": "ly-gk-all-GE-SR-G11-U8621-T02",
+      "profile_id": "liaoyuan-gaokao-2025-2026",
+      "knowledge_point_id": "d191647e-45c4-46ae-956a-583570d281b9",
+      "knowledge_point_code": "GE-SR-G11-U8621-T02",
+      "knowledge_point_name": "城镇",
+      "edition_id": null,
+      "subject": "GE",
+      "grade": 11,
+      "scope_tag": "required",
+      "demand_level": "unspecified",
+      "evidence_doc_ids": [
+        "liaoyuan-gaokao-2025-2026"
+      ],
+      "evidence_note": "启发式映射：高中语数主干 + P3 外语/首选再选骨架（*-SR-*）；mapping_status=candidate，待对照考试说明 confirmed。",
+      "mapping_status": "candidate",
+      "updated_at": "2026-11-30"
+    },
+    {
+      "binding_id": "ly-gk-all-GE-SR-G11-U8621-T03",
+      "profile_id": "liaoyuan-gaokao-2025-2026",
+      "knowledge_point_id": "bd1e0931-ff1a-4968-8391-1ea413ee2c6a",
+      "knowledge_point_code": "GE-SR-G11-U8621-T03",
+      "knowledge_point_name": "产业区位",
+      "edition_id": null,
+      "subject": "GE",
+      "grade": 11,
+      "scope_tag": "required",
+      "demand_level": "unspecified",
+      "evidence_doc_ids": [
+        "liaoyuan-gaokao-2025-2026"
+      ],
+      "evidence_note": "启发式映射：高中语数主干 + P3 外语/首选再选骨架（*-SR-*）；mapping_status=candidate，待对照考试说明 confirmed。",
+      "mapping_status": "candidate",
+      "updated_at": "2026-11-30"
+    },
+    {
+      "binding_id": "ly-gk-all-GE-SR-G11-U8621-T04",
+      "profile_id": "liaoyuan-gaokao-2025-2026",
+      "knowledge_point_id": "0a020d48-f846-457c-ae1c-1df75902c8ac",
+      "knowledge_point_code": "GE-SR-G11-U8621-T04",
+      "knowledge_point_name": "地域文化",
+      "edition_id": null,
+      "subject": "GE",
+      "grade": 11,
+      "scope_tag": "required",
+      "demand_level": "unspecified",
+      "evidence_doc_ids": [
+        "liaoyuan-gaokao-2025-2026"
+      ],
+      "evidence_note": "启发式映射：高中语数主干 + P3 外语/首选再选骨架（*-SR-*）；mapping_status=candidate，待对照考试说明 confirmed。",
+      "mapping_status": "candidate",
+      "updated_at": "2026-11-30"
+    },
+    {
+      "binding_id": "ly-gk-all-GE-SR-G12-U2206",
+      "profile_id": "liaoyuan-gaokao-2025-2026",
+      "knowledge_point_id": "6bc8713f-c6ad-436d-b7ff-ffbafcd7e90d",
+      "knowledge_point_code": "GE-SR-G12-U2206",
+      "knowledge_point_name": "区域发展",
+      "edition_id": null,
+      "subject": "GE",
+      "grade": 12,
+      "scope_tag": "required",
+      "demand_level": "unspecified",
+      "evidence_doc_ids": [
+        "liaoyuan-gaokao-2025-2026"
+      ],
+      "evidence_note": "启发式映射：高中语数主干 + P3 外语/首选再选骨架（*-SR-*）；mapping_status=candidate，待对照考试说明 confirmed。",
+      "mapping_status": "candidate",
+      "updated_at": "2026-11-30"
+    },
+    {
+      "binding_id": "ly-gk-all-GE-SR-G12-U2206-T01",
+      "profile_id": "liaoyuan-gaokao-2025-2026",
+      "knowledge_point_id": "97b056f0-d20d-49aa-8ee4-2437e9712191",
+      "knowledge_point_code": "GE-SR-G12-U2206-T01",
+      "knowledge_point_name": "区域协调发展",
+      "edition_id": null,
+      "subject": "GE",
+      "grade": 12,
+      "scope_tag": "required",
+      "demand_level": "unspecified",
+      "evidence_doc_ids": [
+        "liaoyuan-gaokao-2025-2026"
+      ],
+      "evidence_note": "启发式映射：高中语数主干 + P3 外语/首选再选骨架（*-SR-*）；mapping_status=candidate，待对照考试说明 confirmed。",
+      "mapping_status": "candidate",
+      "updated_at": "2026-11-30"
+    },
+    {
+      "binding_id": "ly-gk-all-GE-SR-G12-U2206-T02",
+      "profile_id": "liaoyuan-gaokao-2025-2026",
+      "knowledge_point_id": "48ccfa03-9567-4789-b328-df8e230dc9da",
+      "knowledge_point_code": "GE-SR-G12-U2206-T02",
+      "knowledge_point_name": "资源环境国家安全",
+      "edition_id": null,
+      "subject": "GE",
+      "grade": 12,
+      "scope_tag": "required",
+      "demand_level": "unspecified",
+      "evidence_doc_ids": [
+        "liaoyuan-gaokao-2025-2026"
+      ],
+      "evidence_note": "启发式映射：高中语数主干 + P3 外语/首选再选骨架（*-SR-*）；mapping_status=candidate，待对照考试说明 confirmed。",
+      "mapping_status": "candidate",
+      "updated_at": "2026-11-30"
+    },
+    {
+      "binding_id": "ly-gk-all-HI-SR-G10-U8934",
+      "profile_id": "liaoyuan-gaokao-2025-2026",
+      "knowledge_point_id": "c027ca9b-d5ad-4f72-bf97-6483b8246bac",
+      "knowledge_point_code": "HI-SR-G10-U8934",
+      "knowledge_point_name": "中外历史纲要上",
+      "edition_id": null,
+      "subject": "HI",
+      "grade": 10,
+      "scope_tag": "required",
+      "demand_level": "unspecified",
+      "evidence_doc_ids": [
+        "liaoyuan-gaokao-2025-2026"
+      ],
+      "evidence_note": "启发式映射：高中语数主干 + P3 外语/首选再选骨架（*-SR-*）；mapping_status=candidate，待对照考试说明 confirmed。",
+      "mapping_status": "candidate",
+      "updated_at": "2026-11-30"
+    },
+    {
+      "binding_id": "ly-gk-all-HI-SR-G10-U8934-T01",
+      "profile_id": "liaoyuan-gaokao-2025-2026",
+      "knowledge_point_id": "e0d054d1-a0ac-4a66-a9be-8f05e01ab8b6",
+      "knowledge_point_code": "HI-SR-G10-U8934-T01",
+      "knowledge_point_name": "从中华文明起源到秦汉",
+      "edition_id": null,
+      "subject": "HI",
+      "grade": 10,
+      "scope_tag": "required",
+      "demand_level": "unspecified",
+      "evidence_doc_ids": [
+        "liaoyuan-gaokao-2025-2026"
+      ],
+      "evidence_note": "启发式映射：高中语数主干 + P3 外语/首选再选骨架（*-SR-*）；mapping_status=candidate，待对照考试说明 confirmed。",
+      "mapping_status": "candidate",
+      "updated_at": "2026-11-30"
+    },
+    {
+      "binding_id": "ly-gk-all-HI-SR-G10-U8934-T02",
+      "profile_id": "liaoyuan-gaokao-2025-2026",
+      "knowledge_point_id": "b37f780f-ccd7-4011-bf73-21ca0c97fea8",
+      "knowledge_point_code": "HI-SR-G10-U8934-T02",
+      "knowledge_point_name": "三国至明清",
+      "edition_id": null,
+      "subject": "HI",
+      "grade": 10,
+      "scope_tag": "required",
+      "demand_level": "unspecified",
+      "evidence_doc_ids": [
+        "liaoyuan-gaokao-2025-2026"
+      ],
+      "evidence_note": "启发式映射：高中语数主干 + P3 外语/首选再选骨架（*-SR-*）；mapping_status=candidate，待对照考试说明 confirmed。",
+      "mapping_status": "candidate",
+      "updated_at": "2026-11-30"
+    },
+    {
+      "binding_id": "ly-gk-all-HI-SR-G10-U8934-T03",
+      "profile_id": "liaoyuan-gaokao-2025-2026",
+      "knowledge_point_id": "2f84836f-5904-43df-a788-5386f471aa2d",
+      "knowledge_point_code": "HI-SR-G10-U8934-T03",
+      "knowledge_point_name": "晚清民国",
+      "edition_id": null,
+      "subject": "HI",
+      "grade": 10,
+      "scope_tag": "required",
+      "demand_level": "unspecified",
+      "evidence_doc_ids": [
+        "liaoyuan-gaokao-2025-2026"
+      ],
+      "evidence_note": "启发式映射：高中语数主干 + P3 外语/首选再选骨架（*-SR-*）；mapping_status=candidate，待对照考试说明 confirmed。",
+      "mapping_status": "candidate",
+      "updated_at": "2026-11-30"
+    },
+    {
+      "binding_id": "ly-gk-all-HI-SR-G11-U7215",
+      "profile_id": "liaoyuan-gaokao-2025-2026",
+      "knowledge_point_id": "cee8c31b-603c-49f5-9335-ca06d11c7d04",
+      "knowledge_point_code": "HI-SR-G11-U7215",
+      "knowledge_point_name": "中外历史纲要下",
+      "edition_id": null,
+      "subject": "HI",
+      "grade": 11,
+      "scope_tag": "required",
+      "demand_level": "unspecified",
+      "evidence_doc_ids": [
+        "liaoyuan-gaokao-2025-2026"
+      ],
+      "evidence_note": "启发式映射：高中语数主干 + P3 外语/首选再选骨架（*-SR-*）；mapping_status=candidate，待对照考试说明 confirmed。",
+      "mapping_status": "candidate",
+      "updated_at": "2026-11-30"
+    },
+    {
+      "binding_id": "ly-gk-all-HI-SR-G11-U7215-T01",
+      "profile_id": "liaoyuan-gaokao-2025-2026",
+      "knowledge_point_id": "6ce9276d-d6ac-4d94-8ac3-224b5de8a65f",
+      "knowledge_point_code": "HI-SR-G11-U7215-T01",
+      "knowledge_point_name": "古代世界",
+      "edition_id": null,
+      "subject": "HI",
+      "grade": 11,
+      "scope_tag": "required",
+      "demand_level": "unspecified",
+      "evidence_doc_ids": [
+        "liaoyuan-gaokao-2025-2026"
+      ],
+      "evidence_note": "启发式映射：高中语数主干 + P3 外语/首选再选骨架（*-SR-*）；mapping_status=candidate，待对照考试说明 confirmed。",
+      "mapping_status": "candidate",
+      "updated_at": "2026-11-30"
+    },
+    {
+      "binding_id": "ly-gk-all-HI-SR-G11-U7215-T02",
+      "profile_id": "liaoyuan-gaokao-2025-2026",
+      "knowledge_point_id": "039ddc80-25fd-42b3-bd37-28920c8fa6d4",
+      "knowledge_point_code": "HI-SR-G11-U7215-T02",
+      "knowledge_point_name": "近代西方",
+      "edition_id": null,
+      "subject": "HI",
+      "grade": 11,
+      "scope_tag": "required",
+      "demand_level": "unspecified",
+      "evidence_doc_ids": [
+        "liaoyuan-gaokao-2025-2026"
+      ],
+      "evidence_note": "启发式映射：高中语数主干 + P3 外语/首选再选骨架（*-SR-*）；mapping_status=candidate，待对照考试说明 confirmed。",
+      "mapping_status": "candidate",
+      "updated_at": "2026-11-30"
+    },
+    {
+      "binding_id": "ly-gk-all-HI-SR-G11-U7215-T03",
+      "profile_id": "liaoyuan-gaokao-2025-2026",
+      "knowledge_point_id": "f18aecb4-9e80-4bd4-b9f8-0789ceb25e8b",
+      "knowledge_point_code": "HI-SR-G11-U7215-T03",
+      "knowledge_point_name": "20世纪世界史",
+      "edition_id": null,
+      "subject": "HI",
+      "grade": 11,
+      "scope_tag": "required",
+      "demand_level": "unspecified",
+      "evidence_doc_ids": [
+        "liaoyuan-gaokao-2025-2026"
+      ],
+      "evidence_note": "启发式映射：高中语数主干 + P3 外语/首选再选骨架（*-SR-*）；mapping_status=candidate，待对照考试说明 confirmed。",
+      "mapping_status": "candidate",
+      "updated_at": "2026-11-30"
+    },
+    {
+      "binding_id": "ly-gk-all-HI-SR-G12-U0598",
+      "profile_id": "liaoyuan-gaokao-2025-2026",
+      "knowledge_point_id": "cc62f06a-87ec-45f1-8e7a-dbeeb10ee0f3",
+      "knowledge_point_code": "HI-SR-G12-U0598",
+      "knowledge_point_name": "选择性必修",
+      "edition_id": null,
+      "subject": "HI",
+      "grade": 12,
+      "scope_tag": "required",
+      "demand_level": "unspecified",
+      "evidence_doc_ids": [
+        "liaoyuan-gaokao-2025-2026"
+      ],
+      "evidence_note": "启发式映射：高中语数主干 + P3 外语/首选再选骨架（*-SR-*）；mapping_status=candidate，待对照考试说明 confirmed。",
+      "mapping_status": "candidate",
+      "updated_at": "2026-11-30"
+    },
+    {
+      "binding_id": "ly-gk-all-HI-SR-G12-U0598-T01",
+      "profile_id": "liaoyuan-gaokao-2025-2026",
+      "knowledge_point_id": "b8e5e92e-6a05-4c0c-b078-89c6b7a3cd2e",
+      "knowledge_point_code": "HI-SR-G12-U0598-T01",
+      "knowledge_point_name": "国家制度",
+      "edition_id": null,
+      "subject": "HI",
+      "grade": 12,
+      "scope_tag": "required",
+      "demand_level": "unspecified",
+      "evidence_doc_ids": [
+        "liaoyuan-gaokao-2025-2026"
+      ],
+      "evidence_note": "启发式映射：高中语数主干 + P3 外语/首选再选骨架（*-SR-*）；mapping_status=candidate，待对照考试说明 confirmed。",
+      "mapping_status": "candidate",
+      "updated_at": "2026-11-30"
+    },
+    {
+      "binding_id": "ly-gk-all-HI-SR-G12-U0598-T02",
+      "profile_id": "liaoyuan-gaokao-2025-2026",
+      "knowledge_point_id": "b13bb973-6b10-48c2-a1c9-0396733de8c1",
+      "knowledge_point_code": "HI-SR-G12-U0598-T02",
+      "knowledge_point_name": "经济与社会生活",
+      "edition_id": null,
+      "subject": "HI",
+      "grade": 12,
+      "scope_tag": "required",
+      "demand_level": "unspecified",
+      "evidence_doc_ids": [
+        "liaoyuan-gaokao-2025-2026"
+      ],
+      "evidence_note": "启发式映射：高中语数主干 + P3 外语/首选再选骨架（*-SR-*）；mapping_status=candidate，待对照考试说明 confirmed。",
+      "mapping_status": "candidate",
+      "updated_at": "2026-11-30"
+    },
+    {
+      "binding_id": "ly-gk-all-HI-SR-G12-U0598-T03",
+      "profile_id": "liaoyuan-gaokao-2025-2026",
+      "knowledge_point_id": "2add3d90-7927-4430-9faf-6f9985f3ac1c",
+      "knowledge_point_code": "HI-SR-G12-U0598-T03",
+      "knowledge_point_name": "文化交流",
+      "edition_id": null,
+      "subject": "HI",
+      "grade": 12,
+      "scope_tag": "required",
+      "demand_level": "unspecified",
+      "evidence_doc_ids": [
+        "liaoyuan-gaokao-2025-2026"
+      ],
+      "evidence_note": "启发式映射：高中语数主干 + P3 外语/首选再选骨架（*-SR-*）；mapping_status=candidate，待对照考试说明 confirmed。",
+      "mapping_status": "candidate",
+      "updated_at": "2026-11-30"
+    },
+    {
+      "binding_id": "ly-gk-all-MA-S-RF-L01",
+      "profile_id": "liaoyuan-gaokao-2025-2026",
+      "knowledge_point_id": "b379bcbe-226f-55f3-bde8-050584f365f2",
+      "knowledge_point_code": "MA-S-RF-L01",
+      "knowledge_point_name": "集合的概念与表示",
+      "edition_id": null,
+      "subject": "MA",
+      "grade": 10,
+      "scope_tag": "required",
+      "demand_level": "unspecified",
+      "evidence_doc_ids": [
+        "liaoyuan-gaokao-2025-2026"
+      ],
+      "evidence_note": "启发式映射：高中语数主干 + P3 外语/首选再选骨架（*-SR-*）；mapping_status=candidate，待对照考试说明 confirmed。 | P2 分层抽检 confirmed（subject=MA, grade=10）。",
+      "mapping_status": "confirmed",
+      "updated_at": "2026-11-30"
+    },
+    {
+      "binding_id": "ly-gk-all-MA-S-RF-L02",
+      "profile_id": "liaoyuan-gaokao-2025-2026",
+      "knowledge_point_id": "dd5fe53b-7d5f-57c9-9712-36d12ee3d00b",
+      "knowledge_point_code": "MA-S-RF-L02",
+      "knowledge_point_name": "子集、全集、补集",
+      "edition_id": null,
+      "subject": "MA",
+      "grade": 10,
+      "scope_tag": "required",
+      "demand_level": "unspecified",
+      "evidence_doc_ids": [
+        "liaoyuan-gaokao-2025-2026"
+      ],
+      "evidence_note": "启发式映射：高中语数主干 + P3 外语/首选再选骨架（*-SR-*）；mapping_status=candidate，待对照考试说明 confirmed。 | P2 分层抽检 confirmed（subject=MA, grade=10）。",
+      "mapping_status": "confirmed",
+      "updated_at": "2026-11-30"
+    },
+    {
+      "binding_id": "ly-gk-all-MA-S-RF-L03",
+      "profile_id": "liaoyuan-gaokao-2025-2026",
+      "knowledge_point_id": "3f292c7a-610a-5a7d-9750-2cbb81285f73",
+      "knowledge_point_code": "MA-S-RF-L03",
+      "knowledge_point_name": "交集、并集",
+      "edition_id": null,
+      "subject": "MA",
+      "grade": 10,
+      "scope_tag": "required",
+      "demand_level": "unspecified",
+      "evidence_doc_ids": [
+        "liaoyuan-gaokao-2025-2026"
+      ],
+      "evidence_note": "启发式映射：高中语数主干 + P3 外语/首选再选骨架（*-SR-*）；mapping_status=candidate，待对照考试说明 confirmed。 | P2 分层抽检 confirmed（subject=MA, grade=10）。",
+      "mapping_status": "confirmed",
+      "updated_at": "2026-11-30"
+    },
+    {
+      "binding_id": "ly-gk-all-MA-S-RF-L04",
+      "profile_id": "liaoyuan-gaokao-2025-2026",
+      "knowledge_point_id": "4e31e77a-b027-5ec9-8b46-0257c2b94380",
+      "knowledge_point_code": "MA-S-RF-L04",
+      "knowledge_point_name": "命题、定理、定义",
+      "edition_id": null,
+      "subject": "MA",
+      "grade": 10,
+      "scope_tag": "required",
+      "demand_level": "unspecified",
+      "evidence_doc_ids": [
+        "liaoyuan-gaokao-2025-2026"
+      ],
+      "evidence_note": "启发式映射：高中语数主干 + P3 外语/首选再选骨架（*-SR-*）；mapping_status=candidate，待对照考试说明 confirmed。 | P2 分层抽检 confirmed（subject=MA, grade=10）。",
+      "mapping_status": "confirmed",
+      "updated_at": "2026-11-30"
+    },
+    {
+      "binding_id": "ly-gk-all-MA-S-RF-L05",
+      "profile_id": "liaoyuan-gaokao-2025-2026",
+      "knowledge_point_id": "570a3542-de00-5181-9278-6a3f494f9bb7",
+      "knowledge_point_code": "MA-S-RF-L05",
+      "knowledge_point_name": "充分条件、必要条件、充要条件",
+      "edition_id": null,
+      "subject": "MA",
+      "grade": 10,
+      "scope_tag": "required",
+      "demand_level": "unspecified",
+      "evidence_doc_ids": [
+        "liaoyuan-gaokao-2025-2026"
+      ],
+      "evidence_note": "启发式映射：高中语数主干 + P3 外语/首选再选骨架（*-SR-*）；mapping_status=candidate，待对照考试说明 confirmed。 | P2 分层抽检 confirmed（subject=MA, grade=10）。",
+      "mapping_status": "confirmed",
+      "updated_at": "2026-11-30"
+    },
+    {
+      "binding_id": "ly-gk-all-MA-S-RF-L06",
+      "profile_id": "liaoyuan-gaokao-2025-2026",
+      "knowledge_point_id": "fc92303a-6e67-55d2-889d-a9969ba3c269",
+      "knowledge_point_code": "MA-S-RF-L06",
+      "knowledge_point_name": "全称量词命题与存在量词命题",
+      "edition_id": null,
+      "subject": "MA",
+      "grade": 10,
+      "scope_tag": "required",
+      "demand_level": "unspecified",
+      "evidence_doc_ids": [
+        "liaoyuan-gaokao-2025-2026"
+      ],
+      "evidence_note": "启发式映射：高中语数主干 + P3 外语/首选再选骨架（*-SR-*）；mapping_status=candidate，待对照考试说明 confirmed。 | P2 分层抽检 confirmed（subject=MA, grade=10）。",
+      "mapping_status": "confirmed",
+      "updated_at": "2026-11-30"
+    },
+    {
+      "binding_id": "ly-gk-all-MA-S-RF-L07",
+      "profile_id": "liaoyuan-gaokao-2025-2026",
+      "knowledge_point_id": "b9d5daca-68f4-5067-976e-0de344beb5df",
+      "knowledge_point_code": "MA-S-RF-L07",
+      "knowledge_point_name": "不等式的基本性质",
+      "edition_id": null,
+      "subject": "MA",
+      "grade": 10,
+      "scope_tag": "required",
+      "demand_level": "unspecified",
+      "evidence_doc_ids": [
+        "liaoyuan-gaokao-2025-2026"
+      ],
+      "evidence_note": "启发式映射：高中语数主干 + P3 外语/首选再选骨架（*-SR-*）；mapping_status=candidate，待对照考试说明 confirmed。 | P2 抽检补足 confirmed。",
+      "mapping_status": "confirmed",
+      "updated_at": "2026-11-30"
+    },
+    {
+      "binding_id": "ly-gk-all-MA-S-RF-L08",
+      "profile_id": "liaoyuan-gaokao-2025-2026",
+      "knowledge_point_id": "c48825e0-7904-5b7b-a48a-dbef363c18cd",
+      "knowledge_point_code": "MA-S-RF-L08",
+      "knowledge_point_name": "基本不等式",
+      "edition_id": null,
+      "subject": "MA",
+      "grade": 10,
+      "scope_tag": "required",
+      "demand_level": "unspecified",
+      "evidence_doc_ids": [
+        "liaoyuan-gaokao-2025-2026"
+      ],
+      "evidence_note": "启发式映射：高中语数主干 + P3 外语/首选再选骨架（*-SR-*）；mapping_status=candidate，待对照考试说明 confirmed。 | P2 抽检补足 confirmed。",
+      "mapping_status": "confirmed",
+      "updated_at": "2026-11-30"
+    },
+    {
+      "binding_id": "ly-gk-all-MA-S-RF-L09",
+      "profile_id": "liaoyuan-gaokao-2025-2026",
+      "knowledge_point_id": "80d35e05-f808-50fb-972e-e0ec88b6c3b8",
+      "knowledge_point_code": "MA-S-RF-L09",
+      "knowledge_point_name": "从函数观点看一元二次方程和一元二次不等式",
+      "edition_id": null,
+      "subject": "MA",
+      "grade": 10,
+      "scope_tag": "required",
+      "demand_level": "unspecified",
+      "evidence_doc_ids": [
+        "liaoyuan-gaokao-2025-2026"
+      ],
+      "evidence_note": "启发式映射：高中语数主干 + P3 外语/首选再选骨架（*-SR-*）；mapping_status=candidate，待对照考试说明 confirmed。 | P2 分层抽检 confirmed（subject=MA, grade=10）。",
+      "mapping_status": "confirmed",
+      "updated_at": "2026-11-30"
+    },
+    {
+      "binding_id": "ly-gk-all-MA-S-RF-L10",
+      "profile_id": "liaoyuan-gaokao-2025-2026",
+      "knowledge_point_id": "b6beb1f2-269a-5934-aab3-894461b83892",
+      "knowledge_point_code": "MA-S-RF-L10",
+      "knowledge_point_name": "指数",
+      "edition_id": null,
+      "subject": "MA",
+      "grade": 10,
+      "scope_tag": "required",
+      "demand_level": "unspecified",
+      "evidence_doc_ids": [
+        "liaoyuan-gaokao-2025-2026"
+      ],
+      "evidence_note": "启发式映射：高中语数主干 + P3 外语/首选再选骨架（*-SR-*）；mapping_status=candidate，待对照考试说明 confirmed。 | P2 分层抽检 confirmed（subject=MA, grade=10）。",
+      "mapping_status": "confirmed",
+      "updated_at": "2026-11-30"
+    },
+    {
+      "binding_id": "ly-gk-all-MA-S-RF-L11",
+      "profile_id": "liaoyuan-gaokao-2025-2026",
+      "knowledge_point_id": "b26840da-d621-51f4-a610-7c18ef524666",
+      "knowledge_point_code": "MA-S-RF-L11",
+      "knowledge_point_name": "对数",
+      "edition_id": null,
+      "subject": "MA",
+      "grade": 10,
+      "scope_tag": "required",
+      "demand_level": "unspecified",
+      "evidence_doc_ids": [
+        "liaoyuan-gaokao-2025-2026"
+      ],
+      "evidence_note": "启发式映射：高中语数主干 + P3 外语/首选再选骨架（*-SR-*）；mapping_status=candidate，待对照考试说明 confirmed。 | P2 分层抽检 confirmed（subject=MA, grade=10）。",
+      "mapping_status": "confirmed",
+      "updated_at": "2026-11-30"
+    },
+    {
+      "binding_id": "ly-gk-all-MA-S-RF-L12",
+      "profile_id": "liaoyuan-gaokao-2025-2026",
+      "knowledge_point_id": "0266cdd8-748b-5d52-90b0-03262b2dd37d",
+      "knowledge_point_code": "MA-S-RF-L12",
+      "knowledge_point_name": "函数的概念和图象",
+      "edition_id": null,
+      "subject": "MA",
+      "grade": 10,
+      "scope_tag": "required",
+      "demand_level": "unspecified",
+      "evidence_doc_ids": [
+        "liaoyuan-gaokao-2025-2026"
+      ],
+      "evidence_note": "启发式映射：高中语数主干 + P3 外语/首选再选骨架（*-SR-*）；mapping_status=candidate，待对照考试说明 confirmed。 | P2 分层抽检 confirmed（subject=MA, grade=10）。",
+      "mapping_status": "confirmed",
+      "updated_at": "2026-11-30"
+    },
+    {
+      "binding_id": "ly-gk-all-MA-S-RF-L13",
+      "profile_id": "liaoyuan-gaokao-2025-2026",
+      "knowledge_point_id": "a490c7d0-1454-5db5-9d1a-37fa50ae114d",
+      "knowledge_point_code": "MA-S-RF-L13",
+      "knowledge_point_name": "函数的表示方法",
+      "edition_id": null,
+      "subject": "MA",
+      "grade": 10,
+      "scope_tag": "required",
+      "demand_level": "unspecified",
+      "evidence_doc_ids": [
+        "liaoyuan-gaokao-2025-2026"
+      ],
+      "evidence_note": "启发式映射：高中语数主干 + P3 外语/首选再选骨架（*-SR-*）；mapping_status=candidate，待对照考试说明 confirmed。 | P2 分层抽检 confirmed（subject=MA, grade=10）。",
+      "mapping_status": "confirmed",
+      "updated_at": "2026-11-30"
+    },
+    {
+      "binding_id": "ly-gk-all-MA-S-RF-L14",
+      "profile_id": "liaoyuan-gaokao-2025-2026",
+      "knowledge_point_id": "db344046-7fe3-5c4c-be11-dabfcf9946ae",
+      "knowledge_point_code": "MA-S-RF-L14",
+      "knowledge_point_name": "函数的单调性",
+      "edition_id": null,
+      "subject": "MA",
+      "grade": 10,
+      "scope_tag": "required",
+      "demand_level": "unspecified",
+      "evidence_doc_ids": [
+        "liaoyuan-gaokao-2025-2026"
+      ],
+      "evidence_note": "启发式映射：高中语数主干 + P3 外语/首选再选骨架（*-SR-*）；mapping_status=candidate，待对照考试说明 confirmed。 | P2 分层抽检 confirmed（subject=MA, grade=10）。",
+      "mapping_status": "confirmed",
+      "updated_at": "2026-11-30"
+    },
+    {
+      "binding_id": "ly-gk-all-MA-S-RF-L15",
+      "profile_id": "liaoyuan-gaokao-2025-2026",
+      "knowledge_point_id": "8aed819f-42eb-5ac7-a0bb-58feaae14d7f",
+      "knowledge_point_code": "MA-S-RF-L15",
+      "knowledge_point_name": "函数的奇偶性",
+      "edition_id": null,
+      "subject": "MA",
+      "grade": 10,
+      "scope_tag": "required",
+      "demand_level": "unspecified",
+      "evidence_doc_ids": [
+        "liaoyuan-gaokao-2025-2026"
+      ],
+      "evidence_note": "启发式映射：高中语数主干 + P3 外语/首选再选骨架（*-SR-*）；mapping_status=candidate，待对照考试说明 confirmed。 | P2 抽检补足 confirmed。",
+      "mapping_status": "confirmed",
+      "updated_at": "2026-11-30"
+    },
+    {
+      "binding_id": "ly-gk-all-MA-S-RF-L16",
+      "profile_id": "liaoyuan-gaokao-2025-2026",
+      "knowledge_point_id": "8f22f079-12d5-57e1-b2ff-ef8d23fa544d",
+      "knowledge_point_code": "MA-S-RF-L16",
+      "knowledge_point_name": "幂函数",
+      "edition_id": null,
+      "subject": "MA",
+      "grade": 10,
+      "scope_tag": "required",
+      "demand_level": "unspecified",
+      "evidence_doc_ids": [
+        "liaoyuan-gaokao-2025-2026"
+      ],
+      "evidence_note": "启发式映射：高中语数主干 + P3 外语/首选再选骨架（*-SR-*）；mapping_status=candidate，待对照考试说明 confirmed。 | P2 抽检补足 confirmed。",
+      "mapping_status": "confirmed",
+      "updated_at": "2026-11-30"
+    },
+    {
+      "binding_id": "ly-gk-all-MA-S-RF-L17",
+      "profile_id": "liaoyuan-gaokao-2025-2026",
+      "knowledge_point_id": "d84989ad-3037-5b11-bfa4-4fb2ea3267a0",
+      "knowledge_point_code": "MA-S-RF-L17",
+      "knowledge_point_name": "指数函数",
+      "edition_id": null,
+      "subject": "MA",
+      "grade": 10,
+      "scope_tag": "required",
+      "demand_level": "unspecified",
+      "evidence_doc_ids": [
+        "liaoyuan-gaokao-2025-2026"
+      ],
+      "evidence_note": "启发式映射：高中语数主干 + P3 外语/首选再选骨架（*-SR-*）；mapping_status=candidate，待对照考试说明 confirmed。",
+      "mapping_status": "candidate",
+      "updated_at": "2026-11-30"
+    },
+    {
+      "binding_id": "ly-gk-all-MA-S-RF-L18",
+      "profile_id": "liaoyuan-gaokao-2025-2026",
+      "knowledge_point_id": "e65b45ae-238a-554a-bb8f-4e51d43b9624",
+      "knowledge_point_code": "MA-S-RF-L18",
+      "knowledge_point_name": "对数函数",
+      "edition_id": null,
+      "subject": "MA",
+      "grade": 10,
+      "scope_tag": "required",
+      "demand_level": "unspecified",
+      "evidence_doc_ids": [
+        "liaoyuan-gaokao-2025-2026"
+      ],
+      "evidence_note": "启发式映射：高中语数主干 + P3 外语/首选再选骨架（*-SR-*）；mapping_status=candidate，待对照考试说明 confirmed。",
+      "mapping_status": "candidate",
+      "updated_at": "2026-11-30"
+    },
+    {
+      "binding_id": "ly-gk-all-MA-S-RF-L19",
+      "profile_id": "liaoyuan-gaokao-2025-2026",
+      "knowledge_point_id": "e07272de-c5af-5a56-b9a6-05dbb85fa0f9",
+      "knowledge_point_code": "MA-S-RF-L19",
+      "knowledge_point_name": "角与弧度",
+      "edition_id": null,
+      "subject": "MA",
+      "grade": 10,
+      "scope_tag": "required",
+      "demand_level": "unspecified",
+      "evidence_doc_ids": [
+        "liaoyuan-gaokao-2025-2026"
+      ],
+      "evidence_note": "启发式映射：高中语数主干 + P3 外语/首选再选骨架（*-SR-*）；mapping_status=candidate，待对照考试说明 confirmed。",
+      "mapping_status": "candidate",
+      "updated_at": "2026-11-30"
+    },
+    {
+      "binding_id": "ly-gk-all-MA-S-RF-L20",
+      "profile_id": "liaoyuan-gaokao-2025-2026",
+      "knowledge_point_id": "227ee06f-a2a9-532f-bf87-7a803ab14964",
+      "knowledge_point_code": "MA-S-RF-L20",
+      "knowledge_point_name": "三角函数概念",
+      "edition_id": null,
+      "subject": "MA",
+      "grade": 10,
+      "scope_tag": "required",
+      "demand_level": "unspecified",
+      "evidence_doc_ids": [
+        "liaoyuan-gaokao-2025-2026"
+      ],
+      "evidence_note": "启发式映射：高中语数主干 + P3 外语/首选再选骨架（*-SR-*）；mapping_status=candidate，待对照考试说明 confirmed。",
+      "mapping_status": "candidate",
+      "updated_at": "2026-11-30"
+    },
+    {
+      "binding_id": "ly-gk-all-MA-S-RF-L21",
+      "profile_id": "liaoyuan-gaokao-2025-2026",
+      "knowledge_point_id": "96160a6b-c55f-5d04-bcf4-2dc2444df661",
+      "knowledge_point_code": "MA-S-RF-L21",
+      "knowledge_point_name": "三角函数的图象和性质",
+      "edition_id": null,
+      "subject": "MA",
+      "grade": 10,
+      "scope_tag": "required",
+      "demand_level": "unspecified",
+      "evidence_doc_ids": [
+        "liaoyuan-gaokao-2025-2026"
+      ],
+      "evidence_note": "启发式映射：高中语数主干 + P3 外语/首选再选骨架（*-SR-*）；mapping_status=candidate，待对照考试说明 confirmed。",
+      "mapping_status": "candidate",
+      "updated_at": "2026-11-30"
+    },
+    {
+      "binding_id": "ly-gk-all-MA-S-RF-L22",
+      "profile_id": "liaoyuan-gaokao-2025-2026",
+      "knowledge_point_id": "6f2047a0-2fa7-5ac1-a125-728d6e538d0b",
+      "knowledge_point_code": "MA-S-RF-L22",
+      "knowledge_point_name": "三角函数应用",
+      "edition_id": null,
+      "subject": "MA",
+      "grade": 10,
+      "scope_tag": "required",
+      "demand_level": "unspecified",
+      "evidence_doc_ids": [
+        "liaoyuan-gaokao-2025-2026"
+      ],
+      "evidence_note": "启发式映射：高中语数主干 + P3 外语/首选再选骨架（*-SR-*）；mapping_status=candidate，待对照考试说明 confirmed。",
+      "mapping_status": "candidate",
+      "updated_at": "2026-11-30"
+    },
+    {
+      "binding_id": "ly-gk-all-MA-S-RF-L23",
+      "profile_id": "liaoyuan-gaokao-2025-2026",
+      "knowledge_point_id": "6e247d7d-1c8e-531c-af4b-eee4e3220b9d",
+      "knowledge_point_code": "MA-S-RF-L23",
+      "knowledge_point_name": "二分法与求方程近似解",
+      "edition_id": null,
+      "subject": "MA",
+      "grade": 10,
+      "scope_tag": "required",
+      "demand_level": "unspecified",
+      "evidence_doc_ids": [
+        "liaoyuan-gaokao-2025-2026"
+      ],
+      "evidence_note": "启发式映射：高中语数主干 + P3 外语/首选再选骨架（*-SR-*）；mapping_status=candidate，待对照考试说明 confirmed。",
+      "mapping_status": "candidate",
+      "updated_at": "2026-11-30"
+    },
+    {
+      "binding_id": "ly-gk-all-MA-S-RF-L24",
+      "profile_id": "liaoyuan-gaokao-2025-2026",
+      "knowledge_point_id": "7075fda7-22c7-5d55-ab12-5227f3c7d9f1",
+      "knowledge_point_code": "MA-S-RF-L24",
+      "knowledge_point_name": "函数与数学模型",
+      "edition_id": null,
+      "subject": "MA",
+      "grade": 10,
+      "scope_tag": "required",
+      "demand_level": "unspecified",
+      "evidence_doc_ids": [
+        "liaoyuan-gaokao-2025-2026"
+      ],
+      "evidence_note": "启发式映射：高中语数主干 + P3 外语/首选再选骨架（*-SR-*）；mapping_status=candidate，待对照考试说明 confirmed。",
+      "mapping_status": "candidate",
+      "updated_at": "2026-11-30"
+    },
+    {
+      "binding_id": "ly-gk-all-MA-S-RS-L01",
+      "profile_id": "liaoyuan-gaokao-2025-2026",
+      "knowledge_point_id": "2dd711d6-ead5-58a0-9265-b8e37e195965",
+      "knowledge_point_code": "MA-S-RS-L01",
+      "knowledge_point_name": "向量概念",
+      "edition_id": null,
+      "subject": "MA",
+      "grade": 11,
+      "scope_tag": "required",
+      "demand_level": "unspecified",
+      "evidence_doc_ids": [
+        "liaoyuan-gaokao-2025-2026"
+      ],
+      "evidence_note": "启发式映射：高中语数主干 + P3 外语/首选再选骨架（*-SR-*）；mapping_status=candidate，待对照考试说明 confirmed。 | P2 分层抽检 confirmed（subject=MA, grade=11）。",
+      "mapping_status": "confirmed",
+      "updated_at": "2026-11-30"
+    },
+    {
+      "binding_id": "ly-gk-all-MA-S-RS-L02",
+      "profile_id": "liaoyuan-gaokao-2025-2026",
+      "knowledge_point_id": "95f933be-2989-5175-be2b-9162ef47b398",
+      "knowledge_point_code": "MA-S-RS-L02",
+      "knowledge_point_name": "向量运算",
+      "edition_id": null,
+      "subject": "MA",
+      "grade": 11,
+      "scope_tag": "required",
+      "demand_level": "unspecified",
+      "evidence_doc_ids": [
+        "liaoyuan-gaokao-2025-2026"
+      ],
+      "evidence_note": "启发式映射：高中语数主干 + P3 外语/首选再选骨架（*-SR-*）；mapping_status=candidate，待对照考试说明 confirmed。 | P2 分层抽检 confirmed（subject=MA, grade=11）。",
+      "mapping_status": "confirmed",
+      "updated_at": "2026-11-30"
+    },
+    {
+      "binding_id": "ly-gk-all-MA-S-RS-L03",
+      "profile_id": "liaoyuan-gaokao-2025-2026",
+      "knowledge_point_id": "f26b15bd-1735-5e52-b1ec-05b2d115c2df",
+      "knowledge_point_code": "MA-S-RS-L03",
+      "knowledge_point_name": "向量基本定理及坐标表示",
+      "edition_id": null,
+      "subject": "MA",
+      "grade": 11,
+      "scope_tag": "required",
+      "demand_level": "unspecified",
+      "evidence_doc_ids": [
+        "liaoyuan-gaokao-2025-2026"
+      ],
+      "evidence_note": "启发式映射：高中语数主干 + P3 外语/首选再选骨架（*-SR-*）；mapping_status=candidate，待对照考试说明 confirmed。 | P2 分层抽检 confirmed（subject=MA, grade=11）。",
+      "mapping_status": "confirmed",
+      "updated_at": "2026-11-30"
+    },
+    {
+      "binding_id": "ly-gk-all-MA-S-RS-L04",
+      "profile_id": "liaoyuan-gaokao-2025-2026",
+      "knowledge_point_id": "0a9d7842-e769-5c2f-a47a-a2f1de42f980",
+      "knowledge_point_code": "MA-S-RS-L04",
+      "knowledge_point_name": "向量应用",
+      "edition_id": null,
+      "subject": "MA",
+      "grade": 11,
+      "scope_tag": "required",
+      "demand_level": "unspecified",
+      "evidence_doc_ids": [
+        "liaoyuan-gaokao-2025-2026"
+      ],
+      "evidence_note": "启发式映射：高中语数主干 + P3 外语/首选再选骨架（*-SR-*）；mapping_status=candidate，待对照考试说明 confirmed。 | P2 分层抽检 confirmed（subject=MA, grade=11）。",
+      "mapping_status": "confirmed",
+      "updated_at": "2026-11-30"
+    },
+    {
+      "binding_id": "ly-gk-all-MA-S-RS-L05",
+      "profile_id": "liaoyuan-gaokao-2025-2026",
+      "knowledge_point_id": "d2717510-2620-5735-84bc-1ae5962de1ba",
+      "knowledge_point_code": "MA-S-RS-L05",
+      "knowledge_point_name": "两角和与差的三角函数",
+      "edition_id": null,
+      "subject": "MA",
+      "grade": 11,
+      "scope_tag": "required",
+      "demand_level": "unspecified",
+      "evidence_doc_ids": [
+        "liaoyuan-gaokao-2025-2026"
+      ],
+      "evidence_note": "启发式映射：高中语数主干 + P3 外语/首选再选骨架（*-SR-*）；mapping_status=candidate，待对照考试说明 confirmed。 | P2 分层抽检 confirmed（subject=MA, grade=11）。",
+      "mapping_status": "confirmed",
+      "updated_at": "2026-11-30"
+    },
+    {
+      "binding_id": "ly-gk-all-MA-S-RS-L06",
+      "profile_id": "liaoyuan-gaokao-2025-2026",
+      "knowledge_point_id": "1a72c64f-8be2-5a2a-8d50-1c0447057ac8",
+      "knowledge_point_code": "MA-S-RS-L06",
+      "knowledge_point_name": "二倍角的三角函数",
+      "edition_id": null,
+      "subject": "MA",
+      "grade": 11,
+      "scope_tag": "required",
+      "demand_level": "unspecified",
+      "evidence_doc_ids": [
+        "liaoyuan-gaokao-2025-2026"
+      ],
+      "evidence_note": "启发式映射：高中语数主干 + P3 外语/首选再选骨架（*-SR-*）；mapping_status=candidate，待对照考试说明 confirmed。 | P2 分层抽检 confirmed（subject=MA, grade=11）。",
+      "mapping_status": "confirmed",
+      "updated_at": "2026-11-30"
+    },
+    {
+      "binding_id": "ly-gk-all-MA-S-RS-L07",
+      "profile_id": "liaoyuan-gaokao-2025-2026",
+      "knowledge_point_id": "3ef433e2-175a-55ae-89ea-fda381d5cfa3",
+      "knowledge_point_code": "MA-S-RS-L07",
+      "knowledge_point_name": "几个三角恒等式",
+      "edition_id": null,
+      "subject": "MA",
+      "grade": 11,
+      "scope_tag": "required",
+      "demand_level": "unspecified",
+      "evidence_doc_ids": [
+        "liaoyuan-gaokao-2025-2026"
+      ],
+      "evidence_note": "启发式映射：高中语数主干 + P3 外语/首选再选骨架（*-SR-*）；mapping_status=candidate，待对照考试说明 confirmed。 | P2 分层抽检 confirmed（subject=MA, grade=11）。",
+      "mapping_status": "confirmed",
+      "updated_at": "2026-11-30"
+    },
+    {
+      "binding_id": "ly-gk-all-MA-S-RS-L08",
+      "profile_id": "liaoyuan-gaokao-2025-2026",
+      "knowledge_point_id": "3a30f942-33c4-51b6-a573-1275cfa8de96",
+      "knowledge_point_code": "MA-S-RS-L08",
+      "knowledge_point_name": "余弦定理",
+      "edition_id": null,
+      "subject": "MA",
+      "grade": 11,
+      "scope_tag": "required",
+      "demand_level": "unspecified",
+      "evidence_doc_ids": [
+        "liaoyuan-gaokao-2025-2026"
+      ],
+      "evidence_note": "启发式映射：高中语数主干 + P3 外语/首选再选骨架（*-SR-*）；mapping_status=candidate，待对照考试说明 confirmed。 | P2 分层抽检 confirmed（subject=MA, grade=11）。",
+      "mapping_status": "confirmed",
+      "updated_at": "2026-11-30"
+    },
+    {
+      "binding_id": "ly-gk-all-MA-S-RS-L09",
+      "profile_id": "liaoyuan-gaokao-2025-2026",
+      "knowledge_point_id": "633f26aa-11d3-58bd-880f-4a15a98ff9f7",
+      "knowledge_point_code": "MA-S-RS-L09",
+      "knowledge_point_name": "正弦定理",
+      "edition_id": null,
+      "subject": "MA",
+      "grade": 11,
+      "scope_tag": "required",
+      "demand_level": "unspecified",
+      "evidence_doc_ids": [
+        "liaoyuan-gaokao-2025-2026"
+      ],
+      "evidence_note": "启发式映射：高中语数主干 + P3 外语/首选再选骨架（*-SR-*）；mapping_status=candidate，待对照考试说明 confirmed。 | P2 分层抽检 confirmed（subject=MA, grade=11）。",
+      "mapping_status": "confirmed",
+      "updated_at": "2026-11-30"
+    },
+    {
+      "binding_id": "ly-gk-all-MA-S-RS-L10",
+      "profile_id": "liaoyuan-gaokao-2025-2026",
+      "knowledge_point_id": "70bc2319-4e3c-5458-87e2-d403d8e75e10",
+      "knowledge_point_code": "MA-S-RS-L10",
+      "knowledge_point_name": "余弦定理、正弦定理的应用",
+      "edition_id": null,
+      "subject": "MA",
+      "grade": 11,
+      "scope_tag": "required",
+      "demand_level": "unspecified",
+      "evidence_doc_ids": [
+        "liaoyuan-gaokao-2025-2026"
+      ],
+      "evidence_note": "启发式映射：高中语数主干 + P3 外语/首选再选骨架（*-SR-*）；mapping_status=candidate，待对照考试说明 confirmed。 | P2 分层抽检 confirmed（subject=MA, grade=11）。",
+      "mapping_status": "confirmed",
+      "updated_at": "2026-11-30"
+    },
+    {
+      "binding_id": "ly-gk-all-MA-S-RS-L11",
+      "profile_id": "liaoyuan-gaokao-2025-2026",
+      "knowledge_point_id": "374095dd-f15d-54b4-acb2-79b8cf6e10dd",
+      "knowledge_point_code": "MA-S-RS-L11",
+      "knowledge_point_name": "复数的概念",
+      "edition_id": null,
+      "subject": "MA",
+      "grade": 11,
+      "scope_tag": "required",
+      "demand_level": "unspecified",
+      "evidence_doc_ids": [
+        "liaoyuan-gaokao-2025-2026"
+      ],
+      "evidence_note": "启发式映射：高中语数主干 + P3 外语/首选再选骨架（*-SR-*）；mapping_status=candidate，待对照考试说明 confirmed。 | P2 分层抽检 confirmed（subject=MA, grade=11）。",
+      "mapping_status": "confirmed",
+      "updated_at": "2026-11-30"
+    },
+    {
+      "binding_id": "ly-gk-all-MA-S-RS-L12",
+      "profile_id": "liaoyuan-gaokao-2025-2026",
+      "knowledge_point_id": "275a72e4-4e1d-562e-bf6c-537087b91875",
+      "knowledge_point_code": "MA-S-RS-L12",
+      "knowledge_point_name": "复数的运算",
+      "edition_id": null,
+      "subject": "MA",
+      "grade": 11,
+      "scope_tag": "required",
+      "demand_level": "unspecified",
+      "evidence_doc_ids": [
+        "liaoyuan-gaokao-2025-2026"
+      ],
+      "evidence_note": "启发式映射：高中语数主干 + P3 外语/首选再选骨架（*-SR-*）；mapping_status=candidate，待对照考试说明 confirmed。 | P2 分层抽检 confirmed（subject=MA, grade=11）。",
+      "mapping_status": "confirmed",
+      "updated_at": "2026-11-30"
+    },
+    {
+      "binding_id": "ly-gk-all-MA-S-RS-L13",
+      "profile_id": "liaoyuan-gaokao-2025-2026",
+      "knowledge_point_id": "6e4b5b27-56bd-5f3f-943c-179dbed160ed",
+      "knowledge_point_code": "MA-S-RS-L13",
+      "knowledge_point_name": "复数的几何意义",
+      "edition_id": null,
+      "subject": "MA",
+      "grade": 11,
+      "scope_tag": "required",
+      "demand_level": "unspecified",
+      "evidence_doc_ids": [
+        "liaoyuan-gaokao-2025-2026"
+      ],
+      "evidence_note": "启发式映射：高中语数主干 + P3 外语/首选再选骨架（*-SR-*）；mapping_status=candidate，待对照考试说明 confirmed。",
+      "mapping_status": "candidate",
+      "updated_at": "2026-11-30"
+    },
+    {
+      "binding_id": "ly-gk-all-MA-S-RS-L14",
+      "profile_id": "liaoyuan-gaokao-2025-2026",
+      "knowledge_point_id": "93ece403-750d-5e9d-b927-74f814ee4895",
+      "knowledge_point_code": "MA-S-RS-L14",
+      "knowledge_point_name": "复数的三角形式",
+      "edition_id": null,
+      "subject": "MA",
+      "grade": 11,
+      "scope_tag": "required",
+      "demand_level": "unspecified",
+      "evidence_doc_ids": [
+        "liaoyuan-gaokao-2025-2026"
+      ],
+      "evidence_note": "启发式映射：高中语数主干 + P3 外语/首选再选骨架（*-SR-*）；mapping_status=candidate，待对照考试说明 confirmed。",
+      "mapping_status": "candidate",
+      "updated_at": "2026-11-30"
+    },
+    {
+      "binding_id": "ly-gk-all-MA-S-RS-L15",
+      "profile_id": "liaoyuan-gaokao-2025-2026",
+      "knowledge_point_id": "22ee2fef-3b15-548a-9dc0-5dea8b30444f",
+      "knowledge_point_code": "MA-S-RS-L15",
+      "knowledge_point_name": "基本立体图形",
+      "edition_id": null,
+      "subject": "MA",
+      "grade": 11,
+      "scope_tag": "required",
+      "demand_level": "unspecified",
+      "evidence_doc_ids": [
+        "liaoyuan-gaokao-2025-2026"
+      ],
+      "evidence_note": "启发式映射：高中语数主干 + P3 外语/首选再选骨架（*-SR-*）；mapping_status=candidate，待对照考试说明 confirmed。",
+      "mapping_status": "candidate",
+      "updated_at": "2026-11-30"
+    },
+    {
+      "binding_id": "ly-gk-all-MA-S-RS-L16",
+      "profile_id": "liaoyuan-gaokao-2025-2026",
+      "knowledge_point_id": "5d2cb02d-25ed-53d1-8780-2aac5195a7dd",
+      "knowledge_point_code": "MA-S-RS-L16",
+      "knowledge_point_name": "基本图形位置关系",
+      "edition_id": null,
+      "subject": "MA",
+      "grade": 11,
+      "scope_tag": "required",
+      "demand_level": "unspecified",
+      "evidence_doc_ids": [
+        "liaoyuan-gaokao-2025-2026"
+      ],
+      "evidence_note": "启发式映射：高中语数主干 + P3 外语/首选再选骨架（*-SR-*）；mapping_status=candidate，待对照考试说明 confirmed。",
+      "mapping_status": "candidate",
+      "updated_at": "2026-11-30"
+    },
+    {
+      "binding_id": "ly-gk-all-MA-S-RS-L17",
+      "profile_id": "liaoyuan-gaokao-2025-2026",
+      "knowledge_point_id": "63b241fa-b51b-57fd-b536-51588597bf44",
+      "knowledge_point_code": "MA-S-RS-L17",
+      "knowledge_point_name": "空间图形的表面积和体积",
+      "edition_id": null,
+      "subject": "MA",
+      "grade": 11,
+      "scope_tag": "required",
+      "demand_level": "unspecified",
+      "evidence_doc_ids": [
+        "liaoyuan-gaokao-2025-2026"
+      ],
+      "evidence_note": "启发式映射：高中语数主干 + P3 外语/首选再选骨架（*-SR-*）；mapping_status=candidate，待对照考试说明 confirmed。",
+      "mapping_status": "candidate",
+      "updated_at": "2026-11-30"
+    },
+    {
+      "binding_id": "ly-gk-all-MA-S-RS-L18",
+      "profile_id": "liaoyuan-gaokao-2025-2026",
+      "knowledge_point_id": "a6f3acf7-625b-5284-bb75-dfaf860ef962",
+      "knowledge_point_code": "MA-S-RS-L18",
+      "knowledge_point_name": "获取数据的基本途径及相关概念",
+      "edition_id": null,
+      "subject": "MA",
+      "grade": 11,
+      "scope_tag": "required",
+      "demand_level": "unspecified",
+      "evidence_doc_ids": [
+        "liaoyuan-gaokao-2025-2026"
+      ],
+      "evidence_note": "启发式映射：高中语数主干 + P3 外语/首选再选骨架（*-SR-*）；mapping_status=candidate，待对照考试说明 confirmed。",
+      "mapping_status": "candidate",
+      "updated_at": "2026-11-30"
+    },
+    {
+      "binding_id": "ly-gk-all-MA-S-RS-L19",
+      "profile_id": "liaoyuan-gaokao-2025-2026",
+      "knowledge_point_id": "37c8bcb7-ed7a-5b9d-bf18-2ba34540ecd0",
+      "knowledge_point_code": "MA-S-RS-L19",
+      "knowledge_point_name": "抽样",
+      "edition_id": null,
+      "subject": "MA",
+      "grade": 11,
+      "scope_tag": "required",
+      "demand_level": "unspecified",
+      "evidence_doc_ids": [
+        "liaoyuan-gaokao-2025-2026"
+      ],
+      "evidence_note": "启发式映射：高中语数主干 + P3 外语/首选再选骨架（*-SR-*）；mapping_status=candidate，待对照考试说明 confirmed。",
+      "mapping_status": "candidate",
+      "updated_at": "2026-11-30"
+    },
+    {
+      "binding_id": "ly-gk-all-MA-S-RS-L20",
+      "profile_id": "liaoyuan-gaokao-2025-2026",
+      "knowledge_point_id": "84201e24-f924-5038-b330-90135231f0bd",
+      "knowledge_point_code": "MA-S-RS-L20",
+      "knowledge_point_name": "统计图表",
+      "edition_id": null,
+      "subject": "MA",
+      "grade": 11,
+      "scope_tag": "required",
+      "demand_level": "unspecified",
+      "evidence_doc_ids": [
+        "liaoyuan-gaokao-2025-2026"
+      ],
+      "evidence_note": "启发式映射：高中语数主干 + P3 外语/首选再选骨架（*-SR-*）；mapping_status=candidate，待对照考试说明 confirmed。",
+      "mapping_status": "candidate",
+      "updated_at": "2026-11-30"
+    },
+    {
+      "binding_id": "ly-gk-all-MA-S-RS-L21",
+      "profile_id": "liaoyuan-gaokao-2025-2026",
+      "knowledge_point_id": "792cd1b8-655a-527e-9736-4197d21f2dfa",
+      "knowledge_point_code": "MA-S-RS-L21",
+      "knowledge_point_name": "用样本估计总体",
+      "edition_id": null,
+      "subject": "MA",
+      "grade": 11,
+      "scope_tag": "required",
+      "demand_level": "unspecified",
+      "evidence_doc_ids": [
+        "liaoyuan-gaokao-2025-2026"
+      ],
+      "evidence_note": "启发式映射：高中语数主干 + P3 外语/首选再选骨架（*-SR-*）；mapping_status=candidate，待对照考试说明 confirmed。",
+      "mapping_status": "candidate",
+      "updated_at": "2026-11-30"
+    },
+    {
+      "binding_id": "ly-gk-all-MA-S-RS-L22",
+      "profile_id": "liaoyuan-gaokao-2025-2026",
+      "knowledge_point_id": "ab20ca94-0652-55f0-a8ed-c5342771b2aa",
+      "knowledge_point_code": "MA-S-RS-L22",
+      "knowledge_point_name": "随机事件和样本空间",
+      "edition_id": null,
+      "subject": "MA",
+      "grade": 11,
+      "scope_tag": "required",
+      "demand_level": "unspecified",
+      "evidence_doc_ids": [
+        "liaoyuan-gaokao-2025-2026"
+      ],
+      "evidence_note": "启发式映射：高中语数主干 + P3 外语/首选再选骨架（*-SR-*）；mapping_status=candidate，待对照考试说明 confirmed。",
+      "mapping_status": "candidate",
+      "updated_at": "2026-11-30"
+    },
+    {
+      "binding_id": "ly-gk-all-MA-S-RS-L23",
+      "profile_id": "liaoyuan-gaokao-2025-2026",
+      "knowledge_point_id": "0d4a5957-1b89-51d7-a3cc-c6b9b7cbbb14",
+      "knowledge_point_code": "MA-S-RS-L23",
+      "knowledge_point_name": "随机事件的概率",
+      "edition_id": null,
+      "subject": "MA",
+      "grade": 11,
+      "scope_tag": "required",
+      "demand_level": "unspecified",
+      "evidence_doc_ids": [
+        "liaoyuan-gaokao-2025-2026"
+      ],
+      "evidence_note": "启发式映射：高中语数主干 + P3 外语/首选再选骨架（*-SR-*）；mapping_status=candidate，待对照考试说明 confirmed。",
+      "mapping_status": "candidate",
+      "updated_at": "2026-11-30"
+    },
+    {
+      "binding_id": "ly-gk-all-MA-S-RS-L24",
+      "profile_id": "liaoyuan-gaokao-2025-2026",
+      "knowledge_point_id": "51bc89ab-92a5-51ec-93f2-ca1c81cb640d",
+      "knowledge_point_code": "MA-S-RS-L24",
+      "knowledge_point_name": "互斥事件和独立事件",
+      "edition_id": null,
+      "subject": "MA",
+      "grade": 11,
+      "scope_tag": "required",
+      "demand_level": "unspecified",
+      "evidence_doc_ids": [
+        "liaoyuan-gaokao-2025-2026"
+      ],
+      "evidence_note": "启发式映射：高中语数主干 + P3 外语/首选再选骨架（*-SR-*）；mapping_status=candidate，待对照考试说明 confirmed。",
+      "mapping_status": "candidate",
+      "updated_at": "2026-11-30"
+    },
+    {
+      "binding_id": "ly-gk-all-MA-S-SF-L01",
+      "profile_id": "liaoyuan-gaokao-2025-2026",
+      "knowledge_point_id": "e375444a-73e5-5af0-bee7-7e99cb3ab5db",
+      "knowledge_point_code": "MA-S-SF-L01",
+      "knowledge_point_name": "直线的斜率与倾斜角",
+      "edition_id": null,
+      "subject": "MA",
+      "grade": 12,
+      "scope_tag": "required",
+      "demand_level": "unspecified",
+      "evidence_doc_ids": [
+        "liaoyuan-gaokao-2025-2026"
+      ],
+      "evidence_note": "启发式映射：高中语数主干 + P3 外语/首选再选骨架（*-SR-*）；mapping_status=candidate，待对照考试说明 confirmed。 | P2 分层抽检 confirmed（subject=MA, grade=12）。",
+      "mapping_status": "confirmed",
+      "updated_at": "2026-11-30"
+    },
+    {
+      "binding_id": "ly-gk-all-MA-S-SF-L02",
+      "profile_id": "liaoyuan-gaokao-2025-2026",
+      "knowledge_point_id": "261a812b-3264-5ba6-a1f9-27810a78480b",
+      "knowledge_point_code": "MA-S-SF-L02",
+      "knowledge_point_name": "直线的方程",
+      "edition_id": null,
+      "subject": "MA",
+      "grade": 12,
+      "scope_tag": "required",
+      "demand_level": "unspecified",
+      "evidence_doc_ids": [
+        "liaoyuan-gaokao-2025-2026"
+      ],
+      "evidence_note": "启发式映射：高中语数主干 + P3 外语/首选再选骨架（*-SR-*）；mapping_status=candidate，待对照考试说明 confirmed。 | P2 分层抽检 confirmed（subject=MA, grade=12）。",
+      "mapping_status": "confirmed",
+      "updated_at": "2026-11-30"
+    },
+    {
+      "binding_id": "ly-gk-all-MA-S-SF-L03",
+      "profile_id": "liaoyuan-gaokao-2025-2026",
+      "knowledge_point_id": "6c8c2fd8-3464-5502-a255-a64abd872316",
+      "knowledge_point_code": "MA-S-SF-L03",
+      "knowledge_point_name": "两条直线的平行与垂直",
+      "edition_id": null,
+      "subject": "MA",
+      "grade": 12,
+      "scope_tag": "required",
+      "demand_level": "unspecified",
+      "evidence_doc_ids": [
+        "liaoyuan-gaokao-2025-2026"
+      ],
+      "evidence_note": "启发式映射：高中语数主干 + P3 外语/首选再选骨架（*-SR-*）；mapping_status=candidate，待对照考试说明 confirmed。 | P2 分层抽检 confirmed（subject=MA, grade=12）。",
+      "mapping_status": "confirmed",
+      "updated_at": "2026-11-30"
+    },
+    {
+      "binding_id": "ly-gk-all-MA-S-SF-L04",
+      "profile_id": "liaoyuan-gaokao-2025-2026",
+      "knowledge_point_id": "26e1b32b-1646-5dad-87a8-29ffefc3350a",
+      "knowledge_point_code": "MA-S-SF-L04",
+      "knowledge_point_name": "两条直线的交点",
+      "edition_id": null,
+      "subject": "MA",
+      "grade": 12,
+      "scope_tag": "required",
+      "demand_level": "unspecified",
+      "evidence_doc_ids": [
+        "liaoyuan-gaokao-2025-2026"
+      ],
+      "evidence_note": "启发式映射：高中语数主干 + P3 外语/首选再选骨架（*-SR-*）；mapping_status=candidate，待对照考试说明 confirmed。 | P2 分层抽检 confirmed（subject=MA, grade=12）。",
+      "mapping_status": "confirmed",
+      "updated_at": "2026-11-30"
+    },
+    {
+      "binding_id": "ly-gk-all-MA-S-SF-L05",
+      "profile_id": "liaoyuan-gaokao-2025-2026",
+      "knowledge_point_id": "d053cfa4-b1b4-5354-9370-5ea1ec224a75",
+      "knowledge_point_code": "MA-S-SF-L05",
+      "knowledge_point_name": "平面上的距离",
+      "edition_id": null,
+      "subject": "MA",
+      "grade": 12,
+      "scope_tag": "required",
+      "demand_level": "unspecified",
+      "evidence_doc_ids": [
+        "liaoyuan-gaokao-2025-2026"
+      ],
+      "evidence_note": "启发式映射：高中语数主干 + P3 外语/首选再选骨架（*-SR-*）；mapping_status=candidate，待对照考试说明 confirmed。 | P2 分层抽检 confirmed（subject=MA, grade=12）。",
+      "mapping_status": "confirmed",
+      "updated_at": "2026-11-30"
+    },
+    {
+      "binding_id": "ly-gk-all-MA-S-SF-L06",
+      "profile_id": "liaoyuan-gaokao-2025-2026",
+      "knowledge_point_id": "dc77791b-0f80-5da0-a6aa-2261cf3d6253",
+      "knowledge_point_code": "MA-S-SF-L06",
+      "knowledge_point_name": "圆的方程",
+      "edition_id": null,
+      "subject": "MA",
+      "grade": 12,
+      "scope_tag": "required",
+      "demand_level": "unspecified",
+      "evidence_doc_ids": [
+        "liaoyuan-gaokao-2025-2026"
+      ],
+      "evidence_note": "启发式映射：高中语数主干 + P3 外语/首选再选骨架（*-SR-*）；mapping_status=candidate，待对照考试说明 confirmed。 | P2 分层抽检 confirmed（subject=MA, grade=12）。",
+      "mapping_status": "confirmed",
+      "updated_at": "2026-11-30"
+    },
+    {
+      "binding_id": "ly-gk-all-MA-S-SF-L07",
+      "profile_id": "liaoyuan-gaokao-2025-2026",
+      "knowledge_point_id": "4ddc9b97-ac7d-5f99-90df-5c3a6f1feefb",
+      "knowledge_point_code": "MA-S-SF-L07",
+      "knowledge_point_name": "直线与圆的位置关系",
+      "edition_id": null,
+      "subject": "MA",
+      "grade": 12,
+      "scope_tag": "required",
+      "demand_level": "unspecified",
+      "evidence_doc_ids": [
+        "liaoyuan-gaokao-2025-2026"
+      ],
+      "evidence_note": "启发式映射：高中语数主干 + P3 外语/首选再选骨架（*-SR-*）；mapping_status=candidate，待对照考试说明 confirmed。 | P2 分层抽检 confirmed（subject=MA, grade=12）。",
+      "mapping_status": "confirmed",
+      "updated_at": "2026-11-30"
+    },
+    {
+      "binding_id": "ly-gk-all-MA-S-SF-L08",
+      "profile_id": "liaoyuan-gaokao-2025-2026",
+      "knowledge_point_id": "2ca87fbf-2bd0-58b7-8cb4-ecbade2fa719",
+      "knowledge_point_code": "MA-S-SF-L08",
+      "knowledge_point_name": "圆与圆的位置关系",
+      "edition_id": null,
+      "subject": "MA",
+      "grade": 12,
+      "scope_tag": "required",
+      "demand_level": "unspecified",
+      "evidence_doc_ids": [
+        "liaoyuan-gaokao-2025-2026"
+      ],
+      "evidence_note": "启发式映射：高中语数主干 + P3 外语/首选再选骨架（*-SR-*）；mapping_status=candidate，待对照考试说明 confirmed。 | P2 分层抽检 confirmed（subject=MA, grade=12）。",
+      "mapping_status": "confirmed",
+      "updated_at": "2026-11-30"
+    },
+    {
+      "binding_id": "ly-gk-all-MA-S-SF-L09",
+      "profile_id": "liaoyuan-gaokao-2025-2026",
+      "knowledge_point_id": "764a3ac6-7fea-54b0-bfd2-0d57507f7202",
+      "knowledge_point_code": "MA-S-SF-L09",
+      "knowledge_point_name": "椭圆",
+      "edition_id": null,
+      "subject": "MA",
+      "grade": 12,
+      "scope_tag": "required",
+      "demand_level": "unspecified",
+      "evidence_doc_ids": [
+        "liaoyuan-gaokao-2025-2026"
+      ],
+      "evidence_note": "启发式映射：高中语数主干 + P3 外语/首选再选骨架（*-SR-*）；mapping_status=candidate，待对照考试说明 confirmed。 | P2 分层抽检 confirmed（subject=MA, grade=12）。",
+      "mapping_status": "confirmed",
+      "updated_at": "2026-11-30"
+    },
+    {
+      "binding_id": "ly-gk-all-MA-S-SF-L10",
+      "profile_id": "liaoyuan-gaokao-2025-2026",
+      "knowledge_point_id": "9c358bbe-0901-58ef-8b69-fddc76413c54",
+      "knowledge_point_code": "MA-S-SF-L10",
+      "knowledge_point_name": "双曲线",
+      "edition_id": null,
+      "subject": "MA",
+      "grade": 12,
+      "scope_tag": "required",
+      "demand_level": "unspecified",
+      "evidence_doc_ids": [
+        "liaoyuan-gaokao-2025-2026"
+      ],
+      "evidence_note": "启发式映射：高中语数主干 + P3 外语/首选再选骨架（*-SR-*）；mapping_status=candidate，待对照考试说明 confirmed。 | P2 分层抽检 confirmed（subject=MA, grade=12）。",
+      "mapping_status": "confirmed",
+      "updated_at": "2026-11-30"
+    },
+    {
+      "binding_id": "ly-gk-all-MA-S-SF-L11",
+      "profile_id": "liaoyuan-gaokao-2025-2026",
+      "knowledge_point_id": "5690b4ae-73a4-5d6b-ab32-62f694e04353",
+      "knowledge_point_code": "MA-S-SF-L11",
+      "knowledge_point_name": "抛物线",
+      "edition_id": null,
+      "subject": "MA",
+      "grade": 12,
+      "scope_tag": "required",
+      "demand_level": "unspecified",
+      "evidence_doc_ids": [
+        "liaoyuan-gaokao-2025-2026"
+      ],
+      "evidence_note": "启发式映射：高中语数主干 + P3 外语/首选再选骨架（*-SR-*）；mapping_status=candidate，待对照考试说明 confirmed。 | P2 分层抽检 confirmed（subject=MA, grade=12）。",
+      "mapping_status": "confirmed",
+      "updated_at": "2026-11-30"
+    },
+    {
+      "binding_id": "ly-gk-all-MA-S-SF-L12",
+      "profile_id": "liaoyuan-gaokao-2025-2026",
+      "knowledge_point_id": "59ec53c0-3b61-5891-88ca-6a7f34713e27",
+      "knowledge_point_code": "MA-S-SF-L12",
+      "knowledge_point_name": "数列",
+      "edition_id": null,
+      "subject": "MA",
+      "grade": 12,
+      "scope_tag": "required",
+      "demand_level": "unspecified",
+      "evidence_doc_ids": [
+        "liaoyuan-gaokao-2025-2026"
+      ],
+      "evidence_note": "启发式映射：高中语数主干 + P3 外语/首选再选骨架（*-SR-*）；mapping_status=candidate，待对照考试说明 confirmed。 | P2 分层抽检 confirmed（subject=MA, grade=12）。",
+      "mapping_status": "confirmed",
+      "updated_at": "2026-11-30"
+    },
+    {
+      "binding_id": "ly-gk-all-MA-S-SF-L13",
+      "profile_id": "liaoyuan-gaokao-2025-2026",
+      "knowledge_point_id": "0fd9a2ee-9d4a-5318-8c12-fb2c66805190",
+      "knowledge_point_code": "MA-S-SF-L13",
+      "knowledge_point_name": "等差数列",
+      "edition_id": null,
+      "subject": "MA",
+      "grade": 12,
+      "scope_tag": "required",
+      "demand_level": "unspecified",
+      "evidence_doc_ids": [
+        "liaoyuan-gaokao-2025-2026"
+      ],
+      "evidence_note": "启发式映射：高中语数主干 + P3 外语/首选再选骨架（*-SR-*）；mapping_status=candidate，待对照考试说明 confirmed。",
+      "mapping_status": "candidate",
+      "updated_at": "2026-11-30"
+    },
+    {
+      "binding_id": "ly-gk-all-MA-S-SF-L14",
+      "profile_id": "liaoyuan-gaokao-2025-2026",
+      "knowledge_point_id": "6c3311e5-7659-5336-9716-c26a93293415",
+      "knowledge_point_code": "MA-S-SF-L14",
+      "knowledge_point_name": "等比数列",
+      "edition_id": null,
+      "subject": "MA",
+      "grade": 12,
+      "scope_tag": "required",
+      "demand_level": "unspecified",
+      "evidence_doc_ids": [
+        "liaoyuan-gaokao-2025-2026"
+      ],
+      "evidence_note": "启发式映射：高中语数主干 + P3 外语/首选再选骨架（*-SR-*）；mapping_status=candidate，待对照考试说明 confirmed。",
+      "mapping_status": "candidate",
+      "updated_at": "2026-11-30"
+    },
+    {
+      "binding_id": "ly-gk-all-MA-S-SF-L15",
+      "profile_id": "liaoyuan-gaokao-2025-2026",
+      "knowledge_point_id": "4e46f691-bf53-5c0d-ace6-7f8c529770d9",
+      "knowledge_point_code": "MA-S-SF-L15",
+      "knowledge_point_name": "数学归纳法",
+      "edition_id": null,
+      "subject": "MA",
+      "grade": 12,
+      "scope_tag": "required",
+      "demand_level": "unspecified",
+      "evidence_doc_ids": [
+        "liaoyuan-gaokao-2025-2026"
+      ],
+      "evidence_note": "启发式映射：高中语数主干 + P3 外语/首选再选骨架（*-SR-*）；mapping_status=candidate，待对照考试说明 confirmed。",
+      "mapping_status": "candidate",
+      "updated_at": "2026-11-30"
+    },
+    {
+      "binding_id": "ly-gk-all-MA-S-SF-L16",
+      "profile_id": "liaoyuan-gaokao-2025-2026",
+      "knowledge_point_id": "9cc45334-7688-54c7-96c7-6c638b2c960e",
+      "knowledge_point_code": "MA-S-SF-L16",
+      "knowledge_point_name": "导数的概念",
+      "edition_id": null,
+      "subject": "MA",
+      "grade": 12,
+      "scope_tag": "required",
+      "demand_level": "unspecified",
+      "evidence_doc_ids": [
+        "liaoyuan-gaokao-2025-2026"
+      ],
+      "evidence_note": "启发式映射：高中语数主干 + P3 外语/首选再选骨架（*-SR-*）；mapping_status=candidate，待对照考试说明 confirmed。",
+      "mapping_status": "candidate",
+      "updated_at": "2026-11-30"
+    },
+    {
+      "binding_id": "ly-gk-all-MA-S-SF-L17",
+      "profile_id": "liaoyuan-gaokao-2025-2026",
+      "knowledge_point_id": "1ad0a30a-2408-54a8-a6b7-e891e8194f92",
+      "knowledge_point_code": "MA-S-SF-L17",
+      "knowledge_point_name": "导数的运算",
+      "edition_id": null,
+      "subject": "MA",
+      "grade": 12,
+      "scope_tag": "required",
+      "demand_level": "unspecified",
+      "evidence_doc_ids": [
+        "liaoyuan-gaokao-2025-2026"
+      ],
+      "evidence_note": "启发式映射：高中语数主干 + P3 外语/首选再选骨架（*-SR-*）；mapping_status=candidate，待对照考试说明 confirmed。",
+      "mapping_status": "candidate",
+      "updated_at": "2026-11-30"
+    },
+    {
+      "binding_id": "ly-gk-all-MA-S-SF-L18",
+      "profile_id": "liaoyuan-gaokao-2025-2026",
+      "knowledge_point_id": "6fd66f98-5a36-52ca-8643-e56e31c3cd49",
+      "knowledge_point_code": "MA-S-SF-L18",
+      "knowledge_point_name": "导数在研究函数中的应用",
+      "edition_id": null,
+      "subject": "MA",
+      "grade": 12,
+      "scope_tag": "required",
+      "demand_level": "unspecified",
+      "evidence_doc_ids": [
+        "liaoyuan-gaokao-2025-2026"
+      ],
+      "evidence_note": "启发式映射：高中语数主干 + P3 外语/首选再选骨架（*-SR-*）；mapping_status=candidate，待对照考试说明 confirmed。",
+      "mapping_status": "candidate",
+      "updated_at": "2026-11-30"
+    },
+    {
+      "binding_id": "ly-gk-all-MA-S-SS-L01",
+      "profile_id": "liaoyuan-gaokao-2025-2026",
+      "knowledge_point_id": "8f14178e-cef1-5be3-8af5-71fb1f7f3a83",
+      "knowledge_point_code": "MA-S-SS-L01",
+      "knowledge_point_name": "空间向量及其运算",
+      "edition_id": null,
+      "subject": "MA",
+      "grade": 12,
+      "scope_tag": "required",
+      "demand_level": "unspecified",
+      "evidence_doc_ids": [
+        "liaoyuan-gaokao-2025-2026"
+      ],
+      "evidence_note": "启发式映射：高中语数主干 + P3 外语/首选再选骨架（*-SR-*）；mapping_status=candidate，待对照考试说明 confirmed。",
+      "mapping_status": "candidate",
+      "updated_at": "2026-11-30"
+    },
+    {
+      "binding_id": "ly-gk-all-MA-S-SS-L02",
+      "profile_id": "liaoyuan-gaokao-2025-2026",
+      "knowledge_point_id": "d4ee4fff-3e46-53ac-a97b-f09679efb6c1",
+      "knowledge_point_code": "MA-S-SS-L02",
+      "knowledge_point_name": "空间向量的坐标表示",
+      "edition_id": null,
+      "subject": "MA",
+      "grade": 12,
+      "scope_tag": "required",
+      "demand_level": "unspecified",
+      "evidence_doc_ids": [
+        "liaoyuan-gaokao-2025-2026"
+      ],
+      "evidence_note": "启发式映射：高中语数主干 + P3 外语/首选再选骨架（*-SR-*）；mapping_status=candidate，待对照考试说明 confirmed。",
+      "mapping_status": "candidate",
+      "updated_at": "2026-11-30"
+    },
+    {
+      "binding_id": "ly-gk-all-MA-S-SS-L03",
+      "profile_id": "liaoyuan-gaokao-2025-2026",
+      "knowledge_point_id": "cadff6de-8474-55c0-87c5-46ebf41cdfbf",
+      "knowledge_point_code": "MA-S-SS-L03",
+      "knowledge_point_name": "空间向量的应用",
+      "edition_id": null,
+      "subject": "MA",
+      "grade": 12,
+      "scope_tag": "required",
+      "demand_level": "unspecified",
+      "evidence_doc_ids": [
+        "liaoyuan-gaokao-2025-2026"
+      ],
+      "evidence_note": "启发式映射：高中语数主干 + P3 外语/首选再选骨架（*-SR-*）；mapping_status=candidate，待对照考试说明 confirmed。",
+      "mapping_status": "candidate",
+      "updated_at": "2026-11-30"
+    },
+    {
+      "binding_id": "ly-gk-all-MA-S-SS-L04",
+      "profile_id": "liaoyuan-gaokao-2025-2026",
+      "knowledge_point_id": "f3b3c9c9-1170-58d1-ae3f-a73821355c70",
+      "knowledge_point_code": "MA-S-SS-L04",
+      "knowledge_point_name": "两个基本计数原理",
+      "edition_id": null,
+      "subject": "MA",
+      "grade": 12,
+      "scope_tag": "required",
+      "demand_level": "unspecified",
+      "evidence_doc_ids": [
+        "liaoyuan-gaokao-2025-2026"
+      ],
+      "evidence_note": "启发式映射：高中语数主干 + P3 外语/首选再选骨架（*-SR-*）；mapping_status=candidate，待对照考试说明 confirmed。",
+      "mapping_status": "candidate",
+      "updated_at": "2026-11-30"
+    },
+    {
+      "binding_id": "ly-gk-all-MA-S-SS-L05",
+      "profile_id": "liaoyuan-gaokao-2025-2026",
+      "knowledge_point_id": "b1bf6ca2-f32e-5d51-a921-89f5aa092b88",
+      "knowledge_point_code": "MA-S-SS-L05",
+      "knowledge_point_name": "排列",
+      "edition_id": null,
+      "subject": "MA",
+      "grade": 12,
+      "scope_tag": "required",
+      "demand_level": "unspecified",
+      "evidence_doc_ids": [
+        "liaoyuan-gaokao-2025-2026"
+      ],
+      "evidence_note": "启发式映射：高中语数主干 + P3 外语/首选再选骨架（*-SR-*）；mapping_status=candidate，待对照考试说明 confirmed。",
+      "mapping_status": "candidate",
+      "updated_at": "2026-11-30"
+    },
+    {
+      "binding_id": "ly-gk-all-MA-S-SS-L06",
+      "profile_id": "liaoyuan-gaokao-2025-2026",
+      "knowledge_point_id": "e075fad9-5637-5064-a33f-902d4460d60e",
+      "knowledge_point_code": "MA-S-SS-L06",
+      "knowledge_point_name": "组合",
+      "edition_id": null,
+      "subject": "MA",
+      "grade": 12,
+      "scope_tag": "required",
+      "demand_level": "unspecified",
+      "evidence_doc_ids": [
+        "liaoyuan-gaokao-2025-2026"
+      ],
+      "evidence_note": "启发式映射：高中语数主干 + P3 外语/首选再选骨架（*-SR-*）；mapping_status=candidate，待对照考试说明 confirmed。",
+      "mapping_status": "candidate",
+      "updated_at": "2026-11-30"
+    },
+    {
+      "binding_id": "ly-gk-all-MA-S-SS-L07",
+      "profile_id": "liaoyuan-gaokao-2025-2026",
+      "knowledge_point_id": "6a4127f4-00af-584e-8cfb-5d8f281c7568",
+      "knowledge_point_code": "MA-S-SS-L07",
+      "knowledge_point_name": "二项式定理",
+      "edition_id": null,
+      "subject": "MA",
+      "grade": 12,
+      "scope_tag": "required",
+      "demand_level": "unspecified",
+      "evidence_doc_ids": [
+        "liaoyuan-gaokao-2025-2026"
+      ],
+      "evidence_note": "启发式映射：高中语数主干 + P3 外语/首选再选骨架（*-SR-*）；mapping_status=candidate，待对照考试说明 confirmed。",
+      "mapping_status": "candidate",
+      "updated_at": "2026-11-30"
+    },
+    {
+      "binding_id": "ly-gk-all-MA-S-SS-L08",
+      "profile_id": "liaoyuan-gaokao-2025-2026",
+      "knowledge_point_id": "23b75075-d761-5439-8178-abbf3c8ab72c",
+      "knowledge_point_code": "MA-S-SS-L08",
+      "knowledge_point_name": "条件概率",
+      "edition_id": null,
+      "subject": "MA",
+      "grade": 12,
+      "scope_tag": "required",
+      "demand_level": "unspecified",
+      "evidence_doc_ids": [
+        "liaoyuan-gaokao-2025-2026"
+      ],
+      "evidence_note": "启发式映射：高中语数主干 + P3 外语/首选再选骨架（*-SR-*）；mapping_status=candidate，待对照考试说明 confirmed。",
+      "mapping_status": "candidate",
+      "updated_at": "2026-11-30"
+    },
+    {
+      "binding_id": "ly-gk-all-MA-S-SS-L09",
+      "profile_id": "liaoyuan-gaokao-2025-2026",
+      "knowledge_point_id": "1673ba5a-130e-5593-930d-3a6ddbf33ef0",
+      "knowledge_point_code": "MA-S-SS-L09",
+      "knowledge_point_name": "离散型随机变量及其分布列",
+      "edition_id": null,
+      "subject": "MA",
+      "grade": 12,
+      "scope_tag": "required",
+      "demand_level": "unspecified",
+      "evidence_doc_ids": [
+        "liaoyuan-gaokao-2025-2026"
+      ],
+      "evidence_note": "启发式映射：高中语数主干 + P3 外语/首选再选骨架（*-SR-*）；mapping_status=candidate，待对照考试说明 confirmed。",
+      "mapping_status": "candidate",
+      "updated_at": "2026-11-30"
+    },
+    {
+      "binding_id": "ly-gk-all-MA-S-SS-L10",
+      "profile_id": "liaoyuan-gaokao-2025-2026",
+      "knowledge_point_id": "6965282b-8a49-55b3-bfde-7a3f0b192000",
+      "knowledge_point_code": "MA-S-SS-L10",
+      "knowledge_point_name": "正态分布",
+      "edition_id": null,
+      "subject": "MA",
+      "grade": 12,
+      "scope_tag": "required",
+      "demand_level": "unspecified",
+      "evidence_doc_ids": [
+        "liaoyuan-gaokao-2025-2026"
+      ],
+      "evidence_note": "启发式映射：高中语数主干 + P3 外语/首选再选骨架（*-SR-*）；mapping_status=candidate，待对照考试说明 confirmed。",
+      "mapping_status": "candidate",
+      "updated_at": "2026-11-30"
+    },
+    {
+      "binding_id": "ly-gk-all-MA-S-SS-L11",
+      "profile_id": "liaoyuan-gaokao-2025-2026",
+      "knowledge_point_id": "7387b56b-ef4d-50c2-ba29-85b48bb4153b",
+      "knowledge_point_code": "MA-S-SS-L11",
+      "knowledge_point_name": "线性回归分析",
+      "edition_id": null,
+      "subject": "MA",
+      "grade": 12,
+      "scope_tag": "required",
+      "demand_level": "unspecified",
+      "evidence_doc_ids": [
+        "liaoyuan-gaokao-2025-2026"
+      ],
+      "evidence_note": "启发式映射：高中语数主干 + P3 外语/首选再选骨架（*-SR-*）；mapping_status=candidate，待对照考试说明 confirmed。",
+      "mapping_status": "candidate",
+      "updated_at": "2026-11-30"
+    },
+    {
+      "binding_id": "ly-gk-all-MA-S-SS-L12",
+      "profile_id": "liaoyuan-gaokao-2025-2026",
+      "knowledge_point_id": "db4b353d-fec8-5c82-b755-d0ee6beecee7",
+      "knowledge_point_code": "MA-S-SS-L12",
+      "knowledge_point_name": "独立性检验",
+      "edition_id": null,
+      "subject": "MA",
+      "grade": 12,
+      "scope_tag": "required",
+      "demand_level": "unspecified",
+      "evidence_doc_ids": [
+        "liaoyuan-gaokao-2025-2026"
+      ],
+      "evidence_note": "启发式映射：高中语数主干 + P3 外语/首选再选骨架（*-SR-*）；mapping_status=candidate，待对照考试说明 confirmed。",
+      "mapping_status": "candidate",
+      "updated_at": "2026-11-30"
+    },
+    {
+      "binding_id": "ly-gk-all-PH-SR-G10-U5997",
+      "profile_id": "liaoyuan-gaokao-2025-2026",
+      "knowledge_point_id": "af2619b8-68d4-4b78-bea2-8125073948a1",
+      "knowledge_point_code": "PH-SR-G10-U5997",
+      "knowledge_point_name": "必修力学",
+      "edition_id": null,
+      "subject": "PH",
+      "grade": 10,
+      "scope_tag": "required",
+      "demand_level": "unspecified",
+      "evidence_doc_ids": [
+        "liaoyuan-gaokao-2025-2026"
+      ],
+      "evidence_note": "启发式映射：高中语数主干 + P3 外语/首选再选骨架（*-SR-*）；mapping_status=candidate，待对照考试说明 confirmed。",
+      "mapping_status": "candidate",
+      "updated_at": "2026-11-30"
+    },
+    {
+      "binding_id": "ly-gk-all-PH-SR-G10-U5997-T01",
+      "profile_id": "liaoyuan-gaokao-2025-2026",
+      "knowledge_point_id": "62c6c0c0-f929-427e-96ed-886141725b79",
+      "knowledge_point_code": "PH-SR-G10-U5997-T01",
+      "knowledge_point_name": "质点与参考系",
+      "edition_id": null,
+      "subject": "PH",
+      "grade": 10,
+      "scope_tag": "required",
+      "demand_level": "unspecified",
+      "evidence_doc_ids": [
+        "liaoyuan-gaokao-2025-2026"
+      ],
+      "evidence_note": "启发式映射：高中语数主干 + P3 外语/首选再选骨架（*-SR-*）；mapping_status=candidate，待对照考试说明 confirmed。",
+      "mapping_status": "candidate",
+      "updated_at": "2026-11-30"
+    },
+    {
+      "binding_id": "ly-gk-all-PH-SR-G10-U5997-T02",
+      "profile_id": "liaoyuan-gaokao-2025-2026",
+      "knowledge_point_id": "415162b0-2296-4747-a6e4-ebe30cbe8467",
+      "knowledge_point_code": "PH-SR-G10-U5997-T02",
+      "knowledge_point_name": "匀变速直线运动",
+      "edition_id": null,
+      "subject": "PH",
+      "grade": 10,
+      "scope_tag": "required",
+      "demand_level": "unspecified",
+      "evidence_doc_ids": [
+        "liaoyuan-gaokao-2025-2026"
+      ],
+      "evidence_note": "启发式映射：高中语数主干 + P3 外语/首选再选骨架（*-SR-*）；mapping_status=candidate，待对照考试说明 confirmed。",
+      "mapping_status": "candidate",
+      "updated_at": "2026-11-30"
+    },
+    {
+      "binding_id": "ly-gk-all-PH-SR-G10-U5997-T03",
+      "profile_id": "liaoyuan-gaokao-2025-2026",
+      "knowledge_point_id": "8a12bb29-f18f-4d23-bd73-f9e55d12fb7e",
+      "knowledge_point_code": "PH-SR-G10-U5997-T03",
+      "knowledge_point_name": "牛顿定律",
+      "edition_id": null,
+      "subject": "PH",
+      "grade": 10,
+      "scope_tag": "required",
+      "demand_level": "unspecified",
+      "evidence_doc_ids": [
+        "liaoyuan-gaokao-2025-2026"
+      ],
+      "evidence_note": "启发式映射：高中语数主干 + P3 外语/首选再选骨架（*-SR-*）；mapping_status=candidate，待对照考试说明 confirmed。",
+      "mapping_status": "candidate",
+      "updated_at": "2026-11-30"
+    },
+    {
+      "binding_id": "ly-gk-all-PH-SR-G10-U5997-T04",
+      "profile_id": "liaoyuan-gaokao-2025-2026",
+      "knowledge_point_id": "057c3199-4044-4531-8634-7be0e51005f6",
+      "knowledge_point_code": "PH-SR-G10-U5997-T04",
+      "knowledge_point_name": "曲线运动",
+      "edition_id": null,
+      "subject": "PH",
+      "grade": 10,
+      "scope_tag": "required",
+      "demand_level": "unspecified",
+      "evidence_doc_ids": [
+        "liaoyuan-gaokao-2025-2026"
+      ],
+      "evidence_note": "启发式映射：高中语数主干 + P3 外语/首选再选骨架（*-SR-*）；mapping_status=candidate，待对照考试说明 confirmed。",
+      "mapping_status": "candidate",
+      "updated_at": "2026-11-30"
+    },
+    {
+      "binding_id": "ly-gk-all-PH-SR-G11-U4208",
+      "profile_id": "liaoyuan-gaokao-2025-2026",
+      "knowledge_point_id": "fbfa264c-0cfc-465b-9cdb-1bd8f392064e",
+      "knowledge_point_code": "PH-SR-G11-U4208",
+      "knowledge_point_name": "必修电磁",
+      "edition_id": null,
+      "subject": "PH",
+      "grade": 11,
+      "scope_tag": "required",
+      "demand_level": "unspecified",
+      "evidence_doc_ids": [
+        "liaoyuan-gaokao-2025-2026"
+      ],
+      "evidence_note": "启发式映射：高中语数主干 + P3 外语/首选再选骨架（*-SR-*）；mapping_status=candidate，待对照考试说明 confirmed。",
+      "mapping_status": "candidate",
+      "updated_at": "2026-11-30"
+    },
+    {
+      "binding_id": "ly-gk-all-PH-SR-G11-U4208-T01",
+      "profile_id": "liaoyuan-gaokao-2025-2026",
+      "knowledge_point_id": "cb5ec2fc-e32d-4f15-accb-20155139639c",
+      "knowledge_point_code": "PH-SR-G11-U4208-T01",
+      "knowledge_point_name": "电场",
+      "edition_id": null,
+      "subject": "PH",
+      "grade": 11,
+      "scope_tag": "required",
+      "demand_level": "unspecified",
+      "evidence_doc_ids": [
+        "liaoyuan-gaokao-2025-2026"
+      ],
+      "evidence_note": "启发式映射：高中语数主干 + P3 外语/首选再选骨架（*-SR-*）；mapping_status=candidate，待对照考试说明 confirmed。",
+      "mapping_status": "candidate",
+      "updated_at": "2026-11-30"
+    },
+    {
+      "binding_id": "ly-gk-all-PH-SR-G11-U4208-T02",
+      "profile_id": "liaoyuan-gaokao-2025-2026",
+      "knowledge_point_id": "b997e1bb-fe77-4fbb-855c-7ae221c501e6",
+      "knowledge_point_code": "PH-SR-G11-U4208-T02",
+      "knowledge_point_name": "电路",
+      "edition_id": null,
+      "subject": "PH",
+      "grade": 11,
+      "scope_tag": "required",
+      "demand_level": "unspecified",
+      "evidence_doc_ids": [
+        "liaoyuan-gaokao-2025-2026"
+      ],
+      "evidence_note": "启发式映射：高中语数主干 + P3 外语/首选再选骨架（*-SR-*）；mapping_status=candidate，待对照考试说明 confirmed。",
+      "mapping_status": "candidate",
+      "updated_at": "2026-11-30"
+    },
+    {
+      "binding_id": "ly-gk-all-PH-SR-G11-U4208-T03",
+      "profile_id": "liaoyuan-gaokao-2025-2026",
+      "knowledge_point_id": "db82ba9d-623f-464d-9b81-9b5142749ccd",
+      "knowledge_point_code": "PH-SR-G11-U4208-T03",
+      "knowledge_point_name": "磁场",
+      "edition_id": null,
+      "subject": "PH",
+      "grade": 11,
+      "scope_tag": "required",
+      "demand_level": "unspecified",
+      "evidence_doc_ids": [
+        "liaoyuan-gaokao-2025-2026"
+      ],
+      "evidence_note": "启发式映射：高中语数主干 + P3 外语/首选再选骨架（*-SR-*）；mapping_status=candidate，待对照考试说明 confirmed。",
+      "mapping_status": "candidate",
+      "updated_at": "2026-11-30"
+    },
+    {
+      "binding_id": "ly-gk-all-PH-SR-G11-U4208-T04",
+      "profile_id": "liaoyuan-gaokao-2025-2026",
+      "knowledge_point_id": "27e44a77-780b-4a04-b2bc-5d0cba5c1092",
+      "knowledge_point_code": "PH-SR-G11-U4208-T04",
+      "knowledge_point_name": "电磁感应",
+      "edition_id": null,
+      "subject": "PH",
+      "grade": 11,
+      "scope_tag": "required",
+      "demand_level": "unspecified",
+      "evidence_doc_ids": [
+        "liaoyuan-gaokao-2025-2026"
+      ],
+      "evidence_note": "启发式映射：高中语数主干 + P3 外语/首选再选骨架（*-SR-*）；mapping_status=candidate，待对照考试说明 confirmed。",
+      "mapping_status": "candidate",
+      "updated_at": "2026-11-30"
+    },
+    {
+      "binding_id": "ly-gk-all-PH-SR-G12-U8523",
+      "profile_id": "liaoyuan-gaokao-2025-2026",
+      "knowledge_point_id": "5497f8b8-5593-4c10-823e-340cf94cf58d",
+      "knowledge_point_code": "PH-SR-G12-U8523",
+      "knowledge_point_name": "选修近代物理",
+      "edition_id": null,
+      "subject": "PH",
+      "grade": 12,
+      "scope_tag": "required",
+      "demand_level": "unspecified",
+      "evidence_doc_ids": [
+        "liaoyuan-gaokao-2025-2026"
+      ],
+      "evidence_note": "启发式映射：高中语数主干 + P3 外语/首选再选骨架（*-SR-*）；mapping_status=candidate，待对照考试说明 confirmed。",
+      "mapping_status": "candidate",
+      "updated_at": "2026-11-30"
+    },
+    {
+      "binding_id": "ly-gk-all-PH-SR-G12-U8523-T01",
+      "profile_id": "liaoyuan-gaokao-2025-2026",
+      "knowledge_point_id": "fe97b253-1f21-4cf0-8851-581cd940b3bc",
+      "knowledge_point_code": "PH-SR-G12-U8523-T01",
+      "knowledge_point_name": "分子动理论",
+      "edition_id": null,
+      "subject": "PH",
+      "grade": 12,
+      "scope_tag": "required",
+      "demand_level": "unspecified",
+      "evidence_doc_ids": [
+        "liaoyuan-gaokao-2025-2026"
+      ],
+      "evidence_note": "启发式映射：高中语数主干 + P3 外语/首选再选骨架（*-SR-*）；mapping_status=candidate，待对照考试说明 confirmed。",
+      "mapping_status": "candidate",
+      "updated_at": "2026-11-30"
+    },
+    {
+      "binding_id": "ly-gk-all-PH-SR-G12-U8523-T02",
+      "profile_id": "liaoyuan-gaokao-2025-2026",
+      "knowledge_point_id": "a53c9934-9be8-48fc-9396-b41dd9eb7380",
+      "knowledge_point_code": "PH-SR-G12-U8523-T02",
+      "knowledge_point_name": "原子结构",
+      "edition_id": null,
+      "subject": "PH",
+      "grade": 12,
+      "scope_tag": "required",
+      "demand_level": "unspecified",
+      "evidence_doc_ids": [
+        "liaoyuan-gaokao-2025-2026"
+      ],
+      "evidence_note": "启发式映射：高中语数主干 + P3 外语/首选再选骨架（*-SR-*）；mapping_status=candidate，待对照考试说明 confirmed。",
+      "mapping_status": "candidate",
+      "updated_at": "2026-11-30"
+    },
+    {
+      "binding_id": "ly-gk-all-PH-SR-G12-U8523-T03",
+      "profile_id": "liaoyuan-gaokao-2025-2026",
+      "knowledge_point_id": "3c8a74dd-9afc-4a4c-9ceb-08f0850d5349",
+      "knowledge_point_code": "PH-SR-G12-U8523-T03",
+      "knowledge_point_name": "波粒二象性",
+      "edition_id": null,
+      "subject": "PH",
+      "grade": 12,
+      "scope_tag": "required",
+      "demand_level": "unspecified",
+      "evidence_doc_ids": [
+        "liaoyuan-gaokao-2025-2026"
+      ],
+      "evidence_note": "启发式映射：高中语数主干 + P3 外语/首选再选骨架（*-SR-*）；mapping_status=candidate，待对照考试说明 confirmed。",
+      "mapping_status": "candidate",
+      "updated_at": "2026-11-30"
+    },
+    {
+      "binding_id": "ly-gk-all-PO-SR-G10-U6396",
+      "profile_id": "liaoyuan-gaokao-2025-2026",
+      "knowledge_point_id": "9435e862-45b4-405c-8ca1-7ef7d6b30f11",
+      "knowledge_point_code": "PO-SR-G10-U6396",
+      "knowledge_point_name": "中国特色社会主义",
+      "edition_id": null,
+      "subject": "PO",
+      "grade": 10,
+      "scope_tag": "required",
+      "demand_level": "unspecified",
+      "evidence_doc_ids": [
+        "liaoyuan-gaokao-2025-2026"
+      ],
+      "evidence_note": "启发式映射：高中语数主干 + P3 外语/首选再选骨架（*-SR-*）；mapping_status=candidate，待对照考试说明 confirmed。",
+      "mapping_status": "candidate",
+      "updated_at": "2026-11-30"
+    },
+    {
+      "binding_id": "ly-gk-all-PO-SR-G10-U6396-T01",
+      "profile_id": "liaoyuan-gaokao-2025-2026",
+      "knowledge_point_id": "6e35bbcb-75ed-43c0-8add-5e19aa3642b4",
+      "knowledge_point_code": "PO-SR-G10-U6396-T01",
+      "knowledge_point_name": "习近平新时代",
+      "edition_id": null,
+      "subject": "PO",
+      "grade": 10,
+      "scope_tag": "required",
+      "demand_level": "unspecified",
+      "evidence_doc_ids": [
+        "liaoyuan-gaokao-2025-2026"
+      ],
+      "evidence_note": "启发式映射：高中语数主干 + P3 外语/首选再选骨架（*-SR-*）；mapping_status=candidate，待对照考试说明 confirmed。",
+      "mapping_status": "candidate",
+      "updated_at": "2026-11-30"
+    },
+    {
+      "binding_id": "ly-gk-all-PO-SR-G10-U6396-T02",
+      "profile_id": "liaoyuan-gaokao-2025-2026",
+      "knowledge_point_id": "a66c853c-b9ab-4083-ae42-2f67a0b49fc9",
+      "knowledge_point_code": "PO-SR-G10-U6396-T02",
+      "knowledge_point_name": "基本路线",
+      "edition_id": null,
+      "subject": "PO",
+      "grade": 10,
+      "scope_tag": "required",
+      "demand_level": "unspecified",
+      "evidence_doc_ids": [
+        "liaoyuan-gaokao-2025-2026"
+      ],
+      "evidence_note": "启发式映射：高中语数主干 + P3 外语/首选再选骨架（*-SR-*）；mapping_status=candidate，待对照考试说明 confirmed。",
+      "mapping_status": "candidate",
+      "updated_at": "2026-11-30"
+    },
+    {
+      "binding_id": "ly-gk-all-PO-SR-G10-U6396-T03",
+      "profile_id": "liaoyuan-gaokao-2025-2026",
+      "knowledge_point_id": "959c4b32-4fa3-4a73-82ba-388171aedcf4",
+      "knowledge_point_code": "PO-SR-G10-U6396-T03",
+      "knowledge_point_name": "改革开放",
+      "edition_id": null,
+      "subject": "PO",
+      "grade": 10,
+      "scope_tag": "required",
+      "demand_level": "unspecified",
+      "evidence_doc_ids": [
+        "liaoyuan-gaokao-2025-2026"
+      ],
+      "evidence_note": "启发式映射：高中语数主干 + P3 外语/首选再选骨架（*-SR-*）；mapping_status=candidate，待对照考试说明 confirmed。",
+      "mapping_status": "candidate",
+      "updated_at": "2026-11-30"
+    },
+    {
+      "binding_id": "ly-gk-all-PO-SR-G11-U9224",
+      "profile_id": "liaoyuan-gaokao-2025-2026",
+      "knowledge_point_id": "229f7752-d94a-45dc-b528-a359980d209a",
+      "knowledge_point_code": "PO-SR-G11-U9224",
+      "knowledge_point_name": "经济与政治",
+      "edition_id": null,
+      "subject": "PO",
+      "grade": 11,
+      "scope_tag": "required",
+      "demand_level": "unspecified",
+      "evidence_doc_ids": [
+        "liaoyuan-gaokao-2025-2026"
+      ],
+      "evidence_note": "启发式映射：高中语数主干 + P3 外语/首选再选骨架（*-SR-*）；mapping_status=candidate，待对照考试说明 confirmed。",
+      "mapping_status": "candidate",
+      "updated_at": "2026-11-30"
+    },
+    {
+      "binding_id": "ly-gk-all-PO-SR-G11-U9224-T01",
+      "profile_id": "liaoyuan-gaokao-2025-2026",
+      "knowledge_point_id": "841a1824-2570-4a00-950d-588c04f8953e",
+      "knowledge_point_code": "PO-SR-G11-U9224-T01",
+      "knowledge_point_name": "生产资料所有制",
+      "edition_id": null,
+      "subject": "PO",
+      "grade": 11,
+      "scope_tag": "required",
+      "demand_level": "unspecified",
+      "evidence_doc_ids": [
+        "liaoyuan-gaokao-2025-2026"
+      ],
+      "evidence_note": "启发式映射：高中语数主干 + P3 外语/首选再选骨架（*-SR-*）；mapping_status=candidate，待对照考试说明 confirmed。",
+      "mapping_status": "candidate",
+      "updated_at": "2026-11-30"
+    },
+    {
+      "binding_id": "ly-gk-all-PO-SR-G11-U9224-T02",
+      "profile_id": "liaoyuan-gaokao-2025-2026",
+      "knowledge_point_id": "2e15c8e1-e167-43de-821b-09d68e737068",
+      "knowledge_point_code": "PO-SR-G11-U9224-T02",
+      "knowledge_point_name": "社会主义市场经济",
+      "edition_id": null,
+      "subject": "PO",
+      "grade": 11,
+      "scope_tag": "required",
+      "demand_level": "unspecified",
+      "evidence_doc_ids": [
+        "liaoyuan-gaokao-2025-2026"
+      ],
+      "evidence_note": "启发式映射：高中语数主干 + P3 外语/首选再选骨架（*-SR-*）；mapping_status=candidate，待对照考试说明 confirmed。",
+      "mapping_status": "candidate",
+      "updated_at": "2026-11-30"
+    },
+    {
+      "binding_id": "ly-gk-all-PO-SR-G11-U9224-T03",
+      "profile_id": "liaoyuan-gaokao-2025-2026",
+      "knowledge_point_id": "34abf51d-dfdc-4c34-88b5-2e605b920d89",
+      "knowledge_point_code": "PO-SR-G11-U9224-T03",
+      "knowledge_point_name": "人民当家作主",
+      "edition_id": null,
+      "subject": "PO",
+      "grade": 11,
+      "scope_tag": "required",
+      "demand_level": "unspecified",
+      "evidence_doc_ids": [
+        "liaoyuan-gaokao-2025-2026"
+      ],
+      "evidence_note": "启发式映射：高中语数主干 + P3 外语/首选再选骨架（*-SR-*）；mapping_status=candidate，待对照考试说明 confirmed。",
+      "mapping_status": "candidate",
+      "updated_at": "2026-11-30"
+    },
+    {
+      "binding_id": "ly-gk-all-PO-SR-G12-U9308",
+      "profile_id": "liaoyuan-gaokao-2025-2026",
+      "knowledge_point_id": "617b3f3d-2a09-4b15-92b5-da12a91aae04",
+      "knowledge_point_code": "PO-SR-G12-U9308",
+      "knowledge_point_name": "哲学与文化",
+      "edition_id": null,
+      "subject": "PO",
+      "grade": 12,
+      "scope_tag": "required",
+      "demand_level": "unspecified",
+      "evidence_doc_ids": [
+        "liaoyuan-gaokao-2025-2026"
+      ],
+      "evidence_note": "启发式映射：高中语数主干 + P3 外语/首选再选骨架（*-SR-*）；mapping_status=candidate，待对照考试说明 confirmed。",
+      "mapping_status": "candidate",
+      "updated_at": "2026-11-30"
+    },
+    {
+      "binding_id": "ly-gk-all-PO-SR-G12-U9308-T01",
+      "profile_id": "liaoyuan-gaokao-2025-2026",
+      "knowledge_point_id": "132fe301-83f9-42a0-8d41-5458717ae80c",
+      "knowledge_point_code": "PO-SR-G12-U9308-T01",
+      "knowledge_point_name": "唯物论",
+      "edition_id": null,
+      "subject": "PO",
+      "grade": 12,
+      "scope_tag": "required",
+      "demand_level": "unspecified",
+      "evidence_doc_ids": [
+        "liaoyuan-gaokao-2025-2026"
+      ],
+      "evidence_note": "启发式映射：高中语数主干 + P3 外语/首选再选骨架（*-SR-*）；mapping_status=candidate，待对照考试说明 confirmed。",
+      "mapping_status": "candidate",
+      "updated_at": "2026-11-30"
+    },
+    {
+      "binding_id": "ly-gk-all-PO-SR-G12-U9308-T02",
+      "profile_id": "liaoyuan-gaokao-2025-2026",
+      "knowledge_point_id": "6ecff60b-772b-46c6-8317-f3a3ea941131",
+      "knowledge_point_code": "PO-SR-G12-U9308-T02",
+      "knowledge_point_name": "认识论",
+      "edition_id": null,
+      "subject": "PO",
+      "grade": 12,
+      "scope_tag": "required",
+      "demand_level": "unspecified",
+      "evidence_doc_ids": [
+        "liaoyuan-gaokao-2025-2026"
+      ],
+      "evidence_note": "启发式映射：高中语数主干 + P3 外语/首选再选骨架（*-SR-*）；mapping_status=candidate，待对照考试说明 confirmed。",
+      "mapping_status": "candidate",
+      "updated_at": "2026-11-30"
+    },
+    {
+      "binding_id": "ly-gk-all-PO-SR-G12-U9308-T03",
+      "profile_id": "liaoyuan-gaokao-2025-2026",
+      "knowledge_point_id": "4ffb8efa-0ab5-42b8-b4d2-145c0ea40a64",
+      "knowledge_point_code": "PO-SR-G12-U9308-T03",
+      "knowledge_point_name": "文化传承",
+      "edition_id": null,
+      "subject": "PO",
+      "grade": 12,
+      "scope_tag": "required",
+      "demand_level": "unspecified",
+      "evidence_doc_ids": [
+        "liaoyuan-gaokao-2025-2026"
+      ],
+      "evidence_note": "启发式映射：高中语数主干 + P3 外语/首选再选骨架（*-SR-*）；mapping_status=candidate，待对照考试说明 confirmed。",
+      "mapping_status": "candidate",
+      "updated_at": "2026-11-30"
+    },
+    {
+      "binding_id": "ly-gk-all-ZH-S-RL-L01",
+      "profile_id": "liaoyuan-gaokao-2025-2026",
+      "knowledge_point_id": "246e719a-642d-5ae8-a1cc-26395d88b36b",
+      "knowledge_point_code": "ZH-S-RL-L01",
+      "knowledge_point_name": "先秦诸子三篇",
+      "edition_id": null,
+      "subject": "ZH",
+      "grade": 11,
+      "scope_tag": "required",
+      "demand_level": "unspecified",
+      "evidence_doc_ids": [
+        "liaoyuan-gaokao-2025-2026"
+      ],
+      "evidence_note": "启发式映射：高中语数主干 + P3 外语/首选再选骨架（*-SR-*）；mapping_status=candidate，待对照考试说明 confirmed。 | P2 分层抽检 confirmed（subject=ZH, grade=11）。",
+      "mapping_status": "confirmed",
+      "updated_at": "2026-11-30"
+    },
+    {
+      "binding_id": "ly-gk-all-ZH-S-RL-L02",
+      "profile_id": "liaoyuan-gaokao-2025-2026",
+      "knowledge_point_id": "e71973e1-e740-51e3-87d9-8fd51727ac1c",
+      "knowledge_point_code": "ZH-S-RL-L02",
+      "knowledge_point_name": "烛之武退秦师",
+      "edition_id": null,
+      "subject": "ZH",
+      "grade": 11,
+      "scope_tag": "required",
+      "demand_level": "unspecified",
+      "evidence_doc_ids": [
+        "liaoyuan-gaokao-2025-2026"
+      ],
+      "evidence_note": "启发式映射：高中语数主干 + P3 外语/首选再选骨架（*-SR-*）；mapping_status=candidate，待对照考试说明 confirmed。 | P2 分层抽检 confirmed（subject=ZH, grade=11）。",
+      "mapping_status": "confirmed",
+      "updated_at": "2026-11-30"
+    },
+    {
+      "binding_id": "ly-gk-all-ZH-S-RL-L03",
+      "profile_id": "liaoyuan-gaokao-2025-2026",
+      "knowledge_point_id": "52929bd0-fde4-523d-a535-e27578abcabe",
+      "knowledge_point_code": "ZH-S-RL-L03",
+      "knowledge_point_name": "鸿门宴",
+      "edition_id": null,
+      "subject": "ZH",
+      "grade": 11,
+      "scope_tag": "required",
+      "demand_level": "unspecified",
+      "evidence_doc_ids": [
+        "liaoyuan-gaokao-2025-2026"
+      ],
+      "evidence_note": "启发式映射：高中语数主干 + P3 外语/首选再选骨架（*-SR-*）；mapping_status=candidate，待对照考试说明 confirmed。 | P2 分层抽检 confirmed（subject=ZH, grade=11）。",
+      "mapping_status": "confirmed",
+      "updated_at": "2026-11-30"
+    },
+    {
+      "binding_id": "ly-gk-all-ZH-S-RL-L04",
+      "profile_id": "liaoyuan-gaokao-2025-2026",
+      "knowledge_point_id": "a65b71bf-02a0-525f-8f34-4fa1ee247a40",
+      "knowledge_point_code": "ZH-S-RL-L04",
+      "knowledge_point_name": "窦娥冤（节选）",
+      "edition_id": null,
+      "subject": "ZH",
+      "grade": 11,
+      "scope_tag": "required",
+      "demand_level": "unspecified",
+      "evidence_doc_ids": [
+        "liaoyuan-gaokao-2025-2026"
+      ],
+      "evidence_note": "启发式映射：高中语数主干 + P3 外语/首选再选骨架（*-SR-*）；mapping_status=candidate，待对照考试说明 confirmed。 | P2 分层抽检 confirmed（subject=ZH, grade=11）。",
+      "mapping_status": "confirmed",
+      "updated_at": "2026-11-30"
+    },
+    {
+      "binding_id": "ly-gk-all-ZH-S-RL-L05",
+      "profile_id": "liaoyuan-gaokao-2025-2026",
+      "knowledge_point_id": "f714adb6-2b3b-5821-9c0e-2b04b3e71dcb",
+      "knowledge_point_code": "ZH-S-RL-L05",
+      "knowledge_point_name": "雷雨（节选）",
+      "edition_id": null,
+      "subject": "ZH",
+      "grade": 11,
+      "scope_tag": "required",
+      "demand_level": "unspecified",
+      "evidence_doc_ids": [
+        "liaoyuan-gaokao-2025-2026"
+      ],
+      "evidence_note": "启发式映射：高中语数主干 + P3 外语/首选再选骨架（*-SR-*）；mapping_status=candidate，待对照考试说明 confirmed。 | P2 分层抽检 confirmed（subject=ZH, grade=11）。",
+      "mapping_status": "confirmed",
+      "updated_at": "2026-11-30"
+    },
+    {
+      "binding_id": "ly-gk-all-ZH-S-RL-L06",
+      "profile_id": "liaoyuan-gaokao-2025-2026",
+      "knowledge_point_id": "038005e4-b648-5800-b913-ea0395d4fce7",
+      "knowledge_point_code": "ZH-S-RL-L06",
+      "knowledge_point_name": "哈姆莱特（节选）",
+      "edition_id": null,
+      "subject": "ZH",
+      "grade": 11,
+      "scope_tag": "required",
+      "demand_level": "unspecified",
+      "evidence_doc_ids": [
+        "liaoyuan-gaokao-2025-2026"
+      ],
+      "evidence_note": "启发式映射：高中语数主干 + P3 外语/首选再选骨架（*-SR-*）；mapping_status=candidate，待对照考试说明 confirmed。 | P2 分层抽检 confirmed（subject=ZH, grade=11）。",
+      "mapping_status": "confirmed",
+      "updated_at": "2026-11-30"
+    },
+    {
+      "binding_id": "ly-gk-all-ZH-S-RL-L07",
+      "profile_id": "liaoyuan-gaokao-2025-2026",
+      "knowledge_point_id": "e0162059-a7c4-5ee7-bf3f-3506312fd553",
+      "knowledge_point_code": "ZH-S-RL-L07",
+      "knowledge_point_name": "科学论著二篇",
+      "edition_id": null,
+      "subject": "ZH",
+      "grade": 11,
+      "scope_tag": "required",
+      "demand_level": "unspecified",
+      "evidence_doc_ids": [
+        "liaoyuan-gaokao-2025-2026"
+      ],
+      "evidence_note": "启发式映射：高中语数主干 + P3 外语/首选再选骨架（*-SR-*）；mapping_status=candidate，待对照考试说明 confirmed。 | P2 抽检补足 confirmed。",
+      "mapping_status": "confirmed",
+      "updated_at": "2026-11-30"
+    },
+    {
+      "binding_id": "ly-gk-all-ZH-S-RL-L08",
+      "profile_id": "liaoyuan-gaokao-2025-2026",
+      "knowledge_point_id": "0204e0bf-225f-54a4-ab0d-b333d75a6b1e",
+      "knowledge_point_code": "ZH-S-RL-L08",
+      "knowledge_point_name": "中国建筑的特征",
+      "edition_id": null,
+      "subject": "ZH",
+      "grade": 11,
+      "scope_tag": "required",
+      "demand_level": "unspecified",
+      "evidence_doc_ids": [
+        "liaoyuan-gaokao-2025-2026"
+      ],
+      "evidence_note": "启发式映射：高中语数主干 + P3 外语/首选再选骨架（*-SR-*）；mapping_status=candidate，待对照考试说明 confirmed。 | P2 抽检补足 confirmed。",
+      "mapping_status": "confirmed",
+      "updated_at": "2026-11-30"
+    },
+    {
+      "binding_id": "ly-gk-all-ZH-S-RL-L09",
+      "profile_id": "liaoyuan-gaokao-2025-2026",
+      "knowledge_point_id": "1255a821-7249-575f-8954-5cd8ff350ef7",
+      "knowledge_point_code": "ZH-S-RL-L09",
+      "knowledge_point_name": "说“木叶”",
+      "edition_id": null,
+      "subject": "ZH",
+      "grade": 11,
+      "scope_tag": "required",
+      "demand_level": "unspecified",
+      "evidence_doc_ids": [
+        "liaoyuan-gaokao-2025-2026"
+      ],
+      "evidence_note": "启发式映射：高中语数主干 + P3 外语/首选再选骨架（*-SR-*）；mapping_status=candidate，待对照考试说明 confirmed。 | P2 分层抽检 confirmed（subject=ZH, grade=11）。",
+      "mapping_status": "confirmed",
+      "updated_at": "2026-11-30"
+    },
+    {
+      "binding_id": "ly-gk-all-ZH-S-RL-L10",
+      "profile_id": "liaoyuan-gaokao-2025-2026",
+      "knowledge_point_id": "9d398a1b-6883-50db-9cf0-e79c5482f77f",
+      "knowledge_point_code": "ZH-S-RL-L10",
+      "knowledge_point_name": "演说二篇",
+      "edition_id": null,
+      "subject": "ZH",
+      "grade": 11,
+      "scope_tag": "required",
+      "demand_level": "unspecified",
+      "evidence_doc_ids": [
+        "liaoyuan-gaokao-2025-2026"
+      ],
+      "evidence_note": "启发式映射：高中语数主干 + P3 外语/首选再选骨架（*-SR-*）；mapping_status=candidate，待对照考试说明 confirmed。 | P2 分层抽检 confirmed（subject=ZH, grade=11）。",
+      "mapping_status": "confirmed",
+      "updated_at": "2026-11-30"
+    },
+    {
+      "binding_id": "ly-gk-all-ZH-S-RL-L11",
+      "profile_id": "liaoyuan-gaokao-2025-2026",
+      "knowledge_point_id": "34145308-5394-5d36-8c79-2415dd100f99",
+      "knowledge_point_code": "ZH-S-RL-L11",
+      "knowledge_point_name": "书信二篇",
+      "edition_id": null,
+      "subject": "ZH",
+      "grade": 11,
+      "scope_tag": "required",
+      "demand_level": "unspecified",
+      "evidence_doc_ids": [
+        "liaoyuan-gaokao-2025-2026"
+      ],
+      "evidence_note": "启发式映射：高中语数主干 + P3 外语/首选再选骨架（*-SR-*）；mapping_status=candidate，待对照考试说明 confirmed。 | P2 分层抽检 confirmed（subject=ZH, grade=11）。",
+      "mapping_status": "confirmed",
+      "updated_at": "2026-11-30"
+    },
+    {
+      "binding_id": "ly-gk-all-ZH-S-RL-L12",
+      "profile_id": "liaoyuan-gaokao-2025-2026",
+      "knowledge_point_id": "d8bfccdb-fd5d-53bd-b67a-9a64e28fdcf1",
+      "knowledge_point_code": "ZH-S-RL-L12",
+      "knowledge_point_name": "祝福",
+      "edition_id": null,
+      "subject": "ZH",
+      "grade": 11,
+      "scope_tag": "required",
+      "demand_level": "unspecified",
+      "evidence_doc_ids": [
+        "liaoyuan-gaokao-2025-2026"
+      ],
+      "evidence_note": "启发式映射：高中语数主干 + P3 外语/首选再选骨架（*-SR-*）；mapping_status=candidate，待对照考试说明 confirmed。 | P2 分层抽检 confirmed（subject=ZH, grade=11）。",
+      "mapping_status": "confirmed",
+      "updated_at": "2026-11-30"
+    },
+    {
+      "binding_id": "ly-gk-all-ZH-S-RL-L13",
+      "profile_id": "liaoyuan-gaokao-2025-2026",
+      "knowledge_point_id": "55a931a2-913b-5cf6-8355-7539b05f8585",
+      "knowledge_point_code": "ZH-S-RL-L13",
+      "knowledge_point_name": "小说二篇",
+      "edition_id": null,
+      "subject": "ZH",
+      "grade": 11,
+      "scope_tag": "required",
+      "demand_level": "unspecified",
+      "evidence_doc_ids": [
+        "liaoyuan-gaokao-2025-2026"
+      ],
+      "evidence_note": "启发式映射：高中语数主干 + P3 外语/首选再选骨架（*-SR-*）；mapping_status=candidate，待对照考试说明 confirmed。 | P2 分层抽检 confirmed（subject=ZH, grade=11）。",
+      "mapping_status": "confirmed",
+      "updated_at": "2026-11-30"
+    },
+    {
+      "binding_id": "ly-gk-all-ZH-S-RL-L14",
+      "profile_id": "liaoyuan-gaokao-2025-2026",
+      "knowledge_point_id": "929657bf-0f59-5063-8a27-b776c5d87758",
+      "knowledge_point_code": "ZH-S-RL-L14",
+      "knowledge_point_name": "小说二篇",
+      "edition_id": null,
+      "subject": "ZH",
+      "grade": 11,
+      "scope_tag": "required",
+      "demand_level": "unspecified",
+      "evidence_doc_ids": [
+        "liaoyuan-gaokao-2025-2026"
+      ],
+      "evidence_note": "启发式映射：高中语数主干 + P3 外语/首选再选骨架（*-SR-*）；mapping_status=candidate，待对照考试说明 confirmed。 | P2 分层抽检 confirmed（subject=ZH, grade=11）。",
+      "mapping_status": "confirmed",
+      "updated_at": "2026-11-30"
+    },
+    {
+      "binding_id": "ly-gk-all-ZH-S-RL-L15",
+      "profile_id": "liaoyuan-gaokao-2025-2026",
+      "knowledge_point_id": "a6eac470-e9af-5c32-bc3e-896f640316f1",
+      "knowledge_point_code": "ZH-S-RL-L15",
+      "knowledge_point_name": "古文二篇",
+      "edition_id": null,
+      "subject": "ZH",
+      "grade": 11,
+      "scope_tag": "required",
+      "demand_level": "unspecified",
+      "evidence_doc_ids": [
+        "liaoyuan-gaokao-2025-2026"
+      ],
+      "evidence_note": "启发式映射：高中语数主干 + P3 外语/首选再选骨架（*-SR-*）；mapping_status=candidate，待对照考试说明 confirmed。 | P2 抽检补足 confirmed。",
+      "mapping_status": "confirmed",
+      "updated_at": "2026-11-30"
+    },
+    {
+      "binding_id": "ly-gk-all-ZH-S-RL-L16",
+      "profile_id": "liaoyuan-gaokao-2025-2026",
+      "knowledge_point_id": "47611b6b-f13a-5787-8f99-28b520338154",
+      "knowledge_point_code": "ZH-S-RL-L16",
+      "knowledge_point_name": "古文二篇",
+      "edition_id": null,
+      "subject": "ZH",
+      "grade": 11,
+      "scope_tag": "required",
+      "demand_level": "unspecified",
+      "evidence_doc_ids": [
+        "liaoyuan-gaokao-2025-2026"
+      ],
+      "evidence_note": "启发式映射：高中语数主干 + P3 外语/首选再选骨架（*-SR-*）；mapping_status=candidate，待对照考试说明 confirmed。 | P2 抽检补足 confirmed。",
+      "mapping_status": "confirmed",
+      "updated_at": "2026-11-30"
+    },
+    {
+      "binding_id": "ly-gk-all-ZH-S-RU-L01",
+      "profile_id": "liaoyuan-gaokao-2025-2026",
+      "knowledge_point_id": "3cc88e20-7d92-5981-91e0-ac9df92eb3c5",
+      "knowledge_point_code": "ZH-S-RU-L01",
+      "knowledge_point_name": "沁园春·长沙",
+      "edition_id": null,
+      "subject": "ZH",
+      "grade": 10,
+      "scope_tag": "required",
+      "demand_level": "unspecified",
+      "evidence_doc_ids": [
+        "liaoyuan-gaokao-2025-2026"
+      ],
+      "evidence_note": "启发式映射：高中语数主干 + P3 外语/首选再选骨架（*-SR-*）；mapping_status=candidate，待对照考试说明 confirmed。 | P2 分层抽检 confirmed（subject=ZH, grade=10）。",
+      "mapping_status": "confirmed",
+      "updated_at": "2026-11-30"
+    },
+    {
+      "binding_id": "ly-gk-all-ZH-S-RU-L02",
+      "profile_id": "liaoyuan-gaokao-2025-2026",
+      "knowledge_point_id": "14015a09-8fe8-53b9-940e-6b6fcf59cdd3",
+      "knowledge_point_code": "ZH-S-RU-L02",
+      "knowledge_point_name": "诗四首",
+      "edition_id": null,
+      "subject": "ZH",
+      "grade": 10,
+      "scope_tag": "required",
+      "demand_level": "unspecified",
+      "evidence_doc_ids": [
+        "liaoyuan-gaokao-2025-2026"
+      ],
+      "evidence_note": "启发式映射：高中语数主干 + P3 外语/首选再选骨架（*-SR-*）；mapping_status=candidate，待对照考试说明 confirmed。 | P2 分层抽检 confirmed（subject=ZH, grade=10）。",
+      "mapping_status": "confirmed",
+      "updated_at": "2026-11-30"
+    },
+    {
+      "binding_id": "ly-gk-all-ZH-S-RU-L03",
+      "profile_id": "liaoyuan-gaokao-2025-2026",
+      "knowledge_point_id": "e6dac53f-24d3-5fdc-b331-d58cadb7a29c",
+      "knowledge_point_code": "ZH-S-RU-L03",
+      "knowledge_point_name": "小说二篇",
+      "edition_id": null,
+      "subject": "ZH",
+      "grade": 10,
+      "scope_tag": "required",
+      "demand_level": "unspecified",
+      "evidence_doc_ids": [
+        "liaoyuan-gaokao-2025-2026"
+      ],
+      "evidence_note": "启发式映射：高中语数主干 + P3 外语/首选再选骨架（*-SR-*）；mapping_status=candidate，待对照考试说明 confirmed。 | P2 分层抽检 confirmed（subject=ZH, grade=10）。",
+      "mapping_status": "confirmed",
+      "updated_at": "2026-11-30"
+    },
+    {
+      "binding_id": "ly-gk-all-ZH-S-RU-L04",
+      "profile_id": "liaoyuan-gaokao-2025-2026",
+      "knowledge_point_id": "80b6c1eb-ccc6-5dc6-889f-03b497dacde5",
+      "knowledge_point_code": "ZH-S-RU-L04",
+      "knowledge_point_name": "人物通讯三篇",
+      "edition_id": null,
+      "subject": "ZH",
+      "grade": 10,
+      "scope_tag": "required",
+      "demand_level": "unspecified",
+      "evidence_doc_ids": [
+        "liaoyuan-gaokao-2025-2026"
+      ],
+      "evidence_note": "启发式映射：高中语数主干 + P3 外语/首选再选骨架（*-SR-*）；mapping_status=candidate，待对照考试说明 confirmed。 | P2 分层抽检 confirmed（subject=ZH, grade=10）。",
+      "mapping_status": "confirmed",
+      "updated_at": "2026-11-30"
+    },
+    {
+      "binding_id": "ly-gk-all-ZH-S-RU-L05",
+      "profile_id": "liaoyuan-gaokao-2025-2026",
+      "knowledge_point_id": "3401c65c-b5f6-547d-a0e4-c80929adc92e",
+      "knowledge_point_code": "ZH-S-RU-L05",
+      "knowledge_point_name": "以工匠精神雕琢时代品质",
+      "edition_id": null,
+      "subject": "ZH",
+      "grade": 10,
+      "scope_tag": "required",
+      "demand_level": "unspecified",
+      "evidence_doc_ids": [
+        "liaoyuan-gaokao-2025-2026"
+      ],
+      "evidence_note": "启发式映射：高中语数主干 + P3 外语/首选再选骨架（*-SR-*）；mapping_status=candidate，待对照考试说明 confirmed。 | P2 分层抽检 confirmed（subject=ZH, grade=10）。",
+      "mapping_status": "confirmed",
+      "updated_at": "2026-11-30"
+    },
+    {
+      "binding_id": "ly-gk-all-ZH-S-RU-L06",
+      "profile_id": "liaoyuan-gaokao-2025-2026",
+      "knowledge_point_id": "c5bf89e8-acfc-535a-aa55-6e7ed9552729",
+      "knowledge_point_code": "ZH-S-RU-L06",
+      "knowledge_point_name": "古诗二首",
+      "edition_id": null,
+      "subject": "ZH",
+      "grade": 10,
+      "scope_tag": "required",
+      "demand_level": "unspecified",
+      "evidence_doc_ids": [
+        "liaoyuan-gaokao-2025-2026"
+      ],
+      "evidence_note": "启发式映射：高中语数主干 + P3 外语/首选再选骨架（*-SR-*）；mapping_status=candidate，待对照考试说明 confirmed。 | P2 分层抽检 confirmed（subject=ZH, grade=10）。",
+      "mapping_status": "confirmed",
+      "updated_at": "2026-11-30"
+    },
+    {
+      "binding_id": "ly-gk-all-ZH-S-RU-L07",
+      "profile_id": "liaoyuan-gaokao-2025-2026",
+      "knowledge_point_id": "e79deba4-ef7f-5d0b-889c-09e57f3aa483",
+      "knowledge_point_code": "ZH-S-RU-L07",
+      "knowledge_point_name": "古诗二首",
+      "edition_id": null,
+      "subject": "ZH",
+      "grade": 10,
+      "scope_tag": "required",
+      "demand_level": "unspecified",
+      "evidence_doc_ids": [
+        "liaoyuan-gaokao-2025-2026"
+      ],
+      "evidence_note": "启发式映射：高中语数主干 + P3 外语/首选再选骨架（*-SR-*）；mapping_status=candidate，待对照考试说明 confirmed。 | P2 分层抽检 confirmed（subject=ZH, grade=10）。",
+      "mapping_status": "confirmed",
+      "updated_at": "2026-11-30"
+    },
+    {
+      "binding_id": "ly-gk-all-ZH-S-RU-L08",
+      "profile_id": "liaoyuan-gaokao-2025-2026",
+      "knowledge_point_id": "d70ac51a-b56e-54d2-8c5a-e95b9ae13644",
+      "knowledge_point_code": "ZH-S-RU-L08",
+      "knowledge_point_name": "唐诗三首",
+      "edition_id": null,
+      "subject": "ZH",
+      "grade": 10,
+      "scope_tag": "required",
+      "demand_level": "unspecified",
+      "evidence_doc_ids": [
+        "liaoyuan-gaokao-2025-2026"
+      ],
+      "evidence_note": "启发式映射：高中语数主干 + P3 外语/首选再选骨架（*-SR-*）；mapping_status=candidate，待对照考试说明 confirmed。 | P2 分层抽检 confirmed（subject=ZH, grade=10）。",
+      "mapping_status": "confirmed",
+      "updated_at": "2026-11-30"
+    },
+    {
+      "binding_id": "ly-gk-all-ZH-S-RU-L09",
+      "profile_id": "liaoyuan-gaokao-2025-2026",
+      "knowledge_point_id": "531a4c58-f90d-5f22-ba3c-802ccf424b6e",
+      "knowledge_point_code": "ZH-S-RU-L09",
+      "knowledge_point_name": "宋词三首",
+      "edition_id": null,
+      "subject": "ZH",
+      "grade": 10,
+      "scope_tag": "required",
+      "demand_level": "unspecified",
+      "evidence_doc_ids": [
+        "liaoyuan-gaokao-2025-2026"
+      ],
+      "evidence_note": "启发式映射：高中语数主干 + P3 外语/首选再选骨架（*-SR-*）；mapping_status=candidate，待对照考试说明 confirmed。 | P2 分层抽检 confirmed（subject=ZH, grade=10）。",
+      "mapping_status": "confirmed",
+      "updated_at": "2026-11-30"
+    },
+    {
+      "binding_id": "ly-gk-all-ZH-S-RU-L10",
+      "profile_id": "liaoyuan-gaokao-2025-2026",
+      "knowledge_point_id": "4e9981bb-0cb7-5868-9a36-05f4c9801206",
+      "knowledge_point_code": "ZH-S-RU-L10",
+      "knowledge_point_name": "古文二篇",
+      "edition_id": null,
+      "subject": "ZH",
+      "grade": 10,
+      "scope_tag": "required",
+      "demand_level": "unspecified",
+      "evidence_doc_ids": [
+        "liaoyuan-gaokao-2025-2026"
+      ],
+      "evidence_note": "启发式映射：高中语数主干 + P3 外语/首选再选骨架（*-SR-*）；mapping_status=candidate，待对照考试说明 confirmed。 | P2 分层抽检 confirmed（subject=ZH, grade=10）。",
+      "mapping_status": "confirmed",
+      "updated_at": "2026-11-30"
+    },
+    {
+      "binding_id": "ly-gk-all-ZH-S-RU-L11",
+      "profile_id": "liaoyuan-gaokao-2025-2026",
+      "knowledge_point_id": "1f98a558-5787-559b-880b-3b8f5de3614f",
+      "knowledge_point_code": "ZH-S-RU-L11",
+      "knowledge_point_name": "反对党八股（节选）",
+      "edition_id": null,
+      "subject": "ZH",
+      "grade": 10,
+      "scope_tag": "required",
+      "demand_level": "unspecified",
+      "evidence_doc_ids": [
+        "liaoyuan-gaokao-2025-2026"
+      ],
+      "evidence_note": "启发式映射：高中语数主干 + P3 外语/首选再选骨架（*-SR-*）；mapping_status=candidate，待对照考试说明 confirmed。 | P2 分层抽检 confirmed（subject=ZH, grade=10）。",
+      "mapping_status": "confirmed",
+      "updated_at": "2026-11-30"
+    },
+    {
+      "binding_id": "ly-gk-all-ZH-S-RU-L12",
+      "profile_id": "liaoyuan-gaokao-2025-2026",
+      "knowledge_point_id": "337486b6-b29e-59f1-9417-f064f761ba36",
+      "knowledge_point_code": "ZH-S-RU-L12",
+      "knowledge_point_name": "拿来主义",
+      "edition_id": null,
+      "subject": "ZH",
+      "grade": 10,
+      "scope_tag": "required",
+      "demand_level": "unspecified",
+      "evidence_doc_ids": [
+        "liaoyuan-gaokao-2025-2026"
+      ],
+      "evidence_note": "启发式映射：高中语数主干 + P3 外语/首选再选骨架（*-SR-*）；mapping_status=candidate，待对照考试说明 confirmed。 | P2 分层抽检 confirmed（subject=ZH, grade=10）。",
+      "mapping_status": "confirmed",
+      "updated_at": "2026-11-30"
+    },
+    {
+      "binding_id": "ly-gk-all-ZH-S-RU-L13",
+      "profile_id": "liaoyuan-gaokao-2025-2026",
+      "knowledge_point_id": "4c0be631-324b-5f50-86f3-9b8070d0c72c",
+      "knowledge_point_code": "ZH-S-RU-L13",
+      "knowledge_point_name": "读书二篇",
+      "edition_id": null,
+      "subject": "ZH",
+      "grade": 10,
+      "scope_tag": "required",
+      "demand_level": "unspecified",
+      "evidence_doc_ids": [
+        "liaoyuan-gaokao-2025-2026"
+      ],
+      "evidence_note": "启发式映射：高中语数主干 + P3 外语/首选再选骨架（*-SR-*）；mapping_status=candidate，待对照考试说明 confirmed。",
+      "mapping_status": "candidate",
+      "updated_at": "2026-11-30"
+    },
+    {
+      "binding_id": "ly-gk-all-ZH-S-RU-L14",
+      "profile_id": "liaoyuan-gaokao-2025-2026",
+      "knowledge_point_id": "bb652874-7153-5eba-b367-eed1d30fa8e5",
+      "knowledge_point_code": "ZH-S-RU-L14",
+      "knowledge_point_name": "散文二篇",
+      "edition_id": null,
+      "subject": "ZH",
+      "grade": 10,
+      "scope_tag": "required",
+      "demand_level": "unspecified",
+      "evidence_doc_ids": [
+        "liaoyuan-gaokao-2025-2026"
+      ],
+      "evidence_note": "启发式映射：高中语数主干 + P3 外语/首选再选骨架（*-SR-*）；mapping_status=candidate，待对照考试说明 confirmed。",
+      "mapping_status": "candidate",
+      "updated_at": "2026-11-30"
+    },
+    {
+      "binding_id": "ly-gk-all-ZH-S-RU-L15",
+      "profile_id": "liaoyuan-gaokao-2025-2026",
+      "knowledge_point_id": "05a2610c-88a4-5d0f-8b5b-82767c0d4c2e",
+      "knowledge_point_code": "ZH-S-RU-L15",
+      "knowledge_point_name": "我与地坛（节选）",
+      "edition_id": null,
+      "subject": "ZH",
+      "grade": 10,
+      "scope_tag": "required",
+      "demand_level": "unspecified",
+      "evidence_doc_ids": [
+        "liaoyuan-gaokao-2025-2026"
+      ],
+      "evidence_note": "启发式映射：高中语数主干 + P3 外语/首选再选骨架（*-SR-*）；mapping_status=candidate，待对照考试说明 confirmed。",
+      "mapping_status": "candidate",
+      "updated_at": "2026-11-30"
+    },
+    {
+      "binding_id": "ly-gk-all-ZH-S-RU-L16",
+      "profile_id": "liaoyuan-gaokao-2025-2026",
+      "knowledge_point_id": "ad496596-b93b-59e1-ae51-3d88138ac743",
+      "knowledge_point_code": "ZH-S-RU-L16",
+      "knowledge_point_name": "古文二篇",
+      "edition_id": null,
+      "subject": "ZH",
+      "grade": 10,
+      "scope_tag": "required",
+      "demand_level": "unspecified",
+      "evidence_doc_ids": [
+        "liaoyuan-gaokao-2025-2026"
+      ],
+      "evidence_note": "启发式映射：高中语数主干 + P3 外语/首选再选骨架（*-SR-*）；mapping_status=candidate，待对照考试说明 confirmed。",
+      "mapping_status": "candidate",
+      "updated_at": "2026-11-30"
+    },
+    {
+      "binding_id": "ly-gk-all-ZH-S-SL-L01",
+      "profile_id": "liaoyuan-gaokao-2025-2026",
+      "knowledge_point_id": "dafcfb60-d2c2-5e52-bef8-a0fbbd1b40a8",
+      "knowledge_point_code": "ZH-S-SL-L01",
+      "knowledge_point_name": "氓 / 离骚（节选）",
+      "edition_id": null,
+      "subject": "ZH",
+      "grade": 12,
+      "scope_tag": "required",
+      "demand_level": "unspecified",
+      "evidence_doc_ids": [
+        "liaoyuan-gaokao-2025-2026"
+      ],
+      "evidence_note": "启发式映射：高中语数主干 + P3 外语/首选再选骨架（*-SR-*）；mapping_status=candidate，待对照考试说明 confirmed。 | P2 分层抽检 confirmed（subject=ZH, grade=12）。",
+      "mapping_status": "confirmed",
+      "updated_at": "2026-11-30"
+    },
+    {
+      "binding_id": "ly-gk-all-ZH-S-SL-L02",
+      "profile_id": "liaoyuan-gaokao-2025-2026",
+      "knowledge_point_id": "de2457ac-993a-51b2-a786-fe3ae16e5186",
+      "knowledge_point_code": "ZH-S-SL-L02",
+      "knowledge_point_name": "孔雀东南飞并序",
+      "edition_id": null,
+      "subject": "ZH",
+      "grade": 12,
+      "scope_tag": "required",
+      "demand_level": "unspecified",
+      "evidence_doc_ids": [
+        "liaoyuan-gaokao-2025-2026"
+      ],
+      "evidence_note": "启发式映射：高中语数主干 + P3 外语/首选再选骨架（*-SR-*）；mapping_status=candidate，待对照考试说明 confirmed。 | P2 分层抽检 confirmed（subject=ZH, grade=12）。",
+      "mapping_status": "confirmed",
+      "updated_at": "2026-11-30"
+    },
+    {
+      "binding_id": "ly-gk-all-ZH-S-SL-L03",
+      "profile_id": "liaoyuan-gaokao-2025-2026",
+      "knowledge_point_id": "d7d71b4b-a204-5e05-bee4-753d4cda8ea1",
+      "knowledge_point_code": "ZH-S-SL-L03",
+      "knowledge_point_name": "蜀道难 / 蜀相",
+      "edition_id": null,
+      "subject": "ZH",
+      "grade": 12,
+      "scope_tag": "required",
+      "demand_level": "unspecified",
+      "evidence_doc_ids": [
+        "liaoyuan-gaokao-2025-2026"
+      ],
+      "evidence_note": "启发式映射：高中语数主干 + P3 外语/首选再选骨架（*-SR-*）；mapping_status=candidate，待对照考试说明 confirmed。 | P2 分层抽检 confirmed（subject=ZH, grade=12）。",
+      "mapping_status": "confirmed",
+      "updated_at": "2026-11-30"
+    },
+    {
+      "binding_id": "ly-gk-all-ZH-S-SL-L04",
+      "profile_id": "liaoyuan-gaokao-2025-2026",
+      "knowledge_point_id": "a5211070-a9c1-5f62-88b7-0a78beb98b58",
+      "knowledge_point_code": "ZH-S-SL-L04",
+      "knowledge_point_name": "望海潮（东南形胜） / 扬州慢（淮左名都）",
+      "edition_id": null,
+      "subject": "ZH",
+      "grade": 12,
+      "scope_tag": "required",
+      "demand_level": "unspecified",
+      "evidence_doc_ids": [
+        "liaoyuan-gaokao-2025-2026"
+      ],
+      "evidence_note": "启发式映射：高中语数主干 + P3 外语/首选再选骨架（*-SR-*）；mapping_status=candidate，待对照考试说明 confirmed。 | P2 分层抽检 confirmed（subject=ZH, grade=12）。",
+      "mapping_status": "confirmed",
+      "updated_at": "2026-11-30"
+    },
+    {
+      "binding_id": "ly-gk-all-ZH-S-SL-L05",
+      "profile_id": "liaoyuan-gaokao-2025-2026",
+      "knowledge_point_id": "85be13ac-d4f6-5a1c-884e-99e98a884bf5",
+      "knowledge_point_code": "ZH-S-SL-L05",
+      "knowledge_point_name": "阿Q正传（节选） / 边城（节选）",
+      "edition_id": null,
+      "subject": "ZH",
+      "grade": 12,
+      "scope_tag": "required",
+      "demand_level": "unspecified",
+      "evidence_doc_ids": [
+        "liaoyuan-gaokao-2025-2026"
+      ],
+      "evidence_note": "启发式映射：高中语数主干 + P3 外语/首选再选骨架（*-SR-*）；mapping_status=candidate，待对照考试说明 confirmed。 | P2 分层抽检 confirmed（subject=ZH, grade=12）。",
+      "mapping_status": "confirmed",
+      "updated_at": "2026-11-30"
+    },
+    {
+      "binding_id": "ly-gk-all-ZH-S-SL-L06",
+      "profile_id": "liaoyuan-gaokao-2025-2026",
+      "knowledge_point_id": "cecd3992-1970-534c-844d-756d41e06364",
+      "knowledge_point_code": "ZH-S-SL-L06",
+      "knowledge_point_name": "大堰河——我的保姆 / 再别康桥",
+      "edition_id": null,
+      "subject": "ZH",
+      "grade": 12,
+      "scope_tag": "required",
+      "demand_level": "unspecified",
+      "evidence_doc_ids": [
+        "liaoyuan-gaokao-2025-2026"
+      ],
+      "evidence_note": "启发式映射：高中语数主干 + P3 外语/首选再选骨架（*-SR-*）；mapping_status=candidate，待对照考试说明 confirmed。 | P2 分层抽检 confirmed（subject=ZH, grade=12）。",
+      "mapping_status": "confirmed",
+      "updated_at": "2026-11-30"
+    },
+    {
+      "binding_id": "ly-gk-all-ZH-S-SL-L07",
+      "profile_id": "liaoyuan-gaokao-2025-2026",
+      "knowledge_point_id": "d49cf862-6565-549c-bac6-0c484593a912",
+      "knowledge_point_code": "ZH-S-SL-L07",
+      "knowledge_point_name": "风景谈 / 秦腔",
+      "edition_id": null,
+      "subject": "ZH",
+      "grade": 12,
+      "scope_tag": "required",
+      "demand_level": "unspecified",
+      "evidence_doc_ids": [
+        "liaoyuan-gaokao-2025-2026"
+      ],
+      "evidence_note": "启发式映射：高中语数主干 + P3 外语/首选再选骨架（*-SR-*）；mapping_status=candidate，待对照考试说明 confirmed。 | P2 分层抽检 confirmed（subject=ZH, grade=12）。",
+      "mapping_status": "confirmed",
+      "updated_at": "2026-11-30"
+    },
+    {
+      "binding_id": "ly-gk-all-ZH-S-SL-L08",
+      "profile_id": "liaoyuan-gaokao-2025-2026",
+      "knowledge_point_id": "7ee8af18-555a-55a3-af7e-a332cf878fa9",
+      "knowledge_point_code": "ZH-S-SL-L08",
+      "knowledge_point_name": "茶馆（节选）",
+      "edition_id": null,
+      "subject": "ZH",
+      "grade": 12,
+      "scope_tag": "required",
+      "demand_level": "unspecified",
+      "evidence_doc_ids": [
+        "liaoyuan-gaokao-2025-2026"
+      ],
+      "evidence_note": "启发式映射：高中语数主干 + P3 外语/首选再选骨架（*-SR-*）；mapping_status=candidate，待对照考试说明 confirmed。 | P2 分层抽检 confirmed（subject=ZH, grade=12）。",
+      "mapping_status": "confirmed",
+      "updated_at": "2026-11-30"
+    },
+    {
+      "binding_id": "ly-gk-all-ZH-S-SL-L09",
+      "profile_id": "liaoyuan-gaokao-2025-2026",
+      "knowledge_point_id": "ee09b472-767c-5587-9abd-aa3d99a8b979",
+      "knowledge_point_code": "ZH-S-SL-L09",
+      "knowledge_point_name": "陈情表 / 项脊轩志",
+      "edition_id": null,
+      "subject": "ZH",
+      "grade": 12,
+      "scope_tag": "required",
+      "demand_level": "unspecified",
+      "evidence_doc_ids": [
+        "liaoyuan-gaokao-2025-2026"
+      ],
+      "evidence_note": "启发式映射：高中语数主干 + P3 外语/首选再选骨架（*-SR-*）；mapping_status=candidate，待对照考试说明 confirmed。 | P2 分层抽检 confirmed（subject=ZH, grade=12）。",
+      "mapping_status": "confirmed",
+      "updated_at": "2026-11-30"
+    },
+    {
+      "binding_id": "ly-gk-all-ZH-S-SL-L10",
+      "profile_id": "liaoyuan-gaokao-2025-2026",
+      "knowledge_point_id": "b990b77d-eed0-5c0f-9e44-f7bfa90212b0",
+      "knowledge_point_code": "ZH-S-SL-L10",
+      "knowledge_point_name": "兰亭集序 / 归去来兮辞并序",
+      "edition_id": null,
+      "subject": "ZH",
+      "grade": 12,
+      "scope_tag": "required",
+      "demand_level": "unspecified",
+      "evidence_doc_ids": [
+        "liaoyuan-gaokao-2025-2026"
+      ],
+      "evidence_note": "启发式映射：高中语数主干 + P3 外语/首选再选骨架（*-SR-*）；mapping_status=candidate，待对照考试说明 confirmed。 | P2 分层抽检 confirmed（subject=ZH, grade=12）。",
+      "mapping_status": "confirmed",
+      "updated_at": "2026-11-30"
+    },
+    {
+      "binding_id": "ly-gk-all-ZH-S-SL-L11",
+      "profile_id": "liaoyuan-gaokao-2025-2026",
+      "knowledge_point_id": "919b2ba5-b0ef-5b3b-999f-ee6f74076415",
+      "knowledge_point_code": "ZH-S-SL-L11",
+      "knowledge_point_name": "种树郭橐驼传",
+      "edition_id": null,
+      "subject": "ZH",
+      "grade": 12,
+      "scope_tag": "required",
+      "demand_level": "unspecified",
+      "evidence_doc_ids": [
+        "liaoyuan-gaokao-2025-2026"
+      ],
+      "evidence_note": "启发式映射：高中语数主干 + P3 外语/首选再选骨架（*-SR-*）；mapping_status=candidate，待对照考试说明 confirmed。 | P2 分层抽检 confirmed（subject=ZH, grade=12）。",
+      "mapping_status": "confirmed",
+      "updated_at": "2026-11-30"
+    },
+    {
+      "binding_id": "ly-gk-all-ZH-S-SL-L12",
+      "profile_id": "liaoyuan-gaokao-2025-2026",
+      "knowledge_point_id": "f758ecab-224b-5046-85fc-730a846831cf",
+      "knowledge_point_code": "ZH-S-SL-L12",
+      "knowledge_point_name": "石钟山记",
+      "edition_id": null,
+      "subject": "ZH",
+      "grade": 12,
+      "scope_tag": "required",
+      "demand_level": "unspecified",
+      "evidence_doc_ids": [
+        "liaoyuan-gaokao-2025-2026"
+      ],
+      "evidence_note": "启发式映射：高中语数主干 + P3 外语/首选再选骨架（*-SR-*）；mapping_status=candidate，待对照考试说明 confirmed。 | P2 分层抽检 confirmed（subject=ZH, grade=12）。",
+      "mapping_status": "confirmed",
+      "updated_at": "2026-11-30"
+    },
+    {
+      "binding_id": "ly-gk-all-ZH-S-SL-L13",
+      "profile_id": "liaoyuan-gaokao-2025-2026",
+      "knowledge_point_id": "677c479b-8b94-52be-84c9-915564c0feb5",
+      "knowledge_point_code": "ZH-S-SL-L13",
+      "knowledge_point_name": "自然选择的证明 / 宇宙的边疆",
+      "edition_id": null,
+      "subject": "ZH",
+      "grade": 12,
+      "scope_tag": "required",
+      "demand_level": "unspecified",
+      "evidence_doc_ids": [
+        "liaoyuan-gaokao-2025-2026"
+      ],
+      "evidence_note": "启发式映射：高中语数主干 + P3 外语/首选再选骨架（*-SR-*）；mapping_status=candidate，待对照考试说明 confirmed。",
+      "mapping_status": "candidate",
+      "updated_at": "2026-11-30"
+    },
+    {
+      "binding_id": "ly-gk-all-ZH-S-SL-L14",
+      "profile_id": "liaoyuan-gaokao-2025-2026",
+      "knowledge_point_id": "0447d557-db06-5ef0-81bf-9b84fccd80c9",
+      "knowledge_point_code": "ZH-S-SL-L14",
+      "knowledge_point_name": "天文学上的旷世之争",
+      "edition_id": null,
+      "subject": "ZH",
+      "grade": 12,
+      "scope_tag": "required",
+      "demand_level": "unspecified",
+      "evidence_doc_ids": [
+        "liaoyuan-gaokao-2025-2026"
+      ],
+      "evidence_note": "启发式映射：高中语数主干 + P3 外语/首选再选骨架（*-SR-*）；mapping_status=candidate，待对照考试说明 confirmed。",
+      "mapping_status": "candidate",
+      "updated_at": "2026-11-30"
+    },
+    {
+      "binding_id": "ly-gk-all-ZH-S-SL-U01-TASK",
+      "profile_id": "liaoyuan-gaokao-2025-2026",
+      "knowledge_point_id": "c4cb4c31-bb3c-566c-ab6d-7612630fae5c",
+      "knowledge_point_code": "ZH-S-SL-U01-TASK",
+      "knowledge_point_name": "单元研习任务：比较古典叙事诗",
+      "edition_id": null,
+      "subject": "ZH",
+      "grade": 12,
+      "scope_tag": "required",
+      "demand_level": "unspecified",
+      "evidence_doc_ids": [
+        "liaoyuan-gaokao-2025-2026"
+      ],
+      "evidence_note": "启发式映射：高中语数主干 + P3 外语/首选再选骨架（*-SR-*）；mapping_status=candidate，待对照考试说明 confirmed。",
+      "mapping_status": "candidate",
+      "updated_at": "2026-11-30"
+    },
+    {
+      "binding_id": "ly-gk-all-ZH-S-SM-L01",
+      "profile_id": "liaoyuan-gaokao-2025-2026",
+      "knowledge_point_id": "08d911f8-3cd6-533d-bcb0-3c4e7bb76b9c",
+      "knowledge_point_code": "ZH-S-SM-L01",
+      "knowledge_point_name": "社会历史的决定性基础",
+      "edition_id": null,
+      "subject": "ZH",
+      "grade": 12,
+      "scope_tag": "required",
+      "demand_level": "unspecified",
+      "evidence_doc_ids": [
+        "liaoyuan-gaokao-2025-2026"
+      ],
+      "evidence_note": "启发式映射：高中语数主干 + P3 外语/首选再选骨架（*-SR-*）；mapping_status=candidate，待对照考试说明 confirmed。",
+      "mapping_status": "candidate",
+      "updated_at": "2026-11-30"
+    },
+    {
+      "binding_id": "ly-gk-all-ZH-S-SM-L02",
+      "profile_id": "liaoyuan-gaokao-2025-2026",
+      "knowledge_point_id": "ff77297f-fc0a-591f-8091-0db20a25d9ed",
+      "knowledge_point_code": "ZH-S-SM-L02",
+      "knowledge_point_name": "毛泽东文二篇",
+      "edition_id": null,
+      "subject": "ZH",
+      "grade": 12,
+      "scope_tag": "required",
+      "demand_level": "unspecified",
+      "evidence_doc_ids": [
+        "liaoyuan-gaokao-2025-2026"
+      ],
+      "evidence_note": "启发式映射：高中语数主干 + P3 外语/首选再选骨架（*-SR-*）；mapping_status=candidate，待对照考试说明 confirmed。",
+      "mapping_status": "candidate",
+      "updated_at": "2026-11-30"
+    },
+    {
+      "binding_id": "ly-gk-all-ZH-S-SM-L03",
+      "profile_id": "liaoyuan-gaokao-2025-2026",
+      "knowledge_point_id": "ee9afbc6-a157-52aa-a11c-70b918fb58b5",
+      "knowledge_point_code": "ZH-S-SM-L03",
+      "knowledge_point_name": "实践是检验真理的唯一标准",
+      "edition_id": null,
+      "subject": "ZH",
+      "grade": 12,
+      "scope_tag": "required",
+      "demand_level": "unspecified",
+      "evidence_doc_ids": [
+        "liaoyuan-gaokao-2025-2026"
+      ],
+      "evidence_note": "启发式映射：高中语数主干 + P3 外语/首选再选骨架（*-SR-*）；mapping_status=candidate，待对照考试说明 confirmed。",
+      "mapping_status": "candidate",
+      "updated_at": "2026-11-30"
+    },
+    {
+      "binding_id": "ly-gk-all-ZH-S-SM-L04",
+      "profile_id": "liaoyuan-gaokao-2025-2026",
+      "knowledge_point_id": "db05453b-19ac-53ba-9a8b-b9fb2d55539b",
+      "knowledge_point_code": "ZH-S-SM-L04",
+      "knowledge_point_name": "论说二篇",
+      "edition_id": null,
+      "subject": "ZH",
+      "grade": 12,
+      "scope_tag": "required",
+      "demand_level": "unspecified",
+      "evidence_doc_ids": [
+        "liaoyuan-gaokao-2025-2026"
+      ],
+      "evidence_note": "启发式映射：高中语数主干 + P3 外语/首选再选骨架（*-SR-*）；mapping_status=candidate，待对照考试说明 confirmed。",
+      "mapping_status": "candidate",
+      "updated_at": "2026-11-30"
+    },
+    {
+      "binding_id": "ly-gk-all-ZH-S-SM-L05",
+      "profile_id": "liaoyuan-gaokao-2025-2026",
+      "knowledge_point_id": "a836f213-d084-5132-b631-f403f9cac619",
+      "knowledge_point_code": "ZH-S-SM-L05",
+      "knowledge_point_name": "人应当坚持正义",
+      "edition_id": null,
+      "subject": "ZH",
+      "grade": 12,
+      "scope_tag": "required",
+      "demand_level": "unspecified",
+      "evidence_doc_ids": [
+        "liaoyuan-gaokao-2025-2026"
+      ],
+      "evidence_note": "启发式映射：高中语数主干 + P3 外语/首选再选骨架（*-SR-*）；mapping_status=candidate，待对照考试说明 confirmed。",
+      "mapping_status": "candidate",
+      "updated_at": "2026-11-30"
+    },
+    {
+      "binding_id": "ly-gk-all-ZH-S-SM-L06",
+      "profile_id": "liaoyuan-gaokao-2025-2026",
+      "knowledge_point_id": "4576a2f3-e2b9-550b-8f64-3d351bdb2dfe",
+      "knowledge_point_code": "ZH-S-SM-L06",
+      "knowledge_point_name": "鲁迅纪念文二篇",
+      "edition_id": null,
+      "subject": "ZH",
+      "grade": 12,
+      "scope_tag": "required",
+      "demand_level": "unspecified",
+      "evidence_doc_ids": [
+        "liaoyuan-gaokao-2025-2026"
+      ],
+      "evidence_note": "启发式映射：高中语数主干 + P3 外语/首选再选骨架（*-SR-*）；mapping_status=candidate，待对照考试说明 confirmed。",
+      "mapping_status": "candidate",
+      "updated_at": "2026-11-30"
+    },
+    {
+      "binding_id": "ly-gk-all-ZH-S-SM-L07",
+      "profile_id": "liaoyuan-gaokao-2025-2026",
+      "knowledge_point_id": "439aef51-4de7-54fe-95d1-c5c3aaf7799e",
+      "knowledge_point_code": "ZH-S-SM-L07",
+      "knowledge_point_name": "包身工",
+      "edition_id": null,
+      "subject": "ZH",
+      "grade": 12,
+      "scope_tag": "required",
+      "demand_level": "unspecified",
+      "evidence_doc_ids": [
+        "liaoyuan-gaokao-2025-2026"
+      ],
+      "evidence_note": "启发式映射：高中语数主干 + P3 外语/首选再选骨架（*-SR-*）；mapping_status=candidate，待对照考试说明 confirmed。",
+      "mapping_status": "candidate",
+      "updated_at": "2026-11-30"
+    },
+    {
+      "binding_id": "ly-gk-all-ZH-S-SM-L08",
+      "profile_id": "liaoyuan-gaokao-2025-2026",
+      "knowledge_point_id": "d2cb4683-112d-51af-bffd-e24eb1f18b05",
+      "knowledge_point_code": "ZH-S-SM-L08",
+      "knowledge_point_name": "小说三篇",
+      "edition_id": null,
+      "subject": "ZH",
+      "grade": 12,
+      "scope_tag": "required",
+      "demand_level": "unspecified",
+      "evidence_doc_ids": [
+        "liaoyuan-gaokao-2025-2026"
+      ],
+      "evidence_note": "启发式映射：高中语数主干 + P3 外语/首选再选骨架（*-SR-*）；mapping_status=candidate，待对照考试说明 confirmed。",
+      "mapping_status": "candidate",
+      "updated_at": "2026-11-30"
+    },
+    {
+      "binding_id": "ly-gk-all-ZH-S-SM-L09",
+      "profile_id": "liaoyuan-gaokao-2025-2026",
+      "knowledge_point_id": "07d319b3-2501-5e67-95b2-73bf1e9557ce",
+      "knowledge_point_code": "ZH-S-SM-L09",
+      "knowledge_point_name": "屈原列传",
+      "edition_id": null,
+      "subject": "ZH",
+      "grade": 12,
+      "scope_tag": "required",
+      "demand_level": "unspecified",
+      "evidence_doc_ids": [
+        "liaoyuan-gaokao-2025-2026"
+      ],
+      "evidence_note": "启发式映射：高中语数主干 + P3 外语/首选再选骨架（*-SR-*）；mapping_status=candidate，待对照考试说明 confirmed。",
+      "mapping_status": "candidate",
+      "updated_at": "2026-11-30"
+    },
+    {
+      "binding_id": "ly-gk-all-ZH-S-SM-L10",
+      "profile_id": "liaoyuan-gaokao-2025-2026",
+      "knowledge_point_id": "51cee676-b44f-5550-97b5-de627a0b9a22",
+      "knowledge_point_code": "ZH-S-SM-L10",
+      "knowledge_point_name": "苏武传",
+      "edition_id": null,
+      "subject": "ZH",
+      "grade": 12,
+      "scope_tag": "required",
+      "demand_level": "unspecified",
+      "evidence_doc_ids": [
+        "liaoyuan-gaokao-2025-2026"
+      ],
+      "evidence_note": "启发式映射：高中语数主干 + P3 外语/首选再选骨架（*-SR-*）；mapping_status=candidate，待对照考试说明 confirmed。",
+      "mapping_status": "candidate",
+      "updated_at": "2026-11-30"
+    },
+    {
+      "binding_id": "ly-gk-all-ZH-S-SM-L11",
+      "profile_id": "liaoyuan-gaokao-2025-2026",
+      "knowledge_point_id": "ee099406-a4e9-5dc3-a1e0-7d74ca063a81",
+      "knowledge_point_code": "ZH-S-SM-L11",
+      "knowledge_point_name": "史论二篇",
+      "edition_id": null,
+      "subject": "ZH",
+      "grade": 12,
+      "scope_tag": "required",
+      "demand_level": "unspecified",
+      "evidence_doc_ids": [
+        "liaoyuan-gaokao-2025-2026"
+      ],
+      "evidence_note": "启发式映射：高中语数主干 + P3 外语/首选再选骨架（*-SR-*）；mapping_status=candidate，待对照考试说明 confirmed。",
+      "mapping_status": "candidate",
+      "updated_at": "2026-11-30"
+    },
+    {
+      "binding_id": "ly-gk-all-ZH-S-SM-L12",
+      "profile_id": "liaoyuan-gaokao-2025-2026",
+      "knowledge_point_id": "f520ddd5-77ef-569a-8b4b-536bc6eabe56",
+      "knowledge_point_code": "ZH-S-SM-L12",
+      "knowledge_point_name": "玩偶之家（节选）",
+      "edition_id": null,
+      "subject": "ZH",
+      "grade": 12,
+      "scope_tag": "required",
+      "demand_level": "unspecified",
+      "evidence_doc_ids": [
+        "liaoyuan-gaokao-2025-2026"
+      ],
+      "evidence_note": "启发式映射：高中语数主干 + P3 外语/首选再选骨架（*-SR-*）；mapping_status=candidate，待对照考试说明 confirmed。",
+      "mapping_status": "candidate",
+      "updated_at": "2026-11-30"
+    },
+    {
+      "binding_id": "ly-gk-all-ZH-S-SM-L13",
+      "profile_id": "liaoyuan-gaokao-2025-2026",
+      "knowledge_point_id": "9b307881-9605-5e4b-8ce5-f318e0c36598",
+      "knowledge_point_code": "ZH-S-SM-L13",
+      "knowledge_point_name": "诗歌四首",
+      "edition_id": null,
+      "subject": "ZH",
+      "grade": 12,
+      "scope_tag": "required",
+      "demand_level": "unspecified",
+      "evidence_doc_ids": [
+        "liaoyuan-gaokao-2025-2026"
+      ],
+      "evidence_note": "启发式映射：高中语数主干 + P3 外语/首选再选骨架（*-SR-*）；mapping_status=candidate，待对照考试说明 confirmed。",
+      "mapping_status": "candidate",
+      "updated_at": "2026-11-30"
+    },
+    {
+      "binding_id": "ly-gk-all-ZH-S-SU-L01",
+      "profile_id": "liaoyuan-gaokao-2025-2026",
+      "knowledge_point_id": "885ba17a-2527-548f-a442-88a8a1f02afc",
+      "knowledge_point_code": "ZH-S-SU-L01",
+      "knowledge_point_name": "中国人民站起来了",
+      "edition_id": null,
+      "subject": "ZH",
+      "grade": 12,
+      "scope_tag": "required",
+      "demand_level": "unspecified",
+      "evidence_doc_ids": [
+        "liaoyuan-gaokao-2025-2026"
+      ],
+      "evidence_note": "启发式映射：高中语数主干 + P3 外语/首选再选骨架（*-SR-*）；mapping_status=candidate，待对照考试说明 confirmed。",
+      "mapping_status": "candidate",
+      "updated_at": "2026-11-30"
+    },
+    {
+      "binding_id": "ly-gk-all-ZH-S-SU-L02",
+      "profile_id": "liaoyuan-gaokao-2025-2026",
+      "knowledge_point_id": "f95743e6-30fd-5523-9706-242cf84a6cd3",
+      "knowledge_point_code": "ZH-S-SU-L02",
+      "knowledge_point_name": "回忆录二篇",
+      "edition_id": null,
+      "subject": "ZH",
+      "grade": 12,
+      "scope_tag": "required",
+      "demand_level": "unspecified",
+      "evidence_doc_ids": [
+        "liaoyuan-gaokao-2025-2026"
+      ],
+      "evidence_note": "启发式映射：高中语数主干 + P3 外语/首选再选骨架（*-SR-*）；mapping_status=candidate，待对照考试说明 confirmed。",
+      "mapping_status": "candidate",
+      "updated_at": "2026-11-30"
+    },
+    {
+      "binding_id": "ly-gk-all-ZH-S-SU-L03",
+      "profile_id": "liaoyuan-gaokao-2025-2026",
+      "knowledge_point_id": "678389ab-9d4a-5bb7-80fd-f6df615115e2",
+      "knowledge_point_code": "ZH-S-SU-L03",
+      "knowledge_point_name": "新闻与通讯二篇",
+      "edition_id": null,
+      "subject": "ZH",
+      "grade": 12,
+      "scope_tag": "required",
+      "demand_level": "unspecified",
+      "evidence_doc_ids": [
+        "liaoyuan-gaokao-2025-2026"
+      ],
+      "evidence_note": "启发式映射：高中语数主干 + P3 外语/首选再选骨架（*-SR-*）；mapping_status=candidate，待对照考试说明 confirmed。",
+      "mapping_status": "candidate",
+      "updated_at": "2026-11-30"
+    },
+    {
+      "binding_id": "ly-gk-all-ZH-S-SU-L04",
+      "profile_id": "liaoyuan-gaokao-2025-2026",
+      "knowledge_point_id": "a1b740b7-6d77-57c1-ad9f-cd4e62e1ea26",
+      "knowledge_point_code": "ZH-S-SU-L04",
+      "knowledge_point_name": "在民族复兴的历史丰碑上",
+      "edition_id": null,
+      "subject": "ZH",
+      "grade": 12,
+      "scope_tag": "required",
+      "demand_level": "unspecified",
+      "evidence_doc_ids": [
+        "liaoyuan-gaokao-2025-2026"
+      ],
+      "evidence_note": "启发式映射：高中语数主干 + P3 外语/首选再选骨架（*-SR-*）；mapping_status=candidate，待对照考试说明 confirmed。",
+      "mapping_status": "candidate",
+      "updated_at": "2026-11-30"
+    },
+    {
+      "binding_id": "ly-gk-all-ZH-S-SU-L05",
+      "profile_id": "liaoyuan-gaokao-2025-2026",
+      "knowledge_point_id": "3b20a508-5039-5079-955d-f4e57af8bf09",
+      "knowledge_point_code": "ZH-S-SU-L05",
+      "knowledge_point_name": "儒家选读",
+      "edition_id": null,
+      "subject": "ZH",
+      "grade": 12,
+      "scope_tag": "required",
+      "demand_level": "unspecified",
+      "evidence_doc_ids": [
+        "liaoyuan-gaokao-2025-2026"
+      ],
+      "evidence_note": "启发式映射：高中语数主干 + P3 外语/首选再选骨架（*-SR-*）；mapping_status=candidate，待对照考试说明 confirmed。",
+      "mapping_status": "candidate",
+      "updated_at": "2026-11-30"
+    },
+    {
+      "binding_id": "ly-gk-all-ZH-S-SU-L06",
+      "profile_id": "liaoyuan-gaokao-2025-2026",
+      "knowledge_point_id": "902a3c05-0429-53ea-816d-e844c84bc559",
+      "knowledge_point_code": "ZH-S-SU-L06",
+      "knowledge_point_name": "道家选读",
+      "edition_id": null,
+      "subject": "ZH",
+      "grade": 12,
+      "scope_tag": "required",
+      "demand_level": "unspecified",
+      "evidence_doc_ids": [
+        "liaoyuan-gaokao-2025-2026"
+      ],
+      "evidence_note": "启发式映射：高中语数主干 + P3 外语/首选再选骨架（*-SR-*）；mapping_status=candidate，待对照考试说明 confirmed。",
+      "mapping_status": "candidate",
+      "updated_at": "2026-11-30"
+    },
+    {
+      "binding_id": "ly-gk-all-ZH-S-SU-L07",
+      "profile_id": "liaoyuan-gaokao-2025-2026",
+      "knowledge_point_id": "059f4493-c3a5-500c-a898-3ce189065872",
+      "knowledge_point_code": "ZH-S-SU-L07",
+      "knowledge_point_name": "兼爱",
+      "edition_id": null,
+      "subject": "ZH",
+      "grade": 12,
+      "scope_tag": "required",
+      "demand_level": "unspecified",
+      "evidence_doc_ids": [
+        "liaoyuan-gaokao-2025-2026"
+      ],
+      "evidence_note": "启发式映射：高中语数主干 + P3 外语/首选再选骨架（*-SR-*）；mapping_status=candidate，待对照考试说明 confirmed。",
+      "mapping_status": "candidate",
+      "updated_at": "2026-11-30"
+    },
+    {
+      "binding_id": "ly-gk-all-ZH-S-SU-L08",
+      "profile_id": "liaoyuan-gaokao-2025-2026",
+      "knowledge_point_id": "2442bcf0-d9b4-5836-9157-ca458a10bb80",
+      "knowledge_point_code": "ZH-S-SU-L08",
+      "knowledge_point_name": "大卫·科波菲尔（节选）",
+      "edition_id": null,
+      "subject": "ZH",
+      "grade": 12,
+      "scope_tag": "required",
+      "demand_level": "unspecified",
+      "evidence_doc_ids": [
+        "liaoyuan-gaokao-2025-2026"
+      ],
+      "evidence_note": "启发式映射：高中语数主干 + P3 外语/首选再选骨架（*-SR-*）；mapping_status=candidate，待对照考试说明 confirmed。",
+      "mapping_status": "candidate",
+      "updated_at": "2026-11-30"
+    },
+    {
+      "binding_id": "ly-gk-all-ZH-S-SU-L09",
+      "profile_id": "liaoyuan-gaokao-2025-2026",
+      "knowledge_point_id": "6b626cd9-ed0f-5199-8d05-d4b66794d4bc",
+      "knowledge_point_code": "ZH-S-SU-L09",
+      "knowledge_point_name": "复活（节选）",
+      "edition_id": null,
+      "subject": "ZH",
+      "grade": 12,
+      "scope_tag": "required",
+      "demand_level": "unspecified",
+      "evidence_doc_ids": [
+        "liaoyuan-gaokao-2025-2026"
+      ],
+      "evidence_note": "启发式映射：高中语数主干 + P3 外语/首选再选骨架（*-SR-*）；mapping_status=candidate，待对照考试说明 confirmed。",
+      "mapping_status": "candidate",
+      "updated_at": "2026-11-30"
+    },
+    {
+      "binding_id": "ly-gk-all-ZH-S-SU-L10",
+      "profile_id": "liaoyuan-gaokao-2025-2026",
+      "knowledge_point_id": "0b7bfe2b-77e2-5558-b8da-216f96d8bcb6",
+      "knowledge_point_code": "ZH-S-SU-L10",
+      "knowledge_point_name": "老人与海（节选）",
+      "edition_id": null,
+      "subject": "ZH",
+      "grade": 12,
+      "scope_tag": "required",
+      "demand_level": "unspecified",
+      "evidence_doc_ids": [
+        "liaoyuan-gaokao-2025-2026"
+      ],
+      "evidence_note": "启发式映射：高中语数主干 + P3 外语/首选再选骨架（*-SR-*）；mapping_status=candidate，待对照考试说明 confirmed。",
+      "mapping_status": "candidate",
+      "updated_at": "2026-11-30"
+    },
+    {
+      "binding_id": "ly-gk-all-ZH-S-SU-L11",
+      "profile_id": "liaoyuan-gaokao-2025-2026",
+      "knowledge_point_id": "4e449129-f848-59f5-900e-668216b8201f",
+      "knowledge_point_code": "ZH-S-SU-L11",
+      "knowledge_point_name": "百年孤独（节选）",
+      "edition_id": null,
+      "subject": "ZH",
+      "grade": 12,
+      "scope_tag": "required",
+      "demand_level": "unspecified",
+      "evidence_doc_ids": [
+        "liaoyuan-gaokao-2025-2026"
+      ],
+      "evidence_note": "启发式映射：高中语数主干 + P3 外语/首选再选骨架（*-SR-*）；mapping_status=candidate，待对照考试说明 confirmed。",
+      "mapping_status": "candidate",
+      "updated_at": "2026-11-30"
+    }
+  ],
+  "counts_by_subject_and_scope_tag": {
+    "BI": {
+      "required": 15
+    },
+    "CH": {
+      "required": 13
+    },
+    "EN": {
+      "required": 12
+    },
+    "GE": {
+      "required": 13
+    },
+    "HI": {
+      "required": 12
+    },
+    "MA": {
+      "required": 78
+    },
+    "PH": {
+      "required": 14
+    },
+    "PO": {
+      "required": 12
+    },
+    "ZH": {
+      "required": 71
+    }
+  },
+  "total_bindings": 240
+}

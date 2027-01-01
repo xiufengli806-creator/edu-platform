@@ -1,0 +1,23 @@
+{
+  "knowledge_point_code": "ZH-ATLAS-2011-1B-O02",
+  "title": "口语交际·请你帮个忙",
+  "scope": "人教历史一年级下册，课堂听评任务",
+  "student_task": "向同学借一件课堂用品。同学询问用途后，回答并致谢。",
+  "criteria": [
+    {
+      "id": "delivery",
+      "look_for": "说明要借什么、做什么。",
+      "label": "表达是否清楚"
+    },
+    {
+      "id": "meaning_or_response",
+      "look_for": "听完对方的问题再回答，使用合适的请求和感谢用语。",
+      "label": "是否表现出理解或回应"
+    },
+    {
+      "id": "retry",
+      "label": "再次表现",
+      "look_for": "重做时能指出上次反馈涉及的停顿、用语或回应，并实际尝试调整。"
+    }
+  ]
+}

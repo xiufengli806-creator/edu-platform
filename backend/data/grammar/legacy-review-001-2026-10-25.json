@@ -1,0 +1,1121 @@
+{
+  "plan_id": "grammar-double-20261024",
+  "authorization": "用户授权助手长程自主修复，不需用户评审。旧题作者身份未核验，本次如实记录助手非盲审复核。",
+  "method": "assistant_legacy_semantic_review",
+  "reviewer_kind": "assistant",
+  "blind_attempt": false,
+  "same_author_and_reviewer": null,
+  "original_author_relationship": "legacy_author_not_verified",
+  "items": [
+    {
+      "id": "04ddd26d-21e1-578c-9498-5fcf98bdd763",
+      "fingerprint": "4e707ba418191f3f555162e2f8a451405774b1ac18a443d66ef1b44797c732c2",
+      "checked_answer": "C",
+      "reason": "已阅读题干、所有选项及解析并逐项代入；beautiful描述garden性质；garden为名词、is为动词、the为冠词，C唯一符合。",
+      "option_reviews": {
+        "A": "该项不满足本题明确的结构、词义或指定形式。beautiful描述garden性质；garden为名词、is为动词、the为冠词，C唯一符合。",
+        "B": "该项不满足本题明确的结构、词义或指定形式。beautiful描述garden性质；garden为名词、is为动词、the为冠词，C唯一符合。",
+        "C": "该项符合本题明确条件。beautiful描述garden性质；garden为名词、is为动词、the为冠词，C唯一符合。",
+        "D": "该项不满足本题明确的结构、词义或指定形式。beautiful描述garden性质；garden为名词、is为动词、the为冠词，C唯一符合。"
+      },
+      "checks": {
+        "context_sufficient": true,
+        "unique_answer": true,
+        "explanation_consistent": true,
+        "answer_supported": true
+      }
+    },
+    {
+      "id": "383b16c4-dec4-4b14-93da-ec72efcaf83a",
+      "fingerprint": "1052ebf0652d53e89b8151d825d291282be42567f07c4c47cef74b7cfb169612",
+      "checked_answer": "错误",
+      "reason": "已阅读题干、所有选项及解析并逐项代入；限定普通排序后，大小big通常前于颜色red，判断更惯常的说法为错误；已排除强调语境绝对禁令。",
+      "option_reviews": {},
+      "checks": {
+        "context_sufficient": true,
+        "unique_answer": true,
+        "explanation_consistent": true,
+        "answer_supported": true
+      }
+    },
+    {
+      "id": "399417d8-a7f4-58d1-a23a-a7b2f21e224b",
+      "fingerprint": "7fc49d69d944043f60533a695110a1d97b38c41a73c1cc86aed7a8a0efbce213",
+      "checked_answer": "A",
+      "reason": "已阅读题干、所有选项及解析并逐项代入；are后本题明确需形容词tired；tire动词、tiredly副词、tiredness名词均不合所问。",
+      "option_reviews": {
+        "A": "该项符合本题明确条件。are后本题明确需形容词tired；tire动词、tiredly副词、tiredness名词均不合所问。",
+        "B": "该项不满足本题明确的结构、词义或指定形式。are后本题明确需形容词tired；tire动词、tiredly副词、tiredness名词均不合所问。",
+        "C": "该项不满足本题明确的结构、词义或指定形式。are后本题明确需形容词tired；tire动词、tiredly副词、tiredness名词均不合所问。",
+        "D": "该项不满足本题明确的结构、词义或指定形式。are后本题明确需形容词tired；tire动词、tiredly副词、tiredness名词均不合所问。"
+      },
+      "checks": {
+        "context_sufficient": true,
+        "unique_answer": true,
+        "explanation_consistent": true,
+        "answer_supported": true
+      }
+    },
+    {
+      "id": "7049ee6a-d02b-535d-8492-23164f310911",
+      "fingerprint": "a6d3a05a13dbf6c91b21b1dd401beeb9699211fff1b18d9e814acbfb6399e4f1",
+      "checked_answer": "C",
+      "reason": "已阅读题干、所有选项及解析并逐项代入；smells作系动词，fresh描述气味；freshly副词、freshness名词、freshen动词不合指定形容词。",
+      "option_reviews": {
+        "A": "该项不满足本题明确的结构、词义或指定形式。smells作系动词，fresh描述气味；freshly副词、freshness名词、freshen动词不合指定形容词。",
+        "B": "该项不满足本题明确的结构、词义或指定形式。smells作系动词，fresh描述气味；freshly副词、freshness名词、freshen动词不合指定形容词。",
+        "C": "该项符合本题明确条件。smells作系动词，fresh描述气味；freshly副词、freshness名词、freshen动词不合指定形容词。",
+        "D": "该项不满足本题明确的结构、词义或指定形式。smells作系动词，fresh描述气味；freshly副词、freshness名词、freshen动词不合指定形容词。"
+      },
+      "checks": {
+        "context_sufficient": true,
+        "unique_answer": true,
+        "explanation_consistent": true,
+        "answer_supported": true
+      }
+    },
+    {
+      "id": "86d53bd8-0e49-5d60-95c5-d7a31e92b4dd",
+      "fingerprint": "9c8ea45fdf5d4814571b741939c0aaa83ed6249c167ff9eda0da6bdca4be1f20",
+      "checked_answer": "B",
+      "reason": "已阅读题干、所有选项及解析并逐项代入；blue通常前置修饰bag，B符合；A无指定前置，C的bluely非本题词形，D有a与复数冲突。",
+      "option_reviews": {
+        "A": "该项不满足本题明确的结构、词义或指定形式。blue通常前置修饰bag，B符合；A无指定前置，C的bluely非本题词形，D有a与复数冲突。",
+        "B": "该项符合本题明确条件。blue通常前置修饰bag，B符合；A无指定前置，C的bluely非本题词形，D有a与复数冲突。",
+        "C": "该项不满足本题明确的结构、词义或指定形式。blue通常前置修饰bag，B符合；A无指定前置，C的bluely非本题词形，D有a与复数冲突。",
+        "D": "该项不满足本题明确的结构、词义或指定形式。blue通常前置修饰bag，B符合；A无指定前置，C的bluely非本题词形，D有a与复数冲突。"
+      },
+      "checks": {
+        "context_sufficient": true,
+        "unique_answer": true,
+        "explanation_consistent": true,
+        "answer_supported": true
+      }
+    },
+    {
+      "id": "cc1db815-f253-4bbe-9e0c-fe872b9209ff",
+      "fingerprint": "8e319cf38b8a9f027c427706b73d152564f14913b0ddf3a2fb218dab67e8753d",
+      "checked_answer": "A",
+      "reason": "已阅读题干、所有选项及解析并逐项代入；形容词的入门作用为描述名词特征；其他选项分别为动词、副词和连词功能。",
+      "option_reviews": {
+        "A": "该项符合本题明确条件。形容词的入门作用为描述名词特征；其他选项分别为动词、副词和连词功能。",
+        "B": "该项不满足本题明确的结构、词义或指定形式。形容词的入门作用为描述名词特征；其他选项分别为动词、副词和连词功能。",
+        "C": "该项不满足本题明确的结构、词义或指定形式。形容词的入门作用为描述名词特征；其他选项分别为动词、副词和连词功能。",
+        "D": "该项不满足本题明确的结构、词义或指定形式。形容词的入门作用为描述名词特征；其他选项分别为动词、副词和连词功能。"
+      },
+      "checks": {
+        "context_sufficient": true,
+        "unique_answer": true,
+        "explanation_consistent": true,
+        "answer_supported": true
+      }
+    },
+    {
+      "id": "fc61de4e-42ec-50d6-8220-5e226d9d88c0",
+      "fingerprint": "2acb5f9d38e218f68c82253fae74b1306a10354cd8f06651f667affeccf688af",
+      "checked_answer": "D",
+      "reason": "已阅读题干、所有选项及解析并逐项代入；指定形容词修饰bird，small可用；slowly副词、sing动词、happiness名词不满足指定词性。",
+      "option_reviews": {
+        "A": "该项不满足本题明确的结构、词义或指定形式。指定形容词修饰bird，small可用；slowly副词、sing动词、happiness名词不满足指定词性。",
+        "B": "该项不满足本题明确的结构、词义或指定形式。指定形容词修饰bird，small可用；slowly副词、sing动词、happiness名词不满足指定词性。",
+        "C": "该项不满足本题明确的结构、词义或指定形式。指定形容词修饰bird，small可用；slowly副词、sing动词、happiness名词不满足指定词性。",
+        "D": "该项符合本题明确条件。指定形容词修饰bird，small可用；slowly副词、sing动词、happiness名词不满足指定词性。"
+      },
+      "checks": {
+        "context_sufficient": true,
+        "unique_answer": true,
+        "explanation_consistent": true,
+        "answer_supported": true
+      }
+    },
+    {
+      "id": "083db5a3-a645-59eb-8f32-17ddab87d47d",
+      "fingerprint": "a90f192e56ad25d6d9c5d5d522fcef65ae1a67169a5ad4095f2510b0f7adf1a4",
+      "checked_answer": "D",
+      "reason": "已阅读题干、所有选项及解析并逐项代入；D的happily修饰动作smiled，其他三句happy分别说明状态或修饰名词。",
+      "option_reviews": {
+        "A": "该项不满足本题明确的结构、词义或指定形式。D的happily修饰动作smiled，其他三句happy分别说明状态或修饰名词。",
+        "B": "该项不满足本题明确的结构、词义或指定形式。D的happily修饰动作smiled，其他三句happy分别说明状态或修饰名词。",
+        "C": "该项不满足本题明确的结构、词义或指定形式。D的happily修饰动作smiled，其他三句happy分别说明状态或修饰名词。",
+        "D": "该项符合本题明确条件。D的happily修饰动作smiled，其他三句happy分别说明状态或修饰名词。"
+      },
+      "checks": {
+        "context_sufficient": true,
+        "unique_answer": true,
+        "explanation_consistent": true,
+        "answer_supported": true
+      }
+    },
+    {
+      "id": "20b6beb5-9366-4817-967d-c369b7cad6d1",
+      "fingerprint": "4e838b9b881e3084ae3b8710941c70071acdb2a843ac1f07fb54facbc0c5c508",
+      "checked_answer": "错误",
+      "reason": "已阅读题干、所有选项及解析并逐项代入；副词不必以ly结尾，fast与often可作副词；修改后判断错误且无口语quick变体争议。",
+      "option_reviews": {},
+      "checks": {
+        "context_sufficient": true,
+        "unique_answer": true,
+        "explanation_consistent": true,
+        "answer_supported": true
+      }
+    },
+    {
+      "id": "34cf7420-e9da-5260-913c-92cf7bf89d8b",
+      "fingerprint": "fe33f5ba4047eb99909c55f54bc1a9f8209822ff17d5efd538af6f02563e3cb7",
+      "checked_answer": "C",
+      "reason": "已阅读题干、所有选项及解析并逐项代入；correctly为修饰answered的方式副词；correct形容词，correction/correctness名词不合本句。",
+      "option_reviews": {
+        "A": "该项不满足本题明确的结构、词义或指定形式。correctly为修饰answered的方式副词；correct形容词，correction/correctness名词不合本句。",
+        "B": "该项不满足本题明确的结构、词义或指定形式。correctly为修饰answered的方式副词；correct形容词，correction/correctness名词不合本句。",
+        "C": "该项符合本题明确条件。correctly为修饰answered的方式副词；correct形容词，correction/correctness名词不合本句。",
+        "D": "该项不满足本题明确的结构、词义或指定形式。correctly为修饰answered的方式副词；correct形容词，correction/correctness名词不合本句。"
+      },
+      "checks": {
+        "context_sufficient": true,
+        "unique_answer": true,
+        "explanation_consistent": true,
+        "answer_supported": true
+      }
+    },
+    {
+      "id": "ad150fab-0195-4c91-9927-a7f2bafe5689",
+      "fingerprint": "51c2e3c374e7441eeedb83d9b84b218acd2647b93a3e85f7203cabf2abf95ca9",
+      "checked_answer": "B",
+      "reason": "已阅读题干、所有选项及解析并逐项代入；副词可修饰动词形容词或其他副词，B覆盖入门定义；A/C/D是其他词类功能。",
+      "option_reviews": {
+        "A": "该项不满足本题明确的结构、词义或指定形式。副词可修饰动词形容词或其他副词，B覆盖入门定义；A/C/D是其他词类功能。",
+        "B": "该项符合本题明确条件。副词可修饰动词形容词或其他副词，B覆盖入门定义；A/C/D是其他词类功能。",
+        "C": "该项不满足本题明确的结构、词义或指定形式。副词可修饰动词形容词或其他副词，B覆盖入门定义；A/C/D是其他词类功能。",
+        "D": "该项不满足本题明确的结构、词义或指定形式。副词可修饰动词形容词或其他副词，B覆盖入门定义；A/C/D是其他词类功能。"
+      },
+      "checks": {
+        "context_sufficient": true,
+        "unique_answer": true,
+        "explanation_consistent": true,
+        "answer_supported": true
+      }
+    },
+    {
+      "id": "ce204c4b-6384-5bb9-a1f9-e4e6f89822d6",
+      "fingerprint": "81ec88f8df3703552181da6ff9d1111538c84f565a8e4cce2d2996d339ce3a6c",
+      "checked_answer": "A",
+      "reason": "已阅读题干、所有选项及解析并逐项代入；已指定quiet的通常ly副词，quietly满足；quiet/quieter/quietness不合目标形式。",
+      "option_reviews": {
+        "A": "该项符合本题明确条件。已指定quiet的通常ly副词，quietly满足；quiet/quieter/quietness不合目标形式。",
+        "B": "该项不满足本题明确的结构、词义或指定形式。已指定quiet的通常ly副词，quietly满足；quiet/quieter/quietness不合目标形式。",
+        "C": "该项不满足本题明确的结构、词义或指定形式。已指定quiet的通常ly副词，quietly满足；quiet/quieter/quietness不合目标形式。",
+        "D": "该项不满足本题明确的结构、词义或指定形式。已指定quiet的通常ly副词，quietly满足；quiet/quieter/quietness不合目标形式。"
+      },
+      "checks": {
+        "context_sufficient": true,
+        "unique_answer": true,
+        "explanation_consistent": true,
+        "answer_supported": true
+      }
+    },
+    {
+      "id": "ce810e20-62b7-57b4-aa5a-f470fa5fc023",
+      "fingerprint": "0149a2d24c9a982250fac4c5758bd6315177544dcbccd275691a38671dabf0c8",
+      "checked_answer": "B",
+      "reason": "已阅读题干、所有选项及解析并逐项代入；very与easy组成程度修饰，不修饰test、is或冠词the，B正确。",
+      "option_reviews": {
+        "A": "该项不满足本题明确的结构、词义或指定形式。very与easy组成程度修饰，不修饰test、is或冠词the，B正确。",
+        "B": "该项符合本题明确条件。very与easy组成程度修饰，不修饰test、is或冠词the，B正确。",
+        "C": "该项不满足本题明确的结构、词义或指定形式。very与easy组成程度修饰，不修饰test、is或冠词the，B正确。",
+        "D": "该项不满足本题明确的结构、词义或指定形式。very与easy组成程度修饰，不修饰test、is或冠词the，B正确。"
+      },
+      "checks": {
+        "context_sufficient": true,
+        "unique_answer": true,
+        "explanation_consistent": true,
+        "answer_supported": true
+      }
+    },
+    {
+      "id": "d943bc71-503a-5fdb-9a88-105fa7348719",
+      "fingerprint": "0bd4a7e4f81cdd505e382ae586e21fddf64c3d5c99fc648853bd36178fd8ca93",
+      "checked_answer": "D",
+      "reason": "已阅读题干、所有选项及解析并逐项代入；quickly修饰runs方式；rabbit名词、runs动词、the冠词，D唯一。",
+      "option_reviews": {
+        "A": "该项不满足本题明确的结构、词义或指定形式。quickly修饰runs方式；rabbit名词、runs动词、the冠词，D唯一。",
+        "B": "该项不满足本题明确的结构、词义或指定形式。quickly修饰runs方式；rabbit名词、runs动词、the冠词，D唯一。",
+        "C": "该项不满足本题明确的结构、词义或指定形式。quickly修饰runs方式；rabbit名词、runs动词、the冠词，D唯一。",
+        "D": "该项符合本题明确条件。quickly修饰runs方式；rabbit名词、runs动词、the冠词，D唯一。"
+      },
+      "checks": {
+        "context_sufficient": true,
+        "unique_answer": true,
+        "explanation_consistent": true,
+        "answer_supported": true
+      }
+    },
+    {
+      "id": "1fd0326e-b8e5-443a-bc29-64bce58241bd",
+      "fingerprint": "c71a2d119804805ab3a497cdbaa62e596fa8e1de8c5f9133854172abe5b94351",
+      "checked_answer": "A",
+      "reason": "已阅读题干、所有选项及解析并逐项代入；明确要求实义动词前的通常位置，A符合；B不合指定位置，C/D破坏普通词序。",
+      "option_reviews": {
+        "A": "该项符合本题明确条件。明确要求实义动词前的通常位置，A符合；B不合指定位置，C/D破坏普通词序。",
+        "B": "该项不满足本题明确的结构、词义或指定形式。明确要求实义动词前的通常位置，A符合；B不合指定位置，C/D破坏普通词序。",
+        "C": "该项不满足本题明确的结构、词义或指定形式。明确要求实义动词前的通常位置，A符合；B不合指定位置，C/D破坏普通词序。",
+        "D": "该项不满足本题明确的结构、词义或指定形式。明确要求实义动词前的通常位置，A符合；B不合指定位置，C/D破坏普通词序。"
+      },
+      "checks": {
+        "context_sufficient": true,
+        "unique_answer": true,
+        "explanation_consistent": true,
+        "answer_supported": true
+      }
+    },
+    {
+      "id": "3a89c0b0-3a07-45e3-bcd3-8faf85d2dc38",
+      "fingerprint": "138c81dfa61031fb10e44fd0d79a6688e8269cfece79a6c34935b4d5f30dab01",
+      "checked_answer": "D",
+      "reason": "已阅读题干、所有选项及解析并逐项代入；前三项表示发生频率，yesterday表示过去日期定位；未据此强制某种过去时。",
+      "option_reviews": {
+        "A": "该项不满足本题明确的结构、词义或指定形式。前三项表示发生频率，yesterday表示过去日期定位；未据此强制某种过去时。",
+        "B": "该项不满足本题明确的结构、词义或指定形式。前三项表示发生频率，yesterday表示过去日期定位；未据此强制某种过去时。",
+        "C": "该项不满足本题明确的结构、词义或指定形式。前三项表示发生频率，yesterday表示过去日期定位；未据此强制某种过去时。",
+        "D": "该项符合本题明确条件。前三项表示发生频率，yesterday表示过去日期定位；未据此强制某种过去时。"
+      },
+      "checks": {
+        "context_sufficient": true,
+        "unique_answer": true,
+        "explanation_consistent": true,
+        "answer_supported": true
+      }
+    },
+    {
+      "id": "4a419187-4e4d-40ec-9123-b4b7ffe6925b",
+      "fingerprint": "eb18d61982f840039e1b32c103e858cf2c8dc1afbb040f485a9b7fa282760ec1",
+      "checked_answer": "A",
+      "reason": "已阅读题干、所有选项及解析并逐项代入；hardly ever即几乎从不，其余总是/有时/每天语义不同；已删无依据固定百分比。",
+      "option_reviews": {
+        "A": "该项符合本题明确条件。hardly ever即几乎从不，其余总是/有时/每天语义不同；已删无依据固定百分比。",
+        "B": "该项不满足本题明确的结构、词义或指定形式。hardly ever即几乎从不，其余总是/有时/每天语义不同；已删无依据固定百分比。",
+        "C": "该项不满足本题明确的结构、词义或指定形式。hardly ever即几乎从不，其余总是/有时/每天语义不同；已删无依据固定百分比。",
+        "D": "该项不满足本题明确的结构、词义或指定形式。hardly ever即几乎从不，其余总是/有时/每天语义不同；已删无依据固定百分比。"
+      },
+      "checks": {
+        "context_sufficient": true,
+        "unique_answer": true,
+        "explanation_consistent": true,
+        "answer_supported": true
+      }
+    },
+    {
+      "id": "4d9103db-733d-424a-b8bc-a50936ea5859",
+      "fingerprint": "093ac36c0f344fb9656ff134c8b7efa671f7b15977aa9afe6e35511bf7f9d223",
+      "checked_answer": "正确",
+      "reason": "已阅读题干、所有选项及解析并逐项代入；常规am always与强调always am均可在相应语境成立，已将过度判错改为正确判断。",
+      "option_reviews": {},
+      "checks": {
+        "context_sufficient": true,
+        "unique_answer": true,
+        "explanation_consistent": true,
+        "answer_supported": true
+      }
+    },
+    {
+      "id": "5ae33c49-f55c-4c8b-acbe-730f86da1696",
+      "fingerprint": "db5840612b776f9391c341460db52392daac259e0c902c777e09a12fb2d01aa8",
+      "checked_answer": "B",
+      "reason": "已阅读题干、所有选项及解析并逐项代入；Once a month为频率，How often匹配；How long问时长，much/many问数量。",
+      "option_reviews": {
+        "A": "该项不满足本题明确的结构、词义或指定形式。Once a month为频率，How often匹配；How long问时长，much/many问数量。",
+        "B": "该项符合本题明确条件。Once a month为频率，How often匹配；How long问时长，much/many问数量。",
+        "C": "该项不满足本题明确的结构、词义或指定形式。Once a month为频率，How often匹配；How long问时长，much/many问数量。",
+        "D": "该项不满足本题明确的结构、词义或指定形式。Once a month为频率，How often匹配；How long问时长，much/many问数量。"
+      },
+      "checks": {
+        "context_sufficient": true,
+        "unique_answer": true,
+        "explanation_consistent": true,
+        "answer_supported": true
+      }
+    },
+    {
+      "id": "8f2498e1-bf54-4ee4-b0d1-44bcddd76fe0",
+      "fingerprint": "4eb757d5c16370cd81d6b3ba69b6a3ea53883b0dfde43b9b736a95b5e2180ffc",
+      "checked_answer": "C",
+      "reason": "已阅读题干、所有选项及解析并逐项代入；句中已有plays且中文要求经常，often符合；play/is造成结构问题，of为介词。",
+      "option_reviews": {
+        "A": "该项不满足本题明确的结构、词义或指定形式。句中已有plays且中文要求经常，often符合；play/is造成结构问题，of为介词。",
+        "B": "该项不满足本题明确的结构、词义或指定形式。句中已有plays且中文要求经常，often符合；play/is造成结构问题，of为介词。",
+        "C": "该项符合本题明确条件。句中已有plays且中文要求经常，often符合；play/is造成结构问题，of为介词。",
+        "D": "该项不满足本题明确的结构、词义或指定形式。句中已有plays且中文要求经常，often符合；play/is造成结构问题，of为介词。"
+      },
+      "checks": {
+        "context_sufficient": true,
+        "unique_answer": true,
+        "explanation_consistent": true,
+        "answer_supported": true
+      }
+    },
+    {
+      "id": "96e6de29-3c12-417c-8023-0af225308dda",
+      "fingerprint": "1cb5414056c3b14b2ef122955aa64c20cb55c9c70b6c46ca378ab140ba4648df",
+      "checked_answer": "three",
+      "reason": "已阅读题干、所有选项及解析并逐项代入；中文已明确三次，three唯一；修复解析以常见程度猜答案的错误理由。",
+      "option_reviews": {},
+      "checks": {
+        "context_sufficient": true,
+        "unique_answer": true,
+        "explanation_consistent": true,
+        "answer_supported": true
+      }
+    },
+    {
+      "id": "b28f956d-9a19-4a34-99a8-d8ea2bfcbd4e",
+      "fingerprint": "d08864ced8370e939bd7bfcb7b7b757c67e1e5b8d05dd2aaa27ff6c7ec4a9905",
+      "checked_answer": "C",
+      "reason": "已阅读题干、所有选项及解析并逐项代入；C完成usually替换并符合最惯常位置；A/B保留旧频率，D不合指定常规顺序。",
+      "option_reviews": {
+        "A": "该项不满足本题明确的结构、词义或指定形式。C完成usually替换并符合最惯常位置；A/B保留旧频率，D不合指定常规顺序。",
+        "B": "该项不满足本题明确的结构、词义或指定形式。C完成usually替换并符合最惯常位置；A/B保留旧频率，D不合指定常规顺序。",
+        "C": "该项符合本题明确条件。C完成usually替换并符合最惯常位置；A/B保留旧频率，D不合指定常规顺序。",
+        "D": "该项不满足本题明确的结构、词义或指定形式。C完成usually替换并符合最惯常位置；A/B保留旧频率，D不合指定常规顺序。"
+      },
+      "checks": {
+        "context_sufficient": true,
+        "unique_answer": true,
+        "explanation_consistent": true,
+        "answer_supported": true
+      }
+    },
+    {
+      "id": "13837654-41b4-4570-a557-56eb08628cac",
+      "fingerprint": "f8ce4e73b235f6d3f9db59eb51027fa683b6a3dc87292e06cc5a436a7824d471",
+      "checked_answer": "A",
+      "reason": "已阅读题干、所有选项及解析并逐项代入；冠词限定名词或名词组，题干未说必须紧挨；动词形容词副词不是其所限定核心。",
+      "option_reviews": {
+        "A": "该项符合本题明确条件。冠词限定名词或名词组，题干未说必须紧挨；动词形容词副词不是其所限定核心。",
+        "B": "该项不满足本题明确的结构、词义或指定形式。冠词限定名词或名词组，题干未说必须紧挨；动词形容词副词不是其所限定核心。",
+        "C": "该项不满足本题明确的结构、词义或指定形式。冠词限定名词或名词组，题干未说必须紧挨；动词形容词副词不是其所限定核心。",
+        "D": "该项不满足本题明确的结构、词义或指定形式。冠词限定名词或名词组，题干未说必须紧挨；动词形容词副词不是其所限定核心。"
+      },
+      "checks": {
+        "context_sufficient": true,
+        "unique_answer": true,
+        "explanation_consistent": true,
+        "answer_supported": true
+      }
+    },
+    {
+      "id": "174fa860-6cba-5a80-b64d-de5a7b68ddfb",
+      "fingerprint": "903fbcb60d0f2fc1eac0cbf810ae09bbbc958109957306302b006d9a46aca1d9",
+      "checked_answer": "A",
+      "reason": "已阅读题干、所有选项及解析并逐项代入；已补单数泛指非特指条件，old元音首音选an；a读音不合，the改特指，零冠词缺限定。",
+      "option_reviews": {
+        "A": "该项符合本题明确条件。已补单数泛指非特指条件，old元音首音选an；a读音不合，the改特指，零冠词缺限定。",
+        "B": "该项不满足本题明确的结构、词义或指定形式。已补单数泛指非特指条件，old元音首音选an；a读音不合，the改特指，零冠词缺限定。",
+        "C": "该项不满足本题明确的结构、词义或指定形式。已补单数泛指非特指条件，old元音首音选an；a读音不合，the改特指，零冠词缺限定。",
+        "D": "该项不满足本题明确的结构、词义或指定形式。已补单数泛指非特指条件，old元音首音选an；a读音不合，the改特指，零冠词缺限定。"
+      },
+      "checks": {
+        "context_sufficient": true,
+        "unique_answer": true,
+        "explanation_consistent": true,
+        "answer_supported": true
+      }
+    },
+    {
+      "id": "4457a93f-2d63-5c0b-b391-eee07c798dc2",
+      "fingerprint": "42d2b91c89d6a35df806ea35d8607a9afa58f68cb815e8ebd35a322769f458c3",
+      "checked_answer": "C",
+      "reason": "已阅读题干、所有选项及解析并逐项代入；每天一个未指定苹果为单数泛指，an匹配apple首音；a/the/不填不合明确任务。",
+      "option_reviews": {
+        "A": "该项不满足本题明确的结构、词义或指定形式。每天一个未指定苹果为单数泛指，an匹配apple首音；a/the/不填不合明确任务。",
+        "B": "该项不满足本题明确的结构、词义或指定形式。每天一个未指定苹果为单数泛指，an匹配apple首音；a/the/不填不合明确任务。",
+        "C": "该项符合本题明确条件。每天一个未指定苹果为单数泛指，an匹配apple首音；a/the/不填不合明确任务。",
+        "D": "该项不满足本题明确的结构、词义或指定形式。每天一个未指定苹果为单数泛指，an匹配apple首音；a/the/不填不合明确任务。"
+      },
+      "checks": {
+        "context_sufficient": true,
+        "unique_answer": true,
+        "explanation_consistent": true,
+        "answer_supported": true
+      }
+    },
+    {
+      "id": "83b7be24-b6c8-5df2-ab8f-078d6b8cc471",
+      "fingerprint": "822ebd2404c578f0993e3bfef23cf4b3041c441e4aebfa6bdae17a43fd4edb00",
+      "checked_answer": "B",
+      "reason": "已阅读题干、所有选项及解析并逐项代入；再次指前句同一辆自行车，用The；A/An泛指且An首音不合，零冠词不合单数。",
+      "option_reviews": {
+        "A": "该项不满足本题明确的结构、词义或指定形式。再次指前句同一辆自行车，用The；A/An泛指且An首音不合，零冠词不合单数。",
+        "B": "该项符合本题明确条件。再次指前句同一辆自行车，用The；A/An泛指且An首音不合，零冠词不合单数。",
+        "C": "该项不满足本题明确的结构、词义或指定形式。再次指前句同一辆自行车，用The；A/An泛指且An首音不合，零冠词不合单数。",
+        "D": "该项不满足本题明确的结构、词义或指定形式。再次指前句同一辆自行车，用The；A/An泛指且An首音不合，零冠词不合单数。"
+      },
+      "checks": {
+        "context_sufficient": true,
+        "unique_answer": true,
+        "explanation_consistent": true,
+        "answer_supported": true
+      }
+    },
+    {
+      "id": "914b47c1-757c-46c6-84b0-e9e888056a62",
+      "fingerprint": "246b96bc57faf5b52fd8ab5adf17f5a6e374cc306456485c2d04217661b7456e",
+      "checked_answer": "错误",
+      "reason": "已阅读题干、所有选项及解析并逐项代入；one在本课数词/代词体系不归冠词，a/an/the为常见冠词，四个的判断错误。",
+      "option_reviews": {},
+      "checks": {
+        "context_sufficient": true,
+        "unique_answer": true,
+        "explanation_consistent": true,
+        "answer_supported": true
+      }
+    },
+    {
+      "id": "a68f42de-a30b-58fb-a533-f5358629b5c4",
+      "fingerprint": "c849e5119fd5508d339a900a0f7be008729841aa18f4e3d0e0363a6255d68dcb",
+      "checked_answer": "A",
+      "reason": "已阅读题干、所有选项及解析并逐项代入；已知唯一紧邻门且再次提同一扇，the符合；a改变指称，an首音错误，零冠词不合单数。",
+      "option_reviews": {
+        "A": "该项符合本题明确条件。已知唯一紧邻门且再次提同一扇，the符合；a改变指称，an首音错误，零冠词不合单数。",
+        "B": "该项不满足本题明确的结构、词义或指定形式。已知唯一紧邻门且再次提同一扇，the符合；a改变指称，an首音错误，零冠词不合单数。",
+        "C": "该项不满足本题明确的结构、词义或指定形式。已知唯一紧邻门且再次提同一扇，the符合；a改变指称，an首音错误，零冠词不合单数。",
+        "D": "该项不满足本题明确的结构、词义或指定形式。已知唯一紧邻门且再次提同一扇，the符合；a改变指称，an首音错误，零冠词不合单数。"
+      },
+      "checks": {
+        "context_sufficient": true,
+        "unique_answer": true,
+        "explanation_consistent": true,
+        "answer_supported": true
+      }
+    },
+    {
+      "id": "c1b4f2db-51ac-5a2f-a6fd-4f679464911d",
+      "fingerprint": "ee75a48ea6ff623a65f4c8130d9124808ef543cfb4f6d5245bfe87a367e66aea",
+      "checked_answer": "D",
+      "reason": "已阅读题干、所有选项及解析并逐项代入；指球类活动的play football通常零冠词；此题未把某个球当物品，D符合目标。",
+      "option_reviews": {
+        "A": "该项不满足本题明确的结构、词义或指定形式。指球类活动的play football通常零冠词；此题未把某个球当物品，D符合目标。",
+        "B": "该项不满足本题明确的结构、词义或指定形式。指球类活动的play football通常零冠词；此题未把某个球当物品，D符合目标。",
+        "C": "该项不满足本题明确的结构、词义或指定形式。指球类活动的play football通常零冠词；此题未把某个球当物品，D符合目标。",
+        "D": "该项符合本题明确条件。指球类活动的play football通常零冠词；此题未把某个球当物品，D符合目标。"
+      },
+      "checks": {
+        "context_sufficient": true,
+        "unique_answer": true,
+        "explanation_consistent": true,
+        "answer_supported": true
+      }
+    },
+    {
+      "id": "2c46e2af-7693-4643-b0d5-d7000542cc20",
+      "fingerprint": "b56fd9a5dc2bffc658ea0f9b7c0c013020fcee62f49d34f4e438bdf596a0a7c7",
+      "checked_answer": "C",
+      "reason": "已阅读题干、所有选项及解析并逐项代入；Yellow River为本句河流专名常用the，其他冠词或裸形式不合；解析已去错类例子。",
+      "option_reviews": {
+        "A": "该项不满足本题明确的结构、词义或指定形式。Yellow River为本句河流专名常用the，其他冠词或裸形式不合；解析已去错类例子。",
+        "B": "该项不满足本题明确的结构、词义或指定形式。Yellow River为本句河流专名常用the，其他冠词或裸形式不合；解析已去错类例子。",
+        "C": "该项符合本题明确条件。Yellow River为本句河流专名常用the，其他冠词或裸形式不合；解析已去错类例子。",
+        "D": "该项不满足本题明确的结构、词义或指定形式。Yellow River为本句河流专名常用the，其他冠词或裸形式不合；解析已去错类例子。"
+      },
+      "checks": {
+        "context_sufficient": true,
+        "unique_answer": true,
+        "explanation_consistent": true,
+        "answer_supported": true
+      }
+    },
+    {
+      "id": "778fcc5f-bb70-4901-92dc-ff89fe8a77df",
+      "fingerprint": "e367844bd19137ca703de7620b0bbb6cdaf2d7259b9c84019e385cb27dad9f8f",
+      "checked_answer": "A",
+      "reason": "已阅读题干、所有选项及解析并逐项代入；本题明确再次特指并选择定冠词，the唯一；不再把play piano所有标准用法判错。",
+      "option_reviews": {
+        "A": "该项符合本题明确条件。本题明确再次特指并选择定冠词，the唯一；不再把play piano所有标准用法判错。",
+        "B": "该项不满足本题明确的结构、词义或指定形式。本题明确再次特指并选择定冠词，the唯一；不再把play piano所有标准用法判错。",
+        "C": "该项不满足本题明确的结构、词义或指定形式。本题明确再次特指并选择定冠词，the唯一；不再把play piano所有标准用法判错。",
+        "D": "该项不满足本题明确的结构、词义或指定形式。本题明确再次特指并选择定冠词，the唯一；不再把play piano所有标准用法判错。"
+      },
+      "checks": {
+        "context_sufficient": true,
+        "unique_answer": true,
+        "explanation_consistent": true,
+        "answer_supported": true
+      }
+    },
+    {
+      "id": "88614803-ad07-40af-bdb4-3b1300ff0922",
+      "fingerprint": "1e256ee75fa92f307d8019f9d4a592f2020be9fdf56cd70af6d0513b94915f1e",
+      "checked_answer": "正确",
+      "reason": "已阅读题干、所有选项及解析并逐项代入；判断用通常限定，the tallest boy为典型最高级名词组；未声称所有最高级都强制the。",
+      "option_reviews": {},
+      "checks": {
+        "context_sufficient": true,
+        "unique_answer": true,
+        "explanation_consistent": true,
+        "answer_supported": true
+      }
+    },
+    {
+      "id": "cf6caee0-633e-4ab0-88dd-fd1def41001d",
+      "fingerprint": "136b8b401e4c60276816b26b3c6659e047459275f17c28a5a7015b8b27adb716",
+      "checked_answer": "C",
+      "reason": "已阅读题干、所有选项及解析并逐项代入；本句太阳采用the sun常见表达，The符合；解析不再把所有独一专名一概强加冠词。",
+      "option_reviews": {
+        "A": "该项不满足本题明确的结构、词义或指定形式。本句太阳采用the sun常见表达，The符合；解析不再把所有独一专名一概强加冠词。",
+        "B": "该项不满足本题明确的结构、词义或指定形式。本句太阳采用the sun常见表达，The符合；解析不再把所有独一专名一概强加冠词。",
+        "C": "该项符合本题明确条件。本句太阳采用the sun常见表达，The符合；解析不再把所有独一专名一概强加冠词。",
+        "D": "该项不满足本题明确的结构、词义或指定形式。本句太阳采用the sun常见表达，The符合；解析不再把所有独一专名一概强加冠词。"
+      },
+      "checks": {
+        "context_sufficient": true,
+        "unique_answer": true,
+        "explanation_consistent": true,
+        "answer_supported": true
+      }
+    },
+    {
+      "id": "e6ec06a5-8a8f-458c-a5c7-06f6c90fcf22",
+      "fingerprint": "8ee6351daaf45e1270af82d8641c1efc3170720c89d8dbe4d7bfa1f2ba91d756",
+      "checked_answer": "C",
+      "reason": "已阅读题干、所有选项及解析并逐项代入；第二句指已知同一本书，The为衔接；A/An不合指定同一指称，零冠词不合单数。",
+      "option_reviews": {
+        "A": "该项不满足本题明确的结构、词义或指定形式。第二句指已知同一本书，The为衔接；A/An不合指定同一指称，零冠词不合单数。",
+        "B": "该项不满足本题明确的结构、词义或指定形式。第二句指已知同一本书，The为衔接；A/An不合指定同一指称，零冠词不合单数。",
+        "C": "该项符合本题明确条件。第二句指已知同一本书，The为衔接；A/An不合指定同一指称，零冠词不合单数。",
+        "D": "该项不满足本题明确的结构、词义或指定形式。第二句指已知同一本书，The为衔接；A/An不合指定同一指称，零冠词不合单数。"
+      },
+      "checks": {
+        "context_sufficient": true,
+        "unique_answer": true,
+        "explanation_consistent": true,
+        "answer_supported": true
+      }
+    },
+    {
+      "id": "23bcd8f5-dd18-4294-9e2b-4c53c832f342",
+      "fingerprint": "c518c1e9bd5d377bf0b1511fb4a096fd5295483312ea98e694a7f3b6bf3f5ada",
+      "checked_answer": "D",
+      "reason": "已阅读题干、所有选项及解析并逐项代入；指定on直接加本周Sunday且不添加限定词，零冠词符合；排除某个星期日等其他意义。",
+      "option_reviews": {
+        "A": "该项不满足本题明确的结构、词义或指定形式。指定on直接加本周Sunday且不添加限定词，零冠词符合；排除某个星期日等其他意义。",
+        "B": "该项不满足本题明确的结构、词义或指定形式。指定on直接加本周Sunday且不添加限定词，零冠词符合；排除某个星期日等其他意义。",
+        "C": "该项不满足本题明确的结构、词义或指定形式。指定on直接加本周Sunday且不添加限定词，零冠词符合；排除某个星期日等其他意义。",
+        "D": "该项符合本题明确条件。指定on直接加本周Sunday且不添加限定词，零冠词符合；排除某个星期日等其他意义。"
+      },
+      "checks": {
+        "context_sufficient": true,
+        "unique_answer": true,
+        "explanation_consistent": true,
+        "answer_supported": true
+      }
+    },
+    {
+      "id": "34a56e57-a5b8-4bc2-906e-e613f91f036b",
+      "fingerprint": "ef45dc4c09e4faa93b07eaf988993a13cbc88589b9f76b7cfeb985cd6063bedc",
+      "checked_answer": "D",
+      "reason": "已阅读题干、所有选项及解析并逐项代入；指定普通早餐活动，零冠词符合；已限制特定份量或特指早餐并修正解析。",
+      "option_reviews": {
+        "A": "该项不满足本题明确的结构、词义或指定形式。指定普通早餐活动，零冠词符合；已限制特定份量或特指早餐并修正解析。",
+        "B": "该项不满足本题明确的结构、词义或指定形式。指定普通早餐活动，零冠词符合；已限制特定份量或特指早餐并修正解析。",
+        "C": "该项不满足本题明确的结构、词义或指定形式。指定普通早餐活动，零冠词符合；已限制特定份量或特指早餐并修正解析。",
+        "D": "该项符合本题明确条件。指定普通早餐活动，零冠词符合；已限制特定份量或特指早餐并修正解析。"
+      },
+      "checks": {
+        "context_sufficient": true,
+        "unique_answer": true,
+        "explanation_consistent": true,
+        "answer_supported": true
+      }
+    },
+    {
+      "id": "522e1723-d7bb-4de5-9c98-3c77973d07aa",
+      "fingerprint": "6ccb3c47e539d724514331363fdba471c91cf70c072d8e85d053f5dd4e6d019d",
+      "checked_answer": "D",
+      "reason": "已阅读题干、所有选项及解析并逐项代入；泛指作为生存所需的水，Water零冠词自然；a/an不把水按本题当单件，the另需具体指称。",
+      "option_reviews": {
+        "A": "该项不满足本题明确的结构、词义或指定形式。泛指作为生存所需的水，Water零冠词自然；a/an不把水按本题当单件，the另需具体指称。",
+        "B": "该项不满足本题明确的结构、词义或指定形式。泛指作为生存所需的水，Water零冠词自然；a/an不把水按本题当单件，the另需具体指称。",
+        "C": "该项不满足本题明确的结构、词义或指定形式。泛指作为生存所需的水，Water零冠词自然；a/an不把水按本题当单件，the另需具体指称。",
+        "D": "该项符合本题明确条件。泛指作为生存所需的水，Water零冠词自然；a/an不把水按本题当单件，the另需具体指称。"
+      },
+      "checks": {
+        "context_sufficient": true,
+        "unique_answer": true,
+        "explanation_consistent": true,
+        "answer_supported": true
+      }
+    },
+    {
+      "id": "ae1a469e-05c6-4d8a-a8bb-3e1805ad7d51",
+      "fingerprint": "6ccc72219014ea3c188d758aef35b0cea0b0e324bcc4345a70c2e53784618c80",
+      "checked_answer": "B",
+      "reason": "已阅读题干、所有选项及解析并逐项代入；指定上学活动的零冠词固定表达，school唯一；a/the school另指建筑等，an首音不合。",
+      "option_reviews": {
+        "A": "该项不满足本题明确的结构、词义或指定形式。指定上学活动的零冠词固定表达，school唯一；a/the school另指建筑等，an首音不合。",
+        "B": "该项符合本题明确条件。指定上学活动的零冠词固定表达，school唯一；a/the school另指建筑等，an首音不合。",
+        "C": "该项不满足本题明确的结构、词义或指定形式。指定上学活动的零冠词固定表达，school唯一；a/the school另指建筑等，an首音不合。",
+        "D": "该项不满足本题明确的结构、词义或指定形式。指定上学活动的零冠词固定表达，school唯一；a/the school另指建筑等，an首音不合。"
+      },
+      "checks": {
+        "context_sufficient": true,
+        "unique_answer": true,
+        "explanation_consistent": true,
+        "answer_supported": true
+      }
+    },
+    {
+      "id": "fb225965-37ea-4189-87cb-b878caea9806",
+      "fingerprint": "52ec55033951aa94c76599da1e0a5a21981a6da95c2da1b2326b31535f8730f4",
+      "checked_answer": "错误",
+      "reason": "已阅读题干、所有选项及解析并逐项代入；指定本课泛指篮球运动，play basketball为目标，原带the不符合；并未排除其他物品读法。",
+      "option_reviews": {},
+      "checks": {
+        "context_sufficient": true,
+        "unique_answer": true,
+        "explanation_consistent": true,
+        "answer_supported": true
+      }
+    },
+    {
+      "id": "0ac9fdc3-29bd-5814-9508-4088b0f76c46",
+      "fingerprint": "a33635266c43b653cf5e725e755373d13eed507d640aceefa4909730c6b4a61c",
+      "checked_answer": "B",
+      "reason": "已阅读题干、所有选项及解析并逐项代入；baby+sleeps无宾语，SV；没有系表、直接宾语或双宾，B正确。",
+      "option_reviews": {
+        "A": "该项不满足本题明确的结构、词义或指定形式。baby+sleeps无宾语，SV；没有系表、直接宾语或双宾，B正确。",
+        "B": "该项符合本题明确条件。baby+sleeps无宾语，SV；没有系表、直接宾语或双宾，B正确。",
+        "C": "该项不满足本题明确的结构、词义或指定形式。baby+sleeps无宾语，SV；没有系表、直接宾语或双宾，B正确。",
+        "D": "该项不满足本题明确的结构、词义或指定形式。baby+sleeps无宾语，SV；没有系表、直接宾语或双宾，B正确。"
+      },
+      "checks": {
+        "context_sufficient": true,
+        "unique_answer": true,
+        "explanation_consistent": true,
+        "answer_supported": true
+      }
+    },
+    {
+      "id": "26e8d5f7-5ee0-50b5-ac92-3fc45177ef83",
+      "fingerprint": "1d6f8fe6992d3700bab9602e264d10a6f3479364f3e2cc686dfec5d55903d4fb",
+      "checked_answer": "D",
+      "reason": "已阅读题干、所有选项及解析并逐项代入；Dad主语，gave谓语，me接受者与kite物品构成双宾；kite不补充me身份，D正确。",
+      "option_reviews": {
+        "A": "该项不满足本题明确的结构、词义或指定形式。Dad主语，gave谓语，me接受者与kite物品构成双宾；kite不补充me身份，D正确。",
+        "B": "该项不满足本题明确的结构、词义或指定形式。Dad主语，gave谓语，me接受者与kite物品构成双宾；kite不补充me身份，D正确。",
+        "C": "该项不满足本题明确的结构、词义或指定形式。Dad主语，gave谓语，me接受者与kite物品构成双宾；kite不补充me身份，D正确。",
+        "D": "该项符合本题明确条件。Dad主语，gave谓语，me接受者与kite物品构成双宾；kite不补充me身份，D正确。"
+      },
+      "checks": {
+        "context_sufficient": true,
+        "unique_answer": true,
+        "explanation_consistent": true,
+        "answer_supported": true
+      }
+    },
+    {
+      "id": "4a6b7b45-8f26-5201-b75d-1b32a9c7a1be",
+      "fingerprint": "c9c263f7c7ff5feed654e38cf14e637d0f88d0d985bedcf000ff3e791e76806d",
+      "checked_answer": "C",
+      "reason": "已阅读题干、所有选项及解析并逐项代入；is连接teacher与kind状态，C系表；无宾语，不属其他三个结构。",
+      "option_reviews": {
+        "A": "该项不满足本题明确的结构、词义或指定形式。is连接teacher与kind状态，C系表；无宾语，不属其他三个结构。",
+        "B": "该项不满足本题明确的结构、词义或指定形式。is连接teacher与kind状态，C系表；无宾语，不属其他三个结构。",
+        "C": "该项符合本题明确条件。is连接teacher与kind状态，C系表；无宾语，不属其他三个结构。",
+        "D": "该项不满足本题明确的结构、词义或指定形式。is连接teacher与kind状态，C系表；无宾语，不属其他三个结构。"
+      },
+      "checks": {
+        "context_sufficient": true,
+        "unique_answer": true,
+        "explanation_consistent": true,
+        "answer_supported": true
+      }
+    },
+    {
+      "id": "a2f04898-f879-5a6a-b704-eaa103e3b389",
+      "fingerprint": "d1a1cbe3b98d759d5f3cd648af7595a5d5f4c6eeb3ff960b7c793c914e023373",
+      "checked_answer": "B",
+      "reason": "已阅读题干、所有选项及解析并逐项代入；Mum/read/a book分别占主谓宾，B正确；非无宾语、双宾或系表。",
+      "option_reviews": {
+        "A": "该项不满足本题明确的结构、词义或指定形式。Mum/read/a book分别占主谓宾，B正确；非无宾语、双宾或系表。",
+        "B": "该项符合本题明确条件。Mum/read/a book分别占主谓宾，B正确；非无宾语、双宾或系表。",
+        "C": "该项不满足本题明确的结构、词义或指定形式。Mum/read/a book分别占主谓宾，B正确；非无宾语、双宾或系表。",
+        "D": "该项不满足本题明确的结构、词义或指定形式。Mum/read/a book分别占主谓宾，B正确；非无宾语、双宾或系表。"
+      },
+      "checks": {
+        "context_sufficient": true,
+        "unique_answer": true,
+        "explanation_consistent": true,
+        "answer_supported": true
+      }
+    },
+    {
+      "id": "aa37d452-b5e9-53cd-8c5e-ae2596d15874",
+      "fingerprint": "b25348b0cce1273b2121fb379bb25762107e118e2cb1438789de455b68d0e0de",
+      "checked_answer": "A",
+      "reason": "已阅读题干、所有选项及解析并逐项代入；Lucky给dog命名，宾语与补语身份对应，为SVOC；非给予物品的双宾结构。",
+      "option_reviews": {
+        "A": "该项符合本题明确条件。Lucky给dog命名，宾语与补语身份对应，为SVOC；非给予物品的双宾结构。",
+        "B": "该项不满足本题明确的结构、词义或指定形式。Lucky给dog命名，宾语与补语身份对应，为SVOC；非给予物品的双宾结构。",
+        "C": "该项不满足本题明确的结构、词义或指定形式。Lucky给dog命名，宾语与补语身份对应，为SVOC；非给予物品的双宾结构。",
+        "D": "该项不满足本题明确的结构、词义或指定形式。Lucky给dog命名，宾语与补语身份对应，为SVOC；非给予物品的双宾结构。"
+      },
+      "checks": {
+        "context_sufficient": true,
+        "unique_answer": true,
+        "explanation_consistent": true,
+        "answer_supported": true
+      }
+    },
+    {
+      "id": "d503b9f1-ed45-5899-8414-5d54b90d6a0e",
+      "fingerprint": "c6a97e9ad3b6eb01789db7707620a8ead711886d2261cb7684b33ecdf5a33f82",
+      "checked_answer": "D",
+      "reason": "已阅读题干、所有选项及解析并逐项代入；classroom宾语，clean补充状态，D的SVOC；无另一个直接物品宾语。",
+      "option_reviews": {
+        "A": "该项不满足本题明确的结构、词义或指定形式。classroom宾语，clean补充状态，D的SVOC；无另一个直接物品宾语。",
+        "B": "该项不满足本题明确的结构、词义或指定形式。classroom宾语，clean补充状态，D的SVOC；无另一个直接物品宾语。",
+        "C": "该项不满足本题明确的结构、词义或指定形式。classroom宾语，clean补充状态，D的SVOC；无另一个直接物品宾语。",
+        "D": "该项符合本题明确条件。classroom宾语，clean补充状态，D的SVOC；无另一个直接物品宾语。"
+      },
+      "checks": {
+        "context_sufficient": true,
+        "unique_answer": true,
+        "explanation_consistent": true,
+        "answer_supported": true
+      }
+    },
+    {
+      "id": "e59cefa8-6a7c-58c2-9966-36442da4f6ae",
+      "fingerprint": "1fc60af2b0e1ec24647a7a2dce92053b2e8a7b73f8916b36be1eaf1f6107f667",
+      "checked_answer": "C",
+      "reason": "已阅读题干、所有选项及解析并逐项代入；smells连接soup与nice状态，SVP；无动作对象、双宾或宾补，C正确。",
+      "option_reviews": {
+        "A": "该项不满足本题明确的结构、词义或指定形式。smells连接soup与nice状态，SVP；无动作对象、双宾或宾补，C正确。",
+        "B": "该项不满足本题明确的结构、词义或指定形式。smells连接soup与nice状态，SVP；无动作对象、双宾或宾补，C正确。",
+        "C": "该项符合本题明确条件。smells连接soup与nice状态，SVP；无动作对象、双宾或宾补，C正确。",
+        "D": "该项不满足本题明确的结构、词义或指定形式。smells连接soup与nice状态，SVP；无动作对象、双宾或宾补，C正确。"
+      },
+      "checks": {
+        "context_sufficient": true,
+        "unique_answer": true,
+        "explanation_consistent": true,
+        "answer_supported": true
+      }
+    },
+    {
+      "id": "ecfd3f7c-20fa-5f8d-961c-dc45577ff261",
+      "fingerprint": "f6a9a505f9ea39f07825537eb9cc4dd05db2f0aa03ddaddb84321e4d43c9b5fc",
+      "checked_answer": "A",
+      "reason": "已阅读题干、所有选项及解析并逐项代入；Birds/fly构成SV主干，本句fly不带对象；其他模型所需关系不存在。",
+      "option_reviews": {
+        "A": "该项符合本题明确条件。Birds/fly构成SV主干，本句fly不带对象；其他模型所需关系不存在。",
+        "B": "该项不满足本题明确的结构、词义或指定形式。Birds/fly构成SV主干，本句fly不带对象；其他模型所需关系不存在。",
+        "C": "该项不满足本题明确的结构、词义或指定形式。Birds/fly构成SV主干，本句fly不带对象；其他模型所需关系不存在。",
+        "D": "该项不满足本题明确的结构、词义或指定形式。Birds/fly构成SV主干，本句fly不带对象；其他模型所需关系不存在。"
+      },
+      "checks": {
+        "context_sufficient": true,
+        "unique_answer": true,
+        "explanation_consistent": true,
+        "answer_supported": true
+      }
+    },
+    {
+      "id": "1296e92a-36cb-4d4d-9646-d2d969d72ba5",
+      "fingerprint": "67cb22c50a06df4a91dabb41aa6930348601cdad4fb452b39baf489bc2b3ae1e",
+      "checked_answer": "A",
+      "reason": "已阅读题干、所有选项及解析并逐项代入；限定现代中性习惯，rises正确；raises不表给定升起，rising非有限谓语，is risen不合指定文体。",
+      "option_reviews": {
+        "A": "该项符合本题明确条件。限定现代中性习惯，rises正确；raises不表给定升起，rising非有限谓语，is risen不合指定文体。",
+        "B": "该项不满足本题明确的结构、词义或指定形式。限定现代中性习惯，rises正确；raises不表给定升起，rising非有限谓语，is risen不合指定文体。",
+        "C": "该项不满足本题明确的结构、词义或指定形式。限定现代中性习惯，rises正确；raises不表给定升起，rising非有限谓语，is risen不合指定文体。",
+        "D": "该项不满足本题明确的结构、词义或指定形式。限定现代中性习惯，rises正确；raises不表给定升起，rising非有限谓语，is risen不合指定文体。"
+      },
+      "checks": {
+        "context_sufficient": true,
+        "unique_answer": true,
+        "explanation_consistent": true,
+        "answer_supported": true
+      }
+    },
+    {
+      "id": "478f18f6-10a1-4964-8271-f7186d5eac39",
+      "fingerprint": "e5dc905108a3f77a988ec2f405ca4a909a2b4116d5aca96b11ce20ce41838aaa",
+      "checked_answer": "正确",
+      "reason": "已阅读题干、所有选项及解析并逐项代入；Birds fly为主语加本句不及物谓语，SV判断正确，未推断所有fly用法固定不及物。",
+      "option_reviews": {},
+      "checks": {
+        "context_sufficient": true,
+        "unique_answer": true,
+        "explanation_consistent": true,
+        "answer_supported": true
+      }
+    },
+    {
+      "id": "a6093c0d-2357-4457-8db8-776f1a6712ed",
+      "fingerprint": "a60c69dc243b2ef344109ca90e8150472c44963af28ad4498d2ff35cb7125e7c",
+      "checked_answer": "B",
+      "reason": "已阅读题干、所有选项及解析并逐项代入；baby sleeps无直接宾语，B为SV；A直接宾语、C系表、D双宾；解析已改主干而非绝对词数。",
+      "option_reviews": {
+        "A": "该项不满足本题明确的结构、词义或指定形式。baby sleeps无直接宾语，B为SV；A直接宾语、C系表、D双宾；解析已改主干而非绝对词数。",
+        "B": "该项符合本题明确条件。baby sleeps无直接宾语，B为SV；A直接宾语、C系表、D双宾；解析已改主干而非绝对词数。",
+        "C": "该项不满足本题明确的结构、词义或指定形式。baby sleeps无直接宾语，B为SV；A直接宾语、C系表、D双宾；解析已改主干而非绝对词数。",
+        "D": "该项不满足本题明确的结构、词义或指定形式。baby sleeps无直接宾语，B为SV；A直接宾语、C系表、D双宾；解析已改主干而非绝对词数。"
+      },
+      "checks": {
+        "context_sufficient": true,
+        "unique_answer": true,
+        "explanation_consistent": true,
+        "answer_supported": true
+      }
+    },
+    {
+      "id": "b0fdeb19-7fff-4756-a9b4-f18a8217de11",
+      "fingerprint": "2f73531edbc6bec583c4bd7b3c16b18d46dee406ac02aca13a4bffe92c758064",
+      "checked_answer": "错误",
+      "reason": "已阅读题干、所有选项及解析并逐项代入；本句arrive须介词引地点，arrived at the school符合；原直接接学校不合目标。",
+      "option_reviews": {},
+      "checks": {
+        "context_sufficient": true,
+        "unique_answer": true,
+        "explanation_consistent": true,
+        "answer_supported": true
+      }
+    },
+    {
+      "id": "d7088f29-52c3-409a-90c5-8ae585c9ce6b",
+      "fingerprint": "811830e21141cc66a801c1f6024e77375bd7e6a4b791fa34b4e87ad63f524c51",
+      "checked_answer": "C",
+      "reason": "已阅读题干、所有选项及解析并逐项代入；原给词缺第二个the已补；C用齐词并符合普通主语开头结构，其他选项不合。",
+      "option_reviews": {
+        "A": "该项不满足本题明确的结构、词义或指定形式。原给词缺第二个the已补；C用齐词并符合普通主语开头结构，其他选项不合。",
+        "B": "该项不满足本题明确的结构、词义或指定形式。原给词缺第二个the已补；C用齐词并符合普通主语开头结构，其他选项不合。",
+        "C": "该项符合本题明确条件。原给词缺第二个the已补；C用齐词并符合普通主语开头结构，其他选项不合。",
+        "D": "该项不满足本题明确的结构、词义或指定形式。原给词缺第二个the已补；C用齐词并符合普通主语开头结构，其他选项不合。"
+      },
+      "checks": {
+        "context_sufficient": true,
+        "unique_answer": true,
+        "explanation_consistent": true,
+        "answer_supported": true
+      }
+    },
+    {
+      "id": "6d4502c2-4eea-4c2d-91f1-194288c3a27c",
+      "fingerprint": "dffe0a5ccf7252bb4b4896e6e68a9a6d99a9831d552255b3bd910f70f581d120",
+      "checked_answer": "B",
+      "reason": "已阅读题干、所有选项及解析并逐项代入；I/like/apples为SVO，B正确；已删除及物词条任何用法都必须有宾语的断言。",
+      "option_reviews": {
+        "A": "该项不满足本题明确的结构、词义或指定形式。I/like/apples为SVO，B正确；已删除及物词条任何用法都必须有宾语的断言。",
+        "B": "该项符合本题明确条件。I/like/apples为SVO，B正确；已删除及物词条任何用法都必须有宾语的断言。",
+        "C": "该项不满足本题明确的结构、词义或指定形式。I/like/apples为SVO，B正确；已删除及物词条任何用法都必须有宾语的断言。",
+        "D": "该项不满足本题明确的结构、词义或指定形式。I/like/apples为SVO，B正确；已删除及物词条任何用法都必须有宾语的断言。"
+      },
+      "checks": {
+        "context_sufficient": true,
+        "unique_answer": true,
+        "explanation_consistent": true,
+        "answer_supported": true
+      }
+    },
+    {
+      "id": "7fe6bc22-3f00-48b2-a73f-ba574590abb1",
+      "fingerprint": "1daffe983743c91f8abee7112e4720b2db8334c88a7446da236ebc3351ac8fde",
+      "checked_answer": "B",
+      "reason": "已阅读题干、所有选项及解析并逐项代入；明确帮我本人用me；I主格、my需名词、mine表我的东西；已修复mine永不作宾语的错解。",
+      "option_reviews": {
+        "A": "该项不满足本题明确的结构、词义或指定形式。明确帮我本人用me；I主格、my需名词、mine表我的东西；已修复mine永不作宾语的错解。",
+        "B": "该项符合本题明确条件。明确帮我本人用me；I主格、my需名词、mine表我的东西；已修复mine永不作宾语的错解。",
+        "C": "该项不满足本题明确的结构、词义或指定形式。明确帮我本人用me；I主格、my需名词、mine表我的东西；已修复mine永不作宾语的错解。",
+        "D": "该项不满足本题明确的结构、词义或指定形式。明确帮我本人用me；I主格、my需名词、mine表我的东西；已修复mine永不作宾语的错解。"
+      },
+      "checks": {
+        "context_sufficient": true,
+        "unique_answer": true,
+        "explanation_consistent": true,
+        "answer_supported": true
+      }
+    },
+    {
+      "id": "b26a7941-3bd6-401e-8019-0a4d84d08633",
+      "fingerprint": "ed1d86c2a32e0f92574193877c94c4a6a29b233f2183f13818903d2aa2d49b87",
+      "checked_answer": "A",
+      "reason": "已阅读题干、所有选项及解析并逐项代入；中文指定打开窗户用opens；其他词不表达给定打开事件，不按词表推断永久及物性。",
+      "option_reviews": {
+        "A": "该项符合本题明确条件。中文指定打开窗户用opens；其他词不表达给定打开事件，不按词表推断永久及物性。",
+        "B": "该项不满足本题明确的结构、词义或指定形式。中文指定打开窗户用opens；其他词不表达给定打开事件，不按词表推断永久及物性。",
+        "C": "该项不满足本题明确的结构、词义或指定形式。中文指定打开窗户用opens；其他词不表达给定打开事件，不按词表推断永久及物性。",
+        "D": "该项不满足本题明确的结构、词义或指定形式。中文指定打开窗户用opens；其他词不表达给定打开事件，不按词表推断永久及物性。"
+      },
+      "checks": {
+        "context_sufficient": true,
+        "unique_answer": true,
+        "explanation_consistent": true,
+        "answer_supported": true
+      }
+    },
+    {
+      "id": "d645819b-4f6a-449b-9e0d-4ee228be2602",
+      "fingerprint": "45711e7ac19adc306b1861d24d9591891c22049781b1643a3db21db0a4d0580e",
+      "checked_answer": "错误",
+      "reason": "已阅读题干、所有选项及解析并逐项代入；普通非常喜欢用really like或like very much，不直接用very like，判断错误。",
+      "option_reviews": {},
+      "checks": {
+        "context_sufficient": true,
+        "unique_answer": true,
+        "explanation_consistent": true,
+        "answer_supported": true
+      }
+    },
+    {
+      "id": "eea5fdce-a4c6-41cb-98f8-23c977247a19",
+      "fingerprint": "c14334b00909924912b843cbc87dfda12dff0c59fad0d6f963d86d5cb908649e",
+      "checked_answer": "D",
+      "reason": "已阅读题干、所有选项及解析并逐项代入；指定I开头普通SVO后D唯一；C话题前置虽可成立但不满足目标，不再无条件排除。",
+      "option_reviews": {
+        "A": "该项不满足本题明确的结构、词义或指定形式。指定I开头普通SVO后D唯一；C话题前置虽可成立但不满足目标，不再无条件排除。",
+        "B": "该项不满足本题明确的结构、词义或指定形式。指定I开头普通SVO后D唯一；C话题前置虽可成立但不满足目标，不再无条件排除。",
+        "C": "该项不满足本题明确的结构、词义或指定形式。指定I开头普通SVO后D唯一；C话题前置虽可成立但不满足目标，不再无条件排除。",
+        "D": "该项符合本题明确条件。指定I开头普通SVO后D唯一；C话题前置虽可成立但不满足目标，不再无条件排除。"
+      },
+      "checks": {
+        "context_sufficient": true,
+        "unique_answer": true,
+        "explanation_consistent": true,
+        "answer_supported": true
+      }
+    },
+    {
+      "id": "2268fd00-7256-4c93-a000-5733f3bd038a",
+      "fingerprint": "5ef7c93f33a72882fd56725dec12083864752f80feb42976573fe67c054aa9da",
+      "checked_answer": "B",
+      "reason": "已阅读题干、所有选项及解析并逐项代入；目标香甜形容词sweet；well有健康形容词义但不表香甜，副词不满足指定成分。",
+      "option_reviews": {
+        "A": "该项不满足本题明确的结构、词义或指定形式。目标香甜形容词sweet；well有健康形容词义但不表香甜，副词不满足指定成分。",
+        "B": "该项符合本题明确条件。目标香甜形容词sweet；well有健康形容词义但不表香甜，副词不满足指定成分。",
+        "C": "该项不满足本题明确的结构、词义或指定形式。目标香甜形容词sweet；well有健康形容词义但不表香甜，副词不满足指定成分。",
+        "D": "该项不满足本题明确的结构、词义或指定形式。目标香甜形容词sweet；well有健康形容词义但不表香甜，副词不满足指定成分。"
+      },
+      "checks": {
+        "context_sufficient": true,
+        "unique_answer": true,
+        "explanation_consistent": true,
+        "answer_supported": true
+      }
+    },
+    {
+      "id": "2a46e1ea-0ed0-412f-a66a-fbaf10ca89a7",
+      "fingerprint": "3a3c8921a43bf9150ae6492061b02493b4e4a3281acf449667266e3e0f0e7b0f",
+      "checked_answer": "C",
+      "reason": "已阅读题干、所有选项及解析并逐项代入；指定be前置后C唯一；B可为回声问但非该结构，A缺be，D非普通目标顺序。",
+      "option_reviews": {
+        "A": "该项不满足本题明确的结构、词义或指定形式。指定be前置后C唯一；B可为回声问但非该结构，A缺be，D非普通目标顺序。",
+        "B": "该项不满足本题明确的结构、词义或指定形式。指定be前置后C唯一；B可为回声问但非该结构，A缺be，D非普通目标顺序。",
+        "C": "该项符合本题明确条件。指定be前置后C唯一；B可为回声问但非该结构，A缺be，D非普通目标顺序。",
+        "D": "该项不满足本题明确的结构、词义或指定形式。指定be前置后C唯一；B可为回声问但非该结构，A缺be，D非普通目标顺序。"
+      },
+      "checks": {
+        "context_sufficient": true,
+        "unique_answer": true,
+        "explanation_consistent": true,
+        "answer_supported": true
+      }
+    },
+    {
+      "id": "5ed92860-be2d-4b83-841a-78cec0fa63c5",
+      "fingerprint": "1966345662c4eb4d2aa7b9cd6a53aefeb62de42af3a7185b5ee7eb45b795357a",
+      "checked_answer": "C",
+      "reason": "已阅读题干、所有选项及解析并逐项代入；明确泛指一名工程师，an与engineer首音匹配；a/the/零冠词不合条件。",
+      "option_reviews": {
+        "A": "该项不满足本题明确的结构、词义或指定形式。明确泛指一名工程师，an与engineer首音匹配；a/the/零冠词不合条件。",
+        "B": "该项不满足本题明确的结构、词义或指定形式。明确泛指一名工程师，an与engineer首音匹配；a/the/零冠词不合条件。",
+        "C": "该项符合本题明确条件。明确泛指一名工程师，an与engineer首音匹配；a/the/零冠词不合条件。",
+        "D": "该项不满足本题明确的结构、词义或指定形式。明确泛指一名工程师，an与engineer首音匹配；a/the/零冠词不合条件。"
+      },
+      "checks": {
+        "context_sufficient": true,
+        "unique_answer": true,
+        "explanation_consistent": true,
+        "answer_supported": true
+      }
+    },
+    {
+      "id": "de6fa56a-ebc1-4edc-b3f9-04fb237a4618",
+      "fingerprint": "fa0362844e98c7825d5a97152a7b19b326aa7acaa356fc7167309fbb658b8fce",
+      "checked_answer": "错误",
+      "reason": "已阅读题干、所有选项及解析并逐项代入；中文指定看起来美，系动词looks后用beautiful；beautifully不能表达这里的表语性质。",
+      "option_reviews": {},
+      "checks": {
+        "context_sufficient": true,
+        "unique_answer": true,
+        "explanation_consistent": true,
+        "answer_supported": true
+      }
+    },
+    {
+      "id": "f861d355-a90a-4283-8bc1-762a1017a0e4",
+      "fingerprint": "53c16e47e878660d51befe69c4114757418cf4912f788ee3b21f987f50e36e88",
+      "checked_answer": "B",
+      "reason": "已阅读题干、所有选项及解析并逐项代入；B的teacher表语与is构成SVP；A/C/D分别为动作带对象的SVO。",
+      "option_reviews": {
+        "A": "该项不满足本题明确的结构、词义或指定形式。B的teacher表语与is构成SVP；A/C/D分别为动作带对象的SVO。",
+        "B": "该项符合本题明确条件。B的teacher表语与is构成SVP；A/C/D分别为动作带对象的SVO。",
+        "C": "该项不满足本题明确的结构、词义或指定形式。B的teacher表语与is构成SVP；A/C/D分别为动作带对象的SVO。",
+        "D": "该项不满足本题明确的结构、词义或指定形式。B的teacher表语与is构成SVP；A/C/D分别为动作带对象的SVO。"
+      },
+      "checks": {
+        "context_sufficient": true,
+        "unique_answer": true,
+        "explanation_consistent": true,
+        "answer_supported": true
+      }
+    },
+    {
+      "id": "0020c951-5e01-4714-8b9e-3e14d04fc0e8",
+      "fingerprint": "e4e2b1c2385a8e53cf66b0cf9a2d6d4f9a7f782bc1ed48a6848e85b612fdab0a",
+      "checked_answer": "错误",
+      "reason": "已阅读题干、所有选项及解析并逐项代入；直接He gave a book me次序缺介词，不合标准双宾；可改gave me a book或gave a book to me。",
+      "option_reviews": {},
+      "checks": {
+        "context_sufficient": true,
+        "unique_answer": true,
+        "explanation_consistent": true,
+        "answer_supported": true
+      }
+    },
+    {
+      "id": "168a4532-46b5-4cf8-a937-3433308b378c",
+      "fingerprint": "dc27790c0f821ce5e3aba16615cecc8c9d3119f05adf4f6ba00db81626a725f4",
+      "checked_answer": "A",
+      "reason": "已阅读题干、所有选项及解析并逐项代入；指定直接接受者加物品，A符合；C含for短语不是目标，其他两项角色或结构不同。",
+      "option_reviews": {
+        "A": "该项符合本题明确条件。指定直接接受者加物品，A符合；C含for短语不是目标，其他两项角色或结构不同。",
+        "B": "该项不满足本题明确的结构、词义或指定形式。指定直接接受者加物品，A符合；C含for短语不是目标，其他两项角色或结构不同。",
+        "C": "该项不满足本题明确的结构、词义或指定形式。指定直接接受者加物品，A符合；C含for短语不是目标，其他两项角色或结构不同。",
+        "D": "该项不满足本题明确的结构、词义或指定形式。指定直接接受者加物品，A符合；C含for短语不是目标，其他两项角色或结构不同。"
+      },
+      "checks": {
+        "context_sufficient": true,
+        "unique_answer": true,
+        "explanation_consistent": true,
+        "answer_supported": true
+      }
+    },
+    {
+      "id": "7844baec-f736-4c23-9ad2-2b381bde2745",
+      "fingerprint": "7eacb62ea64f0646863fe6e25cc96b7850ce2da60761c347e70e128a3174e755",
+      "checked_answer": "A",
+      "reason": "已阅读题干、所有选项及解析并逐项代入；本题向我出示ID用to，for表示受益等另一关系，at/of不合目标；不泛化永久to/for词表。",
+      "option_reviews": {
+        "A": "该项符合本题明确条件。本题向我出示ID用to，for表示受益等另一关系，at/of不合目标；不泛化永久to/for词表。",
+        "B": "该项不满足本题明确的结构、词义或指定形式。本题向我出示ID用to，for表示受益等另一关系，at/of不合目标；不泛化永久to/for词表。",
+        "C": "该项不满足本题明确的结构、词义或指定形式。本题向我出示ID用to，for表示受益等另一关系，at/of不合目标；不泛化永久to/for词表。",
+        "D": "该项不满足本题明确的结构、词义或指定形式。本题向我出示ID用to，for表示受益等另一关系，at/of不合目标；不泛化永久to/for词表。"
+      },
+      "checks": {
+        "context_sufficient": true,
+        "unique_answer": true,
+        "explanation_consistent": true,
+        "answer_supported": true
+      }
+    }
+  ]
+}

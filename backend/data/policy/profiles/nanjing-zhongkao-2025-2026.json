@@ -1,0 +1,283 @@
+{
+  "profile_id": "nanjing-zhongkao-2025-2026",
+  "region_id": "cn-js-nanjing",
+  "year_id": "2025-2026",
+  "exam_type_id": "zhongkao",
+  "status": "active",
+  "inherits_from_profile_id": null,
+  "subject_scheme": {
+    "model": "scored_plus_grade_presentations",
+    "label_zh": "中考计分科目 + 等级/等第呈现考查（南京市）",
+    "scored_subjects": [
+      {
+        "id": "chinese",
+        "name_zh": "语文",
+        "role": "compulsory",
+        "grade": 9
+      },
+      {
+        "id": "math",
+        "name_zh": "数学",
+        "role": "compulsory",
+        "grade": 9
+      },
+      {
+        "id": "english",
+        "name_zh": "英语",
+        "role": "compulsory",
+        "grade": 9,
+        "includes": [
+          "笔试",
+          "听力口语（在线机考）"
+        ],
+        "notes": "满分 120 含听力口语；笔试与听力口语分项分值官方问答未拆，待工作意见/考试说明补录"
+      },
+      {
+        "id": "physics",
+        "name_zh": "物理",
+        "role": "compulsory",
+        "grade": 9
+      },
+      {
+        "id": "chemistry",
+        "name_zh": "化学",
+        "role": "compulsory",
+        "grade": 9
+      },
+      {
+        "id": "morality_law",
+        "name_zh": "道德与法治",
+        "role": "compulsory",
+        "grade": 9
+      },
+      {
+        "id": "history",
+        "name_zh": "历史",
+        "role": "compulsory",
+        "grade": 9
+      },
+      {
+        "id": "pe",
+        "name_zh": "体育",
+        "role": "compulsory",
+        "grade": 9,
+        "mode": "选项制；电子设备测量；三项得分计入总分"
+      }
+    ],
+    "grade_or_pass_only": [
+      {
+        "id": "comprehensive_eval",
+        "name_zh": "综合素质评价",
+        "presentation": "等级/等第",
+        "notes": "平行志愿同分首比；指标生资格要求部分维度合格/B 及以上"
+      },
+      {
+        "id": "arts_assessment",
+        "name_zh": "艺术素质测评",
+        "presentation": "等级/等第",
+        "mode": "在线机考（终结性评价）"
+      },
+      {
+        "id": "physics_chem_lab",
+        "name_zh": "物理化学实验操作",
+        "presentation": "等级/等第",
+        "mode": "操作考查",
+        "notes": "不计入 700 分总分"
+      },
+      {
+        "id": "biology",
+        "name_zh": "生物考查",
+        "presentation": "等级/等第",
+        "mode": "在线机考",
+        "notes": "不计入总分；指标生须合格"
+      },
+      {
+        "id": "geography",
+        "name_zh": "地理考查",
+        "presentation": "等级/等第",
+        "mode": "在线机考",
+        "notes": "不计入总分；指标生须合格"
+      }
+    ],
+    "optional_groups": [],
+    "exam_forms": {
+      "open_book": [
+        "道德与法治",
+        "历史"
+      ],
+      "open_book_notes": "道德与法治和历史合场、合卷，开卷考试",
+      "closed_book": [
+        "语文",
+        "数学",
+        "英语（笔试部分）",
+        "物理",
+        "化学"
+      ],
+      "online_machine": [
+        "英语听力口语",
+        "艺术素质测评终结性评价",
+        "生物考查",
+        "地理考查"
+      ],
+      "online_speaking_listening": [
+        "英语听力口语"
+      ],
+      "lab_operation": [
+        "物理实验",
+        "化学实验"
+      ],
+      "pe_mode": "选项制，电子设备测量；三类各选一项，三项得分相加，0.5 分四舍五入"
+    },
+    "notes": "计分科目以上列为准。综合素质评价、艺术素质测评、物理化学实验操作及生物、地理考查以等级/等第呈现，不计入 700 分总分；其中生物、地理合格影响指标生资格。正式「工作意见」全文与《中考指南》全书 PDF 仍待入库；本 draft 以市教育局 2026 政策问答、2025 政策发布稿与 2026 体育实施办法为准。"
+  },
+  "score_scheme": {
+    "total": 700,
+    "unit": "point",
+    "total_basis": "scored_subjects_sum_700",
+    "notes": "2025 与 2026 官方口径一致：语数英各 120 + 物理 100 + 化学 80 + 道法 60 + 历史 60 + 体育 40 = 700。",
+    "subjects": [
+      {
+        "id": "chinese",
+        "max": 120
+      },
+      {
+        "id": "math",
+        "max": 120
+      },
+      {
+        "id": "english",
+        "max": 120,
+        "notes": "含听力口语考试（在线机考）；笔试/听说分项分值待官方拆分件"
+      },
+      {
+        "id": "physics",
+        "max": 100
+      },
+      {
+        "id": "chemistry",
+        "max": 80
+      },
+      {
+        "id": "morality_law",
+        "max": 60,
+        "notes": "与历史合场合卷开卷"
+      },
+      {
+        "id": "history",
+        "max": 60,
+        "notes": "与道德与法治合场合卷开卷"
+      },
+      {
+        "id": "pe",
+        "max": 40,
+        "components_notes": "三类选项各选一项测试，三项得分相加；遇 0.5 分四舍五入；内容与评分标准 2025/2026 一致",
+        "option_groups": [
+          {
+            "group": 1,
+            "items": [
+              "3分钟跳绳",
+              "1000米（男）/800米（女）"
+            ]
+          },
+          {
+            "group": 2,
+            "items": [
+              "50米跑",
+              "立定跳远"
+            ]
+          },
+          {
+            "group": 3,
+            "items": [
+              "实心球",
+              "引体向上（男）/仰卧起坐（女）"
+            ]
+          }
+        ],
+        "exemption_notes": "残免计 40 分；因病免考计 36 分；急病/例假可缓试——见当年体育实施办法"
+      }
+    ]
+  },
+  "admission_notes": {
+    "volunteer_mode": "知分后网上填报（成绩与位次短信/网站查询后填报；动态口令卡加密）",
+    "max_volunteers": 11,
+    "no_printed_score_slip": "市招考院不统一打印《考生成绩通知单》（分数条）",
+    "volunteer_structure": {
+      "zero_volunteer_stage": "成绩公布后、填报志愿前：零志愿（科技/学科/数理贯通特长生、南外校外生部分、南师附中科学高中等，以当年指南为准）",
+      "after_volunteer_batches": [
+        {
+          "batch": "提前批次",
+          "slots": 2,
+          "notes": "指标生、南外校内生部分、体艺特长生等"
+        },
+        {
+          "batch": "第一批次",
+          "slots": 3,
+          "mode": "平行志愿 A/B/C",
+          "notes": "四星级及经批准学校；中职与本科 3+4、五年制高职与本科 5+2 等"
+        },
+        {
+          "batch": "第二批次",
+          "slots": 4,
+          "mode": "平行志愿 A/B/C/D",
+          "notes": "三星级及以下普通高中、3+3、普职融通、综合高中、五年高职等"
+        },
+        {
+          "batch": "第三批次",
+          "slots": 2,
+          "mode": "平行志愿 A/B",
+          "notes": "中专、技工学校等"
+        }
+      ]
+    },
+    "parallel_volunteer_rule": "成绩优先，遵循志愿",
+    "tie_break": [
+      "综合素质评价等级",
+      "语文+数学+英语总分",
+      "语文+数学总分"
+    ],
+    "indicator_student": {
+      "control_line_note": "原市区指标生投档控制线按全市中考成绩排名前 30% 考生最低分划定，其他区可参照；控制线上未完成指标返回统招",
+      "eligibility_summary": "学籍校就读满三年；综评「道德品质」「公民素养」「交流与合作」合格；「学习能力」「运动与健康」「审美与表现」均为 B 及以上；生物和地理考查均合格"
+    },
+    "score_reduction": {
+      "batch1_ordinary_high": "原则上 10 分内（2025 发布稿与 2026 问答一致）",
+      "batch2_ordinary_high": "原则上 20 分内（2026 问答明确；2025 发布稿主要强调第一批次 10 分内）",
+      "process_notes": "控制线上生源不足 → 征求志愿仍未满 → 学校书面申请 → 市中招工作组批准后降分；已录取考生不再重投"
+    }
+  },
+  "schedule_notes": "2026 文化考试约 6 月 20–21 日（双休日）；2025 为 6 月 21–22 日。体育考试约 4 月（2026 办法）。成绩查询与志愿填报约在 7 月初（2026：约 7 月 4 日短信成绩，7 月 7–8 日填报；2025：约 7 月 5 日短信，7 月 8–9 日填报）。以市招考院当年安排为准。",
+  "textbook_editions": [],
+  "source_doc_ids": [
+    "nanjing-zhongkao-qa-2026",
+    "nanjing-zhongkao-policy-2025",
+    "nanjing-pe-exam-2026",
+    "nanjing-zhongkao-guide-2025",
+    "nanjing-zhongkao-subjects-summary"
+  ],
+  "source_files": [
+    "docs/policy-snapshots/nanjing/nanjing-zhongkao-qa-2026.html",
+    "docs/policy-snapshots/nanjing/nanjing-zhongkao-policy-2025.html",
+    "docs/policy-snapshots/nanjing/nanjing-pe-exam-2026.html",
+    "docs/policy-snapshots/nanjing/nanjing-zhongkao-guide-2025-news.html"
+  ],
+  "source_urls": {
+    "nanjing-zhongkao-qa-2026": "https://edu.nanjing.gov.cn/njsjyj/202604/t20260427_5830812.html",
+    "nanjing-zhongkao-policy-2025": "https://www.nanjing.gov.cn/msxx/202504/t20250422_5132956.html",
+    "nanjing-pe-exam-2026": "https://www.nanjing.gov.cn/msxx/202511/t20251107_5684741.html",
+    "nanjing-zhongkao-guide-2025": "https://www.nanjing.gov.cn/msxx/202506/t20250619_5589275.html"
+  },
+  "change_summary": "W3 终核补强：全科 subject_scheme/score_scheme 按 2026 问答与 2025 发布稿写实（语数英 120、物理 100、化学 80、道法/历史 60、体育 40，总分 700）；补考试形式、体育选项/免考/四舍五入、志愿批次与同分规则、指标生资格、2026 降分 10/20 分口径；仍缺工作意见全文与《中考指南》全书 PDF，保持 draft_unverified。",
+  "verification_status": "human_confirmed",
+  "verified_by": null,
+  "verified_at": null,
+  "published_at": null,
+  "published_by": null,
+  "drafted_at": "2026-11-30",
+  "cites_national_principles": [
+    "two-exams-in-one",
+    "proposition-by-curriculum",
+    "no-hype-champion"
+  ],
+  "notes": "辅考区产品服务路径。缺：南京市 2026 高中阶段学校考试招生工作意见全文；《2025/2026 中考指南》全书 PDF；英语听说分项分值；指标生控制线与批次学校名单每年变，本档只录机制不录当年分数线。"
+}

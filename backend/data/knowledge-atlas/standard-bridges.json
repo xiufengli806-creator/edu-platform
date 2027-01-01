@@ -1,0 +1,199 @@
+{
+  "schema_version": 1,
+  "checked_on": "2026-11-07",
+  "subjects": {
+    "MA": {
+      "id": "ma-compulsory-2022-junior-bridge",
+      "label": "初中承接 · 7—9年级学段要求",
+      "stage": "junior",
+      "grade_range": [
+        7,
+        9
+      ],
+      "revision": "义务教育课程标准（2022年版）",
+      "scope": "selected_standard_themes",
+      "verification": "primary_pdf_pages_read",
+      "note": "这里呈现已核读的部分学段要求，不是七、八、九年级逐年教材目录，也不是强制先修或个人掌握判断。教材版次及后续修订差异继续核验。",
+      "source_url": "https://www.ictr.edu.cn/Uploads/File/2022/04/28/5.义务教育数学课程标准（2022年版）.20220428160938.pdf",
+      "source_sha256": "2adddf52cbc2a359ae265e82b30b8d5ae314dfe8b5a95583bdc9516b08700d5d",
+      "topics": [
+        {
+          "id": "ma-std2022-junior-number-extension",
+          "title": "数的范围继续扩展",
+          "bridge": "从小学的正有理数及其运算，继续认识负数、无理数和实数。",
+          "next": "初中逐步学习数轴、相反数、绝对值和有理数运算，再扩展实数认识。",
+          "pdf_page": 61,
+          "printed_page": "54"
+        },
+        {
+          "id": "ma-std2022-junior-algebra-language",
+          "title": "用字母表达并推理",
+          "bridge": "小学已经用字母表示数和数量关系；初中进一步使用代数式进行表达、运算和推理。",
+          "next": "重点从算出某一个结果，走向理解具有一般性的数量关系。",
+          "pdf_page": 61,
+          "printed_page": "54"
+        },
+        {
+          "id": "ma-std2022-junior-equations-functions",
+          "title": "研究相等、大小与变化",
+          "bridge": "将已有的数量关系理解，继续用于方程、不等式和函数。",
+          "next": "方程与不等式描述相等或不等关系；函数研究变量之间的关系。",
+          "pdf_page": 61,
+          "printed_page": "54"
+        }
+      ]
+    },
+    "ZH": {
+      "id": "zh-compulsory-2022-junior-bridge",
+      "label": "初中承接 · 7—9年级学段要求",
+      "stage": "junior",
+      "grade_range": [
+        7,
+        9
+      ],
+      "revision": "义务教育课程标准（2022年版）",
+      "scope": "selected_standard_themes",
+      "verification": "primary_pdf_pages_read",
+      "note": "这里呈现已核读的部分学段要求，不是七、八、九年级逐年教材目录，也不是强制先修或个人掌握判断。教材版次及后续修订差异继续核验。",
+      "source_url": "https://www.ictr.edu.cn/Uploads/File/2022/04/28/3.义务教育语文课程标准（2022年版）.20220428161048.pdf",
+      "source_sha256": "3ef0ec8a30b5a950211202658df07d99f5427f750f8ba0c3cfda12736b7bd71a",
+      "topics": [
+        {
+          "id": "zh-std2022-junior-language-context",
+          "title": "在语境中理解字词句",
+          "bridge": "在识字积累基础上，独立使用工具书，并结合篇章语境理解重要词句。",
+          "next": "语言知识随文学习，用来帮助理解和表达，不只孤立记术语。",
+          "pdf_page": 21,
+          "printed_page": "14"
+        },
+        {
+          "id": "zh-std2022-junior-reading-evidence",
+          "title": "从读懂内容到分析依据",
+          "bridge": "通读文章、理清思路，理解内容与表达，并提出自己的看法。",
+          "next": "阅读议论性文本时，区分观点和材料，分析二者联系，作出自己的判断。",
+          "pdf_page": 21,
+          "printed_page": "14"
+        },
+        {
+          "id": "zh-std2022-junior-classical-reading",
+          "title": "古诗文积累与理解",
+          "bridge": "继续诵读古代诗词，并借助注释和工具书阅读浅易文言文。",
+          "next": "在理解基本内容的同时，积累语言，形成自己的感悟与欣赏。",
+          "pdf_page": 22,
+          "printed_page": "15"
+        },
+        {
+          "id": "zh-std2022-junior-communication",
+          "title": "有条理、有根据地交流",
+          "bridge": "注意交际对象与场合，倾听并理解对方意图，清楚连贯地表达自己的观点。",
+          "next": "讨论时抓住焦点，用理由支持意见；复述转述要准确并突出要点。",
+          "pdf_page": 22,
+          "printed_page": "15"
+        }
+      ]
+    }
+  },
+  "senior": {
+    "status": "selected_standard_themes",
+    "topics_note": "topics live under bridges.ZH / bridges.MA; top-level topics kept empty to avoid double lists",
+    "topics": [],
+    "latest_revision_discovered": "2017年版2025年日常修订版",
+    "baseline_body_used": "2017年版2020年修订（官方 PDF 已核读部分页）",
+    "subjects": [
+      "ZH",
+      "MA"
+    ],
+    "source_index": "https://www.ictr.edu.cn/policy/cheng/p/12.html",
+    "evidence_scope": "已核读 2017/2020 修订版正文部分页；2025日常修订完整正文仍待核读，不以索引冒充。主题为课标学习任务群/必修主题，不是课文目录。",
+    "bridges": {
+      "ZH": {
+        "id": "zh-senior-curriculum-bridge",
+        "label": "高中承接 · 课标主题",
+        "stage": "senior",
+        "status": "selected_standard_themes",
+        "scope": "selected_standard_themes",
+        "revision": "普通高中语文课程标准（2017年版2020年修订）",
+        "verification": "primary_pdf_pages_read",
+        "source_url": "https://www.ictr.edu.cn/Uploads/File/2022/04/28/普通高中语文课程标准（2017年版2020年修订）.20220428173837.pdf",
+        "source_sha256": "7a187079f1fffe8ae834fdeff25bac9dd0e7de6b979db40fd875786dc0365977",
+        "local_pdf": "docs/knowledge-atlas/sources/standards/zh-senior-2017-2020.pdf",
+        "note": "部分核读；不代替教材目录；不写成课文或强制先修。2025日常修订正文仍待取得。",
+        "topics": [
+          {
+            "id": "zh-std2017-senior-whole-book",
+            "title": "整本书阅读经验继续建构",
+            "bridge": "初中已有名著导读与篇章阅读基础；高中以整本书阅读与研讨任务群拓展视野，形成适合自己的读书方法。",
+            "next": "贯串必修与选择性必修；不以教师讲解代替学生自主阅读与交流。",
+            "pdf_page": 19,
+            "printed_page": "11"
+          },
+          {
+            "id": "zh-std2017-senior-language-accumulate",
+            "title": "语言积累梳理承接义务教育",
+            "bridge": "巩固和加深义务教育阶段所学汉字知识，在语境中解读词汇，沟通古今词义。",
+            "next": "贯串高中阶段的语言积累、梳理与探究；可与其他任务群结合完成。",
+            "pdf_page": 24,
+            "printed_page": "16"
+          },
+          {
+            "id": "zh-std2017-senior-literary-rw",
+            "title": "文学阅读与写作",
+            "bridge": "在初中文学作品阅读与写作训练基础上，把握诗歌、散文、小说、剧本等体裁特征与艺术创造。",
+            "next": "用喜欢的文体样式写作并交流；养成读书提要与笔记习惯。",
+            "pdf_page": 26,
+            "printed_page": "18"
+          },
+          {
+            "id": "zh-std2017-senior-critical-rw",
+            "title": "思辨性阅读与表达",
+            "bridge": "承接初中议论性文本区分观点与材料的要求，阅读论说名篇与时事评论，把握观点、方法与逻辑。",
+            "next": "增强思维逻辑性与深刻性；课内古代优秀作品比例有明确要求。",
+            "pdf_page": 27,
+            "printed_page": "19"
+          }
+        ],
+        "evidence": "docs/knowledge-atlas/qa/2026-11-07-初高衔接课标核读.md"
+      },
+      "MA": {
+        "id": "ma-senior-curriculum-bridge",
+        "label": "高中承接 · 课标主题",
+        "stage": "senior",
+        "status": "selected_standard_themes",
+        "scope": "selected_standard_themes",
+        "revision": "普通高中数学课程标准（2017年版2020年修订）",
+        "verification": "primary_pdf_pages_read",
+        "source_url": "https://www.ictr.edu.cn/Uploads/File/2022/04/28/普通高中数学课程标准（2017年版2020年修订）.20220428174241.pdf",
+        "source_sha256": "cc4d3a20daa09f5185037e93fbacd58f7df1147392e3dae4bf261c3700ba4195",
+        "local_pdf": "docs/knowledge-atlas/sources/standards/ma-senior-2017-2020.pdf",
+        "note": "部分核读；预备知识主题明确服务初高中过渡。数学教材版本仍为南京候选 provisional，不因课标主题锁定版本。2025日常修订正文仍待核读。",
+        "topics": [
+          {
+            "id": "ma-std2017-senior-prep-bridge",
+            "title": "预备知识 · 初高中过渡",
+            "bridge": "以义务教育阶段数学内容为载体，结合集合、逻辑用语、相等与不等、从函数观点看一元二次方程与不等式，完成学习心理与知识技能过渡。",
+            "next": "为后续函数、几何与代数等主线学习做准备；梳理初中相关内容，体会数学整体性。",
+            "pdf_page": 22,
+            "printed_page": "14"
+          },
+          {
+            "id": "ma-std2017-senior-function-mainline",
+            "title": "函数主线承接",
+            "bridge": "初中已研究变量关系与一次/反比例等函数；高中建立完整函数概念，并把函数作为贯穿课程的主线。",
+            "next": "学习函数概念与性质，以及幂指对、三角与函数应用。",
+            "pdf_page": 27,
+            "printed_page": "19"
+          },
+          {
+            "id": "ma-std2017-senior-quad-link",
+            "title": "用函数看方程与不等式",
+            "bridge": "通过梳理初中一元二次相关内容，用一元二次函数认识方程与不等式，理解三者联系。",
+            "next": "会结合图象判断实根情况，了解零点与方程根的关系；能借助函数求解一元二次不等式。",
+            "pdf_page": 25,
+            "printed_page": "17"
+          }
+        ],
+        "evidence": "docs/knowledge-atlas/qa/2026-11-07-初高衔接课标核读.md"
+      }
+    }
+  }
+}

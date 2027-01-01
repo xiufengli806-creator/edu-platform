@@ -1,0 +1,83 @@
+{
+  "plan_id": "grammar-double-20261024",
+  "authorization": "用户授权长程自主修复及查重，保留旧题ID和历史，不需用户评审。",
+  "method": "assistant_legacy_semantic_review",
+  "reviewer_kind": "assistant",
+  "blind_attempt": false,
+  "same_author_and_reviewer": null,
+  "original_author_relationship": "legacy_author_not_verified",
+  "items": [
+    {
+      "id": "69268b95-cc8b-44b7-902d-91dcae6b8da1",
+      "fingerprint": "a7465cf2781844043f06f2b1e902a9e6c6b97316533d371d82318f19e36abdd8",
+      "checked_answer": "C",
+      "reason": "已阅读题干并代入全部选项，复核语法及目标含义。than I do中的do代替like puzzles，比较两个人对拼图的喜爱程度。A改变参与者关系，B/D改比较维度；与另一道much taller填空区分为比较从句省略理解。",
+      "option_reviews": {
+        "A": "不符合目标。than I do中的do代替like puzzles，比较两个人对拼图的喜爱程度。A改变参与者关系，B/D改比较维度；与另一道much taller填空区分为比较从句省略理解。",
+        "B": "不符合目标。than I do中的do代替like puzzles，比较两个人对拼图的喜爱程度。A改变参与者关系，B/D改比较维度；与另一道much taller填空区分为比较从句省略理解。",
+        "C": "符合目标。than I do中的do代替like puzzles，比较两个人对拼图的喜爱程度。A改变参与者关系，B/D改比较维度；与另一道much taller填空区分为比较从句省略理解。",
+        "D": "不符合目标。than I do中的do代替like puzzles，比较两个人对拼图的喜爱程度。A改变参与者关系，B/D改比较维度；与另一道much taller填空区分为比较从句省略理解。"
+      },
+      "checks": {
+        "context_sufficient": true,
+        "unique_answer": true,
+        "explanation_consistent": true,
+        "answer_supported": true
+      }
+    },
+    {
+      "id": "eb3eab79-ed2d-40a2-8e2f-bc29973779d6",
+      "fingerprint": "27c72cb10ae5334a44a124bcb8e54600804657c3a4ebe7d0c8dee5ba5444d007",
+      "checked_answer": "D",
+      "reason": "已阅读题干并代入全部选项，复核语法及目标含义。普通祈使通常省略you，sit为谓语动词，please是礼貌标记。未写出主语不等于句子必错；与代词I配am的重复填空区分为省略主语识别。",
+      "option_reviews": {
+        "A": "不符合目标。普通祈使通常省略you，sit为谓语动词，please是礼貌标记。未写出主语不等于句子必错；与代词I配am的重复填空区分为省略主语识别。",
+        "B": "不符合目标。普通祈使通常省略you，sit为谓语动词，please是礼貌标记。未写出主语不等于句子必错；与代词I配am的重复填空区分为省略主语识别。",
+        "C": "不符合目标。普通祈使通常省略you，sit为谓语动词，please是礼貌标记。未写出主语不等于句子必错；与代词I配am的重复填空区分为省略主语识别。",
+        "D": "符合目标。普通祈使通常省略you，sit为谓语动词，please是礼貌标记。未写出主语不等于句子必错；与代词I配am的重复填空区分为省略主语识别。"
+      },
+      "checks": {
+        "context_sufficient": true,
+        "unique_answer": true,
+        "explanation_consistent": true,
+        "answer_supported": true
+      }
+    },
+    {
+      "id": "f3c576bc-882d-4aef-a7f1-06f0a8202eaa",
+      "fingerprint": "d18305c8decef0ab0e16bbd81efaa0ea6ee71e5b11daa5984afae3be73d90d00",
+      "checked_answer": "C",
+      "reason": "已阅读题干并代入全部选项，复核语法及目标含义。Ben和说话者me合在一起是我们，作saw的对象用宾格us。we为主格，our需名词，ours表示我们的东西而非我们本人；与I like him填空区分为对象名词组转换。",
+      "option_reviews": {
+        "A": "不符合目标。Ben和说话者me合在一起是我们，作saw的对象用宾格us。we为主格，our需名词，ours表示我们的东西而非我们本人；与I like him填空区分为对象名词组转换。",
+        "B": "不符合目标。Ben和说话者me合在一起是我们，作saw的对象用宾格us。we为主格，our需名词，ours表示我们的东西而非我们本人；与I like him填空区分为对象名词组转换。",
+        "C": "符合目标。Ben和说话者me合在一起是我们，作saw的对象用宾格us。we为主格，our需名词，ours表示我们的东西而非我们本人；与I like him填空区分为对象名词组转换。",
+        "D": "不符合目标。Ben和说话者me合在一起是我们，作saw的对象用宾格us。we为主格，our需名词，ours表示我们的东西而非我们本人；与I like him填空区分为对象名词组转换。"
+      },
+      "checks": {
+        "context_sufficient": true,
+        "unique_answer": true,
+        "explanation_consistent": true,
+        "answer_supported": true
+      }
+    },
+    {
+      "id": "17639e8c-7352-464d-b0c0-1412401edc76",
+      "fingerprint": "52ff8d569fc6c23033ff54de0272698e58a26018e7d8594f94fd62ebb6170f32",
+      "checked_answer": "A",
+      "reason": "已阅读题干并代入全部选项，复核语法及目标含义。本题表达我本人并与am配合，I正确。Me为宾格，My在该用法需名词，Mine表示我的某物，可在别处作主语但不与am表达我本人；不能笼统说名词性物主代词永远不作主语。",
+      "option_reviews": {
+        "A": "符合目标。本题表达我本人并与am配合，I正确。Me为宾格，My在该用法需名词，Mine表示我的某物，可在别处作主语但不与am表达我本人；不能笼统说名词性物主代词永远不作主语。",
+        "B": "不符合目标。本题表达我本人并与am配合，I正确。Me为宾格，My在该用法需名词，Mine表示我的某物，可在别处作主语但不与am表达我本人；不能笼统说名词性物主代词永远不作主语。",
+        "C": "不符合目标。本题表达我本人并与am配合，I正确。Me为宾格，My在该用法需名词，Mine表示我的某物，可在别处作主语但不与am表达我本人；不能笼统说名词性物主代词永远不作主语。",
+        "D": "不符合目标。本题表达我本人并与am配合，I正确。Me为宾格，My在该用法需名词，Mine表示我的某物，可在别处作主语但不与am表达我本人；不能笼统说名词性物主代词永远不作主语。"
+      },
+      "checks": {
+        "context_sufficient": true,
+        "unique_answer": true,
+        "explanation_consistent": true,
+        "answer_supported": true
+      }
+    }
+  ]
+}

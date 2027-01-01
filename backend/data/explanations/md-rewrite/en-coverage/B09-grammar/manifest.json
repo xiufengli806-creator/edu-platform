@@ -1,0 +1,110 @@
+[
+  {
+    "kp_id": "74ecd53d-505a-4c8d-a734-84327445cb5d",
+    "title": "There is 与 There are 用法",
+    "summary": "语法：说“某处有某物”，英语用 There is / There are，选哪个看后面",
+    "file": "01-there-be.md"
+  },
+  {
+    "kp_id": "66c8a26e-0490-40f8-8daa-efd5fa80a454",
+    "title": "现在完成时的问与答",
+    "summary": "语法：这一课练现在完成时的肯定、否定与提问，重点在“已经做完没有”的问答。",
+    "file": "02-present-perfect-qa.md"
+  },
+  {
+    "kp_id": "4e3d2352-d501-4267-a97f-9e1dc088358d",
+    "title": "一般现在时：职业与日常",
+    "summary": "语法：介绍别人的工作和日常习惯用一般现在时，第三人称单数动词要加 -s。",
+    "file": "03-present-simple-jobs.md"
+  },
+  {
+    "kp_id": "ff9d7793-d93b-4fcc-9a13-22e196405eb6",
+    "title": "过去分词：see、eat 这类不规则词",
+    "summary": "语法：再记一组常见不规则动词的过去分词，现在完成时全靠它们。",
+    "file": "04-irregular-participles-2.md"
+  },
+  {
+    "kp_id": "94ccd0e9-d739-42c9-b7a5-89f3fec28414",
+    "title": "方式副词：fast、well、badly",
+    "summary": "语法：说“怎么做”用方式副词，它修饰动词，位置一般在动词后面。",
+    "file": "05-adverbs-manner.md"
+  },
+  {
+    "kp_id": "1f76d2ba-472a-46f6-8f40-c6139f121161",
+    "title": "过去进行时：was/were + doing",
+    "summary": "语法：过去进行时说“过去某一刻正在做”的事，常和一个过去的时间点或 when / wh",
+    "file": "06-past-continuous.md"
+  },
+  {
+    "kp_id": "7d39e0b9-91aa-44db-bc8c-13e72ec77ce1",
+    "title": "可数名词与不可数名词（食物）",
+    "summary": "语法：食物名词分可数与不可数，可数的能数、有复数，不可数的不能加 a/an。",
+    "file": "07-countable-uncountable-food.md"
+  },
+  {
+    "kp_id": "ec020417-3e5e-4c08-8588-43aa750ea013",
+    "title": "比较级：-er 的三种加法",
+    "summary": "语法：比较两个人或两样东西，短形容词加 -er，具体怎么加看词尾。",
+    "file": "08-comparatives-er.md"
+  },
+  {
+    "kp_id": "a122b14d-995f-41f9-808d-dd7b1ece6657",
+    "title": "like 表达喜好与三单",
+    "summary": "语法：说喜欢什么用 like，主语是 he / she / it 时动词要变 like",
+    "file": "09-like-verb.md"
+  },
+  {
+    "kp_id": "2a009dbd-1e44-4d70-b106-5d36974cd87a",
+    "title": "What 和 How 引导的感叹句",
+    "summary": "语法：感叹句有两种开头：What 强调名词，How 强调形容词或副词。",
+    "file": "10-exclamations.md"
+  },
+  {
+    "kp_id": "2b9d808d-31e1-42fd-a503-adbb8e44e182",
+    "title": "will 说将来与 won't",
+    "summary": "语法：说将来会发生的事用 will，全人称形式一样，否定是 won't。",
+    "file": "11-will-future.md"
+  },
+  {
+    "kp_id": "2a86ce37-56ea-49a9-bc75-f44c29e2c60a",
+    "title": "mine、yours、hers 怎么用",
+    "summary": "语法：名词性物主代词等于“物主代词 + 名词”，后面不再接名词。",
+    "file": "12-possessive-pronouns.md"
+  },
+  {
+    "kp_id": "ca841c34-57ac-4062-8298-74f3a1f14524",
+    "title": "made of 与 made from 的区别",
+    "summary": "语法：说东西是用什么做的，看得出原材料用 be made of，看不出用 be mad",
+    "file": "13-made-of-from.md"
+  },
+  {
+    "kp_id": "29acb62b-9a50-491f-ab9b-38be341f4753",
+    "title": "because 和 so 的因果",
+    "summary": "语法：because 说原因，so 说结果，方向正好相反，一句话里只用其中一个。",
+    "file": "14-because-so.md"
+  },
+  {
+    "kp_id": "e1d1229e-2fad-449d-87a7-2187b97fbef4",
+    "title": "现在进行时：正在做什么",
+    "summary": "语法：说此刻正在做的动作，用 be + 动词-ing，注意 -ing 的三种加法。",
+    "file": "15-present-continuous-3.md"
+  },
+  {
+    "kp_id": "8bb57743-2fe3-48d4-b9f7-9e059c28c49a",
+    "title": "提建议：Shall we 与 Let's",
+    "summary": "语法：一起做事提建议，可以用 Shall we...?、Let's...、We cou",
+    "file": "16-suggestions.md"
+  },
+  {
+    "kp_id": "01abf6e7-ad17-47f9-87c9-71abc7e41933",
+    "title": "比较级：多音节词用 more",
+    "summary": "语法：长形容词（多音节）不加 -er，而是在前面加 more；少数不规则词要单独记。",
+    "file": "17-comparatives-more.md"
+  },
+  {
+    "kp_id": "68a07410-39dc-460d-b817-d92e79a6e6cc",
+    "title": "可数与不可数：a 还是 some",
+    "summary": "语法：点餐、买东西时要先判断名词可不可数，才能决定用 a/an 还是 some。",
+    "file": "18-countable-uncountable-2.md"
+  }
+]

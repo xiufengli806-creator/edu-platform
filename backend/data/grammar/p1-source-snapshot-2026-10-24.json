@@ -1,0 +1,164 @@
+{
+  "preposition_03": [
+    {
+      "type": "rule",
+      "title": "方位介词是什么？",
+      "content": "方位介词用来表示**人或事物的位置或方向**。"
+    },
+    {
+      "type": "rule",
+      "title": "常用方位介词",
+      "content": "### in / on / at（表示位置）\n\n| 介词 | 含义 | 例句 |\n|------|------|------|\n| **in** | 在……里面（三维空间） | The book is **in** the bag.（书在包里。） |\n| **on** | 在……上面（接触表面） | The book is **on** the desk.（书在桌子上。） |\n| **at** | 在……（某个地点） | She is **at** school.（她在学校。） |\n\n### under / above（在……下面/上面）\n- **under** the table（在桌子下面）\n- **under** the tree（在树下）\n- **above** the door（在门上方）\n- **above** sea level（在海平面以上）\n\n### behind / in front of（在……后面/前面）\n- **behind** the door（在门后面）\n- **behind** the building（在建筑物后面）\n- **in front of** the house（在房子前面）\n- **in front of** the class（在全班面前）\n\n### between / among（在……之间）\n- **between** A and B（在 A 和 B 之间，两者）\n  - The park is **between** the school and the hospital.\n- **among**（在三者或以上之间）\n  - She is popular **among** her classmates.\n\n### next to / near / far from（在……旁边/附近/远离）\n- **next to** the bank（在银行旁边）\n- **near** the school（在学校附近）\n- **far from** home（离家很远）\n\n### beside / by（在……旁边）\n- **beside** the river（在河边）\n- **by** the window（在窗边）\n\n### inside / outside（在……里面/外面）\n- **inside** the box（在盒子里面）\n- **outside** the classroom（在教室外面）\n\n### 方向介词\n- **to**（到、向）：go **to** school（去学校）\n- **from**（从）：come **from** Beijing（来自北京）\n- **into**（进入）：walk **into** the room（走进房间）\n- **out of**（从……出来）：come **out of** the house（从房子里出来）\n- **through**（穿过）：walk **through** the park（穿过公园）\n- **across**（横穿）：walk **across** the road（穿过马路）\n- **along**（沿着）：walk **along** the river（沿着河走）\n- **around**（围绕）：walk **around** the lake（绕湖走）\n- **past**（经过）：walk **past** the bank（经过银行）\n- **over**（越过）：jump **over** the wall（跳过墙）"
+    },
+    {
+      "type": "tip",
+      "title": "方位介词口诀",
+      "content": "**in/on/at 位置口诀：**  \nin 在里面，on 在上，  \nat 在某地不迷茫。"
+    },
+    {
+      "type": "mistake",
+      "title": "常见错误",
+      "content": "❌ 错误：The book is **in** the desk.（书在桌面，用 on）\n✅ 正确：The book is **on** the desk.\n\n❌ 错误：She is waiting **in** the bus stop.（在某个地点用 at）\n✅ 正确：She is waiting **at** the bus stop.\n\n❌ 错误：The park is between the school **to** the hospital.（between...and...）\n✅ 正确：The park is between the school **and** the hospital.\n\n---"
+    }
+  ],
+  "article_02": [
+    {
+      "type": "rule",
+      "title": "什么是不定冠词？",
+      "content": "不定冠词 a / an 表示**泛指\"一个\"**，用于首次提到某事物或不确定具体是哪一个。"
+    },
+    {
+      "type": "rule",
+      "title": "a 和 an 的选择规则",
+      "content": "**看发音，不看字母！**\n\n**用 a：后面跟辅音音素开头的词**\n- a book（一本书）\n- a cat（一只猫）\n- a dog（一只狗）\n- a university（一所大学）—— university 以辅音 /j/ 开头\n- a European（一个欧洲人）—— European 以辅音 /j/ 开头\n- a one-way street（一条单行道）—— one 以辅音 /w/ 开头\n\n**用 an：后面跟元音音素开头的词**\n- an apple（一个苹果）\n- an egg（一个鸡蛋）\n- an ice cream（一个冰淇淋）\n- an orange（一个橙子）\n- an umbrella（一把伞）\n- an hour（一个小时）—— hour 的 h 不发音，以元音 /aʊ/ 开头\n- an honest boy（一个诚实的男孩）—— honest 的 h 不发音\n- an MP3 player（一个 MP3 播放器）—— M 读作 /em/，以元音开头"
+    },
+    {
+      "type": "rule",
+      "title": "不定冠词的用法",
+      "content": "**1. 表示\"一个\"（首次提到或不确定）：**\n- I have **a** book.（我有一本书。）\n- There is **a** cat under the tree.（树下有一只猫。）\n- She is **a** teacher.（她是一名老师。）\n\n**2. 表示\"每一\"（相当于 per/every）：**\n- Take this medicine three times **a** day.（这种药每天服三次。）\n- He reads **a** book **a** week.（他一周一本书。）\n- The car runs **a** hundred miles **an** hour.（这车一小时跑一百英里。）\n\n**3. 用于固定搭配：**\n- have **a** look（看一看）\n- have **a** rest（休息一下）\n- have **a** good time（玩得开心）\n- take **a** walk（散步）\n- in **a** hurry（匆忙地）\n- as **a** result（结果）\n\n**4. 用于感叹句（What + a/an + 形容词 + 名词）：**\n- What **a** beautiful girl!（多么漂亮的女孩！）\n- What **an** interesting book!（多么有趣的书！）\n\n**5. 用于某些专有名词前：**\n- **a** Mr Smith（一位史密斯先生）\n- **the** Great Wall（长城）—— 但 the 是定冠词"
+    },
+    {
+      "type": "mistake",
+      "title": "a 和 an 的常见错误",
+      "content": "❌ 错误：**an** university（university 以辅音 /j/ 开头）\n✅ 正确：**a** university\n\n❌ 错误：**a** hour（hour 的 h 不发音，以元音开头）\n✅ 正确：**an** hour\n\n❌ 错误：**a** honest boy（honest 的 h 不发音）\n✅ 正确：**an** honest boy\n\n❌ 错误：**an** one-way street（one 以辅音 /w/ 开头）\n✅ 正确：**a** one-way street\n\n---"
+    }
+  ],
+  "complex_pattern_01": [
+    {
+      "type": "rule",
+      "title": "什么是复杂句型？",
+      "content": "前面的**基本句型**（SV/SVO/SVP/SVOO/SVOC）是句子的\"骨架\"，是**简单句**。当我们把两个或多个简单句**连接起来**，或者把一个句子**嵌入**另一个句子中，就构成了复杂句型。"
+    },
+    {
+      "type": "rule",
+      "title": "复杂句型的两大类",
+      "content": "| 类型 | 结构 | 连接方式 | 例句 |\n|------|------|---------|------|\n| **并列句** | 简单句 + 并列连词 + 简单句 | and / but / or / so | I like apples **and** she likes pears. |\n| **复合句** | 主句 + 从句（从属连词引导） | that / if / when / because 等 | I know **that he is right**. |"
+    },
+    {
+      "type": "rule",
+      "title": "主句 vs 从句",
+      "content": "**复合句包含两部分：**\n- **主句**（Main Clause）：能独立存在的句子\n- **从句**（Subordinate Clause）：由从属连词引导，不能独立存在，作为主句的一个成分\n\n**例句分析：**\n- I know **that he is a student**.\n  - 主句：I know（主 + 谓）\n  - 宾语从句：that he is a student（作为 know 的宾语）"
+    },
+    {
+      "type": "rule",
+      "title": "小学阶段要掌握的复杂句型",
+      "content": "| 类型 | 引导词 |\n|------|--------|\n| 并列句 | and / but / or / so |\n| 宾语从句 | that / if / whether / wh- 词 |\n| 条件状语从句 | if / unless |\n| 原因状语从句 | because / since / as |\n| 时间状语从句 | when / while / before / after / until / as soon as |\n| 让步状语从句 | although / though |\n| 比较状语从句 | than / as...as |\n| 结果状语从句 | so...that |"
+    },
+    {
+      "type": "rule",
+      "title": "先数“主谓组”",
+      "content": "判断句子是否包含多个分句，可以先数有几组“主语 + 谓语”。\n\n- I like apples. —— 一组主谓，简单句。\n- I like apples, but Amy likes pears. —— 两组主谓，并列句。\n- I know that Amy likes pears. —— 两组主谓，that 引导的部分嵌入主句。"
+    },
+    {
+      "type": "rule",
+      "title": "连接词是关系标志",
+      "content": "- and / but / or / so：连接平等的分句。\n- because：说原因。\n- if：说条件。\n- when / while：说时间。\n- although：说让步。\n- that / whether / wh-词：可以引导宾语从句。"
+    },
+    {
+      "type": "rule",
+      "title": "分析复杂句的四步法",
+      "content": "1. 圈出连接词或引导词。\n2. 分别找出每个分句的主语和谓语。\n3. 判断各分句是平等关系，还是主句与从句的关系。\n4. 根据连接词判断原因、条件、时间、让步等含义。"
+    },
+    {
+      "type": "mistake",
+      "title": "常见错误预警",
+      "content": "- because 和 so 不要在同一层原因—结果结构中重复使用。\n- although/though 和 but 不要在同一层让步—转折结构中重复使用。\n- 从句不能只剩连接词和几个单词，通常需要完整的主谓结构。"
+    },
+    {
+      "type": "rule",
+      "title": "入门自测",
+      "content": "1. I was tired, so I went to bed early. 是并列句还是主从复合句？\n2. I stayed at home because it was raining. because 引导什么关系？\n3. If it is sunny, we will go to the park. if 引导什么关系？\n\n**答案：**1. 并列句；2. 原因；3. 条件。\n\n---"
+    }
+  ],
+  "sent_type_01": [
+    {
+      "type": "rule",
+      "title": "什么是句子类型？",
+      "content": "按**用途和语气**，句子可以分为不同类型。同一件事用不同的句子类型来表达，语气和情感完全不同：\n\n| 类型 | 用途 | 结尾标点 | 例句 |\n|------|------|---------|------|\n| 陈述句 | 说明事实/观点 | 句号 。 | I like apples. |\n| 疑问句 | 提出问题 | 问号 ？ | Do you like apples? |\n| 祈使句 | 命令/请求/建议 | 句号/感叹号 | Open the window! |\n| 感叹句 | 表达强烈情感 | 感叹号 ！ | What a beautiful day! |\n| There be 句型 | 表示\"存在\" | 句号 。 | There is a book on the desk. |\n| 倒装句 | 强调/修辞 | 句号/感叹号 | Here comes the bus! |"
+    },
+    {
+      "type": "rule",
+      "title": "分类时要看三件事",
+      "content": "1. **说话目的**：是陈述、提问、请求还是感叹？\n2. **句子结构**：是否有疑问语序、省略主语的祈使结构、There be 或特殊倒装？\n3. **标点和语调**：句号、问号、感叹号是重要线索，但还要结合句意。"
+    },
+    {
+      "type": "rule",
+      "title": "同一个场景用不同句子类型",
+      "content": "情景：教室里很热，我们想打开窗户。\n\n- 陈述句：The classroom is hot.\n- 一般疑问句：Is the classroom hot?\n- 特殊疑问句：Why is the classroom so hot?\n- 祈使句：Please open the window.\n- 感叹句：How hot the classroom is!\n- There be：There are two windows in the classroom."
+    },
+    {
+      "type": "rule",
+      "title": "句子类型判断步骤",
+      "content": "1. 先看句子的交际目的。\n2. 再找 be、do/does/did、情态动词、疑问词或 There。\n3. 检查主语是否被省略，语序是否发生变化。\n4. 最后核对句末标点。"
+    },
+    {
+      "type": "rule",
+      "title": "学习路线",
+      "content": "先学陈述句和疑问句，再学祈使句和感叹句；There be 用来表示“某处有某物”，倒装句作为常见表达识读。"
+    },
+    {
+      "type": "rule",
+      "title": "入门自测",
+      "content": "1. Do you like apples? 是什么句？\n2. Don't run in the classroom. 是什么句？\n3. What a beautiful flower! 是什么句？\n4. There is some milk in the glass. 是什么句型？\n\n**答案：**1. 疑问句；2. 否定祈使句；3. 感叹句；4. There be 句型。\n\n---"
+    }
+  ],
+  "future_simple_04": [
+    {
+      "type": "rule",
+      "title": "三点核心区别",
+      "content": "| 维度 | will | be going to |\n|------|------|-------------|\n| **决定时机** | 说话时临时决定 | 说话前已计划好 |\n| **预测依据** | 主观想法 | 客观迹象 |\n| **语气** | 更正式、书面 | 更口语、日常 |"
+    },
+    {
+      "type": "rule",
+      "title": "详细对比",
+      "content": "### 一、临时决定 vs 事先计划\n\n**will：说话时才决定的（临时）**\n- A: The phone is ringing.\n- B: I **will answer** it.（我去接。—— 临时决定）\n\n**be going to：事先就计划好的**\n- A: What are your plans for tomorrow?\n- B: I **am going to visit** my grandma.（我要去看奶奶。—— 已计划）\n\n### 二、主观意愿 vs 客观预兆\n\n**will：主观想法（我认为会……）**\n- I think it **will rain** tomorrow.（我觉得明天会下雨。）\n- He **will be** successful one day.（他总有一天会成功。—— 我的看法）\n\n**be going to：客观迹象**\n- Look at the dark clouds! It **is going to rain**.（看乌云！要下雨了。—— 有迹象）\n- He is driving too fast! He **is going to crash**!（他开太快了！要撞了！—— 明显征兆）\n\n### 三、正式 vs 口语\n\n**will 更正式：**\n- We **shall overcome** all difficulties.（我们将克服所有困难。）—— 演讲/宣言\n- I **will always love** you.（我会永远爱你。）—— 承诺\n\n**be going to 更口语：**\n- I'm **going to** grab a coffee.（我要去买杯咖啡。）\n- She's **going to** have a baby.（她要生孩子了。）"
+    },
+    {
+      "type": "rule",
+      "title": "何时用哪个",
+      "content": "| 场景 | 用 will | 用 be going to |\n|------|---------|---------------|\n| 临时决定 | ✅ | ❌ |\n| 事先计划 | ❌ | ✅ |\n| 客观预兆 | ❌ | ✅ |\n| 主观预测 | ✅ | ❌ |\n| 承诺 | ✅ | ❌ |\n| 提议 | ✅（Shall we...?） | ❌ |"
+    },
+    {
+      "type": "mistake",
+      "title": "常见错误",
+      "content": "❌ 错误：I **will visit** my grandma tomorrow. I've already told her.（已告诉奶奶 = 有计划，用 be going to）\n✅ 正确：I **am going to visit** my grandma tomorrow.\n\n❌ 错误：Look at him! He **will fall**!（客观迹象，用 be going to）\n✅ 正确：Look at him! He **is going to fall**!\n\n❌ 错误：Someone knocked at the door. — I **am going to open** it.（临时决定，用 will）\n✅ 正确：Someone knocked at the door. — I **will open** it.\n\n---"
+    }
+  ],
+  "future_simple_05": [
+    {
+      "type": "rule",
+      "title": "常用时间状语",
+      "content": "### 一、tomorrow 系列\n\n- **tomorrow**（明天）—— I **will call** you **tomorrow**.\n- **tomorrow morning / afternoon / evening**（明早/午/晚）\n- **the day after tomorrow**（后天）\n\n### 二、next 系列\n\n- **next week / month / year**（下周/月/年）—— She **is coming back next week**.\n- **next Monday / Sunday**（下周一/周日）\n- **next time**（下次）\n\n### 三、in + 一段时间\n\n- **in a few days**（几天后）—— He **will arrive in a few days**.\n- **in two weeks**（两周后）\n- **in the future**（将来）\n\n### 四、soon / later\n\n- **soon**（不久）—— I'll be back **soon**.\n- **later**（以后）—— See you **later**.\n- **any minute now**（随时）\n\n### 五、其他将来时间\n\n- **tonight**（今晚）—— We **will have** dinner out **tonight**.\n- **this evening / weekend**（今晚/这周末）\n- **someday**（某一天）—— You'll understand **someday**."
+    },
+    {
+      "type": "rule",
+      "title": "时间标志词的时态搭配",
+      "content": "| 标志词 | 时态 | 例句 |\n|--------|------|------|\n| tomorrow / next week / in 2025 | 一般将来时 | I **will go** tomorrow. |\n| now / Look! | 现在进行时 | I **am going** now. |\n| always / every day | 一般现在时 | I **go** every day. |\n| yesterday / last week | 一般过去时 | I **went** yesterday. |"
+    },
+    {
+      "type": "mistake",
+      "title": "常见错误",
+      "content": "❌ 错误：I **went** to Shanghai next week.（next week 用将来时）\n✅ 正确：I **will go / am going to go** to Shanghai next week.\n\n❌ 错误：I **will go** to school **now**.（now 用进行时）\n✅ 正确：I **am going** to school now.\n\n---"
+    }
+  ]
+}

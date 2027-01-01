@@ -1,0 +1,1435 @@
+{
+  "method": "assistant_semantic_self_review",
+  "reviewer_kind": "assistant",
+  "reviewer_name": "Codex",
+  "blind_attempt": false,
+  "same_author_and_reviewer": true,
+  "authorization": "用户2026-10-25授权长程推进，不需用户评审；助手按实际自主复核验收，不冒充人类教师或独立盲审。",
+  "batches": [
+    "grammar-p2-final-20261025-v2"
+  ],
+  "scope": "P2题位391—469：补齐18点79道；正6误5，5填空原词或可见词库约束；替换两道重复角度草稿为引述时间起点与完成时居住经历，4题下调难度。",
+  "items": [
+    {
+      "id": "44b92965-e199-5b32-8fc5-9d8ac773578f",
+      "batch_item_id": "P2-391",
+      "fingerprint": "209710b5517eae25afd4e6e06c517d127aa4cac281be5039cab7f085b5587e2b",
+      "checked_answer": "A",
+      "reason": "已逐题阅读及代入全部选项，核对分词、助动词、语态角色、经历/持续、否定与时间短语范围；不靠关键词口诀制造排他答案。Does问一般现在习惯，肯定短答保留does，uncle对应he。",
+      "option_reviews": {
+        "A": "Does问一般现在习惯，肯定短答保留does，uncle对应he。",
+        "B": "问句以Does构成，不用is作本题短答。",
+        "C": "did改变为过去，不对应现在习惯。",
+        "D": "与给定确实收集的事实相反。"
+      },
+      "checks": {
+        "context_sufficient": true,
+        "unique_answer": true,
+        "explanation_consistent": true,
+        "answer_supported": true
+      }
+    },
+    {
+      "id": "b2eb94bb-d347-5e5f-9653-f05812ee006f",
+      "batch_item_id": "P2-392",
+      "fingerprint": "a53ae4d86f4fae1c712a1ccbc92b562caa94ff6af481caee28bd72dcb0f4c706",
+      "checked_answer": "正确",
+      "reason": "已逐题阅读及代入全部选项，核对分词、助动词、语态角色、经历/持续、否定与时间短语范围；不靠关键词口诀制造排他答案。is为有限be，后加not即可构成普通状态否定；不需does not is之类叠加。",
+      "option_reviews": {},
+      "checks": {
+        "context_sufficient": true,
+        "unique_answer": true,
+        "explanation_consistent": true,
+        "answer_supported": true
+      }
+    },
+    {
+      "id": "f58f6cc7-0491-5f76-9ca7-53a010c0693b",
+      "batch_item_id": "P2-393",
+      "fingerprint": "835d9709c88e813baed9a2def7d50167156cd153718066c44392b1b10d2dbebf",
+      "checked_answer": "B",
+      "reason": "已逐题阅读及代入全部选项，核对分词、助动词、语态角色、经历/持续、否定与时间短语范围；不靠关键词口诀制造排他答案。parcels在句首作为被说明的对象；driver执行递送但不占本句主语位置。",
+      "option_reviews": {
+        "A": "这是by后的执行者，不是本句主语。",
+        "B": "parcels在句首作为被说明的对象；driver执行递送但不占本句主语位置。",
+        "C": "这是被动谓语组，不是名词主语。",
+        "D": "这是引出执行者的介词，不是主语。"
+      },
+      "checks": {
+        "context_sufficient": true,
+        "unique_answer": true,
+        "explanation_consistent": true,
+        "answer_supported": true
+      }
+    },
+    {
+      "id": "6e299b21-bd20-528e-b84e-96eb2155900c",
+      "batch_item_id": "P2-394",
+      "fingerprint": "02bf8dc96de5f86c7d5de3255e17a8d744b26d6426a8df6b230cea45abd077b8",
+      "checked_answer": "C",
+      "reason": "已逐题阅读及代入全部选项，核对分词、助动词、语态角色、经历/持续、否定与时间短语范围；不靠关键词口诀制造排他答案。gate为单数，过去被动用was closed；by短语指明执行者。",
+      "option_reviews": {
+        "A": "be后本题需closed分词，不是close原形。",
+        "B": "did后形式及被动结构均不合目标。",
+        "C": "gate为单数，过去被动用was closed；by短语指明执行者。",
+        "D": "单数gate不配were，且缺少closed分词。"
+      },
+      "checks": {
+        "context_sufficient": true,
+        "unique_answer": true,
+        "explanation_consistent": true,
+        "answer_supported": true
+      }
+    },
+    {
+      "id": "c2b978fa-4b6f-5004-9f7b-d398b61ef6df",
+      "batch_item_id": "P2-395",
+      "fingerprint": "f5fce5a6292bbbe9b44254265bfc735048e28c10c996467096a0f599e4c30fb2",
+      "checked_answer": "D",
+      "reason": "已逐题阅读及代入全部选项，核对分词、助动词、语态角色、经历/持续、否定与时间短语范围；不靠关键词口诀制造排他答案。Could you...?在这里完成当前请求，过去形式不等于动作必在过去。",
+      "option_reviews": {
+        "A": "给定当前请求语境，不是过去能力报告。",
+        "B": "没有报告已关门，而是请求扶住。",
+        "C": "不是经历邀请，语义任务不匹配。",
+        "D": "Could you...?在这里完成当前请求，过去形式不等于动作必在过去。"
+      },
+      "checks": {
+        "context_sufficient": true,
+        "unique_answer": true,
+        "explanation_consistent": true,
+        "answer_supported": true
+      }
+    },
+    {
+      "id": "d59eb469-2f58-59dc-97e8-7b0d050535be",
+      "batch_item_id": "P2-396",
+      "fingerprint": "5898c866c066f14570329ca021f894eb8d9650ed1c6f42b7e170e4dccdef8eb8",
+      "checked_answer": "A",
+      "reason": "已逐题阅读及代入全部选项，核对分词、助动词、语态角色、经历/持续、否定与时间短语范围；不靠关键词口诀制造排他答案。was stolen已经构成被动，by someone可在无须说明时省略。",
+      "option_reviews": {
+        "A": "was stolen已经构成被动，by someone可在无须说明时省略。",
+        "B": "被动核心为was stolen，不要求每次明确执行者。",
+        "C": "bag为被盗对象，不是动作执行者。",
+        "D": "过去被动需stolen分词，不能换原形。"
+      },
+      "checks": {
+        "context_sufficient": true,
+        "unique_answer": true,
+        "explanation_consistent": true,
+        "answer_supported": true
+      }
+    },
+    {
+      "id": "450f67d0-1e45-55ff-bb6b-988a8210f94a",
+      "batch_item_id": "P2-397",
+      "fingerprint": "0f314d3e898f1d0ea56446d4d71bc5fe854d3875f53287aa5a316474a676b49f",
+      "checked_answer": "B",
+      "reason": "已逐题阅读及代入全部选项，核对分词、助动词、语态角色、经历/持续、否定与时间短语范围；不靠关键词口诀制造排他答案。must be returned对应必须被归还，be与过去分词各有作用。",
+      "option_reviews": {
+        "A": "情态被动缺少be。",
+        "B": "must be returned对应必须被归还，be与过去分词各有作用。",
+        "C": "must后be用原形，不用are。",
+        "D": "be后本题用returned分词，不是return原形。"
+      },
+      "checks": {
+        "context_sufficient": true,
+        "unique_answer": true,
+        "explanation_consistent": true,
+        "answer_supported": true
+      }
+    },
+    {
+      "id": "576ff2ef-aed4-57f3-9554-5758bb638d36",
+      "batch_item_id": "P2-398",
+      "fingerprint": "29baa26fde9b8bcb82dcc2f8d6853c4769e6d0bd3d488abff2ab40c5e3dda6cd",
+      "checked_answer": "错误",
+      "reason": "已逐题阅读及代入全部选项，核对分词、助动词、语态角色、经历/持续、否定与时间短语范围；不靠关键词口诀制造排他答案。famous是形容词，is famous描述村庄以陶器闻名的状态；不是每个be后单词都能当被动分词。",
+      "option_reviews": {},
+      "checks": {
+        "context_sufficient": true,
+        "unique_answer": true,
+        "explanation_consistent": true,
+        "answer_supported": true
+      }
+    },
+    {
+      "id": "546d04fc-24a8-5de3-912f-480a2e5a6f30",
+      "batch_item_id": "P2-399",
+      "fingerprint": "4089ab04492f2d000611cbfc1ddeb4711ec1e4e5ecb0d09b7b99ad268e59f1d8",
+      "checked_answer": "C",
+      "reason": "已逐题阅读及代入全部选项，核对分词、助动词、语态角色、经历/持续、否定与时间短语范围；不靠关键词口诀制造排他答案。shelter升为主语，过去被动was built保留last winter，by引出原执行者。",
+      "option_reviews": {
+        "A": "给定过去建造事件需was，不用现在is。",
+        "B": "交换执行者和对象，改变事件关系。",
+        "C": "shelter升为主语，过去被动was built保留last winter，by引出原执行者。",
+        "D": "build的过去分词为built，不用原形。"
+      },
+      "checks": {
+        "context_sufficient": true,
+        "unique_answer": true,
+        "explanation_consistent": true,
+        "answer_supported": true
+      }
+    },
+    {
+      "id": "a74bbb27-0b11-517b-b69b-e8342e3377fc",
+      "batch_item_id": "P2-400",
+      "fingerprint": "3f4601e81dbce3a23cee6b89ece1f5c92e88b91742d772d71756dff700cf524a",
+      "checked_answer": "written",
+      "reason": "已逐题阅读及代入全部选项，核对分词、助动词、语态角色、经历/持续、否定与时间短语范围；不靠关键词口诀制造排他答案。write—wrote—written，被动was后使用written过去分词；不能填wrote或writed。",
+      "option_reviews": {},
+      "checks": {
+        "context_sufficient": true,
+        "unique_answer": true,
+        "explanation_consistent": true,
+        "answer_supported": true
+      }
+    },
+    {
+      "id": "d25c7b43-7e67-5fe6-8267-fe3fcd9754d0",
+      "batch_item_id": "P2-401",
+      "fingerprint": "9fd49db1f73b500af9d840cf152a4f1006fcfa0727d78b42d43f9abacd553169",
+      "checked_answer": "D",
+      "reason": "已逐题阅读及代入全部选项，核对分词、助动词、语态角色、经历/持续、否定与时间短语范围；不靠关键词口诀制造排他答案。Could I use...?请求我使用的许可，须识别I与you的角色。",
+      "option_reviews": {
+        "A": "I是拟使用者，不是要求you来使用。",
+        "B": "这是许可请求，不是过去完成报告。",
+        "C": "句中不问价格，而问能否使用。",
+        "D": "Could I use...?请求我使用的许可，须识别I与you的角色。"
+      },
+      "checks": {
+        "context_sufficient": true,
+        "unique_answer": true,
+        "explanation_consistent": true,
+        "answer_supported": true
+      }
+    },
+    {
+      "id": "6dbf2536-651f-5c65-b541-618c0a8c8bcc",
+      "batch_item_id": "P2-402",
+      "fingerprint": "7d4e3042ffabd0cfcc67865b955f2cc0ef8e3372044c33700fb23b2a17ceb047",
+      "checked_answer": "A",
+      "reason": "已逐题阅读及代入全部选项，核对分词、助动词、语态角色、经历/持续、否定与时间短语范围；不靠关键词口诀制造排他答案。would love to承接join our picnic这一动作邀请，随后询问时间。",
+      "option_reviews": {
+        "A": "would love to承接join our picnic这一动作邀请，随后询问时间。",
+        "B": "回应成饮品提供，没有表达参加野餐的意愿。",
+        "C": "给定愿意参加，不应表达不能参加。",
+        "D": "这是所属回答，与活动邀请不匹配。"
+      },
+      "checks": {
+        "context_sufficient": true,
+        "unique_answer": true,
+        "explanation_consistent": true,
+        "answer_supported": true
+      }
+    },
+    {
+      "id": "96558748-d82c-543b-914e-01fed9cbc110",
+      "batch_item_id": "P2-403",
+      "fingerprint": "57c4c20d82fddd28a5fe62ba3ccfa9f12aeeac33259a1beac52915982eafa219",
+      "checked_answer": "正确",
+      "reason": "已逐题阅读及代入全部选项，核对分词、助动词、语态角色、经历/持续、否定与时间短语范围；不靠关键词口诀制造排他答案。礼貌取决于关系、语境、语调与please等，could较委婉的常见倾向不把can全部排除。",
+      "option_reviews": {},
+      "checks": {
+        "context_sufficient": true,
+        "unique_answer": true,
+        "explanation_consistent": true,
+        "answer_supported": true
+      }
+    },
+    {
+      "id": "68540eb6-5a3c-5849-b401-77cadfbbc0fa",
+      "batch_item_id": "P2-404",
+      "fingerprint": "7bdefea531595874948501edf3dbf325a3dd726524c1c7760556ddc7a7eead57",
+      "checked_answer": "B",
+      "reason": "已逐题阅读及代入全部选项，核对分词、助动词、语态角色、经历/持续、否定与时间短语范围；不靠关键词口诀制造排他答案。年龄框架与第一人称叙述表明过去能力，不能看到could就一律按礼貌请求。",
+      "option_reviews": {
+        "A": "主语I和年龄框架是在报告过去能力，不是Could you请求。",
+        "B": "年龄框架与第一人称叙述表明过去能力，不能看到could就一律按礼貌请求。",
+        "C": "At the age of six在本句过去回顾中非未来安排。",
+        "D": "I是能力主体，pool为地点对象。"
+      },
+      "checks": {
+        "context_sufficient": true,
+        "unique_answer": true,
+        "explanation_consistent": true,
+        "answer_supported": true
+      }
+    },
+    {
+      "id": "830fd384-f1d0-5b0b-b25b-89641c4c728c",
+      "batch_item_id": "P2-405",
+      "fingerprint": "1860daf6b52c150a2c31bded8bb63761b66c56f022960ea1c40faa58ea4b9b7e",
+      "checked_answer": "C",
+      "reason": "已逐题阅读及代入全部选项，核对分词、助动词、语态角色、经历/持续、否定与时间短语范围；不靠关键词口诀制造排他答案。would like为礼貌表达想要，like在would后保持原形。",
+      "option_reviews": {
+        "A": "would后like用原形，不加s。",
+        "B": "would后直接like，不在两者间加to。",
+        "C": "would like为礼貌表达想要，like在would后保持原形。",
+        "D": "liked不是would后本题所需原形。"
+      },
+      "checks": {
+        "context_sufficient": true,
+        "unique_answer": true,
+        "explanation_consistent": true,
+        "answer_supported": true
+      }
+    },
+    {
+      "id": "15d0d294-ec19-5b69-b5b2-3949d86f81a2",
+      "batch_item_id": "P2-406",
+      "fingerprint": "98a9ffc89aa3cb51cb7769edaade92e24db3b03d029464cb7ef68853f6b4bd46",
+      "checked_answer": "D",
+      "reason": "已逐题阅读及代入全部选项，核对分词、助动词、语态角色、经历/持续、否定与时间短语范围；不靠关键词口诀制造排他答案。have chosen采用助动词have与chosen过去分词，区别chose一般过去。",
+      "option_reviews": {
+        "A": "chose为过去式，完成式需chosen分词。",
+        "B": "这是过去进行式，不是现在完成式。",
+        "C": "完成结构has后需chosen，不用原形choose。",
+        "D": "have chosen采用助动词have与chosen过去分词，区别chose一般过去。"
+      },
+      "checks": {
+        "context_sufficient": true,
+        "unique_answer": true,
+        "explanation_consistent": true,
+        "answer_supported": true
+      }
+    },
+    {
+      "id": "8670a8b2-2b10-5f36-9bd5-e7a6978300fa",
+      "batch_item_id": "P2-407",
+      "fingerprint": "472174b07339c73602b444ad48620522cfe22005bd400c5d538ae108f0a8592a",
+      "checked_answer": "A",
+      "reason": "已逐题阅读及代入全部选项，核对分词、助动词、语态角色、经历/持续、否定与时间短语范围；不靠关键词口诀制造排他答案。twice统计截至现在的访问经历，不额外推断具体过去日期或下一次安排。",
+      "option_reviews": {
+        "A": "twice统计截至现在的访问经历，不额外推断具体过去日期或下一次安排。",
+        "B": "句子没有指定昨天这一过去时间。",
+        "C": "次数经历不保证未来计划。",
+        "D": "visited是have后的分词，不是名词主语。"
+      },
+      "checks": {
+        "context_sufficient": true,
+        "unique_answer": true,
+        "explanation_consistent": true,
+        "answer_supported": true
+      }
+    },
+    {
+      "id": "ff95709c-f134-5f60-b17a-2d5156dbabd9",
+      "batch_item_id": "P2-408",
+      "fingerprint": "0d2b10c954c637103330eecddd190a0eb2d2c794f343ab20dd42c9f2cd07434f",
+      "checked_answer": "B",
+      "reason": "已逐题阅读及代入全部选项，核对分词、助动词、语态角色、经历/持续、否定与时间短语范围；不靠关键词口诀制造排他答案。two artists为复数，助动词have后接finished，不能机械给分词加三单s。",
+      "option_reviews": {
+        "A": "复数artists用have，不用has。",
+        "B": "two artists为复数，助动词have后接finished，不能机械给分词加三单s。",
+        "C": "have后用finished过去分词，不用三单finishes。",
+        "D": "完成结构需finished，不用finish原形。"
+      },
+      "checks": {
+        "context_sufficient": true,
+        "unique_answer": true,
+        "explanation_consistent": true,
+        "answer_supported": true
+      }
+    },
+    {
+      "id": "d7dd0bdc-5d0e-5b0d-af22-6ad898947d09",
+      "batch_item_id": "P2-409",
+      "fingerprint": "bc046227c08d348a42c67422f04f111ec1a25cda2825c705a6794041372caa98",
+      "checked_answer": "C",
+      "reason": "已逐题阅读及代入全部选项，核对分词、助动词、语态角色、经历/持续、否定与时间短语范围；不靠关键词口诀制造排他答案。known这一状态从过去开始并持续到现在，是完成时的重要用途。",
+      "option_reviews": {
+        "A": "与明确至今仍相识的语境冲突。",
+        "B": "完成时也可表达持续状态，不都表示终结。",
+        "C": "known这一状态从过去开始并持续到现在，是完成时的重要用途。",
+        "D": "have known在此回看已持续三年，不是未来首次见面。"
+      },
+      "checks": {
+        "context_sufficient": true,
+        "unique_answer": true,
+        "explanation_consistent": true,
+        "answer_supported": true
+      }
+    },
+    {
+      "id": "c4b3dec7-2c94-5c35-a68b-5331e8466e17",
+      "batch_item_id": "P2-410",
+      "fingerprint": "3b4413d1073d7122e2fe8ec252ab645f044d571b0f890e8007d6811e298d66d6",
+      "checked_answer": "D",
+      "reason": "已逐题阅读及代入全部选项，核对分词、助动词、语态角色、经历/持续、否定与时间短语范围；不靠关键词口诀制造排他答案。经历与当前记忆是不同信息，可以看过却忘记部分内容。",
+      "option_reviews": {
+        "A": "看过不等于永远记得全部情节。",
+        "B": "记忆遗失不取消过去经历。",
+        "C": "两组完成结构可并列，不要求seen改为简单过去形式。",
+        "D": "经历与当前记忆是不同信息，可以看过却忘记部分内容。"
+      },
+      "checks": {
+        "context_sufficient": true,
+        "unique_answer": true,
+        "explanation_consistent": true,
+        "answer_supported": true
+      }
+    },
+    {
+      "id": "08e9b499-1bf6-54a0-8566-83020feb0566",
+      "batch_item_id": "P2-411",
+      "fingerprint": "c7193b4f02c1867b1f75902a45ed42c450097cd53b4818f87f12a56b622a5cce",
+      "checked_answer": "错误",
+      "reason": "已逐题阅读及代入全部选项，核对分词、助动词、语态角色、经历/持续、否定与时间短语范围；不靠关键词口诀制造排他答案。现在完成可叙述截至现在的经历；have lived在这里说明先后住过两城，不保证此刻同时住在两地。动词能表持续不等于每次都只能持续读法。",
+      "option_reviews": {},
+      "checks": {
+        "context_sufficient": true,
+        "unique_answer": true,
+        "explanation_consistent": true,
+        "answer_supported": true
+      }
+    },
+    {
+      "id": "084aec28-d7f3-53f8-8344-fd360cfebaf6",
+      "batch_item_id": "P2-412",
+      "fingerprint": "de7b1eff73aedf4d881cee99cfadb215681291af19663be9b38ffb2f1082438a",
+      "checked_answer": "A",
+      "reason": "已逐题阅读及代入全部选项，核对分词、助动词、语态角色、经历/持续、否定与时间短语范围；不靠关键词口诀制造排他答案。事件发生在昨天而影响仍在，两项时间信息可共存。不能把现实影响当作唯一时态开关。",
+      "option_reviews": {
+        "A": "事件发生在昨天而影响仍在，两项时间信息可共存。不能把现实影响当作唯一时态开关。",
+        "B": "现实影响不排除过去叙述；同次事件的yesterday不直接这样配普通现在完成。",
+        "C": "不同分句可谈过去原因和现在后果。",
+        "D": "now定位后果，不重写已给损坏日期。"
+      },
+      "checks": {
+        "context_sufficient": true,
+        "unique_answer": true,
+        "explanation_consistent": true,
+        "answer_supported": true
+      }
+    },
+    {
+      "id": "528e4d75-ab38-564b-ada9-6667f99fe813",
+      "batch_item_id": "P2-413",
+      "fingerprint": "36ca7e7c882194d5ec44afd1176d3f0a929329af3de10f17d2cb2cd9b4337015",
+      "checked_answer": "B",
+      "reason": "已逐题阅读及代入全部选项，核对分词、助动词、语态角色、经历/持续、否定与时间短语范围；不靠关键词口诀制造排他答案。外层对话话题相关，不等于每句必须相同时态；经历问题可继续追问或回答过去细节。",
+      "option_reviews": {
+        "A": "具体已结束的过去时间可用一般过去回应。",
+        "B": "外层对话话题相关，不等于每句必须相同时态；经历问题可继续追问或回答过去细节。",
+        "C": "去年秋天是过去定位，非将来。",
+        "D": "可以补充经历的具体时间，语境自然衔接。"
+      },
+      "checks": {
+        "context_sufficient": true,
+        "unique_answer": true,
+        "explanation_consistent": true,
+        "answer_supported": true
+      }
+    },
+    {
+      "id": "7d0fda2c-7627-52c3-83a1-d65d16edbcb3",
+      "batch_item_id": "P2-414",
+      "fingerprint": "4f7f3d7e203138d68139a5a5cf037c6919edaa06469cec7e8ddfa77be3d85f30",
+      "checked_answer": "C",
+      "reason": "已逐题阅读及代入全部选项，核对分词、助动词、语态角色、经历/持续、否定与时间短语范围；不靠关键词口诀制造排他答案。have在本句是完成助动词，roof是repair的对象。",
+      "option_reviews": {
+        "A": "repaired在此为分词，不是被拥有物品名词。",
+        "B": "助动词have不充当名词复数标记。",
+        "C": "have在本句是完成助动词，roof是repair的对象。",
+        "D": "此处实际用过去分词repaired。"
+      },
+      "checks": {
+        "context_sufficient": true,
+        "unique_answer": true,
+        "explanation_consistent": true,
+        "answer_supported": true
+      }
+    },
+    {
+      "id": "89630e1f-f476-5b4f-a540-cfad0848b2f0",
+      "batch_item_id": "P2-415",
+      "fingerprint": "a05d7d4e05d5a1c45a0b571931f920745f0d45389f96e0b5c37984f6698a701f",
+      "checked_answer": "D",
+      "reason": "已逐题阅读及代入全部选项，核对分词、助动词、语态角色、经历/持续、否定与时间短语范围；不靠关键词口诀制造排他答案。当前找不到且已出发未回，典型用has gone to；选项不以可成立的been经历与gone强造无语境二选一。",
+      "option_reviews": {
+        "A": "从未去过与刚去且未回的信息不符。",
+        "B": "与此刻尚未返回相矛盾。",
+        "C": "过去式与next year构成给定语境下时间冲突。",
+        "D": "当前找不到且已出发未回，典型用has gone to；选项不以可成立的been经历与gone强造无语境二选一。"
+      },
+      "checks": {
+        "context_sufficient": true,
+        "unique_answer": true,
+        "explanation_consistent": true,
+        "answer_supported": true
+      }
+    },
+    {
+      "id": "43b5e563-c7ee-533b-93f5-9f669dc1780d",
+      "batch_item_id": "P2-416",
+      "fingerprint": "962daa4804b7d1b760ccede6d1eb3b71f96a7004ce01816790f1057b2222d791",
+      "checked_answer": "A",
+      "reason": "已逐题阅读及代入全部选项，核对分词、助动词、语态角色、经历/持续、否定与时间短语范围；不靠关键词口诀制造排他答案。依据已给She has written可确定’s为has，不只是凭任何过去分词就盲猜。",
+      "option_reviews": {
+        "A": "依据已给She has written可确定’s为has，不只是凭任何过去分词就盲猜。",
+        "B": "本题已给完整完成句，is written three invitations不能保留该结构。",
+        "C": "does不能按’s缩写且不能这样接written。",
+        "D": "was不按本题’s展开，且改变已给完整结构。"
+      },
+      "checks": {
+        "context_sufficient": true,
+        "unique_answer": true,
+        "explanation_consistent": true,
+        "answer_supported": true
+      }
+    },
+    {
+      "id": "47ba7a91-6c77-571e-ad54-1ab56de91ea8",
+      "batch_item_id": "P2-417",
+      "fingerprint": "12c6a4f8e3d8300a3f730f72ac52922fec4e025b3abcb6d66e954c3d48842caa",
+      "checked_answer": "B",
+      "reason": "已逐题阅读及代入全部选项，核对分词、助动词、语态角色、经历/持续、否定与时间短语范围；不靠关键词口诀制造排他答案。has置于the team之前，found the missing map保持不变。",
+      "option_reviews": {
+        "A": "已有has完成助动词，不再叠加Does。",
+        "B": "has置于the team之前，found the missing map保持不变。",
+        "C": "find需保留found过去分词。",
+        "D": "交换主语与对象，改变原事件。"
+      },
+      "checks": {
+        "context_sufficient": true,
+        "unique_answer": true,
+        "explanation_consistent": true,
+        "answer_supported": true
+      }
+    },
+    {
+      "id": "ee4d728a-1439-50a5-8901-1d68c64f5bd9",
+      "batch_item_id": "P2-418",
+      "fingerprint": "384779f4aa6949cdeb6ba680b0e9ec898f5aef34901edd1a2238a8d7df9cbb41",
+      "checked_answer": "Has",
+      "reason": "已逐题阅读及代入全部选项，核对分词、助动词、语态角色、经历/持续、否定与时间短语范围；不靠关键词口诀制造排他答案。she为第三人称单数，完成疑问把has放在主语前；后面的finished为分词。",
+      "option_reviews": {},
+      "checks": {
+        "context_sufficient": true,
+        "unique_answer": true,
+        "explanation_consistent": true,
+        "answer_supported": true
+      }
+    },
+    {
+      "id": "f4652d68-0304-5a1f-bcf6-bc57809c581c",
+      "batch_item_id": "P2-419",
+      "fingerprint": "288e3502124dd57cd69fdcc60079d56a1a7cf9c2ca264ab921f402ed8a269101",
+      "checked_answer": "C",
+      "reason": "已逐题阅读及代入全部选项，核对分词、助动词、语态角色、经历/持续、否定与时间短语范围；不靠关键词口诀制造排他答案。not arrived yet说明到现在未到，不能推出未来永远不来。",
+      "option_reviews": {
+        "A": "not yet不保证永不发生，只说明目前尚未。",
+        "B": "与have not arrived相反。",
+        "C": "not arrived yet说明到现在未到，不能推出未来永远不来。",
+        "D": "yet为本句时间副词，不是主语人名。"
+      },
+      "checks": {
+        "context_sufficient": true,
+        "unique_answer": true,
+        "explanation_consistent": true,
+        "answer_supported": true
+      }
+    },
+    {
+      "id": "9f9d59a4-c1cd-5d9f-86cf-5a4fbf4be5fe",
+      "batch_item_id": "P2-420",
+      "fingerprint": "9761a5bf8ae06b3a5626a12a185418d50e966feb894f5275d5ead7ee0c81c494",
+      "checked_answer": "D",
+      "reason": "已逐题阅读及代入全部选项，核对分词、助动词、语态角色、经历/持续、否定与时间短语范围；不靠关键词口诀制造排他答案。already的常见肯定分布不是禁止疑问的规则，给定语境足以支持惊讶读法。",
+      "option_reviews": {
+        "A": "已有说明的惊讶或确认语境可用already。",
+        "B": "already与finished询问已完成，不是never的含义。",
+        "C": "have后完成结构仍需finished分词。",
+        "D": "already的常见肯定分布不是禁止疑问的规则，给定语境足以支持惊讶读法。"
+      },
+      "checks": {
+        "context_sufficient": true,
+        "unique_answer": true,
+        "explanation_consistent": true,
+        "answer_supported": true
+      }
+    },
+    {
+      "id": "b9166fb1-b999-50c5-a253-6cb4fd687bf3",
+      "batch_item_id": "P2-421",
+      "fingerprint": "b819a33cf8c3e09c9e443cfa0535ba8bd89729437458210704de7296d176bc01",
+      "checked_answer": "正确",
+      "reason": "已逐题阅读及代入全部选项，核对分词、助动词、语态角色、经历/持续、否定与时间短语范围；不靠关键词口诀制造排他答案。never疑问可核实或惊讶确认从未经历，不应只按普通经历问句常用ever就把never排除。",
+      "option_reviews": {},
+      "checks": {
+        "context_sufficient": true,
+        "unique_answer": true,
+        "explanation_consistent": true,
+        "answer_supported": true
+      }
+    },
+    {
+      "id": "328f1441-75a8-5091-8245-8fc2da828bc1",
+      "batch_item_id": "P2-422",
+      "fingerprint": "a6d29922f24438e2224ba60fbf550b1da84e4a4f68f5ffadcdd71fb69bb4216c",
+      "checked_answer": "A",
+      "reason": "已逐题阅读及代入全部选项，核对分词、助动词、语态角色、经历/持续、否定与时间短语范围；不靠关键词口诀制造排他答案。never表示截至现在无一次此类经历，骑骆驼的未来计划不能替代已有经历。",
+      "option_reviews": {
+        "A": "never表示截至现在无一次此类经历，骑骆驼的未来计划不能替代已有经历。",
+        "B": "这明确有三次，反转从未的事实。",
+        "C": "这说今天已经骑过，不是一次也没有。",
+        "D": "未来计划不能证明过去至今已有经历。"
+      },
+      "checks": {
+        "context_sufficient": true,
+        "unique_answer": true,
+        "explanation_consistent": true,
+        "answer_supported": true
+      }
+    },
+    {
+      "id": "535ecfe9-9d08-5f88-bef3-facca12024d2",
+      "batch_item_id": "P2-423",
+      "fingerprint": "63b55c5256c4d2d3964e1541bf4ca0f0588117dfb1099d1a1de5a8f4f971726b",
+      "checked_answer": "B",
+      "reason": "已逐题阅读及代入全部选项，核对分词、助动词、语态角色、经历/持续、否定与时间短语范围；不靠关键词口诀制造排他答案。have never told表达截至现在一次也未说谎；题目限定普通中性意义，不讨论特殊否定never。",
+      "option_reviews": {
+        "A": "普通从未不叠not never；该重叠可能改变逻辑意义。",
+        "B": "have never told表达截至现在一次也未说谎；题目限定普通中性意义，不讨论特殊否定never。",
+        "C": "这表示已经说过，不是从未。",
+        "D": "这表示每天发生，反转从未。"
+      },
+      "checks": {
+        "context_sufficient": true,
+        "unique_answer": true,
+        "explanation_consistent": true,
+        "answer_supported": true
+      }
+    },
+    {
+      "id": "074875e4-a4e3-5ddb-bc71-b241c09ad1a7",
+      "batch_item_id": "P2-424",
+      "fingerprint": "85706a0a92caed3618210321161593a899a2e8dd5357afd5dc0adc0dfb24736f",
+      "checked_answer": "C",
+      "reason": "已逐题阅读及代入全部选项，核对分词、助动词、语态角色、经历/持续、否定与时间短语范围；不靠关键词口诀制造排他答案。for five months给已持续的长度，不自动给具体起点或未来承诺。",
+      "option_reviews": {
+        "A": "起点通常由since加日期等表达，five months为时长。",
+        "B": "时长短语不命名主语。",
+        "C": "for five months给已持续的长度，不自动给具体起点或未来承诺。",
+        "D": "已持续多久不保证未来持续同样时长。"
+      },
+      "checks": {
+        "context_sufficient": true,
+        "unique_answer": true,
+        "explanation_consistent": true,
+        "answer_supported": true
+      }
+    },
+    {
+      "id": "0a8feaba-1cae-5b26-bc35-e67f0068b177",
+      "batch_item_id": "P2-425",
+      "fingerprint": "9a162cabc5aaadee0745cc2270ad9e21cb213ff8d05d914829102504058cfe25",
+      "checked_answer": "D",
+      "reason": "已逐题阅读及代入全部选项，核对分词、助动词、语态角色、经历/持续、否定与时间短语范围；不靠关键词口诀制造排他答案。since I arrived用到达的过去事件定位状态起点；for则通常接时长。",
+      "option_reviews": {
+        "A": "for不能直接接I arrived这段有限从句来表达时间起点。",
+        "B": "three hours是时长，不是本题since所需起点。",
+        "C": "给定已到达并持续至今，不把明天当已开始的过去起点。",
+        "D": "since I arrived用到达的过去事件定位状态起点；for则通常接时长。"
+      },
+      "checks": {
+        "context_sufficient": true,
+        "unique_answer": true,
+        "explanation_consistent": true,
+        "answer_supported": true
+      }
+    },
+    {
+      "id": "0b5ad88e-6ae7-5578-ac0c-820cd11280da",
+      "batch_item_id": "P2-426",
+      "fingerprint": "5974edf535910a01ebcbf9938306155b2a301cbe6d894d5c4d140f6938611021",
+      "checked_answer": "正确",
+      "reason": "已逐题阅读及代入全部选项，核对分词、助动词、语态角色、经历/持续、否定与时间短语范围；不靠关键词口诀制造排他答案。for给过去停留的时长，last month定位过去已结束场景；for不独占完成式。",
+      "option_reviews": {},
+      "checks": {
+        "context_sufficient": true,
+        "unique_answer": true,
+        "explanation_consistent": true,
+        "answer_supported": true
+      }
+    },
+    {
+      "id": "0e09484f-9dcc-567b-8e92-63318a19c099",
+      "batch_item_id": "P2-427",
+      "fingerprint": "ed8a4346ded756b8a73056eb8962c8e2a8a122673bb03e48d121b45645049b3d",
+      "checked_answer": "A",
+      "reason": "已逐题阅读及代入全部选项，核对分词、助动词、语态角色、经历/持续、否定与时间短语范围；不靠关键词口诀制造排他答案。明确周年时间线下，从2023年10月25日到2026年同日为三年，since接实际起点。",
+      "option_reviews": {
+        "A": "明确周年时间线下，从2023年10月25日到2026年同日为三年，since接实际起点。",
+        "B": "把起点改成今天，不能保留已持续三年。",
+        "C": "since后不直接用本题时长three years作起点。",
+        "D": "for后日期不能表达本题起点关系。"
+      },
+      "checks": {
+        "context_sufficient": true,
+        "unique_answer": true,
+        "explanation_consistent": true,
+        "answer_supported": true
+      }
+    },
+    {
+      "id": "f16c74ef-bed8-5b8e-908d-f816bb8867a8",
+      "batch_item_id": "P2-428",
+      "fingerprint": "987afd2866c7875b243ed0b1adb9aa4449ea8dd0f8aed18a04a69d00244a002f",
+      "checked_answer": "since",
+      "reason": "已逐题阅读及代入全部选项，核对分词、助动词、语态角色、经历/持续、否定与时间短语范围；不靠关键词口诀制造排他答案。2021为起点年份，不是时长，在给定for/since范围用since。",
+      "option_reviews": {},
+      "checks": {
+        "context_sufficient": true,
+        "unique_answer": true,
+        "explanation_consistent": true,
+        "answer_supported": true
+      }
+    },
+    {
+      "id": "271a75e8-199e-5e5b-b52a-0cdbd38550c9",
+      "batch_item_id": "P2-429",
+      "fingerprint": "6dcc0906850e64a62c7404b041ff2333c1e7c6cd799cf2c9d0d960017902c15e",
+      "checked_answer": "B",
+      "reason": "已逐题阅读及代入全部选项，核对分词、助动词、语态角色、经历/持续、否定与时间短语范围；不靠关键词口诀制造排他答案。buy报告取得事件，have可表达持有状态，不能不看事实就相互等同。",
+      "option_reviews": {
+        "A": "buy有bought等形式，分类不取消变化。",
+        "B": "buy报告取得事件，have可表达持有状态，不能不看事实就相互等同。",
+        "C": "持续状态可延续到现在。",
+        "D": "同一词条可有不同用途，不能忽略语境。"
+      },
+      "checks": {
+        "context_sufficient": true,
+        "unique_answer": true,
+        "explanation_consistent": true,
+        "answer_supported": true
+      }
+    },
+    {
+      "id": "e22e3aa3-7ee8-5a70-be35-49c5777f7cfc",
+      "batch_item_id": "P2-430",
+      "fingerprint": "a79bab49e7253d90c4755937c5f7748f76ac9e44153eb4be8114e60abb4b9609",
+      "checked_answer": "C",
+      "reason": "已逐题阅读及代入全部选项，核对分词、助动词、语态角色、经历/持续、否定与时间短语范围；不靠关键词口诀制造排他答案。for a week衡量没有购买发生的期间，与have bought同一物品一直买一周的错误理解不同。",
+      "option_reviews": {
+        "A": "否定范围说明未发生购买，不是购买动作持续。",
+        "B": "句子不谈识字计划，也不把for解释成未来起点。",
+        "C": "for a week衡量没有购买发生的期间，与have bought同一物品一直买一周的错误理解不同。",
+        "D": "未发生事件可以以时段衡量，不能把肯定动作限制扩大。"
+      },
+      "checks": {
+        "context_sufficient": true,
+        "unique_answer": true,
+        "explanation_consistent": true,
+        "answer_supported": true
+      }
+    },
+    {
+      "id": "4d46b0e1-9eea-5f1d-b096-c84c2b770968",
+      "batch_item_id": "P2-431",
+      "fingerprint": "40ba17d85167633e974e36b7e25bf8c855a9da0fe17758eaa6dd456514ccbc65",
+      "checked_answer": "错误",
+      "reason": "已逐题阅读及代入全部选项，核对分词、助动词、语态角色、经历/持续、否定与时间短语范围；不靠关键词口诀制造排他答案。卖掉后已不再持续持有，完成持续表达改变事实；事件转状态需要从当时到现在未变的条件。",
+      "option_reviews": {},
+      "checks": {
+        "context_sufficient": true,
+        "unique_answer": true,
+        "explanation_consistent": true,
+        "answer_supported": true
+      }
+    },
+    {
+      "id": "d4edb72b-43ea-59b8-a335-aa0ee23cebd9",
+      "batch_item_id": "P2-432",
+      "fingerprint": "1189bb04257db1e901084903157fbfe57cc934b97671d1a9fcc46d362b0157af",
+      "checked_answer": "D",
+      "reason": "已逐题阅读及代入全部选项，核对分词、助动词、语态角色、经历/持续、否定与时间短语范围；不靠关键词口诀制造排他答案。since限定统计期间，four times明确反复事件，不能把它误成一次动作持续。",
+      "option_reviews": {
+        "A": "次数可分布在since起点后的期间，不要求同时。",
+        "B": "反复累计事件可用since期间框架。",
+        "C": "参观次数不保证当前地点或居住关系。",
+        "D": "since限定统计期间，four times明确反复事件，不能把它误成一次动作持续。"
+      },
+      "checks": {
+        "context_sufficient": true,
+        "unique_answer": true,
+        "explanation_consistent": true,
+        "answer_supported": true
+      }
+    },
+    {
+      "id": "ef15f4fb-3e3e-5f2e-938a-f8b5201e79d2",
+      "batch_item_id": "P2-433",
+      "fingerprint": "eaa952860394c8be30ad32b89226f3311a193cc1bdae7206ca9937a470824d0d",
+      "checked_answer": "A",
+      "reason": "已逐题阅读及代入全部选项，核对分词、助动词、语态角色、经历/持续、否定与时间短语范围；不靠关键词口诀制造排他答案。给定一直未退会才支持has been a member for two years，保留Ira与choir角色。",
+      "option_reviews": {
+        "A": "给定一直未退会才支持has been a member for two years，保留Ira与choir角色。",
+        "B": "把一次加入事件硬当持续成员状态，未采用目标状态表达。",
+        "C": "改成仅昨天，丢失两年持续至今的信息。",
+        "D": "颠倒成员与组织关系。"
+      },
+      "checks": {
+        "context_sufficient": true,
+        "unique_answer": true,
+        "explanation_consistent": true,
+        "answer_supported": true
+      }
+    },
+    {
+      "id": "5a7a9fa0-158f-5e41-9d06-33635e7cce6d",
+      "batch_item_id": "P2-434",
+      "fingerprint": "49898fd33f001fe50875de13e6eb39d665742d6099549222fdbc510574e1462c",
+      "checked_answer": "B",
+      "reason": "已逐题阅读及代入全部选项，核对分词、助动词、语态角色、经历/持续、否定与时间短语范围；不靠关键词口诀制造排他答案。共同分词painting表示过程，is/was区分这两组的时间视点。",
+      "option_reviews": {
+        "A": "共同的painting不足以区分，需要看is/was。",
+        "B": "共同分词painting表示过程，is/was区分这两组的时间视点。",
+        "C": "字母数量不表示该句时间视点。",
+        "D": "宾语可相同，不能代替有限动词形式。"
+      },
+      "checks": {
+        "context_sufficient": true,
+        "unique_answer": true,
+        "explanation_consistent": true,
+        "answer_supported": true
+      }
+    },
+    {
+      "id": "92364fbb-4cf4-54bb-891c-380aa4a8a583",
+      "batch_item_id": "P2-435",
+      "fingerprint": "fdcce759d4677635e199d329b2925cb2b03d54e98328374cf0671684e00fc38e",
+      "checked_answer": "C",
+      "reason": "已逐题阅读及代入全部选项，核对分词、助动词、语态角色、经历/持续、否定与时间短语范围；不靠关键词口诀制造排他答案。该句read为有限过去式，yesterday定位过去；完成某件事的日常说法与过去完成时术语不同。",
+      "option_reviews": {
+        "A": "过去完成结构通常需had加过去分词，本句没有had。",
+        "B": "本句没有have/has，不凭同形分词判完成结构。",
+        "C": "该句read为有限过去式，yesterday定位过去；完成某件事的日常说法与过去完成时术语不同。",
+        "D": "句中没有am/is/are reading，篇幅不决定结构。"
+      },
+      "checks": {
+        "context_sufficient": true,
+        "unique_answer": true,
+        "explanation_consistent": true,
+        "answer_supported": true
+      }
+    },
+    {
+      "id": "a279207e-9c32-5028-ad99-dfb85a15ea1a",
+      "batch_item_id": "P2-436",
+      "fingerprint": "0b06002c7a3ee913b37ff4493d3e857d01d211c8104a54ac649b1df6a5252e80",
+      "checked_answer": "D",
+      "reason": "已逐题阅读及代入全部选项，核对分词、助动词、语态角色、经历/持续、否定与时间短语范围；不靠关键词口诀制造排他答案。先找这次话语的时间起点：24日写下的tomorrow是25日。读者日期与原话日期不同，不能只看单个词就替换原指称。",
+      "option_reviews": {
+        "A": "直接引述保留原话的指称起点，不自动随阅读日期更新。",
+        "B": "will不把明天反转为昨天。",
+        "C": "will可与tomorrow配合，且原话日期明确足以定位。",
+        "D": "先找这次话语的时间起点：24日写下的tomorrow是25日。读者日期与原话日期不同，不能只看单个词就替换原指称。"
+      },
+      "checks": {
+        "context_sufficient": true,
+        "unique_answer": true,
+        "explanation_consistent": true,
+        "answer_supported": true
+      }
+    },
+    {
+      "id": "83e3725e-356f-5a32-aca7-594638ff17dc",
+      "batch_item_id": "P2-437",
+      "fingerprint": "b5a0a3480be438f6b8fadcbb1252e9ebb3bbeb790821cf4de22d849e95b09436",
+      "checked_answer": "A",
+      "reason": "已逐题阅读及代入全部选项，核对分词、助动词、语态角色、经历/持续、否定与时间短语范围；不靠关键词口诀制造排他答案。时间定位、说话视点与结构需共同判断，单个后果或日期词不足以替代。",
+      "option_reviews": {
+        "A": "时间定位、说话视点与结构需共同判断，单个后果或日期词不足以替代。",
+        "B": "过去式也可叙述仍有当前后果的事件。",
+        "C": "today内已结束的一次事件可用一般过去。",
+        "D": "也可能描述现在习惯、状态或过程，不能这样推断。"
+      },
+      "checks": {
+        "context_sufficient": true,
+        "unique_answer": true,
+        "explanation_consistent": true,
+        "answer_supported": true
+      }
+    },
+    {
+      "id": "ab06793e-61eb-5969-b751-169bdbe16e87",
+      "batch_item_id": "P2-438",
+      "fingerprint": "ab2ee43e97e04cbb51e75dc9f158f8157ade90bde65474b24a0bf84da9496ee5",
+      "checked_answer": "B",
+      "reason": "已逐题阅读及代入全部选项，核对分词、助动词、语态角色、经历/持续、否定与时间短语范围；不靠关键词口诀制造排他答案。this morning定位今天早上已发生的一次早餐，下午回忆可用had，不需要一律现在完成。",
+      "option_reviews": {
+        "A": "一般现在与明确昨天事件不符，且改了日期。",
+        "B": "this morning定位今天早上已发生的一次早餐，下午回忆可用had，不需要一律现在完成。",
+        "C": "给定早餐已在今早发生，不应改将来计划。",
+        "D": "tomorrow与给定已发生事件冲突。"
+      },
+      "checks": {
+        "context_sufficient": true,
+        "unique_answer": true,
+        "explanation_consistent": true,
+        "answer_supported": true
+      }
+    },
+    {
+      "id": "5573b9d5-da6c-5f8a-83f7-5a8d84b9d249",
+      "batch_item_id": "P2-439",
+      "fingerprint": "b6301cea8d14e7feda8be9a9f5cc6c3bf7ee3cd3e035a87a2bd8ab775399a6d3",
+      "checked_answer": "错误",
+      "reason": "已逐题阅读及代入全部选项，核对分词、助动词、语态角色、经历/持续、否定与时间短语范围；不靠关键词口诀制造排他答案。died报告过去事件，still grieves描述目前仍有的状态，原句可以成立；still不是强制完成式的按钮。",
+      "option_reviews": {},
+      "checks": {
+        "context_sufficient": true,
+        "unique_answer": true,
+        "explanation_consistent": true,
+        "answer_supported": true
+      }
+    },
+    {
+      "id": "09e7d706-d56b-59be-9e9c-dab0a5e74e99",
+      "batch_item_id": "P2-440",
+      "fingerprint": "6d645bd8b807d57e0de8c3660d6bc3cd891e9b93c9eed076a86154282b4740e0",
+      "checked_answer": "C",
+      "reason": "已逐题阅读及代入全部选项，核对分词、助动词、语态角色、经历/持续、否定与时间短语范围；不靠关键词口诀制造排他答案。先识别时间短语作用范围：in 2021在since从句内，主句从当时延续到现在。",
+      "option_reviews": {
+        "A": "该时间定位嵌入相遇事件，不是直接给主句同次完成事件加已结束日期。",
+        "B": "起点相遇可用过去式，不需改现在。",
+        "C": "先识别时间短语作用范围：in 2021在since从句内，主句从当时延续到现在。",
+        "D": "给定现在回看2021相遇并延续，不是未来计划。"
+      },
+      "checks": {
+        "context_sufficient": true,
+        "unique_answer": true,
+        "explanation_consistent": true,
+        "answer_supported": true
+      }
+    },
+    {
+      "id": "e54edead-8594-5463-b49a-9d14f61c9132",
+      "batch_item_id": "P2-441",
+      "fingerprint": "16083395cf443280e3cf098758dbd71bc5ed9d4a6c279bb91385fd0419e987a0",
+      "checked_answer": "D",
+      "reason": "已逐题阅读及代入全部选项，核对分词、助动词、语态角色、经历/持续、否定与时间短语范围；不靠关键词口诀制造排他答案。追问一次经历的过去时间可用When did you try it，动词恢复原形。",
+      "option_reviews": {
+        "A": "did后用try原形，不重复过去标记。",
+        "B": "have后不能用try原形构成完成结构。",
+        "C": "will后形式和将来/昨天时间均冲突。",
+        "D": "追问一次经历的过去时间可用When did you try it，动词恢复原形。"
+      },
+      "checks": {
+        "context_sufficient": true,
+        "unique_answer": true,
+        "explanation_consistent": true,
+        "answer_supported": true
+      }
+    },
+    {
+      "id": "9dbee16e-ba59-5dae-943e-ba9f9ddb8f19",
+      "batch_item_id": "P2-442",
+      "fingerprint": "3702efd599ef50588a06baa19cceaf1505e4df4677344624e5b602f6e1ca8b5e",
+      "checked_answer": "A",
+      "reason": "已逐题阅读及代入全部选项，核对分词、助动词、语态角色、经历/持续、否定与时间短语范围；不靠关键词口诀制造排他答案。现在进行可呈现暂时阶段，不把它压缩成只有说话瞬间的身体动作。",
+      "option_reviews": {
+        "A": "现在进行可呈现暂时阶段，不把它压缩成只有说话瞬间的身体动作。",
+        "B": "临时阶段不要求每秒物理位置都固定。",
+        "C": "staying with表示暂住相处关系，不是体内位置。",
+        "D": "给定当前this week为本周，不是固定十年前。"
+      },
+      "checks": {
+        "context_sufficient": true,
+        "unique_answer": true,
+        "explanation_consistent": true,
+        "answer_supported": true
+      }
+    },
+    {
+      "id": "ebd1fa7a-a3e4-5eaa-b8c9-4d40cf29b5e7",
+      "batch_item_id": "P2-443",
+      "fingerprint": "5220b12e64b9c01b4aeac3f656cfc6e46fa21b10b373ea33ff31303d1d02fb9f",
+      "checked_answer": "B",
+      "reason": "已逐题阅读及代入全部选项，核对分词、助动词、语态角色、经历/持续、否定与时间短语范围；不靠关键词口诀制造排他答案。安排进行式不只限物理移动，给定约定可用are meeting。",
+      "option_reviews": {
+        "A": "meeting等活动动词也可表达已安排的未来事件。",
+        "B": "安排进行式不只限物理移动，给定约定可用are meeting。",
+        "C": "tomorrow给未来时间，不是昨天。",
+        "D": "该结构需要有限be，删除会缺谓语结构。"
+      },
+      "checks": {
+        "context_sufficient": true,
+        "unique_answer": true,
+        "explanation_consistent": true,
+        "answer_supported": true
+      }
+    },
+    {
+      "id": "47c88e05-0dde-50a2-ab09-1fd599ea0511",
+      "batch_item_id": "P2-444",
+      "fingerprint": "1dde942d009542cea1b84662a3b1ba3a1b6ae0426ac25b5fcda55bc201109df1",
+      "checked_answer": "正确",
+      "reason": "已逐题阅读及代入全部选项，核对分词、助动词、语态角色、经历/持续、否定与时间短语范围；不靠关键词口诀制造排他答案。一般现在可叙述时刻表，现在进行也可表达未来安排；两种形式有交集，不宜无语境互设唯一正误。",
+      "option_reviews": {},
+      "checks": {
+        "context_sufficient": true,
+        "unique_answer": true,
+        "explanation_consistent": true,
+        "answer_supported": true
+      }
+    },
+    {
+      "id": "f6855f1d-95a7-54c1-8709-80ba9f9950e7",
+      "batch_item_id": "P2-445",
+      "fingerprint": "5724cb1271d1b5768974e03a18d694199ec03ff55ae26980a3faf98f0f8708a0",
+      "checked_answer": "C",
+      "reason": "已逐题阅读及代入全部选项，核对分词、助动词、语态角色、经历/持续、否定与时间短语范围；不靠关键词口诀制造排他答案。当前状态与当前动作不冲突，需分别按词义识别形式。",
+      "option_reviews": {
+        "A": "普通know认知状态不因now强制进行。",
+        "B": "状态与过程可同时存在，结构依含义不同。",
+        "C": "当前状态与当前动作不冲突，需分别按词义识别形式。",
+        "D": "检查班次不等于否定已经知道路线。"
+      },
+      "checks": {
+        "context_sufficient": true,
+        "unique_answer": true,
+        "explanation_consistent": true,
+        "answer_supported": true
+      }
+    },
+    {
+      "id": "00a8fc8f-aad9-59ce-a7fa-95a2cb41f3eb",
+      "batch_item_id": "P2-446",
+      "fingerprint": "5b2ffb3227ecdd6d8023d40db201e0449ae6530d2332501cf086087a1eefc4c3",
+      "checked_answer": "D",
+      "reason": "已逐题阅读及代入全部选项，核对分词、助动词、语态角色、经历/持续、否定与时间短语范围；不靠关键词口诀制造排他答案。一般现在呈现常态，进行式呈现本周临时安排或阶段，不能抹掉but后的变化。",
+      "option_reviews": {
+        "A": "习惯描述允许具体时期例外。",
+        "B": "from home明确地点，不能按习惯覆盖当前信息。",
+        "C": "各部分可分别谈通常与本周，不由一个时间词统治全句。",
+        "D": "一般现在呈现常态，进行式呈现本周临时安排或阶段，不能抹掉but后的变化。"
+      },
+      "checks": {
+        "context_sufficient": true,
+        "unique_answer": true,
+        "explanation_consistent": true,
+        "answer_supported": true
+      }
+    },
+    {
+      "id": "b173b7de-dbd0-503c-96cd-de09684ec924",
+      "batch_item_id": "P2-447",
+      "fingerprint": "3c0572bf2c74a4ad129caa1e1e31ef10cdf47cf6ef3e007eb714bcfd73c21344",
+      "checked_answer": "A",
+      "reason": "已逐题阅读及代入全部选项，核对分词、助动词、语态角色、经历/持续、否定与时间短语范围；不靠关键词口诀制造排他答案。一般过去用ate，have/has后用eaten，不能只按都是吃的意思互换。",
+      "option_reviews": {
+        "A": "一般过去用ate，have/has后用eaten，不能只按都是吃的意思互换。",
+        "B": "前句需有限过去式ate，完成式需eaten，不能对换。",
+        "C": "eating缺有限be，has后eats也不合完成结构。",
+        "D": "eats不合过去事件，has后eat不为分词。"
+      },
+      "checks": {
+        "context_sufficient": true,
+        "unique_answer": true,
+        "explanation_consistent": true,
+        "answer_supported": true
+      }
+    },
+    {
+      "id": "6045ec0e-1a39-5b76-b9b3-079e628407df",
+      "batch_item_id": "P2-448",
+      "fingerprint": "e9ac2d4361e466c5b6d961940802a7766bb40a7c506bc19560e44d1156bb327a",
+      "checked_answer": "B",
+      "reason": "已逐题阅读及代入全部选项，核对分词、助动词、语态角色、经历/持续、否定与时间短语范围；不靠关键词口诀制造排他答案。逐句识别时间与用途比把整段统一过去更准确。",
+      "option_reviews": {
+        "A": "后两句已有通常与明天框架，不强制由首句覆盖。",
+        "B": "逐句识别时间与用途比把整段统一过去更准确。",
+        "C": "will与tomorrow表达尚后续的计划，不是昨天结束。",
+        "D": "普通原形形式也可构成一般现在，不是没有时态。"
+      },
+      "checks": {
+        "context_sufficient": true,
+        "unique_answer": true,
+        "explanation_consistent": true,
+        "answer_supported": true
+      }
+    },
+    {
+      "id": "9cfddc3a-9e2b-5c3a-8e7c-38aa3572c3a6",
+      "batch_item_id": "P2-449",
+      "fingerprint": "c096aff0f2c091d9d2c240d88f2499fea0e317eb4053f111869739abb13a7ec9",
+      "checked_answer": "C",
+      "reason": "已逐题阅读及代入全部选项，核对分词、助动词、语态角色、经历/持续、否定与时间短语范围；不靠关键词口诀制造排他答案。every day给频率，不单独决定时间视点。",
+      "option_reviews": {
+        "A": "He walked every day when he was young可说过去习惯。",
+        "B": "时间单位不自动构成完成结构。",
+        "C": "every day给频率，不单独决定时间视点。",
+        "D": "重复频率可在过去或现在等不同框架中。"
+      },
+      "checks": {
+        "context_sufficient": true,
+        "unique_answer": true,
+        "explanation_consistent": true,
+        "answer_supported": true
+      }
+    },
+    {
+      "id": "ac043b8a-bdde-5df0-9e35-53207010f259",
+      "batch_item_id": "P2-450",
+      "fingerprint": "18bd91047c6b76fadab976a7e05534acc7927f5926f69fbab34fc9cbf60c0ffb",
+      "checked_answer": "D",
+      "reason": "已逐题阅读及代入全部选项，核对分词、助动词、语态角色、经历/持续、否定与时间短语范围；不靠关键词口诀制造排他答案。was后加not，eating与when you called保留，不转换成另一时间视点。",
+      "option_reviews": {
+        "A": "did not后不能直接接eating组成目标过去进行。",
+        "B": "保留进行式需eating。",
+        "C": "把两个过去部分改现在，改变要求。",
+        "D": "was后加not，eating与when you called保留，不转换成另一时间视点。"
+      },
+      "checks": {
+        "context_sufficient": true,
+        "unique_answer": true,
+        "explanation_consistent": true,
+        "answer_supported": true
+      }
+    },
+    {
+      "id": "119655d4-f18e-5adc-b497-0d63bee372a3",
+      "batch_item_id": "P2-451",
+      "fingerprint": "bcdb1ef1da0069ec0c2ba507528b6b2949e816a7562f8374b18af218505d2ed0",
+      "checked_answer": "doing",
+      "reason": "已逐题阅读及代入全部选项，核对分词、助动词、语态角色、经历/持续、否定与时间短语范围；不靠关键词口诀制造排他答案。现在进行结构is加ing，do的该形式为doing；done是过去分词，did为过去式。",
+      "option_reviews": {},
+      "checks": {
+        "context_sufficient": true,
+        "unique_answer": true,
+        "explanation_consistent": true,
+        "answer_supported": true
+      }
+    },
+    {
+      "id": "e5de8a51-d05e-57a3-a802-52a911e06fe1",
+      "batch_item_id": "P2-452",
+      "fingerprint": "35d1c2b2b4faf5651b8f00beb99d3ed75a68e1d2d1d9202ae43f99ec1aeeedfc",
+      "checked_answer": "A",
+      "reason": "已逐题阅读及代入全部选项，核对分词、助动词、语态角色、经历/持续、否定与时间短语范围；不靠关键词口诀制造排他答案。原形形状可在适当主语与结构中构成一般现在，需看句子整体。",
+      "option_reviews": {
+        "A": "原形形状可在适当主语与结构中构成一般现在，需看句子整体。",
+        "B": "一般现在第一人称可用play，不能只看词尾。",
+        "C": "play可在本句作一般现在谓语，不必改过去。",
+        "D": "动词形式不由时间状语名词的复数来决定。"
+      },
+      "checks": {
+        "context_sufficient": true,
+        "unique_answer": true,
+        "explanation_consistent": true,
+        "answer_supported": true
+      }
+    },
+    {
+      "id": "1b839130-9ccb-54d8-8855-d0d2dd486965",
+      "batch_item_id": "P2-453",
+      "fingerprint": "f02aefa158fcbc8ffa18d7020dda5af96f20b2a3bf6cd49ed39bb9ccb0e633b6",
+      "checked_answer": "B",
+      "reason": "已逐题阅读及代入全部选项，核对分词、助动词、语态角色、经历/持续、否定与时间短语范围；不靠关键词口诀制造排他答案。时间和过程视点是不同信息，后句was drawing把注意放在过去时点的进行背景。",
+      "option_reviews": {
+        "A": "同一过去框架仍可有事件与过程的不同视点。",
+        "B": "时间和过程视点是不同信息，后句was drawing把注意放在过去时点的进行背景。",
+        "C": "was加ing是过去进行，不是未来完成。",
+        "D": "map是绘制对象，两句都有draw的谓语内容。"
+      },
+      "checks": {
+        "context_sufficient": true,
+        "unique_answer": true,
+        "explanation_consistent": true,
+        "answer_supported": true
+      }
+    },
+    {
+      "id": "8972bdc3-1cc0-5a86-9892-41b8c387ba06",
+      "batch_item_id": "P2-454",
+      "fingerprint": "7e095df670df95ab0a265d6dd16f12943417b3c8e3b47d8b32f6d095817ca2a2",
+      "checked_answer": "C",
+      "reason": "已逐题阅读及代入全部选项，核对分词、助动词、语态角色、经历/持续、否定与时间短语范围；不靠关键词口诀制造排他答案。now定位当前，understand说明认知状态；仍需按意义而非关键词检查。",
+      "option_reviews": {
+        "A": "当前认知状态可用一般现在形式。",
+        "B": "现在形式不代表明天，语境也明确now。",
+        "C": "now定位当前，understand说明认知状态；仍需按意义而非关键词检查。",
+        "D": "rule为宾语，不把I主语自动改成They。"
+      },
+      "checks": {
+        "context_sufficient": true,
+        "unique_answer": true,
+        "explanation_consistent": true,
+        "answer_supported": true
+      }
+    },
+    {
+      "id": "4b3e92f9-da93-5c2d-9045-b38e908e7903",
+      "batch_item_id": "P2-455",
+      "fingerprint": "aba764883ee8289b634e8178a3d18a61cc1815aa1e436bc5b9ea5732aeb5ff47",
+      "checked_answer": "D",
+      "reason": "已逐题阅读及代入全部选项，核对分词、助动词、语态角色、经历/持续、否定与时间短语范围；不靠关键词口诀制造排他答案。术语不能代替具体结构与用途，持续到现在的状态也可使用完成式。",
+      "option_reviews": {
+        "A": "经历或持续表达不保证未来绝不再发生。",
+        "B": "已完成事件也可按过去时间框架用一般过去叙述。",
+        "C": "普通现在完成需要have/has加过去分词。",
+        "D": "术语不能代替具体结构与用途，持续到现在的状态也可使用完成式。"
+      },
+      "checks": {
+        "context_sufficient": true,
+        "unique_answer": true,
+        "explanation_consistent": true,
+        "answer_supported": true
+      }
+    },
+    {
+      "id": "62ae019f-c378-58d7-8482-33f7ba90629c",
+      "batch_item_id": "P2-456",
+      "fingerprint": "d18140b7ea6d37054c51ab07d58645cc97f130a33ff0daac07ac3c772cb988db",
+      "checked_answer": "A",
+      "reason": "已逐题阅读及代入全部选项，核对分词、助动词、语态角色、经历/持续、否定与时间短语范围；不靠关键词口诀制造排他答案。is eating为be加ing，has eaten为完成助动词加过去分词，结构清楚不同。",
+      "option_reviews": {
+        "A": "is eating为be加ing，has eaten为完成助动词加过去分词，结构清楚不同。",
+        "B": "词义相同不意味着有限结构相同。",
+        "C": "把is加ing与has加分词的标签对换。",
+        "D": "is和has分别参与构成过程与完成结构。"
+      },
+      "checks": {
+        "context_sufficient": true,
+        "unique_answer": true,
+        "explanation_consistent": true,
+        "answer_supported": true
+      }
+    },
+    {
+      "id": "3752d709-34ec-5d2c-9828-07ee3c051738",
+      "batch_item_id": "P2-457",
+      "fingerprint": "35e87b7ccc7369f57b68bfe0cb4feb44ea053151d303baf0688b5c283055a735",
+      "checked_answer": "错误",
+      "reason": "已逐题阅读及代入全部选项，核对分词、助动词、语态角色、经历/持续、否定与时间短语范围；不靠关键词口诀制造排他答案。教学取舍不等于语言只存在这几种形式；本课程简化框架不排除其他合法结构。",
+      "option_reviews": {},
+      "checks": {
+        "context_sufficient": true,
+        "unique_answer": true,
+        "explanation_consistent": true,
+        "answer_supported": true
+      }
+    },
+    {
+      "id": "437d4447-fa9e-570d-a9c7-26694527e543",
+      "batch_item_id": "P2-458",
+      "fingerprint": "fa15dead44b2113db0e545d10b8ea67bf7c6c4f3d5e68f7a4049c448a9459f7d",
+      "checked_answer": "B",
+      "reason": "已逐题阅读及代入全部选项，核对分词、助动词、语态角色、经历/持续、否定与时间短语范围；不靠关键词口诀制造排他答案。are与were区分当前与过去视点，listening共同表示过程。",
+      "option_reviews": {
+        "A": "目标进行结构都需listening而非原形listen。",
+        "B": "are与were区分当前与过去视点，listening共同表示过程。",
+        "C": "这是完成结构，不是本题两种进行式。",
+        "D": "这两项未构成be加ing结构。"
+      },
+      "checks": {
+        "context_sufficient": true,
+        "unique_answer": true,
+        "explanation_consistent": true,
+        "answer_supported": true
+      }
+    },
+    {
+      "id": "568c87c5-8ef2-5049-bf25-2b060a420615",
+      "batch_item_id": "P2-459",
+      "fingerprint": "efbe7cadf055db84780dcffd61c5acac9e3aabd750b3691767d14510e7ade592",
+      "checked_answer": "C",
+      "reason": "已逐题阅读及代入全部选项，核对分词、助动词、语态角色、经历/持续、否定与时间短语范围；不靠关键词口诀制造排他答案。Look引起注意，fits说明当前匹配状态；不能把口头提示当时态开关。",
+      "option_reviews": {
+        "A": "话语提示不决定后续每个动词的体。",
+        "B": "fits是三单现在形式，不是过去式。",
+        "C": "Look引起注意，fits说明当前匹配状态；不能把口头提示当时态开关。",
+        "D": "this key为单数，也不能机械把状态改进行。"
+      },
+      "checks": {
+        "context_sufficient": true,
+        "unique_answer": true,
+        "explanation_consistent": true,
+        "answer_supported": true
+      }
+    },
+    {
+      "id": "99d22340-c0c2-55b7-9878-5fb3536de5c6",
+      "batch_item_id": "P2-460",
+      "fingerprint": "25985a7412ad79774e1319f0bac1d7d84da2f40bbae3246041915594af15e976",
+      "checked_answer": "D",
+      "reason": "已逐题阅读及代入全部选项，核对分词、助动词、语态角色、经历/持续、否定与时间短语范围；不靠关键词口诀制造排他答案。现在进行和现在完成各在有限is/has后否定，非有限形式保留。",
+      "option_reviews": {
+        "A": "不能统一加did并保留分词，目标结构都被破坏。",
+        "B": "目标普通否定在有限is/has后加not，不按此顺序。",
+        "C": "ing与过去分词都不应在本题改成work原形。",
+        "D": "现在进行和现在完成各在有限is/has后否定，非有限形式保留。"
+      },
+      "checks": {
+        "context_sufficient": true,
+        "unique_answer": true,
+        "explanation_consistent": true,
+        "answer_supported": true
+      }
+    },
+    {
+      "id": "21e48e44-2974-54dc-8f4b-b5cf301bc48d",
+      "batch_item_id": "P2-461",
+      "fingerprint": "71f6a7cfb769fc8f90e8a70e4fd3a309f1cde642396f8845a9996a04ff6e1fb1",
+      "checked_answer": "A",
+      "reason": "已逐题阅读及代入全部选项，核对分词、助动词、语态角色、经历/持续、否定与时间短语范围；不靠关键词口诀制造排他答案。先定2019的过去框架，再读every day的重复频率，不由频率词反过来消除过去。",
+      "option_reviews": {
+        "A": "先定2019的过去框架，再读every day的重复频率，不由频率词反过来消除过去。",
+        "B": "频率可发生在过去，不能覆盖时间框架。",
+        "C": "过去习惯不保证当前习惯未变。",
+        "D": "2027相对给定当前日期为未来，不能解决过去叙述任务。"
+      },
+      "checks": {
+        "context_sufficient": true,
+        "unique_answer": true,
+        "explanation_consistent": true,
+        "answer_supported": true
+      }
+    },
+    {
+      "id": "314b5850-6fd6-5dbe-bd0e-6d216e621a0c",
+      "batch_item_id": "P2-462",
+      "fingerprint": "1cfb0bace80fdd739b47b4690deaa3ebebb3262dbbbdb520b28d40632b12e920",
+      "checked_answer": "B",
+      "reason": "已逐题阅读及代入全部选项，核对分词、助动词、语态角色、经历/持续、否定与时间短语范围；不靠关键词口诀制造排他答案。will depart为目标形式，at noon具体指何日由语境提供，不改变原形规则。",
+      "option_reviews": {
+        "A": "will后需depart原形，不用departed。",
+        "B": "will depart为目标形式，at noon具体指何日由语境提供，不改变原形规则。",
+        "C": "will后不加三单s。",
+        "D": "will后不能直接接departing构成本题结构。"
+      },
+      "checks": {
+        "context_sufficient": true,
+        "unique_answer": true,
+        "explanation_consistent": true,
+        "answer_supported": true
+      }
+    },
+    {
+      "id": "4c3679d7-708b-58a5-a558-5757dab3f5a8",
+      "batch_item_id": "P2-463",
+      "fingerprint": "2fbbbf2f6f4c7d59bf9787df390c108d06d142c77d0faf82ca1befddec799d29",
+      "checked_answer": "C",
+      "reason": "已逐题阅读及代入全部选项，核对分词、助动词、语态角色、经历/持续、否定与时间短语范围；不靠关键词口诀制造排他答案。already sent说明已发送，have sent从当前回看，不是未来完成计划。",
+      "option_reviews": {
+        "A": "已发送的语境不把动作推到未来。",
+        "B": "这里have是完成助动词，sent为send分词。",
+        "C": "already sent说明已发送，have sent从当前回看，不是未来完成计划。",
+        "D": "有限完成助动词与分词共同表达时间视点。"
+      },
+      "checks": {
+        "context_sufficient": true,
+        "unique_answer": true,
+        "explanation_consistent": true,
+        "answer_supported": true
+      }
+    },
+    {
+      "id": "1412ac13-2d70-54c6-8a89-f9ed3848aaa8",
+      "batch_item_id": "P2-464",
+      "fingerprint": "f535f7ae66620bf18023a80ee755005848a23b07a4a0c2ea7b4d7c352eedaf0d",
+      "checked_answer": "D",
+      "reason": "已逐题阅读及代入全部选项，核对分词、助动词、语态角色、经历/持续、否定与时间短语范围；不靠关键词口诀制造排他答案。for给等待长度，yesterday给已结束的过去定位，两者可以配合一般过去叙述。",
+      "option_reviews": {
+        "A": "for时长可用于过去时间框架。",
+        "B": "这把关键词倾向当排他规则，并错配同次过去定位。",
+        "C": "mechanic为主语，hour在时长短语内。",
+        "D": "for给等待长度，yesterday给已结束的过去定位，两者可以配合一般过去叙述。"
+      },
+      "checks": {
+        "context_sufficient": true,
+        "unique_answer": true,
+        "explanation_consistent": true,
+        "answer_supported": true
+      }
+    },
+    {
+      "id": "5da92eec-3f47-5e86-927b-c1b250662c83",
+      "batch_item_id": "P2-465",
+      "fingerprint": "8e00a79a15ecc1398ed55d8fba91ebad210522a6bef50023efe9b3bdfb6c8d45",
+      "checked_answer": "A",
+      "reason": "已逐题阅读及代入全部选项，核对分词、助动词、语态角色、经历/持续、否定与时间短语范围；不靠关键词口诀制造排他答案。同一分词可参与不同结构，不能脱离完整动词组硬贴时态标签。",
+      "option_reviews": {
+        "A": "同一分词可参与不同结构，不能脱离完整动词组硬贴时态标签。",
+        "B": "written也可出现在被动或名词修饰等结构中。",
+        "C": "write的简单过去为wrote，written为分词。",
+        "D": "was written等正是常见被动结构。"
+      },
+      "checks": {
+        "context_sufficient": true,
+        "unique_answer": true,
+        "explanation_consistent": true,
+        "answer_supported": true
+      }
+    },
+    {
+      "id": "8765749d-6178-5390-bc6c-c04123ca03e4",
+      "batch_item_id": "P2-466",
+      "fingerprint": "ab390eb1ee1dd264cd998369948cf78c63a6f227eeaf1b217c0ad2ba048c54ff",
+      "checked_answer": "B",
+      "reason": "已逐题阅读及代入全部选项，核对分词、助动词、语态角色、经历/持续、否定与时间短语范围；不靠关键词口诀制造排他答案。按三态顺序核对，come的同形位置为第一与第三，不是第二与第三。",
+      "option_reviews": {
+        "A": "came与come拼写不同，不能把后两态说成同形。",
+        "B": "按三态顺序核对，come的同形位置为第一与第三，不是第二与第三。",
+        "C": "首尾实际为come，不能改成came。",
+        "D": "come本身即原形，也可为过去分词。"
+      },
+      "checks": {
+        "context_sufficient": true,
+        "unique_answer": true,
+        "explanation_consistent": true,
+        "answer_supported": true
+      }
+    },
+    {
+      "id": "7ca077c0-2fdf-5c3b-95ab-694bd0a61417",
+      "batch_item_id": "P2-467",
+      "fingerprint": "da4254345b69ba45f0c58a43b45a884b1f198e446f2a679f282d6a7c5a96a2ef",
+      "checked_answer": "正确",
+      "reason": "已逐题阅读及代入全部选项，核对分词、助动词、语态角色、经历/持续、否定与时间短语范围；不靠关键词口诀制造排他答案。fail通常直接加ing得到failing；travelling是另一种常见英式拼写情形，不能把末字母l当充分条件。",
+      "option_reviews": {},
+      "checks": {
+        "context_sufficient": true,
+        "unique_answer": true,
+        "explanation_consistent": true,
+        "answer_supported": true
+      }
+    },
+    {
+      "id": "8ee14178-387a-59dd-a82b-1e3c4b5ac2e8",
+      "batch_item_id": "P2-468",
+      "fingerprint": "f33a7dac68f8b5d22e768d919a3d6e3254fd0c74f18705f87bf5683f1782b3ae",
+      "checked_answer": "C",
+      "reason": "已逐题阅读及代入全部选项，核对分词、助动词、语态角色、经历/持续、否定与时间短语范围；不靠关键词口诀制造排他答案。is可参与不同结构，painting与painted以及参与者关系共同决定进行/被动分析。",
+      "option_reviews": {
+        "A": "后句painted为被动分词，不能只看is。",
+        "B": "前句child执行paint，后句box占主语承受动作，关系不同。",
+        "C": "is可参与不同结构，painting与painted以及参与者关系共同决定进行/被动分析。",
+        "D": "改painting会破坏本题指定的be加过去分词被动结构。"
+      },
+      "checks": {
+        "context_sufficient": true,
+        "unique_answer": true,
+        "explanation_consistent": true,
+        "answer_supported": true
+      }
+    },
+    {
+      "id": "61873738-7764-5a3f-a5dd-89e4422a1425",
+      "batch_item_id": "P2-469",
+      "fingerprint": "00b0aeec1b7721fc2e81bc8bb013f22c953546fea5de96f85cfe85527aa0f8d7",
+      "checked_answer": "taken",
+      "reason": "已逐题阅读及代入全部选项，核对分词、助动词、语态角色、经历/持续、否定与时间短语范围；不靠关键词口诀制造排他答案。take—took—taken，has后本题需taken分词；took是一般过去式，不能替代完成分词。",
+      "option_reviews": {},
+      "checks": {
+        "context_sufficient": true,
+        "unique_answer": true,
+        "explanation_consistent": true,
+        "answer_supported": true
+      }
+    }
+  ]
+}

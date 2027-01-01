@@ -1,0 +1,98 @@
+[
+  {
+    "id": "84992ef1-a8eb-4923-98c2-f7873e247b9e",
+    "title": "用 on、in、under、next to 说位置",
+    "summary": "用 on/in/under/next to 说物品位置，会用 Where's…? 提问、It's… 回答；英语的“在”是 is 加介词。",
+    "file": "u1-prepositions.md"
+  },
+  {
+    "id": "95a26be3-3c51-4dd8-99f0-eeeecdfdc0dc",
+    "title": "名词怎么变成复数",
+    "summary": "名词变复数：一般直接加 s（books、bags），以 s/x/sh/ch 结尾加 es（buses）；中文名词不变、英语多于一个要变。",
+    "file": "u2-plural-nouns.md"
+  },
+  {
+    "id": "f2d24e1b-97dc-4a2a-a74c-8aabca7b7705",
+    "title": "my、your、our：说\"谁的\"",
+    "summary": "my=我的、your=你的、our=我们的，都放在名词前（my book），相当于把中文的“的”提前。",
+    "file": "u2-pronouns.md"
+  },
+  {
+    "id": "37785df9-03f9-41ed-a03f-d8cd6566cae7",
+    "title": "There is 和 There are：说\"有\"",
+    "summary": "说某处“有”用 There is（单数）/There are（复数），由后面名词单复数决定，不用 have。",
+    "file": "u3-there-is-are.md"
+  },
+  {
+    "id": "8a5126d7-7931-49c5-942c-47f940a375c9",
+    "title": "How many：问有多少",
+    "summary": "问数量用 How many+复数名词+are there?，回答 There are+数字；fish 单复数同形。",
+    "file": "u3-how-many.md"
+  },
+  {
+    "id": "6cdf4ef5-2abc-4662-a3f2-2c3e0480654d",
+    "title": "复数的三种情况",
+    "summary": "复数三种情况：一般加 s（girls、eggs）；fish 单复同形；rice 等不可数名词没有复数。",
+    "file": "u3-plural-rules.md"
+  },
+  {
+    "id": "ca4863df-7244-45b7-bed2-88bd4b17775e",
+    "title": "have got：说\"我有\"",
+    "summary": "说“我有”用 have got（I've got）；否定 haven’t got any、疑问 Have you got…?，简答 Yes I have/No I haven’t。",
+    "file": "u4-have-got.md"
+  },
+  {
+    "id": "77816a4e-53d1-4de2-803a-a13f58bb2b7a",
+    "title": "some 和 any 怎么选",
+    "summary": "肯定句用 some，否定句和疑问句用 any；判断看句子肯/否/问，不只看中文有没有“一些”。",
+    "file": "u4-some-any.md"
+  },
+  {
+    "id": "711a1e0b-9980-4ef2-9772-9051d8d01867",
+    "title": "has got：他/她有……",
+    "summary": "他/她有用 has got，没有 hasn’t got；说东西按“大小+颜色+名词”排序，如 a small red bus。",
+    "file": "u5-has-got.md"
+  },
+  {
+    "id": "4c47b9ad-efe2-4a43-a5fd-0d80f70ed13e",
+    "title": "Do you like…?：问喜好",
+    "summary": "问喜好 Do you like…?，答 I like/I don’t like；否定靠 don’t、提问靠句首 Do，第三人称换 does。",
+    "file": "u6-do-you-like.md"
+  },
+  {
+    "id": "e3a0dbb1-f367-4a40-8173-74052bd4176e",
+    "title": "can：会不会做",
+    "summary": "会做某事用 can+动词原形，否定 can’t；can 不随人称变，后面不加 to/ing/s。",
+    "file": "u7-can.md"
+  },
+  {
+    "id": "07910f24-a2b7-4c9d-a0e7-aa8c15e15ef6",
+    "title": "正在做：be + 动词 ing",
+    "summary": "正在做用 be+动词 ing，问 What are you doing?；run→running、swim→swimming 要双写尾字母。",
+    "file": "u7-present-continuous.md"
+  },
+  {
+    "id": "35c5ff7d-0c69-4183-9490-a64c2c5ce4c9",
+    "title": "我在家正做什么",
+    "summary": "在家说正在做：be+ing（I’m cleaning）+ in the 房间；否定 be not ing（isn’t eating）。",
+    "file": "u8-im-ing.md"
+  },
+  {
+    "id": "fbb67e04-8c88-431f-82ab-ffc063d639bb",
+    "title": "What's … doing?：问谁在干什么",
+    "summary": "问谁在干什么用 What’s…doing?（单数）/What are…doing?（复数），回答 be+ing，别漏 doing。",
+    "file": "u8-what-doing.md"
+  },
+  {
+    "id": "8c35ac2e-0fc0-411e-bb5d-5520a0add28e",
+    "title": "want：我想要",
+    "summary": "想要用 want，接动作加 to（want to go）；否定 don’t want、疑问 Do you want…?，三单 wants。",
+    "file": "u9-want.md"
+  },
+  {
+    "id": "d5b7eb7c-9432-4b97-80af-a0ff4094a522",
+    "title": "Let's：提议一起做",
+    "summary": "提议一起做用 Let’s+动词原形，放东西说 put…in/with/under…；同意 Great!/OK!，婉拒 No, thank you.",
+    "file": "u9-lets.md"
+  }
+]

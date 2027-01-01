@@ -1,0 +1,1428 @@
+{
+  "PU0-U8": [
+    [
+      {
+        "text": "Mum: What are you doing? — Ben: I ___ drinking orange juice now.",
+        "options": [
+          "am",
+          "is",
+          "are"
+        ],
+        "correct_answer": "am",
+        "explanation": "now 提示动作正在发生。主语是 I，be 动词用 am，后面接 drinking。is 常与 he、she、it 搭配，are 用在 you、we、they 后。"
+      },
+      {
+        "text": "She is ___ a photo of her brother.",
+        "options": [
+          "take",
+          "takeing",
+          "taking"
+        ],
+        "correct_answer": "taking",
+        "explanation": "is 后要接动词的 -ing 形式。take 以不发音的 e 结尾，去 e 再加 -ing，写成 taking。"
+      },
+      {
+        "text": "A: Are the children sleeping? — B: Look! They’re playing in the garden. ___",
+        "options": [
+          "They’re sleeping.",
+          "They aren’t sleeping.",
+          "They isn’t sleeping."
+        ],
+        "correct_answer": "They aren’t sleeping.",
+        "explanation": "they 和 are 搭配。进行时的否定是在 are 后加 not，缩写成 aren’t。They’re sleeping. 是肯定句。"
+      },
+      {
+        "text": "Mia is at the beach. She wants to walk. What does she want to do?",
+        "options": [
+          "walk in the garden",
+          "walk on the beach",
+          "sleep on the beach"
+        ],
+        "correct_answer": "walk on the beach",
+        "explanation": "walk 表示散步，on the beach 表示在沙滩上。walk in the garden 换了地点，sleep on the beach 换了动作。"
+      },
+      {
+        "text": "Ben: Can we read in the living room? — Mum: After lunch. Bring your food here. You can ___.",
+        "options": [
+          "eat in the living room",
+          "eat in the kitchen",
+          "read in the living room"
+        ],
+        "correct_answer": "eat in the living room",
+        "explanation": "eat 表示吃，in the living room 表示在客厅里。另两项分别改变了地点和动作。"
+      },
+      {
+        "text": "Here’s the camera. Take a ___ of your sister.",
+        "options": [
+          "bike",
+          "ball",
+          "photo"
+        ],
+        "correct_answer": "photo",
+        "explanation": "take a photo of someone 表示给某人拍照。of 后接照片中的人。bike 和 ball 都不能与题意中的拍照动作对应。"
+      },
+      {
+        "text": "A: ___ — B: She’s reading a book.",
+        "options": [
+          "What she is doing?",
+          "What are she doing?",
+          "What is she doing?"
+        ],
+        "correct_answer": "What is she doing?",
+        "explanation": "直接问句的顺序是 What + is + she + doing。第二句把 she 放在 is 前，第三句的 are 与 she 不搭配。"
+      },
+      {
+        "text": "Listen and choose.\nWhere is Mum?",
+        "options": [
+          "In the garden.",
+          "In the kitchen.",
+          "In the living room."
+        ],
+        "correct_answer": "In the kitchen.",
+        "explanation": "第一句把 Mum 和 in the kitchen 连在一起，第二句再次提到 kitchen。garden 对应最后一句的 Dad，录音没有提到 living room。",
+        "audio_id": "set-01",
+        "transcript": "Mum is in the kitchen. She is cleaning the kitchen. Dad is in the garden."
+      },
+      {
+        "text": "Read and choose.\nAt the beach\nIt’s sunny. Mia is taking a photo. Ben and Dad are picking up plastic bags. They want to clean the beach.\nWhy are Ben and Dad picking up plastic bags?",
+        "options": [
+          "They want to clean the beach.",
+          "They want to take a photo.",
+          "They want to catch a ball."
+        ],
+        "correct_answer": "They want to clean the beach.",
+        "explanation": "末句说明他们想清理沙滩，解释了捡塑料袋的原因。拍照是 Mia 正在做的事，短文没有提到接球。"
+      },
+      {
+        "text": "Put the words in order to make a question.",
+        "options": [
+          "they",
+          "What",
+          "doing",
+          "are"
+        ],
+        "correct_answer": [
+          "What",
+          "are",
+          "they",
+          "doing"
+        ],
+        "explanation": "问动作时以 What 开头，are 放在主语 they 前，doing 放在句末，最后加问号。"
+      }
+    ],
+    [
+      {
+        "text": "Lily: What are Dad and Mum doing? — Tom: They ___ sitting in the garden.",
+        "options": [
+          "is",
+          "are",
+          "am"
+        ],
+        "correct_answer": "are",
+        "explanation": "Dad and Mum 指两个人，可以用 they 代替，所以用 are。整句是 are sitting，表示他们现在正坐在花园里。"
+      },
+      {
+        "text": "Look! The bird is ___ grapes.",
+        "options": [
+          "eating",
+          "eat",
+          "eats"
+        ],
+        "correct_answer": "eating",
+        "explanation": "Look! 把注意力引到眼前动作。is 已经给出，后面要用 eating。eats 可用于一般现在时，不能接在这里的 is 后。"
+      },
+      {
+        "text": "Mum: Are you cleaning the kitchen? — Ben: No. I’m reading a book. ___",
+        "options": [
+          "I’m cleaning the kitchen.",
+          "I isn’t cleaning the kitchen.",
+          "I’m not cleaning the kitchen."
+        ],
+        "correct_answer": "I’m not cleaning the kitchen.",
+        "explanation": "I’m 是 I am 的缩写，否定时在 am 后加 not，再接 cleaning。I 不能和 isn’t 搭配。"
+      },
+      {
+        "text": "Mia: Let’s play. Can we go to the beach? — Ben: No. We can ___ here in our garden.",
+        "options": [
+          "play on the beach",
+          "eat in the garden",
+          "play in the garden"
+        ],
+        "correct_answer": "play in the garden",
+        "explanation": "Mia 提议玩，Ben 拒绝去沙滩，并用 here in our garden 指出可以玩的地点。A 的活动对，但地点错；B 的地点对，但 eat 表示吃东西。"
+      },
+      {
+        "text": "A: Look! The sun is out. — B: Yes. ___",
+        "options": [
+          "It’s windy.",
+          "It’s sunny.",
+          "It’s rainy."
+        ],
+        "correct_answer": "It’s sunny.",
+        "explanation": "The sun is out. 表示太阳出来了，与 It’s sunny. 对应。对话没有提到刮风或下雨，因此 A 和 C 都没有题面依据。"
+      },
+      {
+        "text": "Look! I’m throwing it to you. Catch the ___!",
+        "options": [
+          "ball",
+          "grapes",
+          "photo"
+        ],
+        "correct_answer": "ball",
+        "explanation": "catch a ball 表示接球。本句说的是指定的那个球，所以用 the ball。grapes 是葡萄，photo 是照片。"
+      },
+      {
+        "text": "A: Look at the bird! ___ — B: It’s eating grapes.",
+        "options": [
+          "What is the bird doing?",
+          "What the bird is doing?",
+          "What are the bird doing?"
+        ],
+        "correct_answer": "What is the bird doing?",
+        "explanation": "the bird 是单数，选 is。疑问词 What 后先放 is，再放 the bird，最后放 doing。"
+      },
+      {
+        "text": "Listen and choose.\nWhat is Tom doing?",
+        "options": [
+          "He’s catching a ball.",
+          "He’s sleeping.",
+          "He’s walking."
+        ],
+        "correct_answer": "He’s walking.",
+        "explanation": "第二句的 He 指 Tom，is walking 是他的动作。catching a ball 是妹妹的动作。只听到活动词还不够，还要分清是谁在做。",
+        "audio_id": "set-02",
+        "transcript": "Tom is on the beach. He is walking. His sister is catching a ball."
+      },
+      {
+        "text": "Read and choose.\nIn the garden\nMum is drinking orange juice. Ben is sitting on a chair. His sister is catching a ball.\nWho is catching a ball?",
+        "options": [
+          "Ben.",
+          "Ben’s sister.",
+          "Mum."
+        ],
+        "correct_answer": "Ben’s sister.",
+        "explanation": "最后一句的主语是 His sister，His 指上句的 Ben。Ben 正坐在椅子上，Mum 在喝橙汁。先找到 catching a ball，再往前找主语。"
+      },
+      {
+        "text": "Put the words in order to make a question.",
+        "options": [
+          "doing",
+          "the boy",
+          "What",
+          "is"
+        ],
+        "correct_answer": [
+          "What",
+          "is",
+          "the boy",
+          "doing"
+        ],
+        "explanation": "the boy 作为完整主语不要拆开。它指一个人，用 is，顺序是 What + is + the boy + doing。"
+      }
+    ],
+    [
+      {
+        "text": "Dad: What’s your sister doing? — Lily: She ___ cleaning her bike now.",
+        "options": [
+          "am",
+          "are",
+          "is"
+        ],
+        "correct_answer": "is",
+        "explanation": "your sister 指一个人，相当于 she，用 is。is cleaning 表示现在正擦洗自行车。"
+      },
+      {
+        "text": "They’re ___ on the beach now.",
+        "options": [
+          "walk",
+          "walking",
+          "walks"
+        ],
+        "correct_answer": "walking",
+        "explanation": "They’re 是 They are。are 后接 walking，构成现在进行时。walk 和 walks 都不能直接接在这里的 are 后。"
+      },
+      {
+        "text": "A: Is Dad drinking orange juice? — B: No. He’s taking a photo. ___",
+        "options": [
+          "He isn’t drinking orange juice.",
+          "He aren’t drinking orange juice.",
+          "He’s drinking orange juice."
+        ],
+        "correct_answer": "He isn’t drinking orange juice.",
+        "explanation": "he 搭配 is，否定缩写是 isn’t，后接 drinking。aren’t 不和 he 搭配。He’s drinking 是肯定句。"
+      },
+      {
+        "text": "Dad: Are you tired? Here’s a chair for you. You can ___.",
+        "options": [
+          "sit on the chair",
+          "sit in the garden",
+          "stand by the chair"
+        ],
+        "correct_answer": "sit on the chair",
+        "explanation": "sit 是坐，on the chair 说明人在椅子上。in the garden 说的是花园，stand by the chair 是站在椅子旁。"
+      },
+      {
+        "text": "A: What’s the weather like?\nB: Look at all those clouds! ___",
+        "options": [
+          "It’s snowy.",
+          "It’s sunny.",
+          "It’s cloudy."
+        ],
+        "correct_answer": "It’s cloudy.",
+        "explanation": "Look at all those clouds! 提到天上有很多云，所以用 cloudy，表示多云。snowy 表示下雪，sunny 表示晴朗。三个选项都是天气表达，要按题意选。"
+      },
+      {
+        "text": "Are you thirsty? ___ a glass of orange juice.",
+        "options": [
+          "Eat",
+          "Drink",
+          "Catch"
+        ],
+        "correct_answer": "Drink",
+        "explanation": "drink 与饮料搭配。a glass of orange juice 是一杯橙汁，eat 用于吃，catch 表示接住或抓住。"
+      },
+      {
+        "text": "A: ___ — B: I’m walking on the beach.",
+        "options": [
+          "What is you doing?",
+          "What are you doing?",
+          "What you are doing?"
+        ],
+        "correct_answer": "What are you doing?",
+        "explanation": "you 选 are。直接提问时 are 放在 you 前，顺序是 What + are + you + doing。"
+      },
+      {
+        "text": "Listen and choose.\nWhat’s the weather like at the beach?",
+        "options": [
+          "It’s windy.",
+          "It’s cloudy.",
+          "It’s sunny."
+        ],
+        "correct_answer": "It’s windy.",
+        "explanation": "首句的 windy 就是天气信息。后两句说 Lily 的动作，题目问的是天气，无需根据她在做什么推断。",
+        "audio_id": "set-03",
+        "transcript": "It’s windy at the beach. Lily isn’t sitting. She’s taking a photo."
+      },
+      {
+        "text": "Read and choose.\nOur afternoon\nThe beach is windy. Dad is reading in the living room. Mum is cleaning the kitchen. I’m drinking orange juice in the garden.\nWhich title fits most of the text?",
+        "options": [
+          "Playing on the beach",
+          "Making orange juice",
+          "What we’re doing at home"
+        ],
+        "correct_answer": "What we’re doing at home",
+        "explanation": "后三句都在说家里的人在不同地方做什么，所以第一个标题能概括全文。沙滩只出现在开头的天气句里；文中只是喝橙汁，没有制作橙汁。"
+      },
+      {
+        "text": "Put the words in order to make a question.",
+        "options": [
+          "you",
+          "doing",
+          "are",
+          "What"
+        ],
+        "correct_answer": [
+          "What",
+          "are",
+          "you",
+          "doing"
+        ],
+        "explanation": "What 问动作，are 与 you 搭配，并放在 you 前面。doing 在末尾，最后加问号。"
+      }
+    ],
+    [
+      {
+        "text": "I’m in the kitchen. I ___ cleaning the table.",
+        "explanation": "现在进行时用 be 加动词 -ing。主语 I 对应 am；第一句只交代地点，第二句描述正在做的事。",
+        "options": [
+          "is",
+          "are",
+          "am"
+        ],
+        "correct_answer": "am"
+      },
+      {
+        "text": "A: What’s she doing?\nB: She’s ___ a ball.",
+        "explanation": "She’s 是 She is 的缩写，后面用 catching 表示正在接球。catch 和 catches 都不能直接接在 is 后。",
+        "options": [
+          "catch",
+          "catching",
+          "catches"
+        ],
+        "correct_answer": "catching"
+      },
+      {
+        "text": "The girls have a camera. They ___ taking a photo.",
+        "explanation": "The girls 可用 they 代替，复数主语接 are。taking a photo 表示正在拍照。",
+        "options": [
+          "are",
+          "is",
+          "am"
+        ],
+        "correct_answer": "are"
+      },
+      {
+        "text": "A: What are you doing in the kitchen?\nB: I’m ___ for lunch. The fish is ready.",
+        "explanation": "kitchen、for lunch 和鱼做好了说明正在准备午餐。拍照和接球都解释不了第二句。",
+        "options": [
+          "taking a photo",
+          "making food",
+          "catching a ball"
+        ],
+        "correct_answer": "making food"
+      },
+      {
+        "text": "A: Where are they walking?\nB: They’re ___ the beach.",
+        "explanation": "问的是正在走路的位置。walking on the beach 对应动作和地点，cleaning up 或 sleeping 都换了动作。",
+        "options": [
+          "walking on",
+          "cleaning up",
+          "sleeping on"
+        ],
+        "correct_answer": "walking on"
+      },
+      {
+        "text": "Use the camera to ___ of the bird.",
+        "explanation": "take a photo of 表示给某人或某物拍照。camera 是线索，另外两项不需要相机。",
+        "options": [
+          "catch a ball",
+          "clean the bike",
+          "take a photo"
+        ],
+        "correct_answer": "take a photo"
+      },
+      {
+        "text": "A: ___\nB: He’s cleaning his bike.",
+        "explanation": "he’s cleaning 回答一名男孩在做什么。Where 问地点，they 指多人。",
+        "options": [
+          "What’s he doing?",
+          "Where’s his bike?",
+          "What are they doing?"
+        ],
+        "correct_answer": "What’s he doing?"
+      },
+      {
+        "text": "Listen and choose.\nWhat is the boy doing?",
+        "explanation": "男孩直接说 I’m catching a ball.。另外两个活动没有被说成男孩正在做的事。",
+        "options": [
+          "He’s taking a photo.",
+          "He’s cleaning his bike.",
+          "He’s catching a ball."
+        ],
+        "correct_answer": "He’s catching a ball.",
+        "audio_id": "u8-04",
+        "transcript": "Mum, look at me! I’m catching a ball. Dad is taking a photo."
+      },
+      {
+        "text": "Read and choose.\nBen is cleaning his bike. Mia is cleaning the kitchen. Their dad is in the living room. He is taking a photo of the cat.\nWho is in the living room?",
+        "explanation": "第三句明确说 Their dad is in the living room.。Ben 和 Mia 对应另外两处活动。",
+        "options": [
+          "Ben.",
+          "Dad.",
+          "Mia."
+        ],
+        "correct_answer": "Dad."
+      },
+      {
+        "text": "Put the words in order to ask what the bird is doing.",
+        "explanation": "the bird 是单数，助动词用 is。问动作的顺序是 What + is + 主语 + doing。",
+        "options": [
+          "the bird",
+          "doing",
+          "is",
+          "What"
+        ],
+        "correct_answer": [
+          "What",
+          "is",
+          "the bird",
+          "doing"
+        ]
+      }
+    ],
+    [
+      {
+        "text": "Mia and Sam ___ drinking orange juice now.",
+        "explanation": "Mia and Sam 是两个人。现在进行时要用 are drinking，不能用 is 或 am。",
+        "options": [
+          "are",
+          "is",
+          "am"
+        ],
+        "correct_answer": "are"
+      },
+      {
+        "text": "Look! The cat is ___ on the chair.",
+        "explanation": "is 后接 sitting。sit 的末尾 t 要双写再加 -ing；siting 拼写不对，sit 是动词原形。",
+        "options": [
+          "siting",
+          "sit",
+          "sitting"
+        ],
+        "correct_answer": "sitting"
+      },
+      {
+        "text": "A: Is Sam sleeping?\nB: No, he ___. He’s eating grapes.",
+        "explanation": "No 和后句说明不是在睡觉，选 isn’t。he 是单数，aren’t 不搭配。",
+        "options": [
+          "is",
+          "isn’t",
+          "aren’t"
+        ],
+        "correct_answer": "isn’t"
+      },
+      {
+        "text": "The sea is next to us. Let’s walk ___.",
+        "explanation": "题目给出的地点线索是海就在旁边。选择 on the beach，表示在沙滩上走。",
+        "options": [
+          "in the kitchen",
+          "in the bedroom",
+          "on the beach"
+        ],
+        "correct_answer": "on the beach"
+      },
+      {
+        "text": "A: What’s the weather like?\nB: Look at the white clouds. It’s ___.",
+        "explanation": "clouds 指云，cloudy 表示多云。题干没有下雪或刮风的线索。",
+        "options": [
+          "snowy",
+          "cloudy",
+          "windy"
+        ],
+        "correct_answer": "cloudy"
+      },
+      {
+        "text": "The window is open and the papers are flying. It’s ___.",
+        "explanation": "窗户开着，纸张被吹起来，说明有风。windy 是 It’s windy. 里的天气形容词。",
+        "options": [
+          "windy",
+          "snowy",
+          "sunny"
+        ],
+        "correct_answer": "windy"
+      },
+      {
+        "text": "A: ___\nB: Yes, they are. They’re cleaning the beach.",
+        "explanation": "Yes, they are 回应 Are they 开头的一般疑问句。陈述句不提问，Is he 的主语和回答不一致。",
+        "options": [
+          "They are cleaning the beach.",
+          "Are they cleaning the beach?",
+          "Is he cleaning the beach?"
+        ],
+        "correct_answer": "Are they cleaning the beach?"
+      },
+      {
+        "text": "Listen and choose.\nWhat is Eva drinking?",
+        "explanation": "听到 I’m drinking orange juice. 可以确定 Eva 喝的是橙汁。water 是 Sam 的饮料，milk 没提到。",
+        "options": [
+          "Orange juice.",
+          "Water.",
+          "Milk."
+        ],
+        "correct_answer": "Orange juice.",
+        "audio_id": "u8-05",
+        "transcript": "I’m Eva. I’m drinking orange juice. Sam is drinking water."
+      },
+      {
+        "text": "Read and choose.\nThe beach is windy today. Tom is catching a ball. Eva is walking with her mum. Their bags are under a tree.\nWhere are the bags?",
+        "explanation": "最后一句把 bags 和 under a tree 连在一起。椅子和海都没有被说成袋子的位置。",
+        "options": [
+          "On the chair.",
+          "In the sea.",
+          "Under a tree."
+        ],
+        "correct_answer": "Under a tree."
+      },
+      {
+        "text": "Put the words in order to ask if they are sleeping.",
+        "explanation": "疑问句把 are 放在 they 前，sleeping 放在句末。它可以用 Yes, they are. 或 No, they aren’t. 回答。",
+        "options": [
+          "sleeping",
+          "they",
+          "Are"
+        ],
+        "correct_answer": [
+          "Are",
+          "they",
+          "sleeping"
+        ]
+      }
+    ],
+    [
+      {
+        "text": "A: Are you cleaning the kitchen?\nB: Yes, I ___.",
+        "explanation": "用 I 回答自己正在做的事，简答形式是 Yes, I am.。不能照搬问题里的 are。",
+        "options": [
+          "is",
+          "am",
+          "are"
+        ],
+        "correct_answer": "am"
+      },
+      {
+        "text": "Sam is ___ a photo of his mum.",
+        "explanation": "take 以不发音的 e 结尾，先去 e 再加 -ing，得到 taking。takes 不能放在 is 后。",
+        "options": [
+          "taking",
+          "takeing",
+          "takes"
+        ],
+        "correct_answer": "taking"
+      },
+      {
+        "text": "The boys aren’t ___. They’re walking on the beach.",
+        "explanation": "aren’t 后接 -ing 形式。后一句补充了实际动作，前一句的否定结构仍然需要 sleeping。",
+        "options": [
+          "sleep",
+          "sleeps",
+          "sleeping"
+        ],
+        "correct_answer": "sleeping"
+      },
+      {
+        "text": "A: Where’s Mia?\nB: She’s ___ on the chair. The chair is next to the tree.",
+        "explanation": "sitting on the chair 表示坐在椅子上。单用 catching 或 drinking 无法补足此处描述的动作。",
+        "options": [
+          "sitting",
+          "catching",
+          "drinking"
+        ],
+        "correct_answer": "sitting"
+      },
+      {
+        "text": "A: Look out of the window. The ground is wet and water is falling from the sky.\nB: It’s ___.",
+        "explanation": "地面湿且天上落下的是水，说明正在下雨。sunny 是晴朗，snowy 指下雪。",
+        "options": [
+          "sunny",
+          "snowy",
+          "rainy"
+        ],
+        "correct_answer": "rainy"
+      },
+      {
+        "text": "There’s a lot of plastic on the sand. Let’s ___ the beach.",
+        "explanation": "clean the beach 表示清理沙滩，题干的塑料垃圾给出了清理理由。drink 和 catch 不能表达这个动作。",
+        "options": [
+          "drink",
+          "clean",
+          "catch"
+        ],
+        "correct_answer": "clean"
+      },
+      {
+        "text": "A: What ___ the boys doing?\nB: They’re walking on the beach.",
+        "explanation": "the boys 是复数，用 are。疑问词 What 后紧跟 are，再接主语和 doing。",
+        "options": [
+          "is",
+          "am",
+          "are"
+        ],
+        "correct_answer": "are"
+      },
+      {
+        "text": "Listen and choose.\nWhy does Lee ask for help?",
+        "explanation": "Lee 先说沙滩上有塑料袋，再请对方帮忙清理。听力没有说接不到球或找不到相机。",
+        "options": [
+          "He can’t catch the ball.",
+          "There are plastic bags on the beach.",
+          "He can’t find his camera."
+        ],
+        "correct_answer": "There are plastic bags on the beach.",
+        "audio_id": "u8-06",
+        "transcript": "I’m Lee. Look at the plastic bags on the beach. Please help me clean it."
+      },
+      {
+        "text": "Read and choose.\nIt’s sunny. Mum and I are walking on the beach. Dad is taking a photo of a bird. We see plastic bags on the sand and put them in a bin.\nWhat do we do with the bags?",
+        "explanation": "最后一句说明把袋子放进垃圾桶。拍照的对象是鸟，不是袋子；也没有把袋子放回海里。",
+        "options": [
+          "Put them in a bin.",
+          "Put them in the sea.",
+          "Take a photo of them."
+        ],
+        "correct_answer": "Put them in a bin."
+      },
+      {
+        "text": "Put the words in order to ask about the weather.",
+        "explanation": "问天气用 What is the weather like?。What 开头，is 在主语 the weather 前，like 留在句末。",
+        "options": [
+          "the weather",
+          "like",
+          "What",
+          "is"
+        ],
+        "correct_answer": [
+          "What",
+          "is",
+          "the weather",
+          "like"
+        ]
+      }
+    ]
+  ],
+  "PU0-U9": [
+    [
+      {
+        "text": "Mum: Do you want your blue jeans? — Ben: Yes, please. I ___ my blue jeans.",
+        "options": [
+          "want",
+          "don’t want",
+          "wants"
+        ],
+        "correct_answer": "want",
+        "explanation": "want 表示想要。主语为 I 时用原形 want。don’t want 改成了否定，wants 用于第三人称单数的肯定句。"
+      },
+      {
+        "text": "A: Have you got a red jacket?\nB: ___ Look, here it is!",
+        "options": [
+          "Yes, I do.",
+          "No, I haven’t.",
+          "Yes, I have."
+        ],
+        "correct_answer": "Yes, I have.",
+        "explanation": "问题以 Have you got 开头，肯定简答用 Yes, I have.；No, I haven’t. 是否定回答。Yes, I do. 回答一般以 Do 开头的问题。"
+      },
+      {
+        "text": "A: There’s the farm! — B: Let’s ___ at it.",
+        "options": [
+          "looks",
+          "look",
+          "looking"
+        ],
+        "correct_answer": "look",
+        "explanation": "Let’s 提出一起做某事，后面用动词原形 look。look at 表示看向某人或某物。"
+      },
+      {
+        "text": "Mia: Let’s put the goat by this tree. — Ben: OK. I’ll put it on the ground, ___.",
+        "options": [
+          "in the flowers",
+          "under the tree",
+          "with the dog"
+        ],
+        "correct_answer": "under the tree",
+        "explanation": "by this tree 限定了树的位置，on the ground 说明要把玩具山羊放在地面上。三个选项中，under the tree 符合这个摆放要求。其他两处在对话中没有提到。"
+      },
+      {
+        "text": "Dad: Here are your red jeans. — Ben: I want the blue ones. Have you got my ___?",
+        "options": [
+          "blue jeans",
+          "blue shoes",
+          "red jeans"
+        ],
+        "correct_answer": "blue jeans",
+        "explanation": "jeans 是牛仔裤，blue 是蓝色。blue shoes 换了物品，red jeans 换了颜色。"
+      },
+      {
+        "text": "A: I’ve got a ball. — B: Great! Let’s ___ a game.",
+        "options": [
+          "drink",
+          "clean",
+          "play"
+        ],
+        "correct_answer": "play",
+        "explanation": "play a game 是玩游戏的常用搭配。drink 搭配饮料，clean 表示打扫或清洁。"
+      },
+      {
+        "text": "A: Here’s a T-shirt. ___ — B: Yes, please. I like it.",
+        "options": [
+          "You do want this T-shirt?",
+          "Do want you this T-shirt?",
+          "Do you want this T-shirt?"
+        ],
+        "correct_answer": "Do you want this T-shirt?",
+        "explanation": "一般疑问句用 Do + you + want + 物品。you 是主语，want 放在主语之后。"
+      },
+      {
+        "text": "Listen and choose.\nWhat does Ben want?",
+        "options": [
+          "His shoes.",
+          "His jacket.",
+          "His socks."
+        ],
+        "correct_answer": "His jacket.",
+        "explanation": "第一句说 Ben 有夹克和鞋。第二句的 wants 才对应题目问的「想要什么」，其后是 his jacket。不能把听到的任意衣物当作答案。",
+        "audio_id": "set-04",
+        "transcript": "Ben has got a blue jacket and red shoes. He wants his jacket."
+      },
+      {
+        "text": "Read and choose.\nMoving day\nAnna has got an old teddy and a blue jacket. She wants the teddy. She doesn’t want the jacket. Ben wants the jacket.\nWhat does Anna want to take?",
+        "options": [
+          "The teddy.",
+          "The blue jacket.",
+          "Both the teddy and the jacket."
+        ],
+        "correct_answer": "The teddy.",
+        "explanation": "第二句的 She 指 Anna，She wants the teddy 明确说她想带泰迪熊。下一句用 doesn’t want 排除了夹克；想要夹克的是 Ben。"
+      },
+      {
+        "text": "Put the words in order to make a question.",
+        "options": [
+          "want",
+          "these shoes",
+          "Do",
+          "you"
+        ],
+        "correct_answer": [
+          "Do",
+          "you",
+          "want",
+          "these shoes"
+        ],
+        "explanation": "Do 放在句首，接主语 you，再接原形 want。these shoes 指这些鞋，作为完整词组放在句末。"
+      }
+    ],
+    [
+      {
+        "text": "Dad: Do you want this old jacket? — Ella: No, thank you. I ___ this old jacket.",
+        "options": [
+          "want",
+          "don’t want",
+          "not want"
+        ],
+        "correct_answer": "don’t want",
+        "explanation": "I 的一般现在时否定用 don’t + 动词原形。want 是肯定形式，not 不能独自放在这里构成否定。"
+      },
+      {
+        "text": "A: Have you got your shoes?\nB: ___ They’re still at home.",
+        "options": [
+          "No, I haven’t.",
+          "No, I don’t.",
+          "Yes, I have."
+        ],
+        "correct_answer": "No, I haven’t.",
+        "explanation": "Have you got 的否定简答用 No, I haven’t.。No, I don’t. 通常对应 Do you …?，Yes, I have. 表示有。"
+      },
+      {
+        "text": "How many ___ have you got?",
+        "options": [
+          "a T-shirt",
+          "T-shirt",
+          "T-shirts"
+        ],
+        "correct_answer": "T-shirts",
+        "explanation": "How many 问可数事物的数量，后面用可数名词复数 T-shirts。a T-shirt 指一件，单数 T-shirt 也不适合这里。"
+      },
+      {
+        "text": "Mia: Let’s put the goat with these flowers. — Tom: Good idea. Let’s put it ___.",
+        "options": [
+          "under the tree",
+          "with the horse",
+          "in the flowers"
+        ],
+        "correct_answer": "in the flowers",
+        "explanation": "in 在这里表示在某个范围内，in the flowers 就是在花丛中。其余两项分别表示在树下和与马在一起。"
+      },
+      {
+        "text": "Mia: Where’s the horse? — Tom: Look at the dog. The horse is there, right next to it. It’s ___.",
+        "options": [
+          "under the tree",
+          "with the dog",
+          "in the forest"
+        ],
+        "correct_answer": "with the dog",
+        "explanation": "with 表示和……在一起，the dog 指那只狗。under 和 in 在其他选项里表示位置。"
+      },
+      {
+        "text": "Our bedroom is dirty. Let’s ___ it.",
+        "options": [
+          "clean",
+          "drink",
+          "catch"
+        ],
+        "correct_answer": "clean",
+        "explanation": "it 指前一句的 our bedroom。dirty 表示脏，所以用 clean it，意思是打扫卧室。drink 是喝，catch 是接住或抓住，都不符合打扫的意思。"
+      },
+      {
+        "text": "A: ___ — B: I’ve got three.",
+        "options": [
+          "How many T-shirts have you got?",
+          "How many have you got T-shirts?",
+          "How many T-shirts you have got?"
+        ],
+        "correct_answer": "How many T-shirts have you got?",
+        "explanation": "How many 和 T-shirts 构成完整的提问部分，一起放句首。接着用 have you got，have 放在 you 前。"
+      },
+      {
+        "text": "Listen and choose.\nHow many T-shirts has the speaker got?",
+        "options": [
+          "One.",
+          "Two.",
+          "Three."
+        ],
+        "correct_answer": "Three.",
+        "explanation": "第一句的 three 是总数，后一句的一和二分别是蓝色与红色 T 恤的数量。题目问全部 T 恤，所以选 Three。",
+        "audio_id": "set-05",
+        "transcript": "I’ve got three T-shirts. One is blue and two are red."
+      },
+      {
+        "text": "Read and choose.\nFarm game\nGoat — under the tree\nHorse — with the dog\nDuck — in the flowers\nWhere is the duck?",
+        "options": [
+          "Under the tree.",
+          "In the flowers.",
+          "With the dog."
+        ],
+        "correct_answer": "In the flowers.",
+        "explanation": "在清单里先找动物 Duck，再读同一行右边的位置。另两个位置分别属于 Goat 和 Horse。"
+      },
+      {
+        "text": "Put the words in order to make a question.",
+        "options": [
+          "your blue jeans",
+          "got",
+          "Have",
+          "you"
+        ],
+        "correct_answer": [
+          "Have",
+          "you",
+          "got",
+          "your blue jeans"
+        ],
+        "explanation": "以 Have 提问，先接主语 you，再放 got，最后接物品 your blue jeans。your 表示你的。"
+      }
+    ],
+    [
+      {
+        "text": "Mum: Your socks are on the chair. Do you ___ them?",
+        "options": [
+          "wants",
+          "wanting",
+          "want"
+        ],
+        "correct_answer": "want",
+        "explanation": "them 指上一句的 socks。Do 已用来构成一般疑问句，后面的主要动词用原形 want。wants 和 wanting 都不能用在这里。"
+      },
+      {
+        "text": "A: How many T-shirts have you got? — B: I’ve got three ___.",
+        "options": [
+          "T-shirt",
+          "T-shirts",
+          "a T-shirt"
+        ],
+        "correct_answer": "T-shirts",
+        "explanation": "three 表示三，后面的可数名词要用复数 T-shirts。T-shirt 与 a T-shirt 都指单数。"
+      },
+      {
+        "text": "A: Here’s the toy horse. Where does it go? — B: Let’s ___ the horse with the dog.",
+        "options": [
+          "put",
+          "puts",
+          "putting"
+        ],
+        "correct_answer": "put",
+        "explanation": "Let’s 后用原形 put。put the horse with the dog 表示把马和狗放在一起。"
+      },
+      {
+        "text": "Ben: Is Duck on the farm? — Ella: No. Look where there are lots of trees. He’s ___.",
+        "options": [
+          "in the forest",
+          "under the tree",
+          "on the farm"
+        ],
+        "correct_answer": "in the forest",
+        "explanation": "forest 是森林，in the forest 表示在森林里。under the tree 表示在树下，on the farm 表示在农场。"
+      },
+      {
+        "text": "Mia: Let’s see the farm now. — Ben: Good idea! Let’s ___.",
+        "options": [
+          "look for the duck",
+          "clean the bedroom",
+          "look at the farm"
+        ],
+        "correct_answer": "look at the farm",
+        "explanation": "look at 是看向，the farm 是农场。look for 表示寻找，clean the bedroom 表示打扫卧室。"
+      },
+      {
+        "text": "I’m hungry. Let’s ___ some watermelon.",
+        "options": [
+          "drink",
+          "eat",
+          "look"
+        ],
+        "correct_answer": "eat",
+        "explanation": "watermelon 在这里指西瓜果肉，用 eat。drink 通常搭配饮料，look 表示看。"
+      },
+      {
+        "text": "A: I can’t see the duck. ___ — B: It’s in the flowers.",
+        "options": [
+          "Where the duck is?",
+          "Where is the duck?",
+          "Where are the duck?"
+        ],
+        "correct_answer": "Where is the duck?",
+        "explanation": "Where 问地点。the duck 指一只鸭子，用 is，并把 is 放到主语前。"
+      },
+      {
+        "text": "Listen and choose.\nWhich animal is in the flowers?",
+        "options": [
+          "The goat.",
+          "The horse.",
+          "The dog."
+        ],
+        "correct_answer": "The goat.",
+        "explanation": "题干给出地点 in the flowers，第一句在这个地点前说的是 The goat。马在树下，狗和马在一起。",
+        "audio_id": "set-06",
+        "transcript": "The goat is in the flowers. The horse is under the tree. The dog is with the horse."
+      },
+      {
+        "text": "Read and choose.\nAt the farm\nElla: Where’s Duck?\nBen: I don’t know. Let’s find him. Look in the flowers!\nElla: There he is!\nWho does Ella mean by “he” in the last line?",
+        "options": [
+          "Ben.",
+          "The horse.",
+          "Duck."
+        ],
+        "correct_answer": "Duck.",
+        "explanation": "开头在找 Duck，Ben 接着说 Let’s find him，Ella 的 There he is 延续的是同一只鸭子。Ben 是一起找鸭子的人，文中没有提到马。"
+      },
+      {
+        "text": "Put the words in order to make a question.",
+        "options": [
+          "you",
+          "T-shirts",
+          "got",
+          "How many",
+          "have"
+        ],
+        "correct_answer": [
+          "How many",
+          "T-shirts",
+          "have",
+          "you",
+          "got"
+        ],
+        "explanation": "先用 How many T-shirts 问数量，再接 have you got。T-shirts 用复数，have 放在主语 you 前。"
+      }
+    ]
+  ],
+  "PU0-HELLO": [
+    [
+      {
+        "text": "Hello! ___ Sam.",
+        "explanation": "自我介绍时用 I’m 加名字，I’m 是 I am 的缩写。you’re 指对方，my 要放在名词前。",
+        "options": [
+          "you’re",
+          "I’m",
+          "my"
+        ],
+        "correct_answer": "I’m"
+      },
+      {
+        "text": "One book, two ___.",
+        "explanation": "two 表示两本，book 用复数 books。a book 只表示一本，不能接在 two 后。",
+        "options": [
+          "books",
+          "book",
+          "a book"
+        ],
+        "correct_answer": "books"
+      },
+      {
+        "text": "The boat ___ red.",
+        "explanation": "the boat 指一艘船，是单数，用 is。am 与 I 搭配，are 用于 you 或复数。",
+        "options": [
+          "am",
+          "are",
+          "is"
+        ],
+        "correct_answer": "is"
+      },
+      {
+        "text": "A: Hello, Mum!\nB: ___, Ben!",
+        "explanation": "对方用 Hello 问好，回话也可用 Hello。book 是物品，blue 是颜色。",
+        "options": [
+          "Hello",
+          "Book",
+          "Blue"
+        ],
+        "correct_answer": "Hello"
+      },
+      {
+        "text": "A: Which bus?\nB: Bus ___ three.",
+        "explanation": "bus number three 指三号公交车。number 放在数字前，说明这是编号。",
+        "options": [
+          "cat",
+          "book",
+          "number"
+        ],
+        "correct_answer": "number"
+      },
+      {
+        "text": "Look! One cat and one more cat. ___ cats!",
+        "explanation": "one 和 one 合起来是 two。后面是复数 cats，对应两只猫。",
+        "options": [
+          "Three",
+          "Two",
+          "Four"
+        ],
+        "correct_answer": "Two"
+      },
+      {
+        "text": "A: ___\nB: I’m Mia.",
+        "explanation": "B 用 I’m 加名字自我介绍，A 在问姓名。另两句分别问颜色和数量。",
+        "options": [
+          "What color is it?",
+          "How many cats?",
+          "What’s your name?"
+        ],
+        "correct_answer": "What’s your name?"
+      },
+      {
+        "text": "Listen and choose.\nWhat color is bus number two?",
+        "explanation": "先找 bus number two。录音接着说 is blue。green 属于一号车，red 没有出现。",
+        "options": [
+          "Red.",
+          "Blue.",
+          "Green."
+        ],
+        "correct_answer": "Blue.",
+        "audio_id": "hello-01",
+        "transcript": "Bus number one is green. Bus number two is blue."
+      },
+      {
+        "text": "Read and choose.\nI’m Leo. I’ve got one book and two boats. My book is green.\nWhat is green?",
+        "explanation": "My book is green. 直接说明了颜色。boats 只给了数量，材料没有提公交车。",
+        "options": [
+          "Leo’s book.",
+          "Leo’s boat.",
+          "Leo’s bus."
+        ],
+        "correct_answer": "Leo’s book."
+      },
+      {
+        "text": "Put the words in order to ask for a name.",
+        "explanation": "问姓名用 What is your name?。what 放在句首，is 接在它后面，your name 是完整词组。",
+        "options": [
+          "your name",
+          "What",
+          "is"
+        ],
+        "correct_answer": [
+          "What",
+          "is",
+          "your name"
+        ]
+      }
+    ],
+    [
+      {
+        "text": "I ___ Lily. Hello!",
+        "explanation": "I 后用 am。I am Lily. 可以缩成 I’m Lily.。is 和 are 都不能与这里的 I 搭配。",
+        "options": [
+          "is",
+          "are",
+          "am"
+        ],
+        "correct_answer": "am"
+      },
+      {
+        "text": "Three birds and one more bird. There are four ___.",
+        "explanation": "four 是四，bird 要加 s。后面的词表示种类和数量配合，a bird 表示一只。",
+        "options": [
+          "bird",
+          "birds",
+          "a bird"
+        ],
+        "correct_answer": "birds"
+      },
+      {
+        "text": "These two books ___ blue.",
+        "explanation": "two books 是复数，用 are。is 用于一件物品，am 用于 I。",
+        "options": [
+          "are",
+          "is",
+          "am"
+        ],
+        "correct_answer": "are"
+      },
+      {
+        "text": "A: Hello, Dad!\nB: Hello, ___.",
+        "explanation": "问候时 Hello 后可加对方的名字。Lily 是人名，另外两个选项是物品和颜色。",
+        "options": [
+          "book",
+          "Lily",
+          "purple"
+        ],
+        "correct_answer": "Lily"
+      },
+      {
+        "text": "A: Which boat is yours?\nB: The ___ boat. It’s blue.",
+        "explanation": "B 的第二句直接说明蓝色。颜色词 blue 放在 boat 前，用来指出是哪艘船。",
+        "options": [
+          "blue",
+          "red",
+          "yellow"
+        ],
+        "correct_answer": "blue"
+      },
+      {
+        "text": "We have two cats. Add one more cat. Now we have ___ cats.",
+        "explanation": "原来两只，再添一只，就是三只。two 是增加前的数量，six 不是这次数数的结果。",
+        "options": [
+          "two",
+          "six",
+          "three"
+        ],
+        "correct_answer": "three"
+      },
+      {
+        "text": "A: ___\nB: It’s purple.",
+        "explanation": "purple 是颜色，所以应问 What color is it?。姓名问句的回答会给出名字，数量问句会给出数字。",
+        "options": [
+          "What color is it?",
+          "What’s your name?",
+          "How many birds?"
+        ],
+        "correct_answer": "What color is it?"
+      },
+      {
+        "text": "Listen and choose.\nHow many books does Kim have?",
+        "explanation": "Kim 说 two books，给出书的数量。one 说的是鸟，six 没出现。",
+        "options": [
+          "One.",
+          "Six.",
+          "Two."
+        ],
+        "correct_answer": "Two.",
+        "audio_id": "hello-02",
+        "transcript": "Hello, I’m Kim. I have two books and one bird."
+      },
+      {
+        "text": "Read and choose.\nBus one is red. Bus two is yellow. Bus three is green.\nWhich bus is yellow?",
+        "explanation": "定位第二句，bus two 和 yellow 放在同一句。其他两个车号分别对应 red 和 green。",
+        "options": [
+          "Bus one.",
+          "Bus two.",
+          "Bus three."
+        ],
+        "correct_answer": "Bus two."
+      },
+      {
+        "text": "Put the words in order to ask about a color.",
+        "explanation": "What color 放句首，后面是 is it。整句用来问一件物品是什么颜色。",
+        "options": [
+          "it",
+          "What color",
+          "is"
+        ],
+        "correct_answer": [
+          "What color",
+          "is",
+          "it"
+        ]
+      }
+    ],
+    [
+      {
+        "text": "A: What’s your name?\nB: ___ Tom.",
+        "explanation": "问的是对方的姓名。Tom 回答自己的名字，要用 I’m Tom.。It’s 和 They’re 都不是自我介绍的主语形式。",
+        "options": [
+          "I’m",
+          "It’s",
+          "They’re"
+        ],
+        "correct_answer": "I’m"
+      },
+      {
+        "text": "Five ___. One more makes six.",
+        "explanation": "five 后面接复数 cats，表示五只。one more 解释如何成为六只，不改变第一空的复数。",
+        "options": [
+          "cat",
+          "a cat",
+          "cats"
+        ],
+        "correct_answer": "cats"
+      },
+      {
+        "text": "This book ___ yellow.",
+        "explanation": "this book 指这一本书，属于单数，用 is。与复数 books 才用 are。",
+        "options": [
+          "am",
+          "is",
+          "are"
+        ],
+        "correct_answer": "is"
+      },
+      {
+        "text": "A: Hello, Mia!\nB: ___, Tom!",
+        "explanation": "Hi 和 Hello 都可以用于打招呼。green 是颜色，six 是数字。",
+        "options": [
+          "Green",
+          "Six",
+          "Hi"
+        ],
+        "correct_answer": "Hi"
+      },
+      {
+        "text": "That’s bus number ___. It has a big 4 on it.",
+        "explanation": "车上写的是数字 4，对应英文 four。这里问编号，数字跟在 number 后。",
+        "options": [
+          "five",
+          "four",
+          "one"
+        ],
+        "correct_answer": "four"
+      },
+      {
+        "text": "Two blue boats and two red boats. ___ boats in all.",
+        "explanation": "两艘蓝船加两艘红船，总共四艘。two 只算了一种颜色，five 多算了一艘。",
+        "options": [
+          "Four",
+          "Two",
+          "Five"
+        ],
+        "correct_answer": "Four"
+      },
+      {
+        "text": "A: ___\nB: Six cats.",
+        "explanation": "Six cats 回答数量，应当用 How many cats?。另两句分别问颜色和是谁。",
+        "options": [
+          "What color is the cat?",
+          "How many cats?",
+          "Who is it?"
+        ],
+        "correct_answer": "How many cats?"
+      },
+      {
+        "text": "Listen and choose.\nWhat is orange?",
+        "explanation": "播放内容把 orange 和 boat 放在同一句。bus 是 purple，录音没有提到 book 的颜色。",
+        "options": [
+          "The boat.",
+          "The bus.",
+          "The book."
+        ],
+        "correct_answer": "The boat.",
+        "audio_id": "hello-03",
+        "transcript": "The boat is orange. The bus is purple."
+      },
+      {
+        "text": "Read and choose.\nHello! I’m May. My boat is purple. My sister’s boat is orange.\nWhat color is May’s boat?",
+        "explanation": "May 用 My boat is purple. 说明她自己的船是紫色。orange 是妹妹的船的颜色。",
+        "options": [
+          "Orange.",
+          "Red.",
+          "Purple."
+        ],
+        "correct_answer": "Purple."
+      },
+      {
+        "text": "Put the words in order to ask how many birds there are.",
+        "explanation": "How many 放在前面，后面接要数的东西。birds 用复数，How many birds? 是可独立使用的简短问句。",
+        "options": [
+          "birds",
+          "How many"
+        ],
+        "correct_answer": [
+          "How many",
+          "birds"
+        ]
+      }
+    ],
+    [
+      {
+        "text": "A: Hello! I ___ Ben.\nB: Hello, Ben!",
+        "explanation": "I am Ben. 用来介绍自己。am 是与 I 搭配的形式。",
+        "options": [
+          "is",
+          "am",
+          "are"
+        ],
+        "correct_answer": "am"
+      },
+      {
+        "text": "Two boats, five ___.",
+        "explanation": "五本书用 five books，book 需要加 s。a book 只能表示一本书。",
+        "options": [
+          "books",
+          "book",
+          "a book"
+        ],
+        "correct_answer": "books"
+      },
+      {
+        "text": "The two cats ___ orange.",
+        "explanation": "two cats 指两只猫，用 are。和单数 cat 搭配时才用 is。",
+        "options": [
+          "is",
+          "am",
+          "are"
+        ],
+        "correct_answer": "are"
+      },
+      {
+        "text": "A: See you, Dad!\nB: ___, Amy!",
+        "explanation": "See you 表示道别，Bye 是合适的回应。颜色和数字不能回应道别。",
+        "options": [
+          "Bye",
+          "Purple",
+          "Three"
+        ],
+        "correct_answer": "Bye"
+      },
+      {
+        "text": "A: Is that bus number five?\nB: No. It’s bus number ___. Look at the 6!",
+        "explanation": "题目先否定五号，再指出车上的 6。six 表示六。",
+        "options": [
+          "five",
+          "four",
+          "six"
+        ],
+        "correct_answer": "six"
+      },
+      {
+        "text": "We have one bird and four more birds. That’s ___ birds.",
+        "explanation": "把第一只和另四只都算上，得到 five。four 忽略了已有的一只。",
+        "options": [
+          "four",
+          "five",
+          "six"
+        ],
+        "correct_answer": "five"
+      },
+      {
+        "text": "A: ___\nB: Yes, it’s a bus.",
+        "explanation": "Yes 回答是非问句。Is it a bus? 与后面的 it’s a bus 对应，另外两种问句需要颜色或名称。",
+        "options": [
+          "What color is the bus?",
+          "What’s your name?",
+          "Is it a bus?"
+        ],
+        "correct_answer": "Is it a bus?"
+      },
+      {
+        "text": "Listen and choose.\nWho has the yellow book?",
+        "explanation": "Nina 说 My book is yellow.。Dan 的书是 red，录音未提 Mia。",
+        "options": [
+          "Dan.",
+          "Nina.",
+          "Mia."
+        ],
+        "correct_answer": "Nina.",
+        "audio_id": "hello-04",
+        "transcript": "Hi, I’m Nina. My book is yellow. Dan’s book is red."
+      },
+      {
+        "text": "Read and choose.\nDan has a blue book. Nina has two green books. They both have one red boat.\nWho has two books?",
+        "explanation": "第二句说明 Nina 有两本。Dan 只有 a blue book，也就是一本。最后一句说的是船，不是书。",
+        "options": [
+          "Nina.",
+          "Dan.",
+          "Dan and Nina."
+        ],
+        "correct_answer": "Nina."
+      },
+      {
+        "text": "Put the words in order to ask if it is a bus.",
+        "explanation": "是非问句用 Is 开头，接主语 it，再接 a bus。末尾用问号。",
+        "options": [
+          "a bus",
+          "Is",
+          "it"
+        ],
+        "correct_answer": [
+          "Is",
+          "it",
+          "a bus"
+        ]
+      }
+    ]
+  ]
+}

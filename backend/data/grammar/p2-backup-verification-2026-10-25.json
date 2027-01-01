@@ -1,0 +1,43 @@
+{
+  "final_snapshot": "/Users/01代码/code/edu/spec-edu5_1/backend/ai_learning.db.bak_p2_final_20261025_183409_662400.gz",
+  "final_snapshot_sha256": "6edd6788b61fb06f316ac72b2141c67222282e1d509d3c7bc8f15f4ed53d3221",
+  "restore_test": "gzip解压到临时SQLite，quick_check及实题来源/数量对账通过，1160=667+24+469",
+  "available_referenced_backups": [
+    "/Users/01代码/code/edu/spec-edu5_1/backend/ai_learning.db.bak_assistant_review_20261025_102634_104191.gz",
+    "/Users/01代码/code/edu/spec-edu5_1/backend/ai_learning.db.bak_assistant_review_20261025_103515_735579.gz",
+    "/Users/01代码/code/edu/spec-edu5_1/backend/ai_learning.db.bak_assistant_review_20261025_104527_294077.gz",
+    "/Users/01代码/code/edu/spec-edu5_1/backend/ai_learning.db.bak_grammar_20261025_102632_547860.gz",
+    "/Users/01代码/code/edu/spec-edu5_1/backend/ai_learning.db.bak_grammar_20261025_103514_189280.gz",
+    "/Users/01代码/code/edu/spec-edu5_1/backend/ai_learning.db.bak_grammar_20261025_104525_115792.gz",
+    "/Users/01代码/code/edu/spec-edu5_1/backend/ai_learning.db.bak_legacy_review_20261025_105319_301018.gz",
+    "/Users/01代码/code/edu/spec-edu5_1/backend/ai_learning.db.bak_legacy_review_20261025_110013_891645.gz",
+    "/Users/01代码/code/edu/spec-edu5_1/backend/ai_learning.db.bak_legacy_review_20261025_110831_715335.gz",
+    "/Users/01代码/code/edu/spec-edu5_1/backend/ai_learning.db.bak_legacy_review_20261025_111738_861807.gz",
+    "/Users/01代码/code/edu/spec-edu5_1/backend/ai_learning.db.bak_legacy_review_20261025_112527_092275.gz",
+    "/Users/01代码/code/edu/spec-edu5_1/backend/ai_learning.db.bak_legacy_review_20261025_112852_340542.gz",
+    "/Users/01代码/code/edu/spec-edu5_1/backend/ai_learning.db.bak_legacy_revise_20261025_105316_860521.gz",
+    "/Users/01代码/code/edu/spec-edu5_1/backend/ai_learning.db.bak_legacy_revise_20261025_110011_582559.gz",
+    "/Users/01代码/code/edu/spec-edu5_1/backend/ai_learning.db.bak_legacy_revise_20261025_110827_402009.gz",
+    "/Users/01代码/code/edu/spec-edu5_1/backend/ai_learning.db.bak_legacy_revise_20261025_111735_930659.gz",
+    "/Users/01代码/code/edu/spec-edu5_1/backend/ai_learning.db.bak_legacy_revise_20261025_112524_601304.gz",
+    "/Users/01代码/code/edu/spec-edu5_1/backend/ai_learning.db.bak_legacy_revise_20261025_112850_743159.gz",
+    "/Users/01代码/code/edu/spec-edu5_1/backend/ai_learning.db.bak_p2_final_20261025_183409_662400.gz",
+    "/Users/01代码/code/edu/spec-edu5_1/backend/ai_learning.db.bak_sources_20261025_103819_191730.gz",
+    "/Users/01代码/code/edu/spec-edu5_1/backend/ai_learning.db.bak_sources_20261025_111045_615518.gz"
+  ],
+  "missing_historical_backups": [
+    "/Users/01代码/code/edu/spec-edu5_1/backend/ai_learning.db.bak_assistant_review_20261025_091524_118621.gz",
+    "/Users/01代码/code/edu/spec-edu5_1/backend/ai_learning.db.bak_assistant_review_20261025_093202_247996.gz",
+    "/Users/01代码/code/edu/spec-edu5_1/backend/ai_learning.db.bak_assistant_review_20261025_095740_773880.gz",
+    "/Users/01代码/code/edu/spec-edu5_1/backend/ai_learning.db.bak_assistant_review_20261025_101801_827776.gz",
+    "/Users/01代码/code/edu/spec-edu5_1/backend/ai_learning.db.bak_grammar_20261024_203736_378298.gz",
+    "/Users/01代码/code/edu/spec-edu5_1/backend/ai_learning.db.bak_grammar_20261024_214615_316126.gz",
+    "/Users/01代码/code/edu/spec-edu5_1/backend/ai_learning.db.bak_grammar_20261025_085231_643257.gz",
+    "/Users/01代码/code/edu/spec-edu5_1/backend/ai_learning.db.bak_grammar_20261025_093200_614743.gz",
+    "/Users/01代码/code/edu/spec-edu5_1/backend/ai_learning.db.bak_grammar_20261025_095739_232260.gz",
+    "/Users/01代码/code/edu/spec-edu5_1/backend/ai_learning.db.bak_grammar_20261025_101800_425104.gz",
+    "/Users/01代码/code/edu/spec-edu5_1/backend/ai_learning.db.bak_question_revision_20261025_091448_805933.gz",
+    "/Users/01代码/code/edu/spec-edu5_1/backend/ai_learning.db.bak_sources_20261025_091132_971161.gz"
+  ],
+  "limitation": "最终核验发现12份早期引用备份文件不在原路径，当前工作区亦未找到，原因未核验；历史日志保留原路径，不伪造恢复或改称从未备份。当前完整快照恢复成功，逐题旧版本与来源归档仍在实库。"
+}

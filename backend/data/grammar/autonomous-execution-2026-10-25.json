@@ -1,0 +1,80 @@
+{
+  "status": "complete",
+  "phase": "P2",
+  "review_policy": {
+    "method": "assistant_semantic_self_review",
+    "reviewer_kind": "assistant",
+    "human_review_required": false,
+    "blind_attempt": false,
+    "same_author_and_reviewer": true,
+    "authorization": "用户于2026-10-25明确要求长程继续，不需要用户评审。助手自主复核并验收，不伪造教师或独立盲审。"
+  },
+  "current_active_grammar": 1160,
+  "p1_published": 24,
+  "p2_authored": 469,
+  "p2_published": 469,
+  "p2_pending": 0,
+  "p2_remaining": 0,
+  "p3_started": false,
+  "source_topics_revised": 73,
+  "source_sections_archived": 430,
+  "candidates_revised": 5,
+  "reviewed_published": 493,
+  "related_tests_passed": 145,
+  "backups": {
+    "sources": "backend/ai_learning.db.bak_sources_20261025_091132_971161.gz",
+    "candidate_revisions": "backend/ai_learning.db.bak_question_revision_20261025_091448_805933.gz",
+    "assistant_review": "backend/ai_learning.db.bak_assistant_review_20261025_091524_118621.gz"
+  },
+  "next_work": [],
+  "current_progress_file": "current-expansion-progress.json",
+  "topic_count_at_least_ten": 116,
+  "latest_batch": "grammar-p2-final-20261025-v2",
+  "word_topics_all_at_least_ten": true,
+  "latest_backups": {
+    "source_revision_009": "backend/ai_learning.db.bak_sources_20261025_103819_191730.gz",
+    "import": "/Users/01代码/code/edu/spec-edu5_1/backend/ai_learning.db.bak_grammar_20261025_104525_115792.gz",
+    "assistant_review": "/Users/01代码/code/edu/spec-edu5_1/backend/ai_learning.db.bak_assistant_review_20261025_104527_294077.gz",
+    "legacy_revision": "/Users/01代码/code/edu/spec-edu5_1/backend/ai_learning.db.bak_legacy_revise_20261025_112850_743159.gz",
+    "legacy_review": "/Users/01代码/code/edu/spec-edu5_1/backend/ai_learning.db.bak_legacy_review_20261025_112852_340542.gz",
+    "source_revision_010": "backend/ai_learning.db.bak_sources_20261025_111045_615518.gz",
+    "final_snapshot": "/Users/01代码/code/edu/spec-edu5_1/backend/ai_learning.db.bak_p2_final_20261025_183409_662400.gz"
+  },
+  "word_and_sentence_topics_all_at_least_ten": true,
+  "production_complete": true,
+  "final_audit_complete": true,
+  "legacy_source_impact_candidates": 396,
+  "legacy_source_impact_reviewed": 396,
+  "p2_actual_types": {
+    "choice": 375,
+    "judgment": 71,
+    "fill_blank": 23
+  },
+  "p2_actual_tasks": {
+    "recognition": 127,
+    "context_application": 191,
+    "error_correction": 101,
+    "transformation": 50
+  },
+  "p2_actual_difficulty": {
+    "1": 125,
+    "2": 298,
+    "3": 46
+  },
+  "legacy_source_impact_remaining": 0,
+  "legacy_source_impact_revised": 217,
+  "legacy_additional_reviewed": 4,
+  "legacy_additional_revised": 4,
+  "legacy_total_reviewed": 400,
+  "legacy_total_revised": 221,
+  "final_audit_report": "p2-final-completion-audit-2026-10-25.json",
+  "historical_backup_gaps": 12,
+  "backup_verification": "p2-backup-verification-2026-10-25.json",
+  "deployment": {
+    "status": "deployed",
+    "url": "http://60.205.216.41",
+    "report": "deployment-2026-10-25/production-deployment.json",
+    "scope": "web_and_backend",
+    "production_active_grammar": 1160
+  }
+}

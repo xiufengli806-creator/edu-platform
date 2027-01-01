@@ -1,0 +1,23 @@
+{
+  "knowledge_point_code": "ZH-ATLAS-2024-2B-L22",
+  "title": "羿射九日",
+  "scope": "统编小学语文新版二年级下册",
+  "student_task": "先默读，再按起因、经过、结果讲一遍故事，说清为什么留下最后一个太阳。根据反馈再讲一次。",
+  "criteria": [
+    {
+      "id": "delivery",
+      "label": "表达是否清楚",
+      "look_for": "按起因、经过、结果表达，听众能听清每一步。"
+    },
+    {
+      "id": "meaning_or_response",
+      "label": "是否表现出理解",
+      "look_for": "交代灾害、射下九个太阳和留下一个太阳的原因。"
+    },
+    {
+      "id": "retry",
+      "label": "再次表现",
+      "look_for": "根据反馈补足漏掉的情节或原因。"
+    }
+  ]
+}

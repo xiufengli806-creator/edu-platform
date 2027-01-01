@@ -1,0 +1,23 @@
+[
+  {
+    "previous": "/Users/01代码/code/edu/spec-edu5_1/backend/ai_learning.db.bak_grammar_20261024_203736_378298",
+    "compressed": "/Users/01代码/code/edu/spec-edu5_1/backend/ai_learning.db.bak_grammar_20261024_203736_378298.gz",
+    "sha256": "3d1dfb6263660d491c4231af5b131f0654afe0dcd52a4134922d22ad6c4c8bd7",
+    "raw_bytes": 45203456,
+    "gzip_bytes": 11232752
+  },
+  {
+    "previous": "/Users/01代码/code/edu/spec-edu5_1/backend/ai_learning.db.bak_grammar_20261024_214615_316126",
+    "compressed": "/Users/01代码/code/edu/spec-edu5_1/backend/ai_learning.db.bak_grammar_20261024_214615_316126.gz",
+    "sha256": "16baea5b2d825cb68990ae5677c63128a8a645ce3a558753e52f3f2f7fa1f935",
+    "raw_bytes": 45436928,
+    "gzip_bytes": 11273428
+  },
+  {
+    "previous": "/Users/01代码/code/edu/spec-edu5_1/backend/ai_learning.db.bak_grammar_20261025_085231_643257",
+    "compressed": "/Users/01代码/code/edu/spec-edu5_1/backend/ai_learning.db.bak_grammar_20261025_085231_643257.gz",
+    "sha256": "25329f92efc25d2f25f76c01da38f828a3d27a4e1a4a5f8eb12f2b3860099101",
+    "raw_bytes": 45527040,
+    "gzip_bytes": 11286875
+  }
+]

@@ -1,0 +1,376 @@
+{
+  "plan_id": "grammar-double-20261024",
+  "authorization": "用户授权长程自主修复，不需用户评审；助手真实非盲审复核历史题，保留ID和旧版。",
+  "items": [
+    {
+      "id": "eb273c7d-74b1-4ea0-8217-9298aa1620d2",
+      "expected_fingerprint": "72b9aa415642e97690e133751bda9de8dd9291ab518f7ee82dabada82b5c3ab5",
+      "post_fingerprint": "c0763af45555399a2fb744f879425b67f42acd48d3930e39049787c351efd974",
+      "patch": {
+        "text": "（选学）哪一项是现在进行时的被动结构？本题按结构辨认，不判断所有小学教材的教学要求。",
+        "explanation": "C的is being kicked为现在进行被动，包含有限be、being和过去分词。A为简单现在被动，B简单过去被动，D情态被动；课程取舍不等于任何教材都只能教固定三种。"
+      },
+      "reason": "来源影响逐题复核发现缺时间线、合法竞争答案或解析过度推导，保留ID修复。改按结构辨认，C为is being加分词进行被动；其他三项是简单现在、简单过去或情态被动。"
+    },
+    {
+      "id": "1bbd40e2-e923-5623-9b8b-c8ceaf3d158e",
+      "expected_fingerprint": "01f80e1f9cae800b5675bdda9588dad4b13ee8d30b51a489eeaad041370ce793",
+      "post_fingerprint": "b4cc7fecfd0cd4c5a38e1ee73280e0998cc9d9147ef9db9cd6086579174a9956",
+      "patch": {
+        "text": "按过去进行问句对应be的常规肯定短答：\n— Was Dad cooking at six yesterday? — Yes, he ____.",
+        "explanation": "本题指定对应Was的常规短答，选was；is/does现在，did不保留该be结构。其他语境中的省略回答不等于本题所要求的助动词匹配形式。"
+      },
+      "reason": "来源影响逐题复核发现缺时间线、合法竞争答案或解析过度推导，保留ID修复。指定Was对应短答后选was；is/did/does不保留目标结构，B正确。"
+    },
+    {
+      "id": "34719974-01d3-44d6-8545-404bb2e51ded",
+      "expected_fingerprint": "b4d49478a3ab23bb00d9b3a0b92355919c951c9219888a324392c67a32133633",
+      "post_fingerprint": "d3714a9967fad336149576074358021aa25277f3aa333425fab000881bcaaf43",
+      "patch": {
+        "text": "回顾昨天整个下午的过程，按过去进行时表达：They ____ football all afternoon yesterday.",
+        "explanation": "题干给定昨天且指定过去进行，They配were playing。was不配复数，are/is改为现在。原来all afternoon本身不保证过去，已补明时间。"
+      },
+      "reason": "来源影响逐题复核发现缺时间线、合法竞争答案或解析过度推导，保留ID修复。补明昨天并指定过去过程，were playing正确；原all afternoon未必过去已修正。"
+    },
+    {
+      "id": "953deb26-e805-4bc3-9a09-d93d7af646f8",
+      "expected_fingerprint": "caa5b38e40a8c716b3aacc2b2474ad717d13f21b479ff3d6feed7fe042fd904e",
+      "post_fingerprint": "9b79e8798c0d130485c8d5739327c7ec55db0ec4146a95484fa24a77f33924d8",
+      "patch": {
+        "explanation": "正确。本句询问昨天上午十点的过程，What were you doing符合非主语疑问词+were+主语you+ing的结构；不把该公式扩大到所有who作主语的问句。"
+      },
+      "reason": "来源影响逐题复核发现缺时间线、合法竞争答案或解析过度推导，保留ID修复。What were you doing是该非主语疑问词的常规过去进行问法，判断正确，已限制公式范围。"
+    },
+    {
+      "id": "3388866b-d7a5-4489-ad35-8286f3604d2d",
+      "expected_fingerprint": "446d95e8bd2effe18e8bc0f083a462276d593adb01e20fc967cf083394118c36",
+      "post_fingerprint": "9a9f32c66c32d1ebd64096885c48597477cdad13bb34f7d8723228762d174abc",
+      "patch": {
+        "text": "选择表达过去两个同时持续背景的时间连词，不表达原因：____ Mom was cooking, Dad was reading the newspaper.",
+        "options": {
+          "A": "Because",
+          "B": "What",
+          "C": "While",
+          "D": "Who"
+        },
+        "explanation": "While引出妈妈做饭期间爸爸读报的时间背景，C正确。Because改为原因，What/Who不表达目标时间连接。原When也可成立，已移除合法竞争项，不把两者强行互斥。"
+      },
+      "reason": "来源影响逐题复核发现缺时间线、合法竞争答案或解析过度推导，保留ID修复。原When与While双解已去When，While给同步背景；Because原因、What/Who不表所问连接。"
+    },
+    {
+      "id": "526b0ce2-0553-4a2e-bb13-5058e530b012",
+      "expected_fingerprint": "24ad358b80b338041e992c2baa47a2004098b0bb793f491571e1ef8c5caf55d4",
+      "post_fingerprint": "3274dff60db0279645b43c4f822098e53454c04ac4df45db482e65555890cab1",
+      "patch": {
+        "text": "叙述他到达这一时点，不描写来路中的过程；when从句用一般过去事件：I was reading when he ____.",
+        "explanation": "指定到达时点的一般过去用came；was coming在来路过程等语境可用，但不是题目目标。come/comes也不合指定过去形式，不把come这个词条永久判为无进行用法。"
+      },
+      "reason": "来源影响逐题复核发现缺时间线、合法竞争答案或解析过度推导，保留ID修复。指定到达时点一般过去，came正确；was coming可有过程义但不合目标，其他非过去。"
+    },
+    {
+      "id": "56943de3-f498-4565-b021-2a7b6260be98",
+      "expected_fingerprint": "0d54256fd1fb154d9461c091767d414c2fc1d5f2d774b92b9de0c693e1a5c8b6",
+      "post_fingerprint": "61e2c9e48e4c8270b9cc677fb5ea91ef9c5af78d69c38effa7934a9cb9633ffa",
+      "patch": {
+        "text": "判断：若只想用时间连词引出他到达的那一时点，While he arrived, I was cooking.是本课推荐的普通表达。",
+        "explanation": "错误。该到达时点常用When he arrived, I was cooking.；时间while通常引持续背景。不能由此说所有while从句都必须进行式或任何arrive过程都不可能。"
+      },
+      "reason": "来源影响逐题复核发现缺时间线、合法竞争答案或解析过度推导，保留ID修复。时间while不适合作本题一次到达时点，判断错误；说明通常持续但不强制所有while进行。"
+    },
+    {
+      "id": "97852287-2929-48a3-afa1-9cabee86390e",
+      "expected_fingerprint": "22cd22eaa2ec4bb96feb92f6e501aee3079162d4c004e1219e977e338a2aaabc",
+      "post_fingerprint": "dd634321e688f991a680479f432c87929029c0398f19b1b8bc43409fa9e06c00",
+      "patch": {
+        "text": "按普通已结束的过去事件叙述，不使用戏剧性现在时：判断She has a party last night.是否符合“她昨晚开了派对”。",
+        "explanation": "不符合。这里has是have的一般现在形式，不是has加过去分词的完成结构；给定普通昨晚事件应为She had a party last night.。"
+      },
+      "reason": "来源影响逐题复核发现缺时间线、合法竞争答案或解析过度推导，保留ID修复。限定普通昨晚叙述后has不合，应had；并明确has本身不是完成式。"
+    },
+    {
+      "id": "a0468070-2242-42d9-8e0c-a7444a4722e8",
+      "expected_fingerprint": "54a97f060201eee468e06ab16d477a619e5a31388d5650ef780fc25bb6848fa8",
+      "post_fingerprint": "4ebe7f5e490901e4a1d61a14b4f726d3e955e9a98b9a8a943a66b76253d35d03",
+      "patch": {
+        "text": "按过去式是否依普通-ed规则变化分组，找出不同类的一项。",
+        "explanation": "went、bought、told为不规则过去式；played按play加ed的普通规则形成，故C不同类。题干已明确比较维度，不要求凭字母数量等任意猜分类。"
+      },
+      "reason": "来源影响逐题复核发现缺时间线、合法竞争答案或解析过度推导，保留ID修复。已明确是否普通ed变化的维度，played规则而另外三不规则，C不同类。"
+    },
+    {
+      "id": "a2772b8f-ca24-4833-89d0-ba6fda81cb7e",
+      "expected_fingerprint": "54ce45a66a11e29ef000397bca8d5b55bd3b46487720e765afd781c5b92d76c4",
+      "post_fingerprint": "5e8f43c679367dccd94e3e49179a25358df01953c1f8c725b22aa79ad872fb95",
+      "patch": {
+        "text": "用go的一般过去式填一个词，按普通过去事件叙述：Yesterday she ____ (go) to school on foot.",
+        "explanation": "本题明确只填go的一般过去式，答案went。goed为错误规则化形式；was going等多词过程表达不满足指定单词与一般过去要求，不只靠Yesterday猜唯一答案。"
+      },
+      "reason": "来源影响逐题复核发现缺时间线、合法竞争答案或解析过度推导，保留ID修复。限定go一般过去且只一词，went唯一；避免无约束可填was going等多词。"
+    },
+    {
+      "id": "a671d1f9-0897-4f1f-a93b-f201b64e7063",
+      "expected_fingerprint": "fb2173c6166c00779ac3ed33473b4cdd378ed9a6ca3f9ec8c1e973bcc7b15708",
+      "post_fingerprint": "b65ea7dcea0976c3c89f7b73b38511e9613b8b5e2d3ea8eeb0a986a170405509",
+      "patch": {
+        "text": "把He went home.改为保留过去时间的常规一般疑问句。",
+        "options": {
+          "A": "Did he went home?",
+          "B": "Did he go home?",
+          "C": "Was he go home?",
+          "D": "Does he go home?"
+        },
+        "explanation": "B以Did构成一般过去疑问，went恢复go。A重复过去标记，C的Was不能直接接go构成目标，D改为现在。与另一道同句否定转换区分为疑问转换。"
+      },
+      "reason": "来源影响逐题复核发现缺时间线、合法竞争答案或解析过度推导，保留ID修复。改为过去疑问转换减少重复，Did he go正确；went重复过去，Was go结构错，Does改现在。"
+    },
+    {
+      "id": "5c4c0c4e-d914-588c-a317-4cdfd5fdb5ae",
+      "expected_fingerprint": "d8f1697344f7abd541e9fb6baa2e27c2816eaef60c007e8411baccf8ed126983",
+      "post_fingerprint": "ddcb515913d77009dd1974d7d16bf54fb5cc17b2d03ec5dc38daa801a0b7e81b",
+      "patch": {
+        "text": "相对于今天说“两天前洗过车”，不引入另一个过去参照点：Dad washed the car two days ____.",
+        "explanation": "从当前回看两天前，用two days ago，选ago。later可相对过去参照点说两天后，但不符合指定“两天前”；every/next也不能按当前位置表达此义。"
+      },
+      "reason": "来源影响逐题复核发现缺时间线、合法竞争答案或解析过度推导，保留ID修复。指定相对当前两天前，ago正确；later可有过去参照点但非指定意义，every/next位置不合。"
+    },
+    {
+      "id": "d8e8da05-33c8-4bf2-904d-6309ac163808",
+      "expected_fingerprint": "b659a410a37ab325f1bd9f0da37f1a0c1dc21de3cb3f8fcc549ba892ca0a12ea",
+      "post_fingerprint": "538316786273bdcac455fbc5badb9d922fcc62abc7db932e4e59094acacd46a9",
+      "patch": {
+        "text": "只选明确指当前之前某一天的时间词，不选将来或频率：I met him ____.",
+        "explanation": "yesterday明确昨天，符合指定过去某一天。tomorrow/next week指未来；every day给频率，也可用于过去习惯，但不满足本题指定日期类别，不能说它只能现在时。"
+      },
+      "reason": "来源影响逐题复核发现缺时间线、合法竞争答案或解析过度推导，保留ID修复。已明确过去某一天类别，yesterday正确；every day也能配过去，但非本题日期目标。"
+    },
+    {
+      "id": "dbee4254-05a3-4127-8036-beca2984cce2",
+      "expected_fingerprint": "92d75260ce4a5957f284cea8787dc1fd869575170e6c9c181796388fe9cb1e75",
+      "post_fingerprint": "6e720cfdc790ea6ee1b6676ec98f777ae15dd17c6bc76a1c62c46e8a72137f98",
+      "patch": {
+        "text": "结合每项中的完整句子，哪项突出词表示事物名称、作名词？",
+        "options": {
+          "A": "apple：She ate an apple.",
+          "B": "run：They run fast.",
+          "C": "happy：They are happy.",
+          "D": "in：It is in the box."
+        },
+        "explanation": "A中apple表示苹果这一事物，为名词。B的run作跑的动词，C的happy形容词，D的in介词；词性按给定句中用途判断，不把run在所有语境都只当动词。"
+      },
+      "reason": "来源影响逐题复核发现缺时间线、合法竞争答案或解析过度推导，保留ID修复。已给四项实际句子，apple名词、run动词、happy形容词、in介词，A正确。"
+    },
+    {
+      "id": "e377045c-f048-4131-9a96-20222d820314",
+      "expected_fingerprint": "28149aea8096a6993f1b57ed9c34e3380d81560f9f9a282c73feba12b8b2b6e9",
+      "post_fingerprint": "be40496f552acc72ce7cc8cf2a1ee802d1a2a5204bd96365706b605517cd8c75",
+      "patch": {
+        "text": "判断：按本课普通书面表达，happy仅指“开心的”而非名称、引语或省略名词；I like happy.不能直接完整表达“我喜欢开心的人”。",
+        "explanation": "正确。给定非省略目标需用I like happy people.等名词组；happy单独的形容词在本题不代替people。可用I like apples.作名词宾语例子，不再把单数I like apple.无条件当标准普通句。"
+      },
+      "reason": "来源影响逐题复核发现缺时间线、合法竞争答案或解析过度推导，保留ID修复。限定普通非省略形容词，I like happy不能完整表达喜欢开心的人；用happy people并修正apple例句。"
+    },
+    {
+      "id": "4097a104-16fc-4156-a182-215bed714e5c",
+      "expected_fingerprint": "c2fd7032619a58d669094cf829802b8e26739424acaf51016befc8b77aef59eb",
+      "post_fingerprint": "2796f514fa7df8adf7fa6fd45557c398c3cd8c6924e49af0b73f52818a6355fb",
+      "patch": {
+        "text": "本课基础介词短语中，哪组列出三类常见的名词性补足内容？",
+        "explanation": "C列出名词、代词和动名词这三类常见补足内容。A/B/D不是这组三类；这里只问入门名词性例型，不声称所有介词任何时候都必须接同一种宾语或永不能省略补足。"
+      },
+      "reason": "来源影响逐题复核发现缺时间线、合法竞争答案或解析过度推导，保留ID修复。改问基础名词性补足三类，C符合；不再宣称所有介词任何情况都必须同类宾语且不能省略。"
+    },
+    {
+      "id": "62025012-2239-43b3-a136-a7bf7316ee15",
+      "expected_fingerprint": "c4b8560671f17ef98dc17ab6dafead8c4dfde4210eed0379798d1d90a974e461",
+      "post_fingerprint": "bf1f3579b0599ac869e1caebf197643b3a9b3a0221188695d499597af287fe1a",
+      "patch": {
+        "explanation": "错误。给定星期Monday的普通时间搭配用on Monday，不用in Monday。年月季节、星期日期、钟点的口诀是常见搭配提示，不是所有词义语境的唯一规则。"
+      },
+      "reason": "来源影响逐题复核发现缺时间线、合法竞争答案或解析过度推导，保留ID修复。给定星期Monday普通搭配on，不用in，判断错；解析限制口诀不是永久禁令。"
+    },
+    {
+      "id": "a0be1285-b208-5a30-b8a5-49e18bb5f722",
+      "expected_fingerprint": "32513621afa880c61ba370530db775c7679e5d01fbabe3dcc1bfba403042881b",
+      "post_fingerprint": "1414a89123136f2260c892ed7080098e4cc3df8efa9e406026339671c0ecd9ce",
+      "patch": {
+        "options": {
+          "A": "in",
+          "B": "on",
+          "C": "under",
+          "D": "at"
+        },
+        "explanation": "本题钟点开门时刻用at nine o clock，D符合；in/on/under不表达该目标时点。原from可在营业起始等语境成立，已替换，不把不同语境的from一概判错。"
+      },
+      "reason": "来源影响逐题复核发现缺时间线、合法竞争答案或解析过度推导，保留ID修复。钟点开门时刻用at，D；原from有不同语境可用已替换为under，消除竞争风险。"
+    },
+    {
+      "id": "b9a37a58-b500-4bd0-9148-1cce62472b48",
+      "expected_fingerprint": "df24e1b0afc005470c56118349db9d4f75aaf3133737725b34a40b5ae89bec5d",
+      "post_fingerprint": "b25c085250290b9424b681bac6882e15f487f22791b1ffd90bdf69b5a28917c5",
+      "patch": {
+        "explanation": "B的is watching表达给定正在看电视。A可说通常看电视但不保留正在过程；C若作普通现在缺三单，若作目标进行式则缺is和ing；D的is后原形watch不构成进行式。不能把三单s和be都要求同时叠加。"
+      },
+      "reason": "来源影响逐题复核发现缺时间线、合法竞争答案或解析过度推导，保留ID修复。B保留正在过程；A通常习惯，C/D非目标进行结构，已区分三单与be而非同时强加。"
+    },
+    {
+      "id": "43519d92-b0eb-48ce-8d39-a1fdc8362257",
+      "expected_fingerprint": "63746cc6da8e9a3de2d875329f10f7334473c0cd7200acfa09f5ef90d1c0791b",
+      "post_fingerprint": "54c81bd7994e8ed5e9c95b59b7dc47281743773f8f7420862ace5804267f42ce",
+      "patch": {
+        "text": "按本课通常推荐的非进行状态形式表达“她想要些水”，不选择强调临时体验的进行形式：She ____ some water.",
+        "explanation": "本题指定通常非进行的状态表达，She配wants，B符合。is wanting在特殊语境或语体可有用法，但不满足本题指定非进行形式；不再宣布want在所有场合永禁进行。"
+      },
+      "reason": "来源影响逐题复核发现缺时间线、合法竞争答案或解析过度推导，保留ID修复。明确选择通常非进行状态形式，wants符合；is wanting特殊用法未被一概判非法。"
+    },
+    {
+      "id": "6182f4cb-44e8-479d-a55d-7273bf3be512",
+      "expected_fingerprint": "e8bfe153c759e60c5268f94505aee82195bffa95bf507ed3032f2acd40f76072",
+      "post_fingerprint": "e76d2a59e634000e0b960b01c2da2f60e8ba3a2be626da28bd64f72fccd4c4a2",
+      "patch": {
+        "explanation": "正确。本句having lunch表示正在吃午饭的动作，可用进行式。have表达通常拥有状态时常不用进行，但have还有其他义项，不能说只有两种用途或所有其他义项都无条件可进行。"
+      },
+      "reason": "来源影响逐题复核发现缺时间线、合法竞争答案或解析过度推导，保留ID修复。have表示吃午饭动作可进行，判断正确；已修正仅两类have义项的绝对推导。"
+    },
+    {
+      "id": "670f2c59-4103-485a-8f6b-02292b4d958e",
+      "expected_fingerprint": "43b57f22b51bd50e4ee5aecb9bf01f5696da009e636f05ddf99da88a945b7f81",
+      "post_fingerprint": "e8d3fefa5bcf857e0ad7ce59c2d8b65abb346f2b660e6fad78753eeec3768dc4",
+      "patch": {
+        "explanation": "本句表达通常归属状态，单数This book用belongs to，C正确。belong原形不配普通三单，is belonging非本题通常状态表达，is belonged不构成这里的目标归属用法。"
+      },
+      "reason": "来源影响逐题复核发现缺时间线、合法竞争答案或解析过度推导，保留ID修复。本题单数归属状态belongs正确；原形、进行或被动不合本句通常表达。"
+    },
+    {
+      "id": "6d7f962d-a90b-4ec6-9239-6d13bc9ebc46",
+      "expected_fingerprint": "85c86fd9869a5bf92b79f3d2990debd1faf6d9a846072d0f5b68c7085e8b9007",
+      "post_fingerprint": "1fe3cd61a5db6beb8b06c5b3fac8ad7ae9a51f64e11996de4a0939593e5c3ad9",
+      "patch": {
+        "text": "按本课普通中性的认知状态表达，判断I am knowing him well.是否符合“我很了解他”。",
+        "explanation": "不符合本题通常状态表达，应说I know him well.。本题限定普通认知状态，不据此判定所有语言变体或特殊强调语境的每一种形式。"
+      },
+      "reason": "来源影响逐题复核发现缺时间线、合法竞争答案或解析过度推导，保留ID修复。指定普通认知状态，am knowing不合目标，需know；判断错且不抹去所有特殊语体。"
+    },
+    {
+      "id": "7f937d38-21bf-4316-af9f-15ca1cd2448f",
+      "expected_fingerprint": "b9656e99a37e88fd88cf93de6503d2732ee47d93b93870abf5cc36b98a39da51",
+      "post_fingerprint": "63d00df474c0ab1e8a3ca3990650b15c9ebe41caa4b4273584a770045cd31a77",
+      "patch": {
+        "explanation": "D的know在给定知道的状态义中通常不用进行式；run/swim/play在给定跑、游泳、玩的动作义中可用进行。按具体词义判断，不把词条表当永久禁令。"
+      },
+      "reason": "来源影响逐题复核发现缺时间线、合法竞争答案或解析过度推导，保留ID修复。know的给定知道状态通常不用进行；跑游泳玩在所给动作义可进行，D正确。"
+    },
+    {
+      "id": "1d521496-acb3-5be9-afc5-31476d3414cf",
+      "expected_fingerprint": "45c57a4e7b4e8f738bbc1e6334307161d5479a36a93f4c2e0f3c6317c71e1c70",
+      "post_fingerprint": "5ce4412b92495b8785fe58a35bce061d7baae39d153774c42ed3b68d3aa798bd",
+      "patch": {
+        "text": "Ben刚刚丢失钥匙且此刻尚未找回，说明当前开不了门的结果：Ben cannot open the door because he ____ his key. (lose)",
+        "explanation": "给定已经丢失且目前未找回的一次结果，has lost符合；loses为一般状态或习惯形式，is losing过程、will lose未来，都不保留已给结果。并非所有过去事件只要有当前影响就一律必须完成式。"
+      },
+      "reason": "来源影响逐题复核发现缺时间线、合法竞争答案或解析过度推导，保留ID修复。补明刚丢且未找到一次结果，has lost符合；习惯loses、过程is losing、未来will lose不同。"
+    },
+    {
+      "id": "223bd4db-38a3-528f-b88b-835f4af9cedf",
+      "expected_fingerprint": "e88d7c800a37901fc61c03a089fdb8b0083c0ead991b1aa22b15c09ba6cd3bf4",
+      "post_fingerprint": "4818360d3dcc04edaa6866e974883f65534b1d8e2be175c591131466c7c6af2f",
+      "patch": {
+        "text": "按现在完成问句对应助动词的常规肯定短答：\n— Have you ever seen a panda? — Yes, I ____.",
+        "explanation": "本题明确对应Have的常规简答，选have。do/am/did不保留指定完成问句的助动词形式；其他对话策略不等于这里的结构配对。"
+      },
+      "reason": "来源影响逐题复核发现缺时间线、合法竞争答案或解析过度推导，保留ID修复。指定Have问句的常规对应短答，have正确，do/am/did非该助动形式。"
+    },
+    {
+      "id": "2dc2aab1-674f-43b6-866f-de9b3a1e592f",
+      "expected_fingerprint": "0fe0fb9f33429aa7a52f07370c4dee10454a5c8ad9b2faadd617ac74ec1a8dc9",
+      "post_fingerprint": "3684b33d5ed2dc16601006b094f9e7ea0b909f5622413dcb7dff926599cb2815",
+      "patch": {
+        "options": {
+          "A": "只讲过去发生、与现在无关的事",
+          "B": "将来要发生的动作",
+          "C": "说话时正在进行的动作",
+          "D": "从当前回看过去的经历、结果，或持续到现在的动作状态"
+        },
+        "explanation": "D概括现在完成的常见经历、结果和持续用途。A/B/C不是这个结构的综合说明；不把完成时简化为只有现实后果或保证某种具体后果的形式。"
+      },
+      "reason": "来源影响逐题复核发现缺时间线、合法竞争答案或解析过度推导，保留ID修复。D现补经历、结果、持续三种常见当前回看用途；其他单一时间或过程非综合说明。"
+    },
+    {
+      "id": "d914df3e-2992-5b49-a9f1-e969a88628ad",
+      "expected_fingerprint": "40c66c5f1a0788399e153d27aaa76b458290fed7f685ffebbb8331911a0c1007",
+      "post_fingerprint": "a49cfefd0b61092e41cd45486b752d2681d5be3a097fa81222afd564253c8169",
+      "patch": {
+        "explanation": "本题since 2020给起点并明确仍居住，以现在为终点的持续表达用have lived。lived没有构成这里指定的当前完成持续结构，但不能由过去式单独推断任何状态现在都已终止；其余将来或现在进行不合本题框架。"
+      },
+      "reason": "来源影响逐题复核发现缺时间线、合法竞争答案或解析过度推导，保留ID修复。本题since起点且明确仍居住，have lived符合；解析不把任何过去状态都说成当前已终止。"
+    },
+    {
+      "id": "ec4d44d5-91d6-5e01-8180-be13e857470d",
+      "expected_fingerprint": "911f33dfbe0aef16bb93e6cb10e5e6a216440121c9ba75b667b1d2c5364d783e",
+      "post_fingerprint": "3bfdfe5c8b22b3a993e8ddf599f287bad53a82f7ff6dee607ee776d865a78fb6",
+      "patch": {
+        "text": "作业已经全部做完，不是还在做，所以现在能玩：I ____ my homework, so I can play now. (finish)",
+        "explanation": "题干已明确完成结果，have finished符合。am finishing还在过程、will finish尚属未来，均不保留已完成；finishes不配I。不是只凭can play now就无条件推断完成。"
+      },
+      "reason": "来源影响逐题复核发现缺时间线、合法竞争答案或解析过度推导，保留ID修复。已明确全部完成结果，have finished符合；其他过程、将来或不配I的三单不合。"
+    },
+    {
+      "id": "0247de22-1847-42cd-b79d-887d4384508f",
+      "expected_fingerprint": "d6e9c761bd6c9f0bf6f4617a5966ef99fbf4610d76e6c811b95878c933377a39",
+      "post_fingerprint": "96da6d8c3f57a96d71a502405969de53e6ce530dd57d4d95076b25b974a2b487",
+      "patch": {
+        "text": "钥匙此前丢失且此刻仍未找到。在这个明确语境中，I have lost my key.主要强调什么？",
+        "explanation": "结合题干仍未找到的语境，C说明当前没有钥匙这一结果。A额外指定昨天，B预测未来找到，D说正在找的动作，均非本句重点；不凭孤立完成形式保证所有现实后果。"
+      },
+      "reason": "来源影响逐题复核发现缺时间线、合法竞争答案或解析过度推导，保留ID修复。结合仍未找到钥匙的明确语境，C当前结果符合；其他日期推断、将来或找的动作不同。"
+    },
+    {
+      "id": "1ec77eda-746e-4714-88cb-984170e16c93",
+      "expected_fingerprint": "443960284687c2c6c658f88cda0b0df29c6bc25893c77ce2d8a88b0aa735106f",
+      "post_fingerprint": "3558622aa63ee4b85d928ad507be8baac17d3413d0adf00a5226e47496679175",
+      "patch": {
+        "text": "已明确居住持续至今且现在仍住在那里：They have lived here for ten years. 在该语境中表达什么？",
+        "explanation": "给定至今仍居住，B表达从过去持续到现在。A已经搬走与题干冲突，C未来搬入、D当前搬家都不同；未把所有完成持续句无语境都当必然尚未结束。"
+      },
+      "reason": "来源影响逐题复核发现缺时间线、合法竞争答案或解析过度推导，保留ID修复。明确至今仍住，完成持续B符合；其他已搬离、将搬入、正在搬家与给定事实不合。"
+    },
+    {
+      "id": "31757d6b-4c96-4733-8924-aa95307a4f57",
+      "expected_fingerprint": "b529169cace87dbf55362dcab6f9aeed0ee7104be83956e3ff394c0674e64701",
+      "post_fingerprint": "7b0ba46810e75b3cdf61cfac018bc35fcba9b1c94803958058ab6bfaf6bad6e7",
+      "patch": {
+        "text": "她的作业已全部完成，不是正在收尾或将来才完成：She ____ her homework, so she can play now.",
+        "explanation": "给定已经全部完成，has finished符合；finishes不能在本题普通单次结果中代替完成，will finish将来、is finishing过程不保留已完成条件。"
+      },
+      "reason": "来源影响逐题复核发现缺时间线、合法竞争答案或解析过度推导，保留ID修复。明确作业全完成，has finished符合；现在通常、将来或收尾过程不保留目标结果。"
+    },
+    {
+      "id": "ff7ac13f-4769-40b8-bf16-6cd553632770",
+      "expected_fingerprint": "7e43052d6940fc43ffc5ebbd539477c72f7a1998ec947e78f2c0185d9f56e521",
+      "post_fingerprint": "321c0c04359abe5d5bfd0138d7d34a54e96f6a2652b0e72fc1568d00d7c8d12d",
+      "patch": {
+        "text": "判断：I have seen this movie.可以表达截至现在的观影经历，但单凭这一句不能保证说话者现在记得全部剧情。",
+        "explanation": "正确。观影经历与当前记忆不是一回事；可以看过却忘记结局，不再把have seen无条件解释成必然记住所有剧情。"
+      },
+      "reason": "来源影响逐题复核发现缺时间线、合法竞争答案或解析过度推导，保留ID修复。看过可为经历，但不保证记得全部剧情，判断正确；已修复不当必然结果。"
+    },
+    {
+      "id": "370455de-defc-4828-92e1-f360f5a76d1b",
+      "expected_fingerprint": "792ff69e8d81ff6d9b5f893f6a87514e58b2b8a7959ca2cecc2e221189ff10f8",
+      "post_fingerprint": "78ca65b0f058b873bc3189c829b9b9acdc51fc4bb2f9e5878f6e1a0144ad8867",
+      "patch": {
+        "text": "本句按现在完成时理解：He’s gone to Beijing. 其中’s应展开为哪一项？",
+        "explanation": "题目明确现在完成解释，He has gone to Beijing中的has可缩为’s，选has。is在其他状态/被动结构也可缩写，不能仅见分词就一概断言’s必定has；was/does不按该缩写。"
+      },
+      "reason": "来源影响逐题复核发现缺时间线、合法竞争答案或解析过度推导，保留ID修复。指定现在完成解释，缩写’s为has；其他is状态或被动用法不一概被禁，但非本题所选解释。"
+    },
+    {
+      "id": "66014339-3ec6-4f40-9fa2-fb76c79f08ba",
+      "expected_fingerprint": "958bbe3a4af97920ce3a9ca9e04ae6ef7deb257c61ab98d985bb94410c0834f9",
+      "post_fingerprint": "9600cb965819d0dd61b47ae612a3da73cc61e6b99600ac166fed54c9930dee7d",
+      "patch": {
+        "explanation": "本题要构成现在完成经历问句，she为三单用Has，后接visited分词。Have不配she，Did后不保留visited，Is也不形成本句目标完成结构；并非所有以she为主语的疑问句都用Has。"
+      },
+      "reason": "来源影响逐题复核发现缺时间线、合法竞争答案或解析过度推导，保留ID修复。she的目标完成问句用Has visited；Have不配，Did visited与Is visited Paris不合该结构。"
+    }
+  ]
+}

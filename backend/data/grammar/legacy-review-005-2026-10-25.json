@@ -1,0 +1,1389 @@
+{
+  "plan_id": "grammar-double-20261024",
+  "authorization": "用户授权助手长程自主修复，不需用户评审。历史作者身份未核验，本次如实标注助手非盲审复核。",
+  "method": "assistant_legacy_semantic_review",
+  "reviewer_kind": "assistant",
+  "blind_attempt": false,
+  "same_author_and_reviewer": null,
+  "original_author_relationship": "legacy_author_not_verified",
+  "items": [
+    {
+      "id": "8ff3a01a-6161-428c-aa7e-bea0fef88aa2",
+      "fingerprint": "2969d25e6d3028f50768b6db7b4ab99c70b9282a7afa53cf0bebabae0d18a8bf",
+      "checked_answer": "A",
+      "reason": "已阅读题干、所有选项及解析并逐项代入；指定How形容词主谓改写，A正确；解析已不把How后任何位置的冠词一概禁止。",
+      "option_reviews": {
+        "A": "该项符合本题明确条件。指定How形容词主谓改写，A正确；解析已不把How后任何位置的冠词一概禁止。",
+        "B": "该项不满足本题明确的结构、词义或指定形式。指定How形容词主谓改写，A正确；解析已不把How后任何位置的冠词一概禁止。",
+        "C": "该项不满足本题明确的结构、词义或指定形式。指定How形容词主谓改写，A正确；解析已不把How后任何位置的冠词一概禁止。",
+        "D": "该项不满足本题明确的结构、词义或指定形式。指定How形容词主谓改写，A正确；解析已不把How后任何位置的冠词一概禁止。"
+      },
+      "checks": {
+        "context_sufficient": true,
+        "unique_answer": true,
+        "explanation_consistent": true,
+        "answer_supported": true
+      }
+    },
+    {
+      "id": "920b6390-1c32-456e-b7a6-caee467e206e",
+      "fingerprint": "81d5ce005658bd5cf45f7c1beab408c946302fdf9fe02648ebc39a424ff856a2",
+      "checked_answer": "B",
+      "reason": "已阅读题干、所有选项及解析并逐项代入；单数book加interesting元音首音，What an正确；a首音不合，How/What缺相应结构。",
+      "option_reviews": {
+        "A": "该项不满足本题明确的结构、词义或指定形式。单数book加interesting元音首音，What an正确；a首音不合，How/What缺相应结构。",
+        "B": "该项符合本题明确条件。单数book加interesting元音首音，What an正确；a首音不合，How/What缺相应结构。",
+        "C": "该项不满足本题明确的结构、词义或指定形式。单数book加interesting元音首音，What an正确；a首音不合，How/What缺相应结构。",
+        "D": "该项不满足本题明确的结构、词义或指定形式。单数book加interesting元音首音，What an正确；a首音不合，How/What缺相应结构。"
+      },
+      "checks": {
+        "context_sufficient": true,
+        "unique_answer": true,
+        "explanation_consistent": true,
+        "answer_supported": true
+      }
+    },
+    {
+      "id": "c831c33f-8908-4370-b61c-77ed42224b6d",
+      "fingerprint": "83ae9aa2f6d3848900469f07fc711b40655e17e1c52fa50f82f69ce8e3b9f062",
+      "checked_answer": "错误",
+      "reason": "已阅读题干、所有选项及解析并逐项代入；What beautiful the girl is不合普通结构，需How beautiful或What a beautiful girl，判断错。",
+      "option_reviews": {},
+      "checks": {
+        "context_sufficient": true,
+        "unique_answer": true,
+        "explanation_consistent": true,
+        "answer_supported": true
+      }
+    },
+    {
+      "id": "f1a088bd-36fc-402b-9612-ded0ee20b6da",
+      "fingerprint": "3effd488016ab92171ce730bba662653b0bbaeacbd7f59f2b16ab31bfbdf6504",
+      "checked_answer": "B",
+      "reason": "已阅读题干、所有选项及解析并逐项代入；How beautiful the girl is结构清楚，B；修复冠词在任何How结构都不允许的泛化。",
+      "option_reviews": {
+        "A": "该项不满足本题明确的结构、词义或指定形式。How beautiful the girl is结构清楚，B；修复冠词在任何How结构都不允许的泛化。",
+        "B": "该项符合本题明确条件。How beautiful the girl is结构清楚，B；修复冠词在任何How结构都不允许的泛化。",
+        "C": "该项不满足本题明确的结构、词义或指定形式。How beautiful the girl is结构清楚，B；修复冠词在任何How结构都不允许的泛化。",
+        "D": "该项不满足本题明确的结构、词义或指定形式。How beautiful the girl is结构清楚，B；修复冠词在任何How结构都不允许的泛化。"
+      },
+      "checks": {
+        "context_sufficient": true,
+        "unique_answer": true,
+        "explanation_consistent": true,
+        "answer_supported": true
+      }
+    },
+    {
+      "id": "0166ee8f-fe2c-4554-8114-84f9ce7f31fa",
+      "fingerprint": "af71a43e89ad8964840efbce1fae7db90a084c516ba5d41cb57573651a5684e6",
+      "checked_answer": "B",
+      "reason": "已阅读题干、所有选项及解析并逐项代入；本句存在对象单一复数students，用are；have/has不直接替代该存在结构，B。",
+      "option_reviews": {
+        "A": "该项不满足本题明确的结构、词义或指定形式。本句存在对象单一复数students，用are；have/has不直接替代该存在结构，B。",
+        "B": "该项符合本题明确条件。本句存在对象单一复数students，用are；have/has不直接替代该存在结构，B。",
+        "C": "该项不满足本题明确的结构、词义或指定形式。本句存在对象单一复数students，用are；have/has不直接替代该存在结构，B。",
+        "D": "该项不满足本题明确的结构、词义或指定形式。本句存在对象单一复数students，用are；have/has不直接替代该存在结构，B。"
+      },
+      "checks": {
+        "context_sufficient": true,
+        "unique_answer": true,
+        "explanation_consistent": true,
+        "answer_supported": true
+      }
+    },
+    {
+      "id": "01af4181-f5f6-4add-830f-c2a9c1cd9e95",
+      "fingerprint": "14cd5a38b16202ff92f12e4e5564002bf01c715a23b035dad2833cfc30687e74",
+      "checked_answer": "B",
+      "reason": "已阅读题干、所有选项及解析并逐项代入；原some/any双解已去some，any可配不可数water；a few/many/a不合本题义。",
+      "option_reviews": {
+        "A": "该项不满足本题明确的结构、词义或指定形式。原some/any双解已去some，any可配不可数water；a few/many/a不合本题义。",
+        "B": "该项符合本题明确条件。原some/any双解已去some，any可配不可数water；a few/many/a不合本题义。",
+        "C": "该项不满足本题明确的结构、词义或指定形式。原some/any双解已去some，any可配不可数water；a few/many/a不合本题义。",
+        "D": "该项不满足本题明确的结构、词义或指定形式。原some/any双解已去some，any可配不可数water；a few/many/a不合本题义。"
+      },
+      "checks": {
+        "context_sufficient": true,
+        "unique_answer": true,
+        "explanation_consistent": true,
+        "answer_supported": true
+      }
+    },
+    {
+      "id": "4fd6e10c-851c-48bd-9e8c-3b77513f37c6",
+      "fingerprint": "9bb1db83210a1ae7664a633c2e3372ca3acd1f34cb0b633f2a565faa739dc126",
+      "checked_answer": "A",
+      "reason": "已阅读题干、所有选项及解析并逐项代入；原并列一致争议已换为单一pen，is正确；其余数或结构不合。",
+      "option_reviews": {
+        "A": "该项符合本题明确条件。原并列一致争议已换为单一pen，is正确；其余数或结构不合。",
+        "B": "该项不满足本题明确的结构、词义或指定形式。原并列一致争议已换为单一pen，is正确；其余数或结构不合。",
+        "C": "该项不满足本题明确的结构、词义或指定形式。原并列一致争议已换为单一pen，is正确；其余数或结构不合。",
+        "D": "该项不满足本题明确的结构、词义或指定形式。原并列一致争议已换为单一pen，is正确；其余数或结构不合。"
+      },
+      "checks": {
+        "context_sufficient": true,
+        "unique_answer": true,
+        "explanation_consistent": true,
+        "answer_supported": true
+      }
+    },
+    {
+      "id": "9ff23616-94ad-46dd-8451-e50bba0fd7e8",
+      "fingerprint": "6a25f170d678043f003cb05b5d76b74544be5fb4e9aa1432cf5587d9574e1d59",
+      "checked_answer": "D",
+      "reason": "已阅读题干、所有选项及解析并逐项代入；明确用There be而非身份句，D正确；不再把B/C所有语境一概判为语法错误。",
+      "option_reviews": {
+        "A": "该项不满足本题明确的结构、词义或指定形式。明确用There be而非身份句，D正确；不再把B/C所有语境一概判为语法错误。",
+        "B": "该项不满足本题明确的结构、词义或指定形式。明确用There be而非身份句，D正确；不再把B/C所有语境一概判为语法错误。",
+        "C": "该项不满足本题明确的结构、词义或指定形式。明确用There be而非身份句，D正确；不再把B/C所有语境一概判为语法错误。",
+        "D": "该项符合本题明确条件。明确用There be而非身份句，D正确；不再把B/C所有语境一概判为语法错误。"
+      },
+      "checks": {
+        "context_sufficient": true,
+        "unique_answer": true,
+        "explanation_consistent": true,
+        "answer_supported": true
+      }
+    },
+    {
+      "id": "a6d42c90-763e-4678-9567-2ed3a22639b6",
+      "fingerprint": "832ca6a42f15efa5f7154ca3cdb46319004b34fda6d7b430615960438c96f69d",
+      "checked_answer": "错误",
+      "reason": "已阅读题干、所有选项及解析并逐项代入；简单There have a book错误应There is；其他完成存在has been合法不被禁。",
+      "option_reviews": {},
+      "checks": {
+        "context_sufficient": true,
+        "unique_answer": true,
+        "explanation_consistent": true,
+        "answer_supported": true
+      }
+    },
+    {
+      "id": "eb87f656-00ab-4306-807f-985ff51aeaa9",
+      "fingerprint": "ae2bc2854772ae843b3ca098721ad96003decbcff4cfa2a56f1edd30a26ed142",
+      "checked_answer": "C",
+      "reason": "已阅读题干、所有选项及解析并逐项代入；限定中性零数量，aren’t any正确；some特定否定非目标，另两项数或结构错。",
+      "option_reviews": {
+        "A": "该项不满足本题明确的结构、词义或指定形式。限定中性零数量，aren’t any正确；some特定否定非目标，另两项数或结构错。",
+        "B": "该项不满足本题明确的结构、词义或指定形式。限定中性零数量，aren’t any正确；some特定否定非目标，另两项数或结构错。",
+        "C": "该项符合本题明确条件。限定中性零数量，aren’t any正确；some特定否定非目标，另两项数或结构错。",
+        "D": "该项不满足本题明确的结构、词义或指定形式。限定中性零数量，aren’t any正确；some特定否定非目标，另两项数或结构错。"
+      },
+      "checks": {
+        "context_sufficient": true,
+        "unique_answer": true,
+        "explanation_consistent": true,
+        "answer_supported": true
+      }
+    },
+    {
+      "id": "278f0c3e-ea1b-45db-a12d-554bb494ef48",
+      "fingerprint": "be63be901b8ec9d86ca74e3a3e24174b2bab03818345aa9155e00e68cc4a1785",
+      "checked_answer": "B",
+      "reason": "已阅读题干、所有选项及解析并逐项代入；我也喜欢的附和用so do I，B；neither反否定，其他不合给定附和结构。",
+      "option_reviews": {
+        "A": "该项不满足本题明确的结构、词义或指定形式。我也喜欢的附和用so do I，B；neither反否定，其他不合给定附和结构。",
+        "B": "该项符合本题明确条件。我也喜欢的附和用so do I，B；neither反否定，其他不合给定附和结构。",
+        "C": "该项不满足本题明确的结构、词义或指定形式。我也喜欢的附和用so do I，B；neither反否定，其他不合给定附和结构。",
+        "D": "该项不满足本题明确的结构、词义或指定形式。我也喜欢的附和用so do I，B；neither反否定，其他不合给定附和结构。"
+      },
+      "checks": {
+        "context_sufficient": true,
+        "unique_answer": true,
+        "explanation_consistent": true,
+        "answer_supported": true
+      }
+    },
+    {
+      "id": "5a634733-9fc7-45e3-991c-bc2f2fc269fb",
+      "fingerprint": "b320ae788a56bac3ae7a045e72a3f27cc5569ddb48ffcf173d03e84797866ca8",
+      "checked_answer": "A",
+      "reason": "已阅读题干、所有选项及解析并逐项代入；名词主语bus单数Here comes正确；come不配，其他顺序或孤立分词非目标。",
+      "option_reviews": {
+        "A": "该项符合本题明确条件。名词主语bus单数Here comes正确；come不配，其他顺序或孤立分词非目标。",
+        "B": "该项不满足本题明确的结构、词义或指定形式。名词主语bus单数Here comes正确；come不配，其他顺序或孤立分词非目标。",
+        "C": "该项不满足本题明确的结构、词义或指定形式。名词主语bus单数Here comes正确；come不配，其他顺序或孤立分词非目标。",
+        "D": "该项不满足本题明确的结构、词义或指定形式。名词主语bus单数Here comes正确；come不配，其他顺序或孤立分词非目标。"
+      },
+      "checks": {
+        "context_sufficient": true,
+        "unique_answer": true,
+        "explanation_consistent": true,
+        "answer_supported": true
+      }
+    },
+    {
+      "id": "a439bcf6-6059-45c4-a159-af282892402c",
+      "fingerprint": "4b9aa0a1110b33bd6edf0f9690adec83ef730e952c630ef12d69346bdc401443",
+      "checked_answer": "B",
+      "reason": "已阅读题干、所有选项及解析并逐项代入；句首Never的目标限制副词倒装用have I seen，B；其他不倒装或did后误用saw。",
+      "option_reviews": {
+        "A": "该项不满足本题明确的结构、词义或指定形式。句首Never的目标限制副词倒装用have I seen，B；其他不倒装或did后误用saw。",
+        "B": "该项符合本题明确条件。句首Never的目标限制副词倒装用have I seen，B；其他不倒装或did后误用saw。",
+        "C": "该项不满足本题明确的结构、词义或指定形式。句首Never的目标限制副词倒装用have I seen，B；其他不倒装或did后误用saw。",
+        "D": "该项不满足本题明确的结构、词义或指定形式。句首Never的目标限制副词倒装用have I seen，B；其他不倒装或did后误用saw。"
+      },
+      "checks": {
+        "context_sufficient": true,
+        "unique_answer": true,
+        "explanation_consistent": true,
+        "answer_supported": true
+      }
+    },
+    {
+      "id": "e9caf08c-aeed-441a-8b89-75021c6c07f1",
+      "fingerprint": "a8a3775e255043d74066f2989fe0c76e3eb45da0ac2cb644623643bda2990a26",
+      "checked_answer": "错误",
+      "reason": "已阅读题干、所有选项及解析并逐项代入；常规呈现句中代词主语it保留在is前，Here is it不合目标，判断错。",
+      "option_reviews": {},
+      "checks": {
+        "context_sufficient": true,
+        "unique_answer": true,
+        "explanation_consistent": true,
+        "answer_supported": true
+      }
+    },
+    {
+      "id": "1bfc6bcb-02dd-55f0-bc79-6bc4b1537d15",
+      "fingerprint": "56d900c1b223401d7f8680a737318fd74239ffa2fd6c94be75465637b9b235a0",
+      "checked_answer": "A",
+      "reason": "已阅读题干、所有选项及解析并逐项代入；同次动物园事件last Sunday，visited正确；其他不合该普通过去定位。",
+      "option_reviews": {
+        "A": "该项符合本题明确条件。同次动物园事件last Sunday，visited正确；其他不合该普通过去定位。",
+        "B": "该项不满足本题明确的结构、词义或指定形式。同次动物园事件last Sunday，visited正确；其他不合该普通过去定位。",
+        "C": "该项不满足本题明确的结构、词义或指定形式。同次动物园事件last Sunday，visited正确；其他不合该普通过去定位。",
+        "D": "该项不满足本题明确的结构、词义或指定形式。同次动物园事件last Sunday，visited正确；其他不合该普通过去定位。"
+      },
+      "checks": {
+        "context_sufficient": true,
+        "unique_answer": true,
+        "explanation_consistent": true,
+        "answer_supported": true
+      }
+    },
+    {
+      "id": "48f5629b-21aa-5613-9a53-1dd0dd4eed9d",
+      "fingerprint": "11995db14d6c257a4652f4f3a950cca9b87baea506922141e31fc5de09918e8e",
+      "checked_answer": "C",
+      "reason": "已阅读题干、所有选项及解析并逐项代入；已明确完整读完三本，have read符合；原进行或未来读法不保留给定成果，reads不配I。",
+      "option_reviews": {
+        "A": "该项不满足本题明确的结构、词义或指定形式。已明确完整读完三本，have read符合；原进行或未来读法不保留给定成果，reads不配I。",
+        "B": "该项不满足本题明确的结构、词义或指定形式。已明确完整读完三本，have read符合；原进行或未来读法不保留给定成果，reads不配I。",
+        "C": "该项符合本题明确条件。已明确完整读完三本，have read符合；原进行或未来读法不保留给定成果，reads不配I。",
+        "D": "该项不满足本题明确的结构、词义或指定形式。已明确完整读完三本，have read符合；原进行或未来读法不保留给定成果，reads不配I。"
+      },
+      "checks": {
+        "context_sufficient": true,
+        "unique_answer": true,
+        "explanation_consistent": true,
+        "answer_supported": true
+      }
+    },
+    {
+      "id": "82ffe174-3e89-5814-9bdd-665fcc7d5832",
+      "fingerprint": "35af8e7ca305ee7a058302b11cf7940b4c326b1555bc962e3004da6f5ec5d4c9",
+      "checked_answer": "B",
+      "reason": "已阅读题干、所有选项及解析并逐项代入；昨天七点的过去过程用was cooking；其他当前、未来或一般现在非目标。",
+      "option_reviews": {
+        "A": "该项不满足本题明确的结构、词义或指定形式。昨天七点的过去过程用was cooking；其他当前、未来或一般现在非目标。",
+        "B": "该项符合本题明确条件。昨天七点的过去过程用was cooking；其他当前、未来或一般现在非目标。",
+        "C": "该项不满足本题明确的结构、词义或指定形式。昨天七点的过去过程用was cooking；其他当前、未来或一般现在非目标。",
+        "D": "该项不满足本题明确的结构、词义或指定形式。昨天七点的过去过程用was cooking；其他当前、未来或一般现在非目标。"
+      },
+      "checks": {
+        "context_sufficient": true,
+        "unique_answer": true,
+        "explanation_consistent": true,
+        "answer_supported": true
+      }
+    },
+    {
+      "id": "c9fbaae6-5372-5688-aac2-f168e2411ec0",
+      "fingerprint": "a4d460dd999b439f90ce3bcea4bef13ab5a4776068432984017a6153c28af29d",
+      "checked_answer": "D",
+      "reason": "已阅读题干、所有选项及解析并逐项代入；补明确当前游泳过程，are swimming正确；Look不再独自决定所有形式。",
+      "option_reviews": {
+        "A": "该项不满足本题明确的结构、词义或指定形式。补明确当前游泳过程，are swimming正确；Look不再独自决定所有形式。",
+        "B": "该项不满足本题明确的结构、词义或指定形式。补明确当前游泳过程，are swimming正确；Look不再独自决定所有形式。",
+        "C": "该项不满足本题明确的结构、词义或指定形式。补明确当前游泳过程，are swimming正确；Look不再独自决定所有形式。",
+        "D": "该项符合本题明确条件。补明确当前游泳过程，are swimming正确；Look不再独自决定所有形式。"
+      },
+      "checks": {
+        "context_sufficient": true,
+        "unique_answer": true,
+        "explanation_consistent": true,
+        "answer_supported": true
+      }
+    },
+    {
+      "id": "da538665-66f6-4a68-8b9f-56968cddcb64",
+      "fingerprint": "203bd5bc884c3387cdc340029dd6e0d37b150d8884fa1077e5c422408e1174b9",
+      "checked_answer": "A",
+      "reason": "已阅读题干、所有选项及解析并逐项代入；改识别两句完整结构，visited一般过去、have known现在完成，A；不再教关键词唯一开关。",
+      "option_reviews": {
+        "A": "该项符合本题明确条件。改识别两句完整结构，visited一般过去、have known现在完成，A；不再教关键词唯一开关。",
+        "B": "该项不满足本题明确的结构、词义或指定形式。改识别两句完整结构，visited一般过去、have known现在完成，A；不再教关键词唯一开关。",
+        "C": "该项不满足本题明确的结构、词义或指定形式。改识别两句完整结构，visited一般过去、have known现在完成，A；不再教关键词唯一开关。",
+        "D": "该项不满足本题明确的结构、词义或指定形式。改识别两句完整结构，visited一般过去、have known现在完成，A；不再教关键词唯一开关。"
+      },
+      "checks": {
+        "context_sufficient": true,
+        "unique_answer": true,
+        "explanation_consistent": true,
+        "answer_supported": true
+      }
+    },
+    {
+      "id": "ef5eee1c-7989-458a-a8f9-0b46f6ddae32",
+      "fingerprint": "482083d68ec89fdf1a0586a4b0de52d0f3747bcb1893e5fe2fe6fb082e9a02d6",
+      "checked_answer": "D",
+      "reason": "已阅读题干、所有选项及解析并逐项代入；改为真正比较两个动词组，D完整看时间与体，其他忽略结构或错判未来。",
+      "option_reviews": {
+        "A": "该项不满足本题明确的结构、词义或指定形式。改为真正比较两个动词组，D完整看时间与体，其他忽略结构或错判未来。",
+        "B": "该项不满足本题明确的结构、词义或指定形式。改为真正比较两个动词组，D完整看时间与体，其他忽略结构或错判未来。",
+        "C": "该项不满足本题明确的结构、词义或指定形式。改为真正比较两个动词组，D完整看时间与体，其他忽略结构或错判未来。",
+        "D": "该项符合本题明确条件。改为真正比较两个动词组，D完整看时间与体，其他忽略结构或错判未来。"
+      },
+      "checks": {
+        "context_sufficient": true,
+        "unique_answer": true,
+        "explanation_consistent": true,
+        "answer_supported": true
+      }
+    },
+    {
+      "id": "f7863d47-0188-5138-bc3d-00d8d000bf20",
+      "fingerprint": "9ce15104d12a0a475400727e94838877807a7a28137d46c8deee3f54162095a4",
+      "checked_answer": "C",
+      "reason": "已阅读题干、所有选项及解析并逐项代入；明确当前通常习惯及一般现在，Dad配drinks；过去/未来或临时过程不合指定。",
+      "option_reviews": {
+        "A": "该项不满足本题明确的结构、词义或指定形式。明确当前通常习惯及一般现在，Dad配drinks；过去/未来或临时过程不合指定。",
+        "B": "该项不满足本题明确的结构、词义或指定形式。明确当前通常习惯及一般现在，Dad配drinks；过去/未来或临时过程不合指定。",
+        "C": "该项符合本题明确条件。明确当前通常习惯及一般现在，Dad配drinks；过去/未来或临时过程不合指定。",
+        "D": "该项不满足本题明确的结构、词义或指定形式。明确当前通常习惯及一般现在，Dad配drinks；过去/未来或临时过程不合指定。"
+      },
+      "checks": {
+        "context_sufficient": true,
+        "unique_answer": true,
+        "explanation_consistent": true,
+        "answer_supported": true
+      }
+    },
+    {
+      "id": "026b0912-55c4-4b97-bde3-0e9a0563ad1e",
+      "fingerprint": "e3bc423ac162259b7504fb8eaadcf31df71a8797db1ccde2c76a34f66c1191ad",
+      "checked_answer": "错误",
+      "reason": "已阅读题干、所有选项及解析并逐项代入；普通同次观影直接配yesterday不保留完成结构，判断错；解析限制时间作用范围。",
+      "option_reviews": {},
+      "checks": {
+        "context_sufficient": true,
+        "unique_answer": true,
+        "explanation_consistent": true,
+        "answer_supported": true
+      }
+    },
+    {
+      "id": "03c12c27-b082-4a07-b966-000b73d2e81a",
+      "fingerprint": "07fc1c099fdd7c39a192de414401f2ba5b19255a3505a48c7eb2a67f2a54cca3",
+      "checked_answer": "正确",
+      "reason": "已阅读题干、所有选项及解析并逐项代入；经历问句可用完成，具体上月回复用ate，判断正确，不强制整个对话统一时态。",
+      "option_reviews": {},
+      "checks": {
+        "context_sufficient": true,
+        "unique_answer": true,
+        "explanation_consistent": true,
+        "answer_supported": true
+      }
+    },
+    {
+      "id": "493ed2d1-ff86-4bac-b803-4f2aa23edea6",
+      "fingerprint": "4d6f8269551115a0820e412afca6b86183f187149a13debc433c77c667af01e7",
+      "checked_answer": "C",
+      "reason": "已阅读题干、所有选项及解析并逐项代入；指定不补日期且现在完成，have lost正确；过去式也可有当前影响，但不是任务所需结构。",
+      "option_reviews": {
+        "A": "该项不满足本题明确的结构、词义或指定形式。指定不补日期且现在完成，have lost正确；过去式也可有当前影响，但不是任务所需结构。",
+        "B": "该项不满足本题明确的结构、词义或指定形式。指定不补日期且现在完成，have lost正确；过去式也可有当前影响，但不是任务所需结构。",
+        "C": "该项符合本题明确条件。指定不补日期且现在完成，have lost正确；过去式也可有当前影响，但不是任务所需结构。",
+        "D": "该项不满足本题明确的结构、词义或指定形式。指定不补日期且现在完成，have lost正确；过去式也可有当前影响，但不是任务所需结构。"
+      },
+      "checks": {
+        "context_sufficient": true,
+        "unique_answer": true,
+        "explanation_consistent": true,
+        "answer_supported": true
+      }
+    },
+    {
+      "id": "9504e161-b581-42c0-b269-4891b01665aa",
+      "fingerprint": "8a3ed355a276ad718b974e5190059c70a65522dfc3d803ac87455de15e40ac5f",
+      "checked_answer": "B",
+      "reason": "已阅读题干、所有选项及解析并逐项代入；指定一般过去回顾已结束居住，lived正确；不把完成经历或过去形式独自当当前住址证据。",
+      "option_reviews": {
+        "A": "该项不满足本题明确的结构、词义或指定形式。指定一般过去回顾已结束居住，lived正确；不把完成经历或过去形式独自当当前住址证据。",
+        "B": "该项符合本题明确条件。指定一般过去回顾已结束居住，lived正确；不把完成经历或过去形式独自当当前住址证据。",
+        "C": "该项不满足本题明确的结构、词义或指定形式。指定一般过去回顾已结束居住，lived正确；不把完成经历或过去形式独自当当前住址证据。",
+        "D": "该项不满足本题明确的结构、词义或指定形式。指定一般过去回顾已结束居住，lived正确；不把完成经历或过去形式独自当当前住址证据。"
+      },
+      "checks": {
+        "context_sufficient": true,
+        "unique_answer": true,
+        "explanation_consistent": true,
+        "answer_supported": true
+      }
+    },
+    {
+      "id": "dc3cee8a-f933-4514-9fb9-c762d9ceed16",
+      "fingerprint": "2347210d033b54370a4b5e4fc918509a74d4ed62832b0df798fc85d9f505e032",
+      "checked_answer": "A",
+      "reason": "已阅读题干、所有选项及解析并逐项代入；目标带last month普通事件，read过去形式正确；其他结构或时间不合。",
+      "option_reviews": {
+        "A": "该项符合本题明确条件。目标带last month普通事件，read过去形式正确；其他结构或时间不合。",
+        "B": "该项不满足本题明确的结构、词义或指定形式。目标带last month普通事件，read过去形式正确；其他结构或时间不合。",
+        "C": "该项不满足本题明确的结构、词义或指定形式。目标带last month普通事件，read过去形式正确；其他结构或时间不合。",
+        "D": "该项不满足本题明确的结构、词义或指定形式。目标带last month普通事件，read过去形式正确；其他结构或时间不合。"
+      },
+      "checks": {
+        "context_sufficient": true,
+        "unique_answer": true,
+        "explanation_consistent": true,
+        "answer_supported": true
+      }
+    },
+    {
+      "id": "1688ccd6-57d2-441c-93de-6dd19a36781c",
+      "fingerprint": "4c87a6b92fd82c5e81ca2aef92e38de3fe2d4a947bfa5850f9bcd36b915a73eb",
+      "checked_answer": "错误",
+      "reason": "已阅读题干、所有选项及解析并逐项代入；限定当前进行结构报告爬树，climbs不满足，判断错；别的语境不因Look一律禁止。",
+      "option_reviews": {},
+      "checks": {
+        "context_sufficient": true,
+        "unique_answer": true,
+        "explanation_consistent": true,
+        "answer_supported": true
+      }
+    },
+    {
+      "id": "a67452c9-b3ee-4aa1-b4a5-a93a0f451e78",
+      "fingerprint": "9d5257f811f206d6f20807697033ec3635aae5a24780c2a21b0d294dcfc0997d",
+      "checked_answer": "B",
+      "reason": "已阅读题干、所有选项及解析并逐项代入；指定当前进行驾驶过程，are driving正确；其他可能用途不满足该结构要求。",
+      "option_reviews": {
+        "A": "该项不满足本题明确的结构、词义或指定形式。指定当前进行驾驶过程，are driving正确；其他可能用途不满足该结构要求。",
+        "B": "该项符合本题明确条件。指定当前进行驾驶过程，are driving正确；其他可能用途不满足该结构要求。",
+        "C": "该项不满足本题明确的结构、词义或指定形式。指定当前进行驾驶过程，are driving正确；其他可能用途不满足该结构要求。",
+        "D": "该项不满足本题明确的结构、词义或指定形式。指定当前进行驾驶过程，are driving正确；其他可能用途不满足该结构要求。"
+      },
+      "checks": {
+        "context_sufficient": true,
+        "unique_answer": true,
+        "explanation_consistent": true,
+        "answer_supported": true
+      }
+    },
+    {
+      "id": "a8e039bc-49d9-4e83-b35a-21d25e712d20",
+      "fingerprint": "8fd2136ac306bfa5d95e456831dc16f506ef1c0748877533c54eb5db7bd2e1ce",
+      "checked_answer": "C",
+      "reason": "已阅读题干、所有选项及解析并逐项代入；指定长期当前习惯一般现在，plays正确；is playing可临时重复但不合本题，不与not now必矛盾。",
+      "option_reviews": {
+        "A": "该项不满足本题明确的结构、词义或指定形式。指定长期当前习惯一般现在，plays正确；is playing可临时重复但不合本题，不与not now必矛盾。",
+        "B": "该项不满足本题明确的结构、词义或指定形式。指定长期当前习惯一般现在，plays正确；is playing可临时重复但不合本题，不与not now必矛盾。",
+        "C": "该项符合本题明确条件。指定长期当前习惯一般现在，plays正确；is playing可临时重复但不合本题，不与not now必矛盾。",
+        "D": "该项不满足本题明确的结构、词义或指定形式。指定长期当前习惯一般现在，plays正确；is playing可临时重复但不合本题，不与not now必矛盾。"
+      },
+      "checks": {
+        "context_sufficient": true,
+        "unique_answer": true,
+        "explanation_consistent": true,
+        "answer_supported": true
+      }
+    },
+    {
+      "id": "aaf13ece-356a-415e-b2dd-410e2ee3482f",
+      "fingerprint": "86cd111487056119669e7c7541817731bb370de6e801782d9743ac5aa92b37d9",
+      "checked_answer": "正确",
+      "reason": "已阅读题干、所有选项及解析并逐项代入；School starts next Monday可按日程用现在式表将来，判断正确。",
+      "option_reviews": {},
+      "checks": {
+        "context_sufficient": true,
+        "unique_answer": true,
+        "explanation_consistent": true,
+        "answer_supported": true
+      }
+    },
+    {
+      "id": "dabecfef-f21d-4057-9d79-c33e8b742cc6",
+      "fingerprint": "d0ceaf6ad495f39ecb83ba1695cf2cb53676c65bd09b7eedccd470a17066d661",
+      "checked_answer": "D",
+      "reason": "已阅读题干、所有选项及解析并逐项代入；四项中leaves为合适时刻表句，D；其他be/分词搭配错，不禁合法安排进行式。",
+      "option_reviews": {
+        "A": "该项不满足本题明确的结构、词义或指定形式。四项中leaves为合适时刻表句，D；其他be/分词搭配错，不禁合法安排进行式。",
+        "B": "该项不满足本题明确的结构、词义或指定形式。四项中leaves为合适时刻表句，D；其他be/分词搭配错，不禁合法安排进行式。",
+        "C": "该项不满足本题明确的结构、词义或指定形式。四项中leaves为合适时刻表句，D；其他be/分词搭配错，不禁合法安排进行式。",
+        "D": "该项符合本题明确条件。四项中leaves为合适时刻表句，D；其他be/分词搭配错，不禁合法安排进行式。"
+      },
+      "checks": {
+        "context_sufficient": true,
+        "unique_answer": true,
+        "explanation_consistent": true,
+        "answer_supported": true
+      }
+    },
+    {
+      "id": "035ba2e2-2bae-4dd9-aef8-7fb87fcd56cc",
+      "fingerprint": "7e4d6c3950ea520a8414d373db3b197bd58734d241c571123bdeabddc3320490",
+      "checked_answer": "C",
+      "reason": "已阅读题干、所有选项及解析并逐项代入；have eaten正确；已修规则动词三态全同的错解，通常只是过去式与分词同形。",
+      "option_reviews": {
+        "A": "该项不满足本题明确的结构、词义或指定形式。have eaten正确；已修规则动词三态全同的错解，通常只是过去式与分词同形。",
+        "B": "该项不满足本题明确的结构、词义或指定形式。have eaten正确；已修规则动词三态全同的错解，通常只是过去式与分词同形。",
+        "C": "该项符合本题明确条件。have eaten正确；已修规则动词三态全同的错解，通常只是过去式与分词同形。",
+        "D": "该项不满足本题明确的结构、词义或指定形式。have eaten正确；已修规则动词三态全同的错解，通常只是过去式与分词同形。"
+      },
+      "checks": {
+        "context_sufficient": true,
+        "unique_answer": true,
+        "explanation_consistent": true,
+        "answer_supported": true
+      }
+    },
+    {
+      "id": "1a1ba1e8-c10a-463b-8588-bd2bb1756fec",
+      "fingerprint": "67d1b37222ef15555910bc6b70a04949a21e83e4df007c7bc1a6297d7c89ec00",
+      "checked_answer": "C",
+      "reason": "已阅读题干、所有选项及解析并逐项代入；改看完整met与am reading，C一般过去/现在进行；不靠关键词永久映射。",
+      "option_reviews": {
+        "A": "该项不满足本题明确的结构、词义或指定形式。改看完整met与am reading，C一般过去/现在进行；不靠关键词永久映射。",
+        "B": "该项不满足本题明确的结构、词义或指定形式。改看完整met与am reading，C一般过去/现在进行；不靠关键词永久映射。",
+        "C": "该项符合本题明确条件。改看完整met与am reading，C一般过去/现在进行；不靠关键词永久映射。",
+        "D": "该项不满足本题明确的结构、词义或指定形式。改看完整met与am reading，C一般过去/现在进行；不靠关键词永久映射。"
+      },
+      "checks": {
+        "context_sufficient": true,
+        "unique_answer": true,
+        "explanation_consistent": true,
+        "answer_supported": true
+      }
+    },
+    {
+      "id": "482a92d4-31aa-4085-a52b-9c01a04fea1c",
+      "fingerprint": "8f231ff69de9fa3d79dd9cda1de7cb61ae63d795965f0a7df631d996813f22bd",
+      "checked_answer": "错误",
+      "reason": "已阅读题干、所有选项及解析并逐项代入；明确普通回顾去年旅行，will go不符合，判断错；不是所有去年句只能一种过去体。",
+      "option_reviews": {},
+      "checks": {
+        "context_sufficient": true,
+        "unique_answer": true,
+        "explanation_consistent": true,
+        "answer_supported": true
+      }
+    },
+    {
+      "id": "5280a6ab-5ecd-4c91-8aca-42d038ad0ea6",
+      "fingerprint": "62d2b5804f3e83e76588f58a4c33b031ccf64914c178e10c678339ee54772ea1",
+      "checked_answer": "B",
+      "reason": "已阅读题干、所有选项及解析并逐项代入；题干明确过去正在过程，was eating最贴合；其余非目标，钟点本身不唯一规定体。",
+      "option_reviews": {
+        "A": "该项不满足本题明确的结构、词义或指定形式。题干明确过去正在过程，was eating最贴合；其余非目标，钟点本身不唯一规定体。",
+        "B": "该项符合本题明确条件。题干明确过去正在过程，was eating最贴合；其余非目标，钟点本身不唯一规定体。",
+        "C": "该项不满足本题明确的结构、词义或指定形式。题干明确过去正在过程，was eating最贴合；其余非目标，钟点本身不唯一规定体。",
+        "D": "该项不满足本题明确的结构、词义或指定形式。题干明确过去正在过程，was eating最贴合；其余非目标，钟点本身不唯一规定体。"
+      },
+      "checks": {
+        "context_sufficient": true,
+        "unique_answer": true,
+        "explanation_consistent": true,
+        "answer_supported": true
+      }
+    },
+    {
+      "id": "96666283-33db-4e8c-8481-9f3ec1889737",
+      "fingerprint": "91795f32761123f11a469a2eef8f27a181cf0903c78a3deefd314c29d45d5f3a",
+      "checked_answer": "A",
+      "reason": "已阅读题干、所有选项及解析并逐项代入；指定will结构疑问，用Will；Do未来日程可另有用途，Are不能按本句配原形eat。",
+      "option_reviews": {
+        "A": "该项符合本题明确条件。指定will结构疑问，用Will；Do未来日程可另有用途，Are不能按本句配原形eat。",
+        "B": "该项不满足本题明确的结构、词义或指定形式。指定will结构疑问，用Will；Do未来日程可另有用途，Are不能按本句配原形eat。",
+        "C": "该项不满足本题明确的结构、词义或指定形式。指定will结构疑问，用Will；Do未来日程可另有用途，Are不能按本句配原形eat。",
+        "D": "该项不满足本题明确的结构、词义或指定形式。指定will结构疑问，用Will；Do未来日程可另有用途，Are不能按本句配原形eat。"
+      },
+      "checks": {
+        "context_sufficient": true,
+        "unique_answer": true,
+        "explanation_consistent": true,
+        "answer_supported": true
+      }
+    },
+    {
+      "id": "02813d55-8097-47ac-a7e3-ad86f9844e03",
+      "fingerprint": "415b836300edde564eb1104db31117885f14f8a8a2a349380789a2eeb7bdf5b9",
+      "checked_answer": "D",
+      "reason": "已阅读题干、所有选项及解析并逐项代入；D修为动词及完整助动结构；原形也能作有限现在，不再声称无词尾即无时态。",
+      "option_reviews": {
+        "A": "该项不满足本题明确的结构、词义或指定形式。D修为动词及完整助动结构；原形也能作有限现在，不再声称无词尾即无时态。",
+        "B": "该项不满足本题明确的结构、词义或指定形式。D修为动词及完整助动结构；原形也能作有限现在，不再声称无词尾即无时态。",
+        "C": "该项不满足本题明确的结构、词义或指定形式。D修为动词及完整助动结构；原形也能作有限现在，不再声称无词尾即无时态。",
+        "D": "该项符合本题明确条件。D修为动词及完整助动结构；原形也能作有限现在，不再声称无词尾即无时态。"
+      },
+      "checks": {
+        "context_sufficient": true,
+        "unique_answer": true,
+        "explanation_consistent": true,
+        "answer_supported": true
+      }
+    },
+    {
+      "id": "2373a847-feb7-53da-9a70-6207b46482e7",
+      "fingerprint": "ca6d4477d34642b5e759c8d4e5ebc3a80a59b3de1086c9ff83042c476492ec5c",
+      "checked_answer": "C",
+      "reason": "已阅读题干、所有选项及解析并逐项代入；will plant加tomorrow明确未来，C；其他过去、当前习惯或过程不同。",
+      "option_reviews": {
+        "A": "该项不满足本题明确的结构、词义或指定形式。will plant加tomorrow明确未来，C；其他过去、当前习惯或过程不同。",
+        "B": "该项不满足本题明确的结构、词义或指定形式。will plant加tomorrow明确未来，C；其他过去、当前习惯或过程不同。",
+        "C": "该项符合本题明确条件。will plant加tomorrow明确未来，C；其他过去、当前习惯或过程不同。",
+        "D": "该项不满足本题明确的结构、词义或指定形式。will plant加tomorrow明确未来，C；其他过去、当前习惯或过程不同。"
+      },
+      "checks": {
+        "context_sufficient": true,
+        "unique_answer": true,
+        "explanation_consistent": true,
+        "answer_supported": true
+      }
+    },
+    {
+      "id": "56a92e3e-d2e3-563e-8673-7db3c7c8bc4f",
+      "fingerprint": "7b93faef03110d749f922aa4e16b80e37041fa9fc0fab32dc183f8f25c13395d",
+      "checked_answer": "D",
+      "reason": "已阅读题干、所有选项及解析并逐项代入；D的was doing at eight last night符合过去过程；其他不同时间用途不合。",
+      "option_reviews": {
+        "A": "该项不满足本题明确的结构、词义或指定形式。D的was doing at eight last night符合过去过程；其他不同时间用途不合。",
+        "B": "该项不满足本题明确的结构、词义或指定形式。D的was doing at eight last night符合过去过程；其他不同时间用途不合。",
+        "C": "该项不满足本题明确的结构、词义或指定形式。D的was doing at eight last night符合过去过程；其他不同时间用途不合。",
+        "D": "该项符合本题明确条件。D的was doing at eight last night符合过去过程；其他不同时间用途不合。"
+      },
+      "checks": {
+        "context_sufficient": true,
+        "unique_answer": true,
+        "explanation_consistent": true,
+        "answer_supported": true
+      }
+    },
+    {
+      "id": "5c04c14c-b5be-5ef3-a9d4-80d730393d9d",
+      "fingerprint": "0ec88e97863e0f5c8fb8c93802b878715da8a2e484712841b6da8c9d0a025d16",
+      "checked_answer": "D",
+      "reason": "已阅读题干、所有选项及解析并逐项代入；D的I walk every day直接说日常习惯；其他一次过程、过去或将来不表目标习惯。",
+      "option_reviews": {
+        "A": "该项不满足本题明确的结构、词义或指定形式。D的I walk every day直接说日常习惯；其他一次过程、过去或将来不表目标习惯。",
+        "B": "该项不满足本题明确的结构、词义或指定形式。D的I walk every day直接说日常习惯；其他一次过程、过去或将来不表目标习惯。",
+        "C": "该项不满足本题明确的结构、词义或指定形式。D的I walk every day直接说日常习惯；其他一次过程、过去或将来不表目标习惯。",
+        "D": "该项符合本题明确条件。D的I walk every day直接说日常习惯；其他一次过程、过去或将来不表目标习惯。"
+      },
+      "checks": {
+        "context_sufficient": true,
+        "unique_answer": true,
+        "explanation_consistent": true,
+        "answer_supported": true
+      }
+    },
+    {
+      "id": "672d02b5-5363-4d79-8a55-30ac6e111495",
+      "fingerprint": "a06a7a03a8d631518bedad34936beecb3a261c47d84f587f1bd1db89c4d127d6",
+      "checked_answer": "正确",
+      "reason": "已阅读题干、所有选项及解析并逐项代入；修为中文可用语境与时间体标记、非英语式统一屈折比较，判断正确，不说了永远过去。",
+      "option_reviews": {},
+      "checks": {
+        "context_sufficient": true,
+        "unique_answer": true,
+        "explanation_consistent": true,
+        "answer_supported": true
+      }
+    },
+    {
+      "id": "835fc1af-d7e7-5b71-8c72-2768f1d9b283",
+      "fingerprint": "6c7fb78f5cb6e5e1fa78f8b993511a53a248608ae2a0b4d2f648974879cefa95",
+      "checked_answer": "B",
+      "reason": "已阅读题干、所有选项及解析并逐项代入；改为过去事件及具体过去时间的识别，played yesterday正确；其他习惯过程或未来不合。",
+      "option_reviews": {
+        "A": "该项不满足本题明确的结构、词义或指定形式。改为过去事件及具体过去时间的识别，played yesterday正确；其他习惯过程或未来不合。",
+        "B": "该项符合本题明确条件。改为过去事件及具体过去时间的识别，played yesterday正确；其他习惯过程或未来不合。",
+        "C": "该项不满足本题明确的结构、词义或指定形式。改为过去事件及具体过去时间的识别，played yesterday正确；其他习惯过程或未来不合。",
+        "D": "该项不满足本题明确的结构、词义或指定形式。改为过去事件及具体过去时间的识别，played yesterday正确；其他习惯过程或未来不合。"
+      },
+      "checks": {
+        "context_sufficient": true,
+        "unique_answer": true,
+        "explanation_consistent": true,
+        "answer_supported": true
+      }
+    },
+    {
+      "id": "96ace5ef-a0c1-552e-be84-10fc7cc7e75d",
+      "fingerprint": "594950143667c053edd42be47e389a9524b61394f731e215c592222d16312e7f",
+      "checked_answer": "A",
+      "reason": "已阅读题干、所有选项及解析并逐项代入；is drawing now明确当前过程，A；其他习惯、昨天与明天不表眼前动作。",
+      "option_reviews": {
+        "A": "该项符合本题明确条件。is drawing now明确当前过程，A；其他习惯、昨天与明天不表眼前动作。",
+        "B": "该项不满足本题明确的结构、词义或指定形式。is drawing now明确当前过程，A；其他习惯、昨天与明天不表眼前动作。",
+        "C": "该项不满足本题明确的结构、词义或指定形式。is drawing now明确当前过程，A；其他习惯、昨天与明天不表眼前动作。",
+        "D": "该项不满足本题明确的结构、词义或指定形式。is drawing now明确当前过程，A；其他习惯、昨天与明天不表眼前动作。"
+      },
+      "checks": {
+        "context_sufficient": true,
+        "unique_answer": true,
+        "explanation_consistent": true,
+        "answer_supported": true
+      }
+    },
+    {
+      "id": "0e92df20-1f07-4506-958d-1941f5025db6",
+      "fingerprint": "bc8253d2cfe15dc48a411057cd3880d9b33faf3b348707f08a6a581919777b62",
+      "checked_answer": "A",
+      "reason": "已阅读题干、所有选项及解析并逐项代入；本题普通早餐过去用ate；分词eaten不能独立有限谓语，其余不合该目标。",
+      "option_reviews": {
+        "A": "该项符合本题明确条件。本题普通早餐过去用ate；分词eaten不能独立有限谓语，其余不合该目标。",
+        "B": "该项不满足本题明确的结构、词义或指定形式。本题普通早餐过去用ate；分词eaten不能独立有限谓语，其余不合该目标。",
+        "C": "该项不满足本题明确的结构、词义或指定形式。本题普通早餐过去用ate；分词eaten不能独立有限谓语，其余不合该目标。",
+        "D": "该项不满足本题明确的结构、词义或指定形式。本题普通早餐过去用ate；分词eaten不能独立有限谓语，其余不合该目标。"
+      },
+      "checks": {
+        "context_sufficient": true,
+        "unique_answer": true,
+        "explanation_consistent": true,
+        "answer_supported": true
+      }
+    },
+    {
+      "id": "52fb3771-c988-4f4a-9527-5e8b0dc8b9c1",
+      "fingerprint": "15b8c0ab81d9be60a65f8447a95280f5685820361167f80508e0ae6ecb0120b2",
+      "checked_answer": "B",
+      "reason": "已阅读题干、所有选项及解析并逐项代入；指定现在进行改写，am eating正确；过去/习惯及am eaten非所需过程。",
+      "option_reviews": {
+        "A": "该项不满足本题明确的结构、词义或指定形式。指定现在进行改写，am eating正确；过去/习惯及am eaten非所需过程。",
+        "B": "该项符合本题明确条件。指定现在进行改写，am eating正确；过去/习惯及am eaten非所需过程。",
+        "C": "该项不满足本题明确的结构、词义或指定形式。指定现在进行改写，am eating正确；过去/习惯及am eaten非所需过程。",
+        "D": "该项不满足本题明确的结构、词义或指定形式。指定现在进行改写，am eating正确；过去/习惯及am eaten非所需过程。"
+      },
+      "checks": {
+        "context_sufficient": true,
+        "unique_answer": true,
+        "explanation_consistent": true,
+        "answer_supported": true
+      }
+    },
+    {
+      "id": "6c3406ce-fb24-44b2-b86d-6131470165e2",
+      "fingerprint": "869b550e9f59757de227bb00f1160b73b43ac103296b4cbf5f8340cf33ab82b9",
+      "checked_answer": "错误",
+      "reason": "已阅读题干、所有选项及解析并逐项代入；新判断任何Look后都必须进行是错，knows当前状态可成立。",
+      "option_reviews": {},
+      "checks": {
+        "context_sufficient": true,
+        "unique_answer": true,
+        "explanation_consistent": true,
+        "answer_supported": true
+      }
+    },
+    {
+      "id": "d0b1aadf-c40e-44dd-b6f1-20ac06578eef",
+      "fingerprint": "7e76c8d396a31eb12b4a5dd982c166fcfb7bb3b38fbf52740f53b7913ece7081",
+      "checked_answer": "A",
+      "reason": "已阅读题干、所有选项及解析并逐项代入；正在做饭是过程A；完成定义已改为经历结果或持续，不再只等于做完。",
+      "option_reviews": {
+        "A": "该项符合本题明确条件。正在做饭是过程A；完成定义已改为经历结果或持续，不再只等于做完。",
+        "B": "该项不满足本题明确的结构、词义或指定形式。正在做饭是过程A；完成定义已改为经历结果或持续，不再只等于做完。",
+        "C": "该项不满足本题明确的结构、词义或指定形式。正在做饭是过程A；完成定义已改为经历结果或持续，不再只等于做完。",
+        "D": "该项不满足本题明确的结构、词义或指定形式。正在做饭是过程A；完成定义已改为经历结果或持续，不再只等于做完。"
+      },
+      "checks": {
+        "context_sufficient": true,
+        "unique_answer": true,
+        "explanation_consistent": true,
+        "answer_supported": true
+      }
+    },
+    {
+      "id": "da925add-3cc4-44ed-a6f8-7c70c83c40b3",
+      "fingerprint": "3f929b924e1befb9cb4ff474669e6fdc4f1fe4d30ddfecec523fd7aabea8102e",
+      "checked_answer": "C",
+      "reason": "已阅读题干、所有选项及解析并逐项代入；went与last Sunday定位过去，C；其他现在未来或频率不是给定时间。",
+      "option_reviews": {
+        "A": "该项不满足本题明确的结构、词义或指定形式。went与last Sunday定位过去，C；其他现在未来或频率不是给定时间。",
+        "B": "该项不满足本题明确的结构、词义或指定形式。went与last Sunday定位过去，C；其他现在未来或频率不是给定时间。",
+        "C": "该项符合本题明确条件。went与last Sunday定位过去，C；其他现在未来或频率不是给定时间。",
+        "D": "该项不满足本题明确的结构、词义或指定形式。went与last Sunday定位过去，C；其他现在未来或频率不是给定时间。"
+      },
+      "checks": {
+        "context_sufficient": true,
+        "unique_answer": true,
+        "explanation_consistent": true,
+        "answer_supported": true
+      }
+    },
+    {
+      "id": "31195392-e3e2-4533-a4d7-057e03ba0e29",
+      "fingerprint": "c2e51394c73425d9872cc1a2ca0c041bb9327cabfc18aceb548060dfe5616803",
+      "checked_answer": "C",
+      "reason": "已阅读题干、所有选项及解析并逐项代入；明确只选现在进行报告过程，is doing符合；不以now一概禁止其他语境。",
+      "option_reviews": {
+        "A": "该项不满足本题明确的结构、词义或指定形式。明确只选现在进行报告过程，is doing符合；不以now一概禁止其他语境。",
+        "B": "该项不满足本题明确的结构、词义或指定形式。明确只选现在进行报告过程，is doing符合；不以now一概禁止其他语境。",
+        "C": "该项符合本题明确条件。明确只选现在进行报告过程，is doing符合；不以now一概禁止其他语境。",
+        "D": "该项不满足本题明确的结构、词义或指定形式。明确只选现在进行报告过程，is doing符合；不以now一概禁止其他语境。"
+      },
+      "checks": {
+        "context_sufficient": true,
+        "unique_answer": true,
+        "explanation_consistent": true,
+        "answer_supported": true
+      }
+    },
+    {
+      "id": "453236c8-483d-4b72-b5a1-de6a4a3c35ae",
+      "fingerprint": "bb4cbbcedceb33a1d4fca66b9421f3ebde6ea504b60128521ec9cd7d4064976c",
+      "checked_answer": "B",
+      "reason": "已阅读题干、所有选项及解析并逐项代入；过去词常帮助理解普通过去事件B，解析已补也可过去过程，不作排他公式。",
+      "option_reviews": {
+        "A": "该项不满足本题明确的结构、词义或指定形式。过去词常帮助理解普通过去事件B，解析已补也可过去过程，不作排他公式。",
+        "B": "该项符合本题明确条件。过去词常帮助理解普通过去事件B，解析已补也可过去过程，不作排他公式。",
+        "C": "该项不满足本题明确的结构、词义或指定形式。过去词常帮助理解普通过去事件B，解析已补也可过去过程，不作排他公式。",
+        "D": "该项不满足本题明确的结构、词义或指定形式。过去词常帮助理解普通过去事件B，解析已补也可过去过程，不作排他公式。"
+      },
+      "checks": {
+        "context_sufficient": true,
+        "unique_answer": true,
+        "explanation_consistent": true,
+        "answer_supported": true
+      }
+    },
+    {
+      "id": "6b549a1f-4074-4a09-89e1-5b0949076af3",
+      "fingerprint": "29dcc4c2714a0f9ac26a86e69738c4e6dde6df9d2d56eaefc5713ccccba6aa31",
+      "checked_answer": "D",
+      "reason": "已阅读题干、所有选项及解析并逐项代入；will/be going to加原形是本课将来表达，D；其他完成、进行、过去不同。",
+      "option_reviews": {
+        "A": "该项不满足本题明确的结构、词义或指定形式。will/be going to加原形是本课将来表达，D；其他完成、进行、过去不同。",
+        "B": "该项不满足本题明确的结构、词义或指定形式。will/be going to加原形是本课将来表达，D；其他完成、进行、过去不同。",
+        "C": "该项不满足本题明确的结构、词义或指定形式。will/be going to加原形是本课将来表达，D；其他完成、进行、过去不同。",
+        "D": "该项符合本题明确条件。will/be going to加原形是本课将来表达，D；其他完成、进行、过去不同。"
+      },
+      "checks": {
+        "context_sufficient": true,
+        "unique_answer": true,
+        "explanation_consistent": true,
+        "answer_supported": true
+      }
+    },
+    {
+      "id": "ace3b2a8-bdc4-4940-a7b3-cb8be21fb4c1",
+      "fingerprint": "ead7c0215cbba2c6ce68b42d4437d57037e4d116abca2c60eb329061f1e32270",
+      "checked_answer": "A",
+      "reason": "已阅读题干、所有选项及解析并逐项代入；指定现在完成，have cleaned符合；cleaned配already也可合法但不是该目标结构。",
+      "option_reviews": {
+        "A": "该项符合本题明确条件。指定现在完成，have cleaned符合；cleaned配already也可合法但不是该目标结构。",
+        "B": "该项不满足本题明确的结构、词义或指定形式。指定现在完成，have cleaned符合；cleaned配already也可合法但不是该目标结构。",
+        "C": "该项不满足本题明确的结构、词义或指定形式。指定现在完成，have cleaned符合；cleaned配already也可合法但不是该目标结构。",
+        "D": "该项不满足本题明确的结构、词义或指定形式。指定现在完成，have cleaned符合；cleaned配already也可合法但不是该目标结构。"
+      },
+      "checks": {
+        "context_sufficient": true,
+        "unique_answer": true,
+        "explanation_consistent": true,
+        "answer_supported": true
+      }
+    },
+    {
+      "id": "f2e4496c-24ae-4500-9b94-1b6f5136afce",
+      "fingerprint": "68902b068bd7c6eece6c86f5f97f7077a289e9d8a56f67f604bb9768f84b9fe1",
+      "checked_answer": "正确",
+      "reason": "已阅读题干、所有选项及解析并逐项代入；goes配He构成一般现在习惯，判断正确；every day在其他框架可用于过去等。",
+      "option_reviews": {},
+      "checks": {
+        "context_sufficient": true,
+        "unique_answer": true,
+        "explanation_consistent": true,
+        "answer_supported": true
+      }
+    },
+    {
+      "id": "6018904b-4b33-4696-9f64-76ebe8018643",
+      "fingerprint": "dcd0d420c4b377dd9d5386f92a4fcff415a47cca896ec45d4a33c8af208fa4fc",
+      "checked_answer": "C",
+      "reason": "已阅读题干、所有选项及解析并逐项代入；didn’t后原形go，C；went重复过去，to go/going非目标。",
+      "option_reviews": {
+        "A": "该项不满足本题明确的结构、词义或指定形式。didn’t后原形go，C；went重复过去，to go/going非目标。",
+        "B": "该项不满足本题明确的结构、词义或指定形式。didn’t后原形go，C；went重复过去，to go/going非目标。",
+        "C": "该项符合本题明确条件。didn’t后原形go，C；went重复过去，to go/going非目标。",
+        "D": "该项不满足本题明确的结构、词义或指定形式。didn’t后原形go，C；went重复过去，to go/going非目标。"
+      },
+      "checks": {
+        "context_sufficient": true,
+        "unique_answer": true,
+        "explanation_consistent": true,
+        "answer_supported": true
+      }
+    },
+    {
+      "id": "6fed59be-39f2-45b7-857f-42d255e8fd56",
+      "fingerprint": "bab8cc709b4e76ea62fee248e7df00d7fca4a8f481720a7d31e360cb14f78965",
+      "checked_answer": "B",
+      "reason": "已阅读题干、所有选项及解析并逐项代入；eat过去式ate，B；eats三单、eating分词、eaten过去分词，不混用。",
+      "option_reviews": {
+        "A": "该项不满足本题明确的结构、词义或指定形式。eat过去式ate，B；eats三单、eating分词、eaten过去分词，不混用。",
+        "B": "该项符合本题明确条件。eat过去式ate，B；eats三单、eating分词、eaten过去分词，不混用。",
+        "C": "该项不满足本题明确的结构、词义或指定形式。eat过去式ate，B；eats三单、eating分词、eaten过去分词，不混用。",
+        "D": "该项不满足本题明确的结构、词义或指定形式。eat过去式ate，B；eats三单、eating分词、eaten过去分词，不混用。"
+      },
+      "checks": {
+        "context_sufficient": true,
+        "unique_answer": true,
+        "explanation_consistent": true,
+        "answer_supported": true
+      }
+    },
+    {
+      "id": "87b06571-4171-4c84-a6fd-99828afd613d",
+      "fingerprint": "fd124184a5691cdaa4eba1516b0e2dc30c449c5d09416ed6b4f5934846dee7d7",
+      "checked_answer": "C",
+      "reason": "已阅读题干、所有选项及解析并逐项代入；普通规则过去加ed及相应拼写变化，C；其他ing/not不是过去式构造。",
+      "option_reviews": {
+        "A": "该项不满足本题明确的结构、词义或指定形式。普通规则过去加ed及相应拼写变化，C；其他ing/not不是过去式构造。",
+        "B": "该项不满足本题明确的结构、词义或指定形式。普通规则过去加ed及相应拼写变化，C；其他ing/not不是过去式构造。",
+        "C": "该项符合本题明确条件。普通规则过去加ed及相应拼写变化，C；其他ing/not不是过去式构造。",
+        "D": "该项不满足本题明确的结构、词义或指定形式。普通规则过去加ed及相应拼写变化，C；其他ing/not不是过去式构造。"
+      },
+      "checks": {
+        "context_sufficient": true,
+        "unique_answer": true,
+        "explanation_consistent": true,
+        "answer_supported": true
+      }
+    },
+    {
+      "id": "c9e319fe-2313-4238-a5ef-65911b03b521",
+      "fingerprint": "079a5baf35f9ec9a25eda74c39b7e4890294688de925259b8257a6e875e67a97",
+      "checked_answer": "错误",
+      "reason": "已阅读题干、所有选项及解析并逐项代入；have ate错误应have eaten，判断错误。",
+      "option_reviews": {},
+      "checks": {
+        "context_sufficient": true,
+        "unique_answer": true,
+        "explanation_consistent": true,
+        "answer_supported": true
+      }
+    },
+    {
+      "id": "fa07733b-aba7-47b6-ab77-cf258776e86c",
+      "fingerprint": "6f31642ed956557739fc23f5c89f1ff3400a6605d17d56db552797cbcf3deb8b",
+      "checked_answer": "D",
+      "reason": "已阅读题干、所有选项及解析并逐项代入；swim的ing双写m为swimming，D；其他原形或误拼不合当前主动过程。",
+      "option_reviews": {
+        "A": "该项不满足本题明确的结构、词义或指定形式。swim的ing双写m为swimming，D；其他原形或误拼不合当前主动过程。",
+        "B": "该项不满足本题明确的结构、词义或指定形式。swim的ing双写m为swimming，D；其他原形或误拼不合当前主动过程。",
+        "C": "该项不满足本题明确的结构、词义或指定形式。swim的ing双写m为swimming，D；其他原形或误拼不合当前主动过程。",
+        "D": "该项符合本题明确条件。swim的ing双写m为swimming，D；其他原形或误拼不合当前主动过程。"
+      },
+      "checks": {
+        "context_sufficient": true,
+        "unique_answer": true,
+        "explanation_consistent": true,
+        "answer_supported": true
+      }
+    },
+    {
+      "id": "0d63fab4-edc7-5b38-b0a1-5415916562ed",
+      "fingerprint": "f3de9544d712504a4342e9488d7cd73f5e5eb644c004ac185d57a8d7fd1a016c",
+      "checked_answer": "A",
+      "reason": "已阅读题干、所有选项及解析并逐项代入；laugh在本句作动作动词，A；children名词the冠词，并非无动词。",
+      "option_reviews": {
+        "A": "该项符合本题明确条件。laugh在本句作动作动词，A；children名词the冠词，并非无动词。",
+        "B": "该项不满足本题明确的结构、词义或指定形式。laugh在本句作动作动词，A；children名词the冠词，并非无动词。",
+        "C": "该项不满足本题明确的结构、词义或指定形式。laugh在本句作动作动词，A；children名词the冠词，并非无动词。",
+        "D": "该项不满足本题明确的结构、词义或指定形式。laugh在本句作动作动词，A；children名词the冠词，并非无动词。"
+      },
+      "checks": {
+        "context_sufficient": true,
+        "unique_answer": true,
+        "explanation_consistent": true,
+        "answer_supported": true
+      }
+    },
+    {
+      "id": "0e5b3de3-52af-4e01-b1af-ebbe10eb55f7",
+      "fingerprint": "32d8f9a97377e876e51e0d50d649f63d0c35b36579c33e98c9191e650f310e48",
+      "checked_answer": "错误",
+      "reason": "已阅读题干、所有选项及解析并逐项代入；普通She三单需likes，原like不合，判断错误。",
+      "option_reviews": {},
+      "checks": {
+        "context_sufficient": true,
+        "unique_answer": true,
+        "explanation_consistent": true,
+        "answer_supported": true
+      }
+    },
+    {
+      "id": "3cab4570-97dd-51c9-85e4-e19fcc4f456c",
+      "fingerprint": "8a5e413e5b692f5a0b53837ab4a1974dd2d9a6eafdce367d9cd6dc2167ed715a",
+      "checked_answer": "D",
+      "reason": "已阅读题干、所有选项及解析并逐项代入；does not后drink原形，D；三单、过去或ing不合该助动结构。",
+      "option_reviews": {
+        "A": "该项不满足本题明确的结构、词义或指定形式。does not后drink原形，D；三单、过去或ing不合该助动结构。",
+        "B": "该项不满足本题明确的结构、词义或指定形式。does not后drink原形，D；三单、过去或ing不合该助动结构。",
+        "C": "该项不满足本题明确的结构、词义或指定形式。does not后drink原形，D；三单、过去或ing不合该助动结构。",
+        "D": "该项符合本题明确条件。does not后drink原形，D；三单、过去或ing不合该助动结构。"
+      },
+      "checks": {
+        "context_sufficient": true,
+        "unique_answer": true,
+        "explanation_consistent": true,
+        "answer_supported": true
+      }
+    },
+    {
+      "id": "432a1087-628e-5605-a454-648935249e55",
+      "fingerprint": "77b45d028948536f41047bee8981095afa2314eb1ec775d8f00fdad562d2c1d6",
+      "checked_answer": "A",
+      "reason": "已阅读题干、所有选项及解析并逐项代入；指定一般现在be，They配are，A；其他不配或未构成有限be。",
+      "option_reviews": {
+        "A": "该项符合本题明确条件。指定一般现在be，They配are，A；其他不配或未构成有限be。",
+        "B": "该项不满足本题明确的结构、词义或指定形式。指定一般现在be，They配are，A；其他不配或未构成有限be。",
+        "C": "该项不满足本题明确的结构、词义或指定形式。指定一般现在be，They配are，A；其他不配或未构成有限be。",
+        "D": "该项不满足本题明确的结构、词义或指定形式。指定一般现在be，They配are，A；其他不配或未构成有限be。"
+      },
+      "checks": {
+        "context_sufficient": true,
+        "unique_answer": true,
+        "explanation_consistent": true,
+        "answer_supported": true
+      }
+    },
+    {
+      "id": "7b666492-bed4-4806-9214-c0c5596b2b7f",
+      "fingerprint": "3eb23b6ace45174e39eb551e74b74a4fe2b1d12ca7aaaf1d437d98e0ca3fb7cd",
+      "checked_answer": "C",
+      "reason": "已阅读题干、所有选项及解析并逐项代入；按给定括号义C全为动作动词；A有其他词义但不属本题，已限制所有句必须动词的说法。",
+      "option_reviews": {
+        "A": "该项不满足本题明确的结构、词义或指定形式。按给定括号义C全为动作动词；A有其他词义但不属本题，已限制所有句必须动词的说法。",
+        "B": "该项不满足本题明确的结构、词义或指定形式。按给定括号义C全为动作动词；A有其他词义但不属本题，已限制所有句必须动词的说法。",
+        "C": "该项符合本题明确条件。按给定括号义C全为动作动词；A有其他词义但不属本题，已限制所有句必须动词的说法。",
+        "D": "该项不满足本题明确的结构、词义或指定形式。按给定括号义C全为动作动词；A有其他词义但不属本题，已限制所有句必须动词的说法。"
+      },
+      "checks": {
+        "context_sufficient": true,
+        "unique_answer": true,
+        "explanation_consistent": true,
+        "answer_supported": true
+      }
+    },
+    {
+      "id": "94fdbc0b-a9b9-562b-8663-455602a9f146",
+      "fingerprint": "c8fd4569c78019119380bbcae94e625097790bb241d9fde0413eacbcc81e1842",
+      "checked_answer": "B",
+      "reason": "已阅读题干、所有选项及解析并逐项代入；改为比较tastes与is均连接状态，B；减少与另一同干同选项汤填空的重复。",
+      "option_reviews": {
+        "A": "该项不满足本题明确的结构、词义或指定形式。改为比较tastes与is均连接状态，B；减少与另一同干同选项汤填空的重复。",
+        "B": "该项符合本题明确条件。改为比较tastes与is均连接状态，B；减少与另一同干同选项汤填空的重复。",
+        "C": "该项不满足本题明确的结构、词义或指定形式。改为比较tastes与is均连接状态，B；减少与另一同干同选项汤填空的重复。",
+        "D": "该项不满足本题明确的结构、词义或指定形式。改为比较tastes与is均连接状态，B；减少与另一同干同选项汤填空的重复。"
+      },
+      "checks": {
+        "context_sufficient": true,
+        "unique_answer": true,
+        "explanation_consistent": true,
+        "answer_supported": true
+      }
+    },
+    {
+      "id": "c01a6d5f-e9d7-58c0-8a95-38f007fc4bee",
+      "fingerprint": "b2a2328f2b252bb08944cb8cf133b1d2649593ff5c197724cc8ab4c0e80201db",
+      "checked_answer": "C",
+      "reason": "已阅读题干、所有选项及解析并逐项代入；can后use原形，C；uses/used/using不合该结构。",
+      "option_reviews": {
+        "A": "该项不满足本题明确的结构、词义或指定形式。can后use原形，C；uses/used/using不合该结构。",
+        "B": "该项不满足本题明确的结构、词义或指定形式。can后use原形，C；uses/used/using不合该结构。",
+        "C": "该项符合本题明确条件。can后use原形，C；uses/used/using不合该结构。",
+        "D": "该项不满足本题明确的结构、词义或指定形式。can后use原形，C；uses/used/using不合该结构。"
+      },
+      "checks": {
+        "context_sufficient": true,
+        "unique_answer": true,
+        "explanation_consistent": true,
+        "answer_supported": true
+      }
+    },
+    {
+      "id": "29e808fa-edf5-4d51-95bc-9d40a09b77cb",
+      "fingerprint": "4ddcbe30289d5befbea0484f23170b6dd3e206df3bb0ee04d0bdc0cd6a3ea21f",
+      "checked_answer": "C",
+      "reason": "已阅读题干、所有选项及解析并逐项代入；指定变化系动改写，turn符合变黄，keep保持sound/feel感官不同。",
+      "option_reviews": {
+        "A": "该项不满足本题明确的结构、词义或指定形式。指定变化系动改写，turn符合变黄，keep保持sound/feel感官不同。",
+        "B": "该项不满足本题明确的结构、词义或指定形式。指定变化系动改写，turn符合变黄，keep保持sound/feel感官不同。",
+        "C": "该项符合本题明确条件。指定变化系动改写，turn符合变黄，keep保持sound/feel感官不同。",
+        "D": "该项不满足本题明确的结构、词义或指定形式。指定变化系动改写，turn符合变黄，keep保持sound/feel感官不同。"
+      },
+      "checks": {
+        "context_sufficient": true,
+        "unique_answer": true,
+        "explanation_consistent": true,
+        "answer_supported": true
+      }
+    },
+    {
+      "id": "4c5599e3-e5a9-47c7-a94f-f18aea98f796",
+      "fingerprint": "ccf935327021c17703bcaa27c587ba0e3129ccb9d59ed04946a8a596bb89bdb1",
+      "checked_answer": "D",
+      "reason": "已阅读题干、所有选项及解析并逐项代入；改按实际句中用法，D runs为动作，其他三项链接状态；不禁run所有系动类用途。",
+      "option_reviews": {
+        "A": "该项不满足本题明确的结构、词义或指定形式。改按实际句中用法，D runs为动作，其他三项链接状态；不禁run所有系动类用途。",
+        "B": "该项不满足本题明确的结构、词义或指定形式。改按实际句中用法，D runs为动作，其他三项链接状态；不禁run所有系动类用途。",
+        "C": "该项不满足本题明确的结构、词义或指定形式。改按实际句中用法，D runs为动作，其他三项链接状态；不禁run所有系动类用途。",
+        "D": "该项符合本题明确条件。改按实际句中用法，D runs为动作，其他三项链接状态；不禁run所有系动类用途。"
+      },
+      "checks": {
+        "context_sufficient": true,
+        "unique_answer": true,
+        "explanation_consistent": true,
+        "answer_supported": true
+      }
+    },
+    {
+      "id": "54eff934-f1ff-426a-89d8-fa9492398c62",
+      "fingerprint": "82c866d750ec8fe3f0b392a7454bc53b998108b8f15630c0dd410e54ed0b93ab",
+      "checked_answer": "D",
+      "reason": "已阅读题干、所有选项及解析并逐项代入；feels soft表达柔软触感，D；已修soft误译光滑，其他不保留目标系动用法。",
+      "option_reviews": {
+        "A": "该项不满足本题明确的结构、词义或指定形式。feels soft表达柔软触感，D；已修soft误译光滑，其他不保留目标系动用法。",
+        "B": "该项不满足本题明确的结构、词义或指定形式。feels soft表达柔软触感，D；已修soft误译光滑，其他不保留目标系动用法。",
+        "C": "该项不满足本题明确的结构、词义或指定形式。feels soft表达柔软触感，D；已修soft误译光滑，其他不保留目标系动用法。",
+        "D": "该项符合本题明确条件。feels soft表达柔软触感，D；已修soft误译光滑，其他不保留目标系动用法。"
+      },
+      "checks": {
+        "context_sufficient": true,
+        "unique_answer": true,
+        "explanation_consistent": true,
+        "answer_supported": true
+      }
+    },
+    {
+      "id": "71ea1172-9d1b-4250-a167-ace93ac7bea6",
+      "fingerprint": "20685cb60e4589202a298cecf70c0cb547d5c5dc919f4363abec8f231e018842",
+      "checked_answer": "C",
+      "reason": "已阅读题干、所有选项及解析并逐项代入；sounds beautiful符合听起来，C；其他不表当前系表关系，不作词条全盘搭配禁令。",
+      "option_reviews": {
+        "A": "该项不满足本题明确的结构、词义或指定形式。sounds beautiful符合听起来，C；其他不表当前系表关系，不作词条全盘搭配禁令。",
+        "B": "该项不满足本题明确的结构、词义或指定形式。sounds beautiful符合听起来，C；其他不表当前系表关系，不作词条全盘搭配禁令。",
+        "C": "该项符合本题明确条件。sounds beautiful符合听起来，C；其他不表当前系表关系，不作词条全盘搭配禁令。",
+        "D": "该项不满足本题明确的结构、词义或指定形式。sounds beautiful符合听起来，C；其他不表当前系表关系，不作词条全盘搭配禁令。"
+      },
+      "checks": {
+        "context_sufficient": true,
+        "unique_answer": true,
+        "explanation_consistent": true,
+        "answer_supported": true
+      }
+    },
+    {
+      "id": "7c9a926a-9d2b-4944-a323-1b6407c6bc74",
+      "fingerprint": "3045999617efe18da41b06c564ec64ac0649016b61cbec26dc27fb695ab58c43",
+      "checked_answer": "错误",
+      "reason": "已阅读题干、所有选项及解析并逐项代入；well有健康形容词义，任何句中只能副词的断言错，例句looks well可成立。",
+      "option_reviews": {},
+      "checks": {
+        "context_sufficient": true,
+        "unique_answer": true,
+        "explanation_consistent": true,
+        "answer_supported": true
+      }
+    },
+    {
+      "id": "aae96164-83df-4271-a40e-d90c4521436b",
+      "fingerprint": "10d85676538c7d492396ed9282171286aaf15cb5e8ddc66da8a63dd4c4675c72",
+      "checked_answer": "A",
+      "reason": "已阅读题干、所有选项及解析并逐项代入；keep quiet符合保持状态，A；其他不保留本题结构，未把所有实义动词与形容词都禁。",
+      "option_reviews": {
+        "A": "该项符合本题明确条件。keep quiet符合保持状态，A；其他不保留本题结构，未把所有实义动词与形容词都禁。",
+        "B": "该项不满足本题明确的结构、词义或指定形式。keep quiet符合保持状态，A；其他不保留本题结构，未把所有实义动词与形容词都禁。",
+        "C": "该项不满足本题明确的结构、词义或指定形式。keep quiet符合保持状态，A；其他不保留本题结构，未把所有实义动词与形容词都禁。",
+        "D": "该项不满足本题明确的结构、词义或指定形式。keep quiet符合保持状态，A；其他不保留本题结构，未把所有实义动词与形容词都禁。"
+      },
+      "checks": {
+        "context_sufficient": true,
+        "unique_answer": true,
+        "explanation_consistent": true,
+        "answer_supported": true
+      }
+    },
+    {
+      "id": "c7405045-b435-415e-b948-fa8447902160",
+      "fingerprint": "9e31bba40d1c7e1d19a3d4af09aed226eeb9e514a28ec0a3037261e708deeef2",
+      "checked_answer": "B",
+      "reason": "已阅读题干、所有选项及解析并逐项代入；给定尝起来用tastes，B；其他词不表达该本句系动意义。",
+      "option_reviews": {
+        "A": "该项不满足本题明确的结构、词义或指定形式。给定尝起来用tastes，B；其他词不表达该本句系动意义。",
+        "B": "该项符合本题明确条件。给定尝起来用tastes，B；其他词不表达该本句系动意义。",
+        "C": "该项不满足本题明确的结构、词义或指定形式。给定尝起来用tastes，B；其他词不表达该本句系动意义。",
+        "D": "该项不满足本题明确的结构、词义或指定形式。给定尝起来用tastes，B；其他词不表达该本句系动意义。"
+      },
+      "checks": {
+        "context_sufficient": true,
+        "unique_answer": true,
+        "explanation_consistent": true,
+        "answer_supported": true
+      }
+    },
+    {
+      "id": "d9b0ebbc-ef07-4c90-9720-b5d62d7c394b",
+      "fingerprint": "6575617ef4521751b7395896d86c7f1e3691d1183bbd02a38eee34a2ecd186a9",
+      "checked_answer": "B",
+      "reason": "已阅读题干、所有选项及解析并逐项代入；looks happy的look系动，B；其余look at/under为看动作。",
+      "option_reviews": {
+        "A": "该项不满足本题明确的结构、词义或指定形式。looks happy的look系动，B；其余look at/under为看动作。",
+        "B": "该项符合本题明确条件。looks happy的look系动，B；其余look at/under为看动作。",
+        "C": "该项不满足本题明确的结构、词义或指定形式。looks happy的look系动，B；其余look at/under为看动作。",
+        "D": "该项不满足本题明确的结构、词义或指定形式。looks happy的look系动，B；其余look at/under为看动作。"
+      },
+      "checks": {
+        "context_sufficient": true,
+        "unique_answer": true,
+        "explanation_consistent": true,
+        "answer_supported": true
+      }
+    },
+    {
+      "id": "220add56-8f9c-4ff6-83c8-5d3bc9481ee1",
+      "fingerprint": "0741b0e29a2be8301b69f3e8f443225b786641cb3851cb671c1d66cdc1636492",
+      "checked_answer": "错误",
+      "reason": "已阅读题干、所有选项及解析并逐项代入；didn’t went错误，didn’t后go原形，判断错误。",
+      "option_reviews": {},
+      "checks": {
+        "context_sufficient": true,
+        "unique_answer": true,
+        "explanation_consistent": true,
+        "answer_supported": true
+      }
+    },
+    {
+      "id": "5616b3c3-17ed-4bba-a5bb-d9b4cd76b3af",
+      "fingerprint": "b0855f04d8a5829041a41acb64141b557226dd9ae2cea0e93d8630ebfa8c51ea",
+      "checked_answer": "错误",
+      "reason": "已阅读题干、所有选项及解析并逐项代入；Does后like回原形，原likes错；已删整句不能两处s的错误规则。",
+      "option_reviews": {},
+      "checks": {
+        "context_sufficient": true,
+        "unique_answer": true,
+        "explanation_consistent": true,
+        "answer_supported": true
+      }
+    },
+    {
+      "id": "63921dea-9a5f-4eb7-8108-d1fcee0932c8",
+      "fingerprint": "bc64beb56029b34ce7e94e21bb6893295cda5fe74ef61209ed3769193ea830c2",
+      "checked_answer": "C",
+      "reason": "已阅读题干、所有选项及解析并逐项代入；给出实际句子后C like为实义，did/has/is在相应句为助动，不永久按单个词分类。",
+      "option_reviews": {
+        "A": "该项不满足本题明确的结构、词义或指定形式。给出实际句子后C like为实义，did/has/is在相应句为助动，不永久按单个词分类。",
+        "B": "该项不满足本题明确的结构、词义或指定形式。给出实际句子后C like为实义，did/has/is在相应句为助动，不永久按单个词分类。",
+        "C": "该项符合本题明确条件。给出实际句子后C like为实义，did/has/is在相应句为助动，不永久按单个词分类。",
+        "D": "该项不满足本题明确的结构、词义或指定形式。给出实际句子后C like为实义，did/has/is在相应句为助动，不永久按单个词分类。"
+      },
+      "checks": {
+        "context_sufficient": true,
+        "unique_answer": true,
+        "explanation_consistent": true,
+        "answer_supported": true
+      }
+    },
+    {
+      "id": "6adaecb3-98d6-461a-839b-605f93352afc",
+      "fingerprint": "2a0ebbe57b93438f8ea2ecfcb40a1f43ac95d98d5f164913a468cf123fca7e67",
+      "checked_answer": "D",
+      "reason": "已阅读题干、所有选项及解析并逐项代入；are playing构成当前进行，D；其他助动后不直接用playing，本题不禁实义do所有名词活动。",
+      "option_reviews": {
+        "A": "该项不满足本题明确的结构、词义或指定形式。are playing构成当前进行，D；其他助动后不直接用playing，本题不禁实义do所有名词活动。",
+        "B": "该项不满足本题明确的结构、词义或指定形式。are playing构成当前进行，D；其他助动后不直接用playing，本题不禁实义do所有名词活动。",
+        "C": "该项不满足本题明确的结构、词义或指定形式。are playing构成当前进行，D；其他助动后不直接用playing，本题不禁实义do所有名词活动。",
+        "D": "该项符合本题明确条件。are playing构成当前进行，D；其他助动后不直接用playing，本题不禁实义do所有名词活动。"
+      },
+      "checks": {
+        "context_sufficient": true,
+        "unique_answer": true,
+        "explanation_consistent": true,
+        "answer_supported": true
+      }
+    },
+    {
+      "id": "9b42d034-1e53-40cf-9ed1-d21369840b27",
+      "fingerprint": "fbf662884912b69c9de41608b04b44ec31d7c72a2eaaf123a0daa6b913c3d455",
+      "checked_answer": "C",
+      "reason": "已阅读题干、所有选项及解析并逐项代入；昨天普通过去否定didn’t go，C；其他现在、have与go或be与go结构不合。",
+      "option_reviews": {
+        "A": "该项不满足本题明确的结构、词义或指定形式。昨天普通过去否定didn’t go，C；其他现在、have与go或be与go结构不合。",
+        "B": "该项不满足本题明确的结构、词义或指定形式。昨天普通过去否定didn’t go，C；其他现在、have与go或be与go结构不合。",
+        "C": "该项符合本题明确条件。昨天普通过去否定didn’t go，C；其他现在、have与go或be与go结构不合。",
+        "D": "该项不满足本题明确的结构、词义或指定形式。昨天普通过去否定didn’t go，C；其他现在、have与go或be与go结构不合。"
+      },
+      "checks": {
+        "context_sufficient": true,
+        "unique_answer": true,
+        "explanation_consistent": true,
+        "answer_supported": true
+      }
+    },
+    {
+      "id": "9fa06d74-9b6c-4e2e-8922-71b99467d5e1",
+      "fingerprint": "1d33784596f32e49e4d3df348c7a0153482ffc955463e02a064622e8cd008610",
+      "checked_answer": "B",
+      "reason": "已阅读题干、所有选项及解析并逐项代入；have finished符合主动完成，B；已修had been本身即完成进行的误判，需看后续形式。",
+      "option_reviews": {
+        "A": "该项不满足本题明确的结构、词义或指定形式。have finished符合主动完成，B；已修had been本身即完成进行的误判，需看后续形式。",
+        "B": "该项符合本题明确条件。have finished符合主动完成，B；已修had been本身即完成进行的误判，需看后续形式。",
+        "C": "该项不满足本题明确的结构、词义或指定形式。have finished符合主动完成，B；已修had been本身即完成进行的误判，需看后续形式。",
+        "D": "该项不满足本题明确的结构、词义或指定形式。have finished符合主动完成，B；已修had been本身即完成进行的误判，需看后续形式。"
+      },
+      "checks": {
+        "context_sufficient": true,
+        "unique_answer": true,
+        "explanation_consistent": true,
+        "answer_supported": true
+      }
+    },
+    {
+      "id": "b2724503-a85a-44c2-8e7c-b3f13e6b079e",
+      "fingerprint": "fb690c331db44f7bc6acf7078ecaec8ec4884ec24f1b145aed4f62d87331df58",
+      "checked_answer": "A",
+      "reason": "已阅读题干、所有选项及解析并逐项代入；指定喜欢而非像的比较，Do you like正确；Are you like可另义但非目标，其他不配you。",
+      "option_reviews": {
+        "A": "该项符合本题明确条件。指定喜欢而非像的比较，Do you like正确；Are you like可另义但非目标，其他不配you。",
+        "B": "该项不满足本题明确的结构、词义或指定形式。指定喜欢而非像的比较，Do you like正确；Are you like可另义但非目标，其他不配you。",
+        "C": "该项不满足本题明确的结构、词义或指定形式。指定喜欢而非像的比较，Do you like正确；Are you like可另义但非目标，其他不配you。",
+        "D": "该项不满足本题明确的结构、词义或指定形式。指定喜欢而非像的比较，Do you like正确；Are you like可另义但非目标，其他不配you。"
+      },
+      "checks": {
+        "context_sufficient": true,
+        "unique_answer": true,
+        "explanation_consistent": true,
+        "answer_supported": true
+      }
+    },
+    {
+      "id": "c665c8be-6150-4969-a28c-79b195d2c6db",
+      "fingerprint": "08639b9c006c5a10b349fb12f1560794032685765c461863298851bedc74aa98",
+      "checked_answer": "A",
+      "reason": "已阅读题干、所有选项及解析并逐项代入；does look强调且He配does，A；其他配合结构错，解析不泛禁be与所有实义词形共现。",
+      "option_reviews": {
+        "A": "该项符合本题明确条件。does look强调且He配does，A；其他配合结构错，解析不泛禁be与所有实义词形共现。",
+        "B": "该项不满足本题明确的结构、词义或指定形式。does look强调且He配does，A；其他配合结构错，解析不泛禁be与所有实义词形共现。",
+        "C": "该项不满足本题明确的结构、词义或指定形式。does look强调且He配does，A；其他配合结构错，解析不泛禁be与所有实义词形共现。",
+        "D": "该项不满足本题明确的结构、词义或指定形式。does look强调且He配does，A；其他配合结构错，解析不泛禁be与所有实义词形共现。"
+      },
+      "checks": {
+        "context_sufficient": true,
+        "unique_answer": true,
+        "explanation_consistent": true,
+        "answer_supported": true
+      }
+    }
+  ]
+}

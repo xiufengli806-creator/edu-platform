@@ -1,0 +1,344 @@
+{
+  "spaces": [
+    {
+      "id": "xueba-talk",
+      "name": "学霸访谈",
+      "source_type": "抖音博主空间"
+    }
+  ],
+  "works": [
+    {
+      "id": "7615911851955588361",
+      "space_id": "xueba-talk",
+      "title": "学霸怎样记笔记",
+      "url": "https://www.douyin.com/video/7615911851955588361",
+      "review_status": "asr_pending_audio_review"
+    },
+    {
+      "id": "7612903401789132068",
+      "space_id": "xueba-talk",
+      "title": "寒假各科学习经验",
+      "url": "https://www.douyin.com/video/7612903401789132068",
+      "review_status": "asr_pending_audio_review"
+    }
+  ],
+  "methods": [
+    {
+      "id": "review-uncertain",
+      "problem_id": "mistake-review",
+      "problem": "做对了，但说不清为什么",
+      "subject": "通用",
+      "scenario": "做题时有拿不准的选项，或复盘只记了‘粗心’。",
+      "steps": [
+        "做题时圈出拿不准的题号。",
+        "考后回看圈过的题，写下当时怎么判断、在哪一步偏离，以及下次在哪一步检查。"
+      ],
+      "case": "受访者举例，想通最后一道大题后急着计算，结果算错。复盘时会把当时的判断过程写下来。",
+      "follow_up": "下一次练习后，检查同类错误是否再次出现，以及圈出的题能否解释答案。",
+      "keywords": [
+        "错题",
+        "蒙对",
+        "粗心",
+        "计算失误",
+        "把握度",
+        "复盘"
+      ],
+      "evidence_kind": "personal_experience",
+      "clip": {
+        "work_id": "7615911851955588361",
+        "start_seconds": 29.464,
+        "end_seconds": 94.76
+      },
+      "person_id": "notes-speaker",
+      "question_phrases": [
+        "拿不准",
+        "蒙对",
+        "猜对",
+        "粗心",
+        "算错",
+        "计算失误",
+        "做对了",
+        "不确定",
+        "把握度"
+      ],
+      "applicability": {
+        "checkpoint_types": [
+          "concept",
+          "fluency",
+          "link"
+        ],
+        "verification_status": "pending",
+        "stop_condition": "同类变式短复测稳定独立完成后减量或换卡点"
+      }
+    },
+    {
+      "id": "preview-notes",
+      "problem_id": "review-notes",
+      "problem": "听懂了新课，自己做题时想不起来",
+      "subject": "通用",
+      "scenario": "刚学完新知识，准备做课后题。",
+      "steps": [
+        "上课记下老师讲的新知识。",
+        "做课后题前把笔记里的新知识过一遍。"
+      ],
+      "case": "受访者会在开始做课后题前重看课堂笔记。",
+      "follow_up": "完成课后题后，合上笔记，试着说出解题用到的知识和条件。",
+      "keywords": [
+        "笔记",
+        "新课",
+        "课后题",
+        "想不起来"
+      ],
+      "evidence_kind": "personal_experience",
+      "clip": {
+        "work_id": "7615911851955588361",
+        "start_seconds": 0.0,
+        "end_seconds": 29.448
+      },
+      "person_id": "notes-speaker",
+      "question_phrases": [
+        "课后题",
+        "课堂笔记",
+        "听懂了",
+        "听懂",
+        "新课",
+        "笔记"
+      ],
+      "applicability": {
+        "checkpoint_types": [
+          "concept"
+        ],
+        "verification_status": "pending",
+        "stop_condition": "同类变式短复测稳定独立完成后减量或换卡点"
+      }
+    },
+    {
+      "id": "redo-math",
+      "problem_id": "transfer",
+      "problem": "数学看过答案，自己还是做不出来",
+      "subject": "数学",
+      "scenario": "订正后能跟着答案看懂，但独立重做时仍卡住。",
+      "steps": [
+        "对完答案后先弄清卡在哪一步。",
+        "收起答案，重新做卷上的题，标记仍然做不出来的题。"
+      ],
+      "case": "受访者把学校发的数学卷反复做了三遍。",
+      "follow_up": "隔几天找一道同类新题，检查能否独立写出原先卡住的步骤。",
+      "keywords": [
+        "数学",
+        "错题",
+        "重做",
+        "订正",
+        "独立解题",
+        "成绩"
+      ],
+      "evidence_kind": "personal_experience",
+      "clip": {
+        "work_id": "7612903401789132068",
+        "start_seconds": 0.0,
+        "end_seconds": 44.584
+      },
+      "person_id": "holiday-speaker",
+      "question_phrases": [
+        "看完答案",
+        "看懂答案",
+        "看过答案",
+        "看答案",
+        "订正",
+        "重做",
+        "独立做",
+        "还是不会",
+        "同类题"
+      ],
+      "applicability": {
+        "checkpoint_types": [
+          "concept",
+          "fluency",
+          "transfer"
+        ],
+        "verification_status": "pending",
+        "stop_condition": "同类变式短复测稳定独立完成后减量或换卡点"
+      }
+    },
+    {
+      "id": "reading-vocabulary",
+      "problem_id": "vocabulary",
+      "problem": "英语阅读读不懂，怀疑卡在单词",
+      "subject": "英语",
+      "scenario": "句子大致能读，但题干或原文中的词可能影响判断。",
+      "steps": [
+        "回看读错的句子，找出影响理解的词。",
+        "把这些词放回原句里复习，再读一遍句子。"
+      ],
+      "case": "受访者先集中补词汇，后来发现有些阅读题卡在关键词的理解。",
+      "follow_up": "找一段同难度的新阅读，记录因不认识关键词而读错的题。",
+      "keywords": [
+        "英语",
+        "阅读",
+        "词汇",
+        "单词",
+        "成绩"
+      ],
+      "evidence_kind": "personal_experience",
+      "clip": {
+        "work_id": "7612903401789132068",
+        "start_seconds": 0.0,
+        "end_seconds": 82.024
+      },
+      "person_id": "holiday-speaker",
+      "question_phrases": [
+        "关键词",
+        "单词",
+        "词汇",
+        "阅读",
+        "看不懂"
+      ],
+      "applicability": {
+        "checkpoint_types": [
+          "concept",
+          "link"
+        ],
+        "verification_status": "pending",
+        "stop_condition": "同类变式短复测稳定独立完成后减量或换卡点"
+      }
+    },
+    {
+      "id": "timed-paper",
+      "problem_id": "exam-pacing",
+      "problem": "英语试卷后面的题来不及做",
+      "subject": "英语",
+      "scenario": "知道题型怎么做，但整卷经常做不完。",
+      "steps": [
+        "做整卷时记下各部分实际用时。",
+        "下一次做卷时，检查自己是否在预定时间到达下一部分。"
+      ],
+      "case": "受访者在寒假做英语整卷，练习判断考试进行到某个时间应做到哪一题。",
+      "follow_up": "用同难度试卷对比未做题数和正确率。",
+      "keywords": [
+        "英语",
+        "时间",
+        "限时",
+        "做不完",
+        "成绩"
+      ],
+      "evidence_kind": "personal_experience",
+      "clip": {
+        "work_id": "7612903401789132068",
+        "start_seconds": 44.664,
+        "end_seconds": 82.024
+      },
+      "person_id": "holiday-speaker",
+      "question_phrases": [
+        "做不完",
+        "来不及",
+        "时间不够",
+        "限时",
+        "做卷节奏"
+      ],
+      "applicability": {
+        "checkpoint_types": [
+          "fluency",
+          "transfer"
+        ],
+        "verification_status": "pending",
+        "stop_condition": "同类变式短复测稳定独立完成后减量或换卡点"
+      }
+    },
+    {
+      "id": "textbook-logic",
+      "problem_id": "concept-understanding",
+      "problem": "政史地背得出，碰到材料题不会用",
+      "subject": "政史地",
+      "scenario": "能复述课本结论，但遇到新材料时不知道用哪条知识解释。",
+      "steps": [
+        "重读教材，看清教材怎样解释这个结论。",
+        "用自己的话讲出结论和理由，再回到题目解释材料。"
+      ],
+      "case": "受访者发现只背会议意义、年代和地貌后遇到了瓶颈，改为先读懂教材的讲解，再背诵。",
+      "follow_up": "换一份材料，检查能否选出合适的知识并写出它和材料的联系。",
+      "keywords": [
+        "政史地",
+        "材料题",
+        "教材",
+        "背诵",
+        "成绩"
+      ],
+      "evidence_kind": "personal_experience",
+      "clip": {
+        "work_id": "7612903401789132068",
+        "start_seconds": 82.072,
+        "end_seconds": 137.064
+      },
+      "person_id": "holiday-speaker",
+      "question_phrases": [
+        "政史地",
+        "材料题",
+        "只会背",
+        "背得出",
+        "背了不会用",
+        "教材"
+      ],
+      "applicability": {
+        "checkpoint_types": [
+          "concept",
+          "link",
+          "transfer"
+        ],
+        "verification_status": "pending",
+        "stop_condition": "同类变式短复测稳定独立完成后减量或换卡点"
+      }
+    },
+    {
+      "id": "collect-scattered-notes",
+      "problem_id": "collect-notes",
+      "problem": "化学或生物的知识点太散，复习时找不到",
+      "subject": "通用",
+      "scenario": "做题时遇到值得保留的知识点，复习时很难从原题找回来。",
+      "steps": [
+        "把遇到的新知识点或典型表述存进积累本。"
+      ],
+      "case": "受访者以化学、生物为例，会把有代表性的知识点或表述收在积累本中。",
+      "follow_up": "下次复习时，试着从积累本找到一条笔记，并说出它在哪类题里会用到。",
+      "keywords": [
+        "化学",
+        "生物",
+        "积累本",
+        "零散知识"
+      ],
+      "evidence_kind": "personal_experience",
+      "clip": {
+        "work_id": "7615911851955588361",
+        "start_seconds": 12.12,
+        "end_seconds": 41.544
+      },
+      "person_id": "notes-speaker",
+      "question_phrases": [
+        "积累本",
+        "知识点太散",
+        "知识点零散",
+        "复习时找不到"
+      ],
+      "applicability": {
+        "checkpoint_types": [
+          "concept"
+        ],
+        "verification_status": "pending",
+        "stop_condition": "同类变式短复测稳定独立完成后减量或换卡点"
+      }
+    }
+  ],
+  "people": [
+    {
+      "id": "notes-speaker",
+      "name": "笔记访谈中的受访者",
+      "identity_status": "pending",
+      "summary": "新课记笔记，做题前回顾，并积累零散知识。考后复盘拿不准的题，写清当时的判断和下次怎么检查。"
+    },
+    {
+      "id": "holiday-speaker",
+      "name": "寒假学习访谈中的受访者",
+      "identity_status": "pending",
+      "summary": "数学反复重做，英语先补词汇再练整卷节奏，政史地先读懂教材再记忆。"
+    }
+  ]
+}

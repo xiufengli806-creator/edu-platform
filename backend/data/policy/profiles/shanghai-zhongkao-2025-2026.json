@@ -1,0 +1,101 @@
+{
+  "profile_id": "shanghai-zhongkao-2025-2026",
+  "region_id": "cn-sh-shanghai",
+  "year_id": "2025-2026",
+  "exam_type_id": "zhongkao",
+  "status": "draft",
+  "inherits_from_profile_id": null,
+  "subject_scheme": {
+    "model": "junior_academic_exam_plus_comprehensive_test",
+    "label_zh": "初中学业水平考试计分科目 + 综合测试",
+    "scored_subjects": [
+      { "id": "chinese", "name_zh": "语文", "role": "compulsory" },
+      { "id": "math", "name_zh": "数学", "role": "compulsory" },
+      { "id": "foreign_language", "name_zh": "外语", "role": "compulsory" },
+      { "id": "morality_law", "name_zh": "道德与法治", "role": "compulsory" },
+      { "id": "history", "name_zh": "历史", "role": "compulsory" },
+      { "id": "pe", "name_zh": "体育与健身", "role": "compulsory" },
+      {
+        "id": "comprehensive_test",
+        "name_zh": "综合测试",
+        "role": "compulsory",
+        "includes": ["物理", "化学", "跨学科案例分析", "物理和化学实验操作"]
+      }
+    ],
+    "optional_groups": [],
+    "notes": "非计分学考科目（地理、信息科技、生命科学等）仍可能以等第呈现，不计入本中招总分；升学主路径过滤以计分科目为准。结构依据沪教委规〔2018〕3 号，2025/2026《若干意见》沿用总分 750。"
+  },
+  "score_scheme": {
+    "total": 750,
+    "unit": "point",
+    "subjects": [
+      { "id": "chinese", "max": 150 },
+      { "id": "math", "max": 150 },
+      { "id": "foreign_language", "max": 150, "notes": "含听说测试；具体组织见当年细则" },
+      {
+        "id": "morality_law",
+        "max": 60,
+        "components": [
+          { "name_zh": "日常考核", "max": 30 },
+          { "name_zh": "统一开卷考试", "max": 30 }
+        ]
+      },
+      {
+        "id": "history",
+        "max": 60,
+        "components": [
+          { "name_zh": "日常考核", "max": 30 },
+          { "name_zh": "统一开卷考试", "max": 30 }
+        ]
+      },
+      {
+        "id": "pe",
+        "max": 30,
+        "components": [
+          { "name_zh": "日常考核", "max": 15 },
+          { "name_zh": "统一测试", "max": 15 }
+        ]
+      },
+      {
+        "id": "comprehensive_test",
+        "max": 150,
+        "components": [
+          { "name_zh": "物理试题（不含实验操作）", "max": 70 },
+          { "name_zh": "化学试题（不含实验操作）", "max": 50 },
+          { "name_zh": "跨学科案例分析", "max": 15 },
+          { "name_zh": "物理和化学实验操作", "max": 15 }
+        ]
+      }
+    ],
+    "component_source": "科目拆分主要依据沪教委规〔2018〕3 号；2025/2026《若干意见》确认总分 750 及科目构成。"
+  },
+  "admission_notes": {
+    "volunteer_mode": "学业考试后、成绩公布前填报志愿（与北京「知分填报」不同）",
+    "stages": ["自主招生录取", "名额分配综合评价录取", "统一招生录取"],
+    "notes": "名额分配综合评价录取结合综合素质评价赋分（合格赋 50 分等细则见当年实施细则）。政策性照顾加分见当年附件。"
+  },
+  "schedule_notes": "2026：外语听说及理化实验操作约 5 月 16–17 日；其他笔试约 6 月 20–21 日；体育统一测试约 4–5 月。2025 笔试窗口约为 6 月 14–15 日。以市教育考试院当年细则为准。",
+  "textbook_editions": [],
+  "source_doc_ids": [
+    "sh-zhongkao-reform-2018",
+    "sh-zhongkao-opinion-2025",
+    "sh-zhongkao-opinion-2026",
+    "sh-zhongkao-detail-2025",
+    "sh-zhongkao-detail-2026.pdf",
+    "sh-zhongkao-signup-2026"
+  ],
+  "source_files": [
+    "docs/policy-snapshots/shanghai/sh-zhongkao-reform-2018.html",
+    "docs/policy-snapshots/shanghai/sh-zhongkao-opinion-2025.html",
+    "docs/policy-snapshots/shanghai/sh-zhongkao-opinion-2026.html",
+    "docs/policy-snapshots/shanghai/sh-zhongkao-detail-2026.pdf"
+  ],
+  "change_summary": "2025 与 2026《若干意见》在计分科目与总分 750 上保持一致；日程窗口按年微调。相对改革意见（2018）所定 2021 年起 750 分结构，现行中招已稳定运行该口径。",
+  "verification_status": "draft_unverified",
+  "verified_by": null,
+  "verified_at": null,
+  "published_at": null,
+  "published_by": null,
+  "drafted_at": "2026-11-27",
+  "notes": "风向标考区 profile。道法/历史/体育「日常考核+统一考试」拆分来自 2018 改革意见；若当年细则调整须复核后改 status。"
+}

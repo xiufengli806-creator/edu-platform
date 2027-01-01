@@ -1,0 +1,98 @@
+[
+  {
+    "id": "94eb9438-b46f-4ab2-bff8-a2a2cc974064",
+    "title": "学校里的五个词",
+    "summary": "学校的人和地方五个词：classroom、playground、bag、pencil、teacher，说清自己在学校哪儿、身边有谁。",
+    "file": "u02-school.md"
+  },
+  {
+    "id": "ea3cc8a9-b710-4f56-a066-f438ddf45af8",
+    "title": "教室里的东西",
+    "summary": "教室物品五个词：board、bookcase、chair、cupboard、table，指着教室里的一样样东西就能叫出名字。",
+    "file": "u02-classroom.md"
+  },
+  {
+    "id": "9215d510-1e03-443e-869b-0d455c3e23ae",
+    "title": "五种水果",
+    "summary": "五种水果：apple、banana、grape、orange、watermelon，颜色鲜艳最好记，说喜欢吃什么最常用。",
+    "file": "u03-fruit.md"
+  },
+  {
+    "id": "1c8e21ca-6a6c-4908-83a6-57ac9cb4587e",
+    "title": "常吃的食物",
+    "summary": "常见食物：beans、burger、rice、carrot、egg，配上想不想吃就能聊一顿饭。",
+    "file": "u03-food.md"
+  },
+  {
+    "id": "3ce3e288-d73e-439d-87ac-66eb46dca702",
+    "title": "房间里的物品",
+    "summary": "房间里的物品：bed、clock、computer、lamp、mirror，配合形状词还能说出它们是什么形状。",
+    "file": "u04-room-things.md"
+  },
+  {
+    "id": "b7571faf-8281-4300-acc8-79a641c6b106",
+    "title": "家里的一个个房间",
+    "summary": "家里的房间：bathroom、bedroom、garden、kitchen、living room，学会就能说我在哪个房间做什么。",
+    "file": "u04-rooms.md"
+  },
+  {
+    "id": "4c3d92f0-e7a6-43d4-a9f6-0b1503369086",
+    "title": "我的身体部位",
+    "summary": "身体部位：hair、eye、leg、mouth、ear，指着自己身体就能一一说出来。",
+    "file": "u05-body.md"
+  },
+  {
+    "id": "b8f9a39a-e04f-4bf2-8863-4fa9465bc20b",
+    "title": "用形容词来描述",
+    "summary": "描述样子的形容词：beautiful、big、long、short、small，专门放在名词前说大小长短。",
+    "file": "u05-describe.md"
+  },
+  {
+    "id": "880044cf-a4dd-400d-a7b5-202b0b36eefa",
+    "title": "玩具的名字",
+    "summary": "常见玩具：board game、camera、doll、teddy、train，学会就能说出我有一个、介绍最喜欢的。",
+    "file": "u06-toys.md"
+  },
+  {
+    "id": "9c1ca461-4d00-4946-ab58-b8bbd1ee40e0",
+    "title": "球、车和飞机",
+    "summary": "能跑能动的玩具和运动用品：ball、plane、bike、balloon、car，多半在户外玩。",
+    "file": "u06-playthings.md"
+  },
+  {
+    "id": "cd9db1a2-b6e4-4c98-9f20-0cc6a05a8ddd",
+    "title": "会跑会跳的动作词",
+    "summary": "身体动作：climb、jump、run、swim、walk，配上 can 就能说我会做什么；注意 climb 的 b 不发音。",
+    "file": "u07-actions.md"
+  },
+  {
+    "id": "dc936f86-b178-4846-a0a9-5bd6d0c5df13",
+    "title": "做活动的短语",
+    "summary": "活动短语：catch a ball、fly a plane、play basketball、play football、play the piano，球类不加 the、乐器加 the。",
+    "file": "u07-phrases.md"
+  },
+  {
+    "id": "29fa1e9e-e2a7-4d8a-9f3e-f4fa9ac4a644",
+    "title": "每天做的动作",
+    "summary": "日常动作：clean、drink、eat、sleep、take a photo，说正在做或想做都离不了。",
+    "file": "u08-activities.md"
+  },
+  {
+    "id": "00de61e0-8b7c-4d8c-b380-e3c039963b84",
+    "title": "大自然里的词",
+    "summary": "大自然的词：beach、flower、sea、sun、tree，去海边去公园最用得上；sea 和 see 同音。",
+    "file": "u08-nature.md"
+  },
+  {
+    "id": "7068fcef-5c52-4345-9ab2-d06e7ee19827",
+    "title": "穿在身上的衣物",
+    "summary": "穿在身上的衣物：jacket、jeans、shoes、sock、T-shirt，鞋袜成对用 a pair of。",
+    "file": "u09-clothes.md"
+  },
+  {
+    "id": "0add9507-f5da-47ca-a8a6-37fd7f62ce0e",
+    "title": "农场里的动物",
+    "summary": "农场动物：dog、duck、goat、horse、sheep，配上这是什么、它在哪就能聊一整页农场图；sheep 单复数同形。",
+    "file": "u09-farm-animals.md"
+  }
+]

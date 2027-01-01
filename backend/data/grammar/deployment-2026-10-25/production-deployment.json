@@ -1,0 +1,45 @@
+{
+  "release_directory": "/opt/edu-platform/deployments/grammar-p2-20261025-184859",
+  "data_apply": {
+    "release_id": "grammar-p2-20261025",
+    "backup": "/opt/edu-platform/backend/ai_learning.db.bak_production_p2_20261025_184901_581693.gz",
+    "inserted": 1141,
+    "updated_existing": 19,
+    "old_questions_disabled": 506,
+    "old_templates_disabled": 505,
+    "ambiguous_sample_disabled": 1,
+    "old_templates_deleted": 0,
+    "unrelated_tables_unchanged": true,
+    "current_active": 1160,
+    "topics_at_least_ten": 116,
+    "p2_accepted": 469,
+    "finished_at": "2026-10-25T10:49:05.122873+00:00"
+  },
+  "live_verification": {
+    "current_active": 1160,
+    "p2_accepted": 469,
+    "topics_with_ten": 116,
+    "live_pool_checks": 116,
+    "choice_option_checks": 3719,
+    "review_fingerprints": 893,
+    "runtime_hashes_verified": 24,
+    "authenticated_student_tree_and_lesson": "200",
+    "authenticated_teacher_review_queue": "200",
+    "production_learning_records_written_by_verification": 0,
+    "backend_service": "active"
+  },
+  "site": "http://60.205.216.41",
+  "deployment_scope": "语法题库、讲解、相关前后端，网页版构建；未打包新APK",
+  "production_build": "vue-tsc && vite build passed",
+  "related_regression_tests": 145,
+  "external_assets": {
+    "homepage": 200,
+    "index_sha256": "a9b681791589f10d8b8a895da5b20b150651ba41fcae15fccc91703b300fcdc1",
+    "entry_assets_verified": [
+      "/assets/index-Bu3Eu8Dk.js",
+      "/assets/index-CChtT8Wj.css"
+    ],
+    "question_review_chunk_present": true
+  },
+  "archive_sha256": "0f2f582ad13d4ab440d44d275f14a8aea6ab252407870134a4ddfeb942d88352"
+}

@@ -1,0 +1,148 @@
+{
+  "schema_version": 1,
+  "region_id": "jiangsu-nanjing",
+  "region_name": "江苏南京",
+  "confirmed_by_user": true,
+  "confirmed_on": "2026-10-30",
+  "scope": "primary",
+  "subjects": {
+    "ZH": {
+      "label": "南京小学 · 语文统编人教版",
+      "textbook_family": "pep-unified-chinese",
+      "publisher_label": "人民教育出版社",
+      "preferred_revision": "2022课标修订版",
+      "legacy_label": "历史人教版资料",
+      "directory_status": "partial_directory_available",
+      "note": "一年上2024修订逐课目录已可浏览（pep-zh-2024-1a）；其余册次仍在核验，旧版资料可按版次浏览。"
+    },
+    "MA": {
+      "label": "南京小学 · 数学苏教版",
+      "textbook_family": "sujiao-mathematics",
+      "publisher_label": "江苏凤凰教育出版社",
+      "preferred_revision": "2022课标修订版",
+      "legacy_label": "历史人教版资料（待对照苏教版）",
+      "directory_status": "building",
+      "note": "一年上单元框架、四/五年下2026春过渡目录可对照；2026秋新版逐课目录和正文适配继续核验。历史人教版资料保留原来源。"
+    }
+  },
+  "other_stages": {
+    "checked_on": "2026-11-07",
+    "student_map": "小学、初中、高中可切换。小学请求不返回七年级及以上目录。数学为南京候选 provisional，待市教育局选用公示；不写成全市已锁定。",
+    "junior": {
+      "organization": "grade_volume",
+      "rollout": "2024秋七年级、2025秋八年级、2026秋九年级起使用2022课标修订教材；2026秋初中三个年级均在新教材周期内。",
+      "subjects": {
+        "ZH": {
+          "status": "family_confirmed_directory_pending",
+          "label": "南京初中 · 语文国家统编",
+          "textbook_family": "pep-unified-chinese",
+          "publisher_label": "人民教育出版社",
+          "preferred_revision": "2022课标修订版",
+          "volumes_expected": 6,
+          "directory_status": "5_volumes_in_junior_map_9b_partial",
+          "volumes_crosschecked": [
+            "七年级上册",
+            "七年级下册",
+            "八年级上册",
+            "八年级下册",
+            "九年级上册",
+            "九年级下册·试读目录"
+          ],
+          "note": "七上至九上可浏览教材目录。九上27篇课文已接入基础讲解和练习。九下可查12个经原页核对的条目，其余目录页和版权页待核。"
+        },
+        "MA": {
+          "status": "candidate_provisional",
+          "label": "南京初中 · 数学苏科版（候选）",
+          "textbook_family": "sujiao-science-mathematics",
+          "candidate_family": "sujiao-science-mathematics",
+          "candidate_label": "苏科版（江苏凤凰科学技术出版社，主编鲍建生）",
+          "candidate_banner": "南京候选，待市教育局选用公示",
+          "publisher_label": "江苏凤凰科学技术出版社",
+          "preferred_revision": "2022课标修订版（候选）",
+          "directory_status": "4_volumes_crosschecked_9a_9b_researching",
+          "volumes_crosschecked": [
+            "七年级上册",
+            "七年级下册",
+            "八年级上册",
+            "八年级下册",
+            "九年级上册·课序冲突待核",
+            "九年级下册·缺第二独立课序"
+          ],
+          "note": "南京候选，待市教育局选用公示。南京公开信息确认九年级数学于2026年秋换用新课标修订教材。历史公开课例有苏科版。地图提供苏科版目录，七上至八下已交叉核对，九上与九下仍在核对。各校现行版本与印次待选用或征订公示确认。"
+        }
+      }
+    },
+    "senior": {
+      "organization": "course_module",
+      "grade_placement": "未记录南京教学进度；年级学期不是全国统一顺序。",
+      "subjects": {
+        "ZH": {
+          "status": "family_confirmed_modules_pending",
+          "label": "南京高中 · 语文国家统编",
+          "textbook_family": "pep-unified-chinese",
+          "publisher_label": "人民教育出版社",
+          "preferred_revision": "2017课标统编教材；2025日常修订课标正文未核读",
+          "module_list_status": "modules_directory_available",
+          "directory_status": "four_modules_in_senior_map",
+          "note": "苏教规〔2024〕1号第三条同样要求普通高中语文使用国家统编教材。五册均按模块提供目录。选择性必修下按国家智慧教育平台原书登记，南京启用学期待核。"
+        },
+        "MA": {
+          "status": "candidate_provisional",
+          "label": "南京高中 · 数学苏教版（候选）",
+          "textbook_family": "sujiao-senior-mathematics",
+          "candidate_family": "sujiao-senior-mathematics",
+          "candidate_label": "苏教版普通高中教科书·数学（江苏凤凰教育出版社）",
+          "candidate_banner": "南京候选，待市教育局选用公示",
+          "publisher_label": "江苏凤凰教育出版社",
+          "preferred_revision": "2019课标苏教版（候选）；按模块组织",
+          "directory_status": "four_modules_in_senior_map",
+          "modules_crosschecked": [
+            "必修第一册",
+            "必修第二册",
+            "选择性必修第一册",
+            "选择性必修第二册"
+          ],
+          "note": "南京候选，待市教育局选用公示。地图提供苏教版四册目录。2023年公开课例中，金陵中学教师采用苏教版，南航附属高级中学教师采用人教A版，南师附中秦淮科技高中教师采用北师大版。课例所用版本与当前各校征订情况分别核查。"
+        }
+      }
+    }
+  },
+  "evidence": [
+    {
+      "url": "https://edu.nanjing.gov.cn/njsjyj/202403/t20240322_4191782.html",
+      "supports": "苏教规〔2024〕1号：义务教育与普通高中的语文统一使用国家统编教材；数学由设区市选用，不能据此推断每所学校的数学版本。"
+    },
+    {
+      "url": "https://www.njyh.gov.cn/ywdt/zfbm/202508/t20250826_5636246.html",
+      "supports": "南京雨花台小学数学苏教版新教材培训的本地一手证据。"
+    },
+    {
+      "url": "https://www.nanjing.gov.cn/msxx/202608/t20260824_5898135.html",
+      "supports": "2026年秋南京小学初中全面启用新教材；覆盖节奏为2024秋起始年级、2025秋八上与小学二三年级、2026秋全年级。不证明初中数学版本。"
+    },
+    {
+      "url": "https://jw.beijing.gov.cn/xxgk/2024zcwj/2024qtwj/202408/W020240905543232813376.pdf",
+      "supports": "教育部2024义务教育国家课程教学用书目录。语文七至九年级为国家统编；初中数学目录并列苏科版、北师大版等，不是南京选用结果。"
+    },
+    {
+      "url": "https://edu.nanjing.gov.cn/gg/202406/t20240620_4694958.html",
+      "supports": "2024年6月南京公开征集的新教材仅体育与健康、初中艺术，不是语数选用公示。"
+    },
+    {
+      "url": "https://c.m.163.com/news/a/L4K3S9QC05149N8T.html",
+      "supports": "新闻稿称南京凤凰国际书城标注初中数学为苏科版。只作候选线索，不作为选用决定。"
+    },
+    {
+      "url": "https://www.nanjing.gov.cn/msxx/202608/t20260824_5898135.html",
+      "supports": "南京九年级数学2026年秋启用新课标修订教材，报道未列出逐校版本。"
+    },
+    {
+      "url": "https://tdc.sipedu.org/Upload/tdc/pdf/2024/04/10/%E9%99%844_%E6%B1%9F%E8%8B%8F%E7%9C%812023%E5%B9%B4%E2%80%9C%E5%9F%BA%E7%A1%80%E6%95%99%E8%82%B2%E7%B2%BE%E5%93%81%E8%AF%BE%E2%80%9D%E7%9C%81%E7%BA%A7%E7%B2%BE%E5%93%81%E8%AF%BE%E5%90%8D%E5%8D%95%EF%BC%88%E5%AD%A6%E7%A7%91%EF%BC%89%281%29.pdf",
+      "supports": "2023年江苏省级精品课名单记载南京三所高中教师制作数学课例分别采用苏教版、人教A版和北师大版。"
+    },
+    {
+      "url": "https://www.moe.gov.cn/jyb_xxgk/s5743/s5744/A06/202404/W020240402490580211463.pdf#page=276",
+      "supports": "教育部名单第276页确认南京市金陵中学课例采用苏教版选择性必修第一册。"
+    }
+  ]
+}
