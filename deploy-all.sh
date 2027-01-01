@@ -24,7 +24,8 @@ SERVER="root@60.205.216.41"
 SERVER_IP="60.205.216.41"
 REMOTE_DIR="/opt/edu-platform"
 NGINX_ROOT="/opt/edu-platform/dist"   # nginx 站点根（应为指向 frontend/dist 的软链）
-BRANCH="main"
+BRANCH="001-ai-learning-platform"
+GITHUB_REPO="https://github.com/xiufengli806-creator/edu-platform.git"
 PROJECT_DIR="$(cd "$(dirname "$0")" && pwd)"
 
 MSG="deploy: $(date '+%Y-%m-%d %H:%M')"
@@ -114,10 +115,20 @@ else
   else
     echo "   无新变更"
   fi
-  git push origin "HEAD:$BRANCH" 2>&1 | grep -E "\->|Everything" || true
-  CUR_BRANCH="$(git branch --show-current)"
-  [ "$CUR_BRANCH" != "$BRANCH" ] && git push origin "$CUR_BRANCH" 2>&1 | grep -E "\->|Everything" || true
+  git push "$GITHUB_REPO" "HEAD:refs/heads/$BRANCH"
 fi
+
+# 在上传前确认 GitHub 上的代码与本地一致，且生产检出可快进。
+DEPLOY_COMMIT=$(git rev-parse HEAD)
+REMOTE_REF=$(git ls-remote --exit-code "$GITHUB_REPO" "refs/heads/$BRANCH")
+if [ "${REMOTE_REF%%$'\t'*}" != "$DEPLOY_COMMIT" ]; then
+  echo "❌ GitHub 分支提交与本地 HEAD 不一致"
+  exit 1
+fi
+ssh "$SERVER" "cd $REMOTE_DIR && git fetch '$GITHUB_REPO' 'refs/heads/$BRANCH' && test \"\$(git rev-parse FETCH_HEAD)\" = '$DEPLOY_COMMIT' && git merge-base --is-ancestor HEAD FETCH_HEAD" || {
+  echo "❌ 生产检出无法从 GitHub 快进到 $DEPLOY_COMMIT"
+  exit 1
+}
 
 # ---------- 2. 本机构建前端 ----------
 step "本机构建前端（生产模式）"
@@ -159,7 +170,7 @@ rm -f /tmp/edu-dist.tgz
 
 # ---------- 4. 服务器端更新 ----------
 step "服务器拉取代码并重启后端"
-if ! ssh "$SERVER" "cd $REMOTE_DIR && SKIP_FRONTEND=1 bash scripts/server-update.sh" 2>&1 | sed 's/^/   /'; then
+if ! ssh "$SERVER" "cd $REMOTE_DIR && set -o pipefail && git show '$DEPLOY_COMMIT:scripts/server-update.sh' | DEPLOY_REPO='$GITHUB_REPO' DEPLOY_BRANCH='$BRANCH' DEPLOY_COMMIT='$DEPLOY_COMMIT' SKIP_FRONTEND=1 bash" 2>&1 | sed 's/^/   /'; then
   echo ""
   echo "❌ 服务器更新失败，请查看上方输出"
   echo "   详细诊断: ssh $SERVER \"cd $REMOTE_DIR && bash scripts/server-report.sh\""
@@ -325,14 +336,12 @@ if $BUILD_APK; then
   cd "$PROJECT_DIR"
   git add VERSION CHANGELOG.md
   git commit -m "chore: bump version to v${NEW_VERSION}" --quiet 2>/dev/null || true
-  git push origin "HEAD:$BRANCH" --quiet 2>/dev/null || true
-  CUR_BR="$(git branch --show-current)"
-  [ "$CUR_BR" != "$BRANCH" ] && git push origin "$CUR_BR" --quiet 2>/dev/null || true
+  git push "$GITHUB_REPO" "HEAD:refs/heads/$BRANCH" --quiet
   echo "   ✓ 版本号 v${NEW_VERSION} 已提交到 git"
 
   # 5.2.2b 补一次服务器代码同步：服务器是在版本号 bump 之前 pull 的，
   # 不补则服务器 VERSION/CHANGELOG 永远落后一个版本（下次发布靠它推算版本号）
-  ssh -o ConnectTimeout=10 "$SERVER" "cd $REMOTE_DIR && git pull --ff-only --quiet 2>&1 | tail -2; echo \"   服务器 VERSION: \$(cat VERSION)\"" || echo "   ⚠️ 服务器 VERSION 同步失败（不影响本次发布，下次发布前手动 git pull）"
+  ssh -o ConnectTimeout=10 "$SERVER" "cd $REMOTE_DIR && git pull --ff-only --quiet '$GITHUB_REPO' 'refs/heads/$BRANCH' && echo \"   服务器 VERSION: \$(cat VERSION)\"" || echo "   ⚠️ 服务器 VERSION 同步失败（不影响本次发布，下次发布前手动 git pull）"
   
   # 5.3 打包模拟器测试版 APK（本地调试用）
   echo "   📦 打包模拟器测试版 APK（本地调试）..."

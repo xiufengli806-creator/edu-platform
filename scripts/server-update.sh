@@ -26,7 +26,16 @@ echo "=========================================="
 echo ""
 echo "📥 [1/5] 拉取最新代码..."
 BEFORE=$(git rev-parse --short HEAD)
-git pull
+if [ -n "${DEPLOY_REPO:-}" ]; then
+  git fetch "$DEPLOY_REPO" "refs/heads/${DEPLOY_BRANCH:?}"
+  if [ "$(git rev-parse FETCH_HEAD)" != "${DEPLOY_COMMIT:?}" ]; then
+    echo "❌ GitHub 分支已更新，请重新部署"
+    exit 1
+  fi
+  git merge --ff-only "$DEPLOY_COMMIT"
+else
+  git pull --ff-only
+fi
 AFTER=$(git rev-parse --short HEAD)
 if [ "$BEFORE" = "$AFTER" ]; then
   echo "   代码无变化 ($BEFORE)，继续执行以确保服务一致性"
